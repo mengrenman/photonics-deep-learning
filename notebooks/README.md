@@ -8,6 +8,7 @@ order, the main findings and the known limits.
 | [`cloaking/`](cloaking/README.md) | Invisibility and cloaking: rays and invisible lenses, transformation optics, full-wave cloaks and gauge freedom, scattering cancellation, designed dielectric cloaks in the testbed |
 | [`spatial_dispersion/`](spatial_dispersion/README.md) | Spatial dispersion and optical magnetism: the Landau-Lifshitz single-tensor description, the nonlocal permittivity of a lattice of high-index rods, how much of it is a permeability, and what a slab retrieval returns instead |
 | [`omega_d/`](omega_d/README.md) | The Ωd problem: which results of the transfer matrix of a multilayer are lost for thick layers and why, with one channel and with many; the scattering, stiffness and hybrid matrices as charts of one object; secular functions and counting of guided modes |
+| [`fourier_modal/`](fourier_modal/README.md) | The Fourier modal method for gratings: exact modes against Fourier modes, Li's factorization rules for a dielectric and a gold grating, corner singularities and adaptive spatial resolution, and the factorization for crossed gratings |
 
 ## Conventions for a topic folder
 
