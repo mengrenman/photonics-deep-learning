@@ -1,0 +1,204 @@
+{
+  "source_sha256": "dceb6fa3672f2f3d462d85268478be131f2e4c9fe16ad7275a9330dc068833ce",
+  "compiler": "/home/mengren/anaconda3/envs/photonics-cpp/bin/x86_64-conda-linux-gnu-g++",
+  "compiler_version": "x86_64-conda-linux-gnu-g++ (conda-forge gcc 16.2.0-7) 16.2.0",
+  "flags": [
+    "-std=c++17",
+    "-O1",
+    "-g",
+    "-Wall",
+    "-Wextra",
+    "-pedantic",
+    "-fsanitize=address,undefined",
+    "-fno-omit-frame-pointer",
+    "-fno-sanitize-recover=all"
+  ],
+  "compile_seconds": 1.387227606959641,
+  "compiler_stderr": "",
+  "cpu_affinity": [
+    0,
+    4,
+    8,
+    12
+  ],
+  "sanitizer_options": {
+    "ASAN_OPTIONS": "detect_leaks=1:halt_on_error=1",
+    "UBSAN_OPTIONS": "halt_on_error=1"
+  },
+  "cases": [
+    {
+      "name": "lossless_rotated_slab",
+      "wavelength": 0.97,
+      "layers": [
+        {
+          "thickness": 0.53,
+          "elements": 96,
+          "grading": 0.4,
+          "eps_transverse_real": [
+            [
+              3.0957558039134643,
+              0.45030224941641156
+            ],
+            [
+              0.4503022494164114,
+              1.8342441960865363
+            ]
+          ],
+          "eps_transverse_imag": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ]
+        }
+      ],
+      "relative_residual": 3.120804873478001e-14,
+      "max_complex_matrix_error_vs_berreman": 0.001502889149980238,
+      "r_real": [
+        [
+          -0.02986814652820935,
+          0.06785684952439844
+        ],
+        [
+          0.06785684952439816,
+          -0.2199675818664546
+        ]
+      ],
+      "r_imag": [
+        [
+          -0.05291734555338387,
+          -0.03604702055875583
+        ],
+        [
+          -0.03604702055875583,
+          0.04806757051439233
+        ]
+      ],
+      "t_real": [
+        [
+          0.8765641216524352,
+          0.35508276951239737
+        ],
+        [
+          0.3550827695123983,
+          -0.11819225822298023
+        ]
+      ],
+      "t_imag": [
+        [
+          -0.1988459710787173,
+          0.2375195904696642
+        ],
+        [
+          0.2375195904696644,
+          -0.8642517531997309
+        ]
+      ],
+      "status": "passed_without_sanitizer_failure"
+    },
+    {
+      "name": "complex_noncommuting_stack",
+      "wavelength": 1.07,
+      "layers": [
+        {
+          "thickness": 0.24,
+          "elements": 96,
+          "grading": -0.5,
+          "eps_transverse_real": [
+            [
+              2.732285747814261,
+              0.40430303181223554
+            ],
+            [
+              0.40430303181223565,
+              1.8467142521857394
+            ]
+          ],
+          "eps_transverse_imag": [
+            [
+              0.09206180523172433,
+              0.025622940641869506
+            ],
+            [
+              0.025622940641869506,
+              0.035938194768275665
+            ]
+          ]
+        },
+        {
+          "thickness": 0.31,
+          "elements": 128,
+          "grading": 0.5,
+          "eps_transverse_real": [
+            [
+              2.35253710978814,
+              0.7024778532950549
+            ],
+            [
+              0.7024778532950549,
+              3.21546289021186
+            ]
+          ],
+          "eps_transverse_imag": [
+            [
+              0.07887843433992081,
+              0.040901185053569426
+            ],
+            [
+              0.040901185053569426,
+              0.12912156566007918
+            ]
+          ]
+        }
+      ],
+      "relative_residual": 1.248312799246388e-13,
+      "max_complex_matrix_error_vs_berreman": 0.00020049354094535713,
+      "r_real": [
+        [
+          -0.28879838265217916,
+          0.07011152510245175
+        ],
+        [
+          0.07011152510245057,
+          -0.08395584657428423
+        ]
+      ],
+      "r_imag": [
+        [
+          -0.08045974911148597,
+          -0.09616876080638921
+        ],
+        [
+          -0.09616876080638986,
+          -0.06865478525784877
+        ]
+      ],
+      "t_real": [
+        [
+          0.22880676866227903,
+          0.46529719135102005
+        ],
+        [
+          0.36163108536089655,
+          0.327892969112796
+        ]
+      ],
+      "t_imag": [
+        [
+          -0.6961392206352062,
+          0.09002548482055778
+        ],
+        [
+          0.2836298849793601,
+          -0.6904862641647097
+        ]
+      ],
+      "status": "passed_without_sanitizer_failure"
+    }
+  ],
+  "scope": "Two small normal-incidence cases; successful ASan/UBSan execution is not a proof of memory safety for all inputs."
+}

@@ -1,0 +1,296 @@
+{
+  "description": "Independent continuum comparisons from test_geometric_phase_fem.py reference formulas",
+  "build": {
+    "source_sha256": "dceb6fa3672f2f3d462d85268478be131f2e4c9fe16ad7275a9330dc068833ce",
+    "compiler": "/home/mengren/anaconda3/envs/photonics-cpp/bin/x86_64-conda-linux-gnu-g++",
+    "compiler_version": "x86_64-conda-linux-gnu-g++ (conda-forge gcc 16.2.0-7) 16.2.0",
+    "flags": [
+      "-std=c++17",
+      "-O3",
+      "-Wall",
+      "-Wextra",
+      "-pedantic"
+    ],
+    "binary": "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/cpp/_build/vector_slab_fem-4bdb6bda5466b7710f89",
+    "compile_seconds": 1.198398940032348,
+    "compiler_stderr": ""
+  },
+  "meshes": [
+    {
+      "case": "scalar_slab",
+      "epsilon": [
+        1.0,
+        0.0
+      ],
+      "grading": 0.0,
+      "rows": [
+        {
+          "elements": 32,
+          "error_r": 0.0010583214108830178,
+          "error_t": 0.004885440099689728,
+          "relative_residual": 4.058362678242269e-15
+        },
+        {
+          "elements": 64,
+          "error_r": 0.00026464834096955975,
+          "error_t": 0.0012233309640871384,
+          "relative_residual": 1.1600684267229341e-14
+        },
+        {
+          "elements": 128,
+          "error_r": 6.616629019271787e-05,
+          "error_t": 0.0003059561199637282,
+          "relative_residual": 2.7247903374427224e-14
+        },
+        {
+          "elements": 256,
+          "error_r": 1.6541834728680135e-05,
+          "error_t": 7.649674369198459e-05,
+          "relative_residual": 8.155783151794016e-14
+        }
+      ]
+    },
+    {
+      "case": "scalar_slab",
+      "epsilon": [
+        1.0,
+        0.0
+      ],
+      "grading": 0.6,
+      "rows": [
+        {
+          "elements": 32,
+          "error_r": 0.0014459355421982943,
+          "error_t": 0.006632469692367268,
+          "relative_residual": 4.25309041359737e-15
+        },
+        {
+          "elements": 64,
+          "error_r": 0.00036133297747615396,
+          "error_t": 0.0016629931069010446,
+          "relative_residual": 1.2875949293946646e-14
+        },
+        {
+          "elements": 128,
+          "error_r": 9.032392102962528e-05,
+          "error_t": 0.00041605419765469595,
+          "relative_residual": 3.5702424818276286e-14
+        },
+        {
+          "elements": 256,
+          "error_r": 2.2580399336706078e-05,
+          "error_t": 0.00010403268824485345,
+          "relative_residual": 9.245911839850934e-14
+        }
+      ]
+    },
+    {
+      "case": "scalar_slab",
+      "epsilon": [
+        2.25,
+        0.0
+      ],
+      "grading": 0.0,
+      "rows": [
+        {
+          "elements": 32,
+          "error_r": 0.007505939266657112,
+          "error_t": 0.01771011881596927,
+          "relative_residual": 3.334392568914446e-15
+        },
+        {
+          "elements": 64,
+          "error_r": 0.0018867664886523653,
+          "error_t": 0.004442173406758976,
+          "relative_residual": 8.259851338041611e-15
+        },
+        {
+          "elements": 128,
+          "error_r": 0.0004723329688758904,
+          "error_t": 0.001111457258542632,
+          "relative_residual": 2.5844762818603616e-14
+        },
+        {
+          "elements": 256,
+          "error_r": 0.00011812330569175664,
+          "error_t": 0.00027792141158005176,
+          "relative_residual": 6.876608419012603e-14
+        }
+      ]
+    },
+    {
+      "case": "scalar_slab",
+      "epsilon": [
+        2.25,
+        0.0
+      ],
+      "grading": 0.6,
+      "rows": [
+        {
+          "elements": 32,
+          "error_r": 0.009687997718101969,
+          "error_t": 0.024002105291757093,
+          "relative_residual": 3.8632147676064444e-15
+        },
+        {
+          "elements": 64,
+          "error_r": 0.002444795686302302,
+          "error_t": 0.006036099843936721,
+          "relative_residual": 1.1231183212310739e-14
+        },
+        {
+          "elements": 128,
+          "error_r": 0.0006126251922315614,
+          "error_t": 0.001511252943737987,
+          "relative_residual": 3.2016191734130894e-14
+        },
+        {
+          "elements": 256,
+          "error_r": 0.00015324546209387764,
+          "error_t": 0.00037795255638717145,
+          "relative_residual": 9.658457189851971e-14
+        }
+      ]
+    },
+    {
+      "case": "scalar_slab",
+      "epsilon": [
+        2.25,
+        0.08
+      ],
+      "grading": 0.0,
+      "rows": [
+        {
+          "elements": 32,
+          "error_r": 0.006001573706525073,
+          "error_t": 0.01532303213511653,
+          "relative_residual": 4.375082827758016e-15
+        },
+        {
+          "elements": 64,
+          "error_r": 0.0015080142559765616,
+          "error_t": 0.0038422411032036628,
+          "relative_residual": 9.904273160700363e-15
+        },
+        {
+          "elements": 128,
+          "error_r": 0.00037747848167651784,
+          "error_t": 0.000961276880785389,
+          "relative_residual": 2.7152828209881005e-14
+        },
+        {
+          "elements": 256,
+          "error_r": 9.439928038486043e-05,
+          "error_t": 0.00024036398987035363,
+          "relative_residual": 8.045165796330695e-14
+        }
+      ]
+    },
+    {
+      "case": "scalar_slab",
+      "epsilon": [
+        2.25,
+        0.08
+      ],
+      "grading": 0.6,
+      "rows": [
+        {
+          "elements": 32,
+          "error_r": 0.007395806563120007,
+          "error_t": 0.020769691005237602,
+          "relative_residual": 5.279737329200477e-15
+        },
+        {
+          "elements": 64,
+          "error_r": 0.0018656828655877734,
+          "error_t": 0.005221072987563606,
+          "relative_residual": 1.3741589499273932e-14
+        },
+        {
+          "elements": 128,
+          "error_r": 0.00046746655705698543,
+          "error_t": 0.0013070627679328223,
+          "relative_residual": 3.872022451820662e-14
+        },
+        {
+          "elements": 256,
+          "error_r": 0.00011693200529388897,
+          "error_t": 0.0003268779098288292,
+          "relative_residual": 1.113376220193006e-13
+        }
+      ]
+    },
+    {
+      "case": "noncommuting_stack",
+      "grading": 0.0,
+      "rows": [
+        {
+          "elements_per_layer": 24,
+          "error_r": 0.002453586897350675,
+          "error_t": 0.004411413030744414,
+          "relative_residual": 9.308075432981916e-15,
+          "power_error": 1.1335697856308468e-15
+        },
+        {
+          "elements_per_layer": 48,
+          "error_r": 0.0006149716627571006,
+          "error_t": 0.00110492963726567,
+          "relative_residual": 2.9362828703965123e-14,
+          "power_error": 2.010729347744049e-15
+        },
+        {
+          "elements_per_layer": 96,
+          "error_r": 0.00015384149396732225,
+          "error_t": 0.00027636242717086253,
+          "relative_residual": 8.109784027827658e-14,
+          "power_error": 4.557818152075909e-15
+        },
+        {
+          "elements_per_layer": 192,
+          "error_r": 3.8466537091929376e-05,
+          "error_t": 6.909873803927606e-05,
+          "relative_residual": 2.3671220698298766e-13,
+          "power_error": 8.334609598700288e-15
+        }
+      ]
+    },
+    {
+      "case": "noncommuting_stack",
+      "grading": -0.6,
+      "rows": [
+        {
+          "elements_per_layer": 24,
+          "error_r": 0.0031377471795011927,
+          "error_t": 0.005850129753678855,
+          "relative_residual": 1.3760872430916362e-14,
+          "power_error": 9.066880371779985e-16
+        },
+        {
+          "elements_per_layer": 48,
+          "error_r": 0.0007884619944604738,
+          "error_t": 0.0014678308172452025,
+          "relative_residual": 3.526281373417142e-14,
+          "power_error": 2.519215100654635e-15
+        },
+        {
+          "elements_per_layer": 96,
+          "error_r": 0.00019736818448231035,
+          "error_t": 0.0003672904497845015,
+          "relative_residual": 1.1152590701917377e-13,
+          "power_error": 6.7355343096969276e-15
+        },
+        {
+          "elements_per_layer": 192,
+          "error_r": 4.935785642438198e-05,
+          "error_t": 9.1843434083755e-05,
+          "relative_residual": 3.012339279582396e-13,
+          "power_error": 2.093896748295352e-15
+        }
+      ]
+    }
+  ],
+  "validation_command": "CXX=<compiler> PYTHONPATH=<worktree>/src taskset -c 0,4,8,12 python -B -m pytest -q tests/test_geometric_phase_fem.py",
+  "pytest_result": "17 passed; no skipped tests",
+  "element_limit": 200000,
+  "scope": "normal-incidence 1D transverse-vector Maxwell, air exterior, conforming linear FEM"
+}

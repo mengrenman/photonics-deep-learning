@@ -32,6 +32,14 @@ The Landau-Lifshitz single-tensor description, the nonlocal permittivity of a la
 - [`03_nonlocal_permittivity_of_the_lattice`](spatial_dispersion/03_nonlocal_permittivity_of_the_lattice.ipynb): What is eps(omega, k) of the lattice, and how much of its k^2 term is a permeability?
 - [`04_interfaces_and_retrieval`](spatial_dispersion/04_interfaces_and_retrieval.ipynb): Does the bulk permeability give the reflection of a slab? What does a retrieval return?
 
+#### [Geometric phase in polarization optics](geometric_phase/README.md)
+
+Polarization loops, parallel transport, and curvature; rotated wave plates and conversion efficiency; ideal Jones models against full-wave anisotropic layers and an independent C++ finite-element solver.
+
+- [`01_polarization_loop`](geometric_phase/01_polarization_loop.ipynb): How can a closed polarization loop shift interference fringes, and why is that shift a holonomy?
+- [`02_rotated_waveplates`](geometric_phase/02_rotated_waveplates.ipynb): How does a rotated wave plate control phase, and why is phase control different from efficient polarization conversion?
+- [`03_fullwave_waveplates`](geometric_phase/03_fullwave_waveplates.ipynb): Which ideal wave-plate conclusions survive interfaces, loss, and Maxwell discretization?
+
 ### Numerical methods for layered and periodic structures
 
 #### [The Ωd problem](omega_d/README.md)

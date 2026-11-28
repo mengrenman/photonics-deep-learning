@@ -1,0 +1,48 @@
+{
+  "status": "planned_not_launched",
+  "question": "When does a fin rotated inside a fixed periodic lattice preserve the converted-channel orientation phase, and when do coupling and diffraction change it?",
+  "material_model": "nondispersive lossless scalar dielectric for initial controls; no measured material claim",
+  "stage_a_supported_rectangles": {
+    "solver": "notebooks/fourier_modal/crossed.py",
+    "period_x": 0.55,
+    "period_y": 0.55,
+    "widths_x": [0.22, 0.28, 0.34],
+    "widths_y": [0.14, 0.18],
+    "heights": [0.25, 0.43, 0.65],
+    "wavelengths": [0.9, 0.95, 1.0, 1.05, 1.1],
+    "eps_in": 6.25,
+    "eps_out": 1.0,
+    "eps_cover": 1.0,
+    "eps_substrate": 1.0,
+    "incidence_theta": 0.0,
+    "incidence_phi": 0.0,
+    "physical_case_count": 90,
+    "screening_truncations": [[3, 3], [5, 5]],
+    "refinement_candidates": [[7, 7], [9, 9], [11, 7], [7, 11]],
+    "refinement_policy": "Refine both directions independently; these orders are candidate ladders, not a presumption of convergence.",
+    "controls": ["homogeneous slab", "square-inclusion symmetry", "exact scalar lamellar limit"]
+  },
+  "later_stages": [
+    {"name": "rotated_fins", "requires_new_geometry_and_factorization_or_solver": true},
+    {"name": "coupled_pair_supercells", "requires_new_geometry_and_diffraction_accounting": true},
+    {"name": "twisted_two_layer_cells", "requires_new_layer_geometry_and_stack_validation": true}
+  ],
+  "proposed_acceptance_targets": {
+    "complex_amplitude_absolute_change": 0.002,
+    "phase_change_rad_for_observable_channels": 0.01,
+    "minimum_channel_power_for_phase_statistic": 0.001,
+    "status": "Targets to be reviewed before the convergence campaign, not measured performance."
+  },
+  "independent_solver_candidate": {
+    "language": "C++",
+    "first_candidate": "3D vector frequency-domain FEM with curl-conforming elements and periodic/open boundaries",
+    "alternative": "3D vector FDTD for broadband response, with independent mesh/time/window/boundary convergence",
+    "decision_gate": "Choose after geometry, validation cases, and measured representative resource costs are established."
+  },
+  "resource_policy": {
+    "launches_jobs": false,
+    "benchmark_source": "benchmark_crossed_small.py",
+    "benchmark_output": "../results/crossed_small_benchmark.json",
+    "before_production": ["recheck live host availability and shared-work log", "measure larger converged cases", "benchmark BLAS threads and concurrent throughput", "set memory admission and explicit CPU affinity", "retain failures and checkpoints"]
+  }
+}

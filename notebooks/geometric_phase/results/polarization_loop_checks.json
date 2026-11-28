@@ -1,0 +1,370 @@
+{
+  "model": "ideal coherent Jones projections at fixed propagation direction",
+  "conventions": {
+    "time": "exp(-i omega t)",
+    "stokes_s3": "2 Im(Ex* Ey)",
+    "connection": "A = i <u|du>",
+    "geometric_phase": "-solid_angle/2 modulo 2pi"
+  },
+  "environment": {
+    "python": "3.12.16",
+    "executable": "/home/mengren/anaconda3/envs/photonics-dl/bin/python",
+    "numpy": "2.5.4",
+    "matplotlib": "3.11.2"
+  },
+  "triangle": {
+    "amplitude_real": 0.2500000000000001,
+    "amplitude_imag": -0.2500000000000001,
+    "power": 0.12500000000000008,
+    "phase_rad": -0.7853981633974483,
+    "solid_angle": 1.570796326794897,
+    "fringe_recovered_phase": -0.7853981633974485
+  },
+  "general_triangles": 120,
+  "latitude": [
+    {
+      "N": 8,
+      "phase": -1.5078360861648412,
+      "power": 0.3942432653385316,
+      "phase_error": 0.0629602406300549
+    },
+    {
+      "N": 16,
+      "phase": -1.555509588622235,
+      "power": 0.629160939639925,
+      "phase_error": 0.01528673817266113
+    },
+    {
+      "N": 32,
+      "phase": -1.5670022446914713,
+      "power": 0.7934130208434317,
+      "phase_error": 0.0037940821034248007
+    },
+    {
+      "N": 64,
+      "phase": -1.569849520066028,
+      "power": 0.8907682142365502,
+      "phase_error": 0.0009468067288680437
+    },
+    {
+      "N": 128,
+      "phase": -1.5705597320478422,
+      "power": 0.9438092825760145,
+      "phase_error": 0.00023659474705395311
+    },
+    {
+      "N": 256,
+      "phase": -1.5707371847888134,
+      "power": 0.9714990013899536,
+      "phase_error": 5.914200608270193e-05
+    },
+    {
+      "N": 512,
+      "phase": -1.5707815417108746,
+      "power": 0.9856465561142039,
+      "phase_error": 1.4785084021529116e-05
+    }
+  ],
+  "checks": [
+    {
+      "name": "unit Stokes vectors",
+      "error": 2.220446049250313e-16,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "H, D, C+ are the positive Stokes axes",
+      "error": 2.220446049250313e-16,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "common phase does not change polarization",
+      "error": 1.1102230246251565e-16,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "interference law: same polarization",
+      "error": 1.3322676295501878e-15,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "interference law: diagonal polarization",
+      "error": 1.3322676295501878e-15,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "interference law: orthogonal polarization",
+      "error": 4.440892098500626e-16,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "explicit projector field",
+      "error": 1.5700924586837752e-16,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "triangle transmission",
+      "error": 8.326672684688674e-17,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "triangle phase",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "phase recovered from intensity scan",
+      "error": 2.220446049250313e-16,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "complex amplitude recovered from intensity scan",
+      "error": 7.850462293418876e-17,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "sphere area of the octant",
+      "error": 4.440892098500626e-16,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "projector phase versus solid angle",
+      "error": 2.220446049250313e-16,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "overlap product versus projector multiplication",
+      "error": 7.850462293418876e-17,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "reversed loop conjugates its amplitude",
+      "error": 7.850462293418876e-17,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "moving vertex: exact complex amplitude",
+      "error": 2.3714374201337736e-16,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "horizontal lift: imaginary overlaps vanish",
+      "error": 5.551115123125783e-17,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "horizontal lift: neighboring overlaps positive",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "horizontal lift holonomy",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "connection from a Jones-vector derivative",
+      "error": 4.647833190604725e-12,
+      "tolerance": 2e-10,
+      "passed": true
+    },
+    {
+      "name": "nonperiodic gauge: endpoint plus connection integral",
+      "error": 4.440892098500626e-16,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "latitude N=8: closed-form amplitude",
+      "error": 2.618455766672135e-16,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "latitude N=8: closed-form power",
+      "error": 3.885780586188048e-16,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "latitude N=16: closed-form amplitude",
+      "error": 5.79553433516819e-16,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "latitude N=16: closed-form power",
+      "error": 1.9984014443252818e-15,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "latitude N=32: closed-form amplitude",
+      "error": 1.5555663053617267e-15,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "latitude N=32: closed-form power",
+      "error": 2.1094237467877974e-15,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "latitude N=64: closed-form amplitude",
+      "error": 3.226369283950393e-15,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "latitude N=64: closed-form power",
+      "error": 5.329070518200751e-15,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "latitude N=128: closed-form amplitude",
+      "error": 2.737972273839907e-16,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "latitude N=128: closed-form power",
+      "error": 1.7430501486614958e-14,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "latitude N=256: closed-form amplitude",
+      "error": 9.882133290067677e-15,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "latitude N=256: closed-form power",
+      "error": 1.942890293094024e-14,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "latitude N=512: closed-form amplitude",
+      "error": 1.5213275470508602e-14,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "latitude N=512: closed-form power",
+      "error": 6.283862319378386e-14,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "latitude phase: final refinement accuracy",
+      "error": 1.4785084021529116e-05,
+      "tolerance": 2e-05,
+      "passed": true
+    },
+    {
+      "name": "latitude phase: decreasing errors",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "latitude loss: decreasing losses",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "unitary loop: total phase vanishes",
+      "error": 6.123233995736764e-17,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "unitary loop: subtracting dynamical phase recovers geometry",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "general triangles: projector versus overlaps",
+      "error": 3.3422138886441676e-16,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "general triangles: triangle area identity",
+      "error": 2.6645352591003757e-15,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "general triangles: gauge invariance",
+      "error": 8.886119947416683e-16,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "general triangles: loop reversal",
+      "error": 2.3714374201337736e-16,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "independent latitude theta=0.4: smooth-loop limit",
+      "error": 5.506908456798243e-06,
+      "tolerance": 3e-05,
+      "passed": true
+    },
+    {
+      "name": "independent latitude theta=1.1: smooth-loop limit",
+      "error": 1.4204299621622951e-05,
+      "tolerance": 3e-05,
+      "passed": true
+    },
+    {
+      "name": "independent latitude theta=1.9: smooth-loop limit",
+      "error": 1.1414145556077461e-05,
+      "tolerance": 3e-05,
+      "passed": true
+    },
+    {
+      "name": "independent latitude theta=2.6: smooth-loop limit",
+      "error": 8.977840217273116e-06,
+      "tolerance": 3e-05,
+      "passed": true
+    },
+    {
+      "name": "orthogonal filters extinguish the sample arm",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "zero-amplitude phase is explicitly rejected",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    }
+  ]
+}

@@ -33,13 +33,19 @@ HEADER = ["#", "Notebook", "Question", "Method", "Run time"]
 # Themes in the order they appear; topics in the order they appear within a theme.
 THEMES = [
     ("Inverse problems", ["bayesian_inverse_scattering"]),
-    ("Waves in structured media", ["cloaking", "spatial_dispersion", "homogenization"]),
+    ("Waves in structured media", ["cloaking", "spatial_dispersion", "homogenization", "geometric_phase"]),
     ("Numerical methods for layered and periodic structures", ["omega_d", "fourier_modal"]),
 ]
 
 # Folder -> (title, one-paragraph summary). Topics on branches that have not landed yet are listed here too,
 # so that the table of contents picks them up as soon as their folder exists.
 TOPICS = {
+    "geometric_phase": (
+        "Geometric phase in polarization optics",
+        "Polarization loops, parallel transport, and curvature; rotated wave plates and "
+        "conversion efficiency; ideal Jones models against full-wave anisotropic layers "
+        "and an independent C++ finite-element solver.",
+    ),
     "bayesian_inverse_scattering": (
         "Bayesian inverse scattering",
         "The repository's main topic, the testbed in `src/bayes_scatter`: validation of the 2-D TM forward "
