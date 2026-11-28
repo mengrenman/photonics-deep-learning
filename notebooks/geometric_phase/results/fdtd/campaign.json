@@ -1,0 +1,568 @@
+{
+  "status": "failed_jobs_retained",
+  "started_singapore": "2026-11-29T04:40:31.852475+08:00",
+  "cpus": [
+    0,
+    4,
+    12,
+    16,
+    20,
+    24,
+    28
+  ],
+  "python": "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+  "driver_sha256": "fb7e2bfeaaeb5822c9229d3ca395812440fe85d91206c83d32d5d25c787420c2",
+  "driver_commit": "a006f39eb7f8e091af601e46e0871a5a0c8fdc82",
+  "load_average": [
+    27.6943359375,
+    8.39306640625,
+    3.7705078125
+  ],
+  "host_available_bytes": 163533635584,
+  "targets": {
+    "max_complex_entry_change": 0.002,
+    "converted_phase_change_rad": 0.01,
+    "phase_minimum_power": 0.001,
+    "boundary_time_change_target": 0.0002,
+    "note": "Targets are tested, never inferred from energy balance."
+  },
+  "jobs": [
+    {
+      "tag": "fin_a30_r60",
+      "device": "fin",
+      "angle": 30,
+      "resolution": 60
+    },
+    {
+      "tag": "fin_a30_r80",
+      "device": "fin",
+      "angle": 30,
+      "resolution": 80
+    },
+    {
+      "tag": "pair_a0_r60",
+      "device": "pair",
+      "angle": 0,
+      "resolution": 60
+    },
+    {
+      "tag": "pair_a0_r80",
+      "device": "pair",
+      "angle": 0,
+      "resolution": 80
+    },
+    {
+      "tag": "twisted_a0_r60",
+      "device": "twisted",
+      "angle": 0,
+      "resolution": 60
+    },
+    {
+      "tag": "twisted_a0_r80",
+      "device": "twisted",
+      "angle": 0,
+      "resolution": 80
+    },
+    {
+      "tag": "fin_a90_r60",
+      "device": "fin",
+      "angle": 90,
+      "resolution": 60
+    },
+    {
+      "tag": "fin_a30_r60_pml",
+      "device": "fin",
+      "angle": 30,
+      "resolution": 60,
+      "pml": 1.2
+    },
+    {
+      "tag": "fin_a30_r60_duration",
+      "device": "fin",
+      "angle": 30,
+      "resolution": 60,
+      "after_sources": 80
+    },
+    {
+      "tag": "fin_a30_r60_padding",
+      "device": "fin",
+      "angle": 30,
+      "resolution": 60,
+      "padding": 0.8
+    },
+    {
+      "tag": "fin_a30_r60_courant",
+      "device": "fin",
+      "angle": 30,
+      "resolution": 60,
+      "courant": 0.25
+    },
+    {
+      "tag": "fin_a30_r60_shift",
+      "device": "fin",
+      "angle": 30,
+      "resolution": 60,
+      "shift_x": 0.0075,
+      "shift_y": 0.0075
+    },
+    {
+      "tag": "fin_a30_r60_bandwidth",
+      "device": "fin",
+      "angle": 30,
+      "resolution": 60,
+      "frequency_width": 0.3
+    },
+    {
+      "tag": "pair_a0_r60_duration",
+      "device": "pair",
+      "angle": 0,
+      "resolution": 60,
+      "after_sources": 80
+    },
+    {
+      "tag": "pair_a0_r60_pml",
+      "device": "pair",
+      "angle": 0,
+      "resolution": 60,
+      "pml": 1.2
+    },
+    {
+      "tag": "twisted_a0_r60_duration",
+      "device": "twisted",
+      "angle": 0,
+      "resolution": 60,
+      "after_sources": 80
+    },
+    {
+      "tag": "twisted_a0_r60_pml",
+      "device": "twisted",
+      "angle": 0,
+      "resolution": 60,
+      "pml": 1.2
+    },
+    {
+      "tag": "vacuum_r40",
+      "device": "vacuum",
+      "resolution": 40
+    }
+  ],
+  "completed": [
+    {
+      "tag": "fin_a30_r60",
+      "cpu": 0,
+      "command": [
+        "taskset",
+        "-c",
+        "0",
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/fdtd.py",
+        "--device",
+        "fin",
+        "--angle",
+        "30",
+        "--resolution",
+        "60",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/fdtd/fin_a30_r60.json"
+      ],
+      "returncode": 0,
+      "seconds": 600.2687885630876,
+      "output": "fin_a30_r60.json",
+      "log": "fin_a30_r60.log"
+    },
+    {
+      "tag": "fin_a90_r60",
+      "cpu": 28,
+      "command": [
+        "taskset",
+        "-c",
+        "28",
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/fdtd.py",
+        "--device",
+        "fin",
+        "--angle",
+        "90",
+        "--resolution",
+        "60",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/fdtd/fin_a90_r60.json"
+      ],
+      "returncode": 0,
+      "seconds": 604.6725717700319,
+      "output": "fin_a90_r60.json",
+      "log": "fin_a90_r60.log"
+    },
+    {
+      "tag": "twisted_a0_r60",
+      "cpu": 20,
+      "command": [
+        "taskset",
+        "-c",
+        "20",
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/fdtd.py",
+        "--device",
+        "twisted",
+        "--angle",
+        "0",
+        "--resolution",
+        "60",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/fdtd/twisted_a0_r60.json"
+      ],
+      "returncode": 0,
+      "seconds": 618.7290066559799,
+      "output": "twisted_a0_r60.json",
+      "log": "twisted_a0_r60.log"
+    },
+    {
+      "tag": "fin_a30_r60_duration",
+      "cpu": 28,
+      "command": [
+        "taskset",
+        "-c",
+        "28",
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/fdtd.py",
+        "--device",
+        "fin",
+        "--angle",
+        "30",
+        "--resolution",
+        "60",
+        "--after-sources",
+        "80",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/fdtd/fin_a30_r60_duration.json"
+      ],
+      "returncode": 0,
+      "seconds": 623.9989877810003,
+      "output": "fin_a30_r60_duration.json",
+      "log": "fin_a30_r60_duration.log"
+    },
+    {
+      "tag": "fin_a30_r60_pml",
+      "cpu": 0,
+      "command": [
+        "taskset",
+        "-c",
+        "0",
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/fdtd.py",
+        "--device",
+        "fin",
+        "--angle",
+        "30",
+        "--resolution",
+        "60",
+        "--pml",
+        "1.2",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/fdtd/fin_a30_r60_pml.json"
+      ],
+      "returncode": 0,
+      "seconds": 704.3804400290828,
+      "output": "fin_a30_r60_pml.json",
+      "log": "fin_a30_r60_pml.log"
+    },
+    {
+      "tag": "fin_a30_r60_padding",
+      "cpu": 20,
+      "command": [
+        "taskset",
+        "-c",
+        "20",
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/fdtd.py",
+        "--device",
+        "fin",
+        "--angle",
+        "30",
+        "--resolution",
+        "60",
+        "--padding",
+        "0.8",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/fdtd/fin_a30_r60_padding.json"
+      ],
+      "returncode": 0,
+      "seconds": 762.3419283309486,
+      "output": "fin_a30_r60_padding.json",
+      "log": "fin_a30_r60_padding.log"
+    },
+    {
+      "tag": "fin_a30_r60_shift",
+      "cpu": 0,
+      "command": [
+        "taskset",
+        "-c",
+        "0",
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/fdtd.py",
+        "--device",
+        "fin",
+        "--angle",
+        "30",
+        "--resolution",
+        "60",
+        "--shift-x",
+        "0.0075",
+        "--shift-y",
+        "0.0075",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/fdtd/fin_a30_r60_shift.json"
+      ],
+      "returncode": 0,
+      "seconds": 194.626005899976,
+      "output": "fin_a30_r60_shift.json",
+      "log": "fin_a30_r60_shift.log"
+    },
+    {
+      "tag": "pair_a0_r60",
+      "cpu": 12,
+      "command": [
+        "taskset",
+        "-c",
+        "12",
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/fdtd.py",
+        "--device",
+        "pair",
+        "--angle",
+        "0",
+        "--resolution",
+        "60",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/fdtd/pair_a0_r60.json"
+      ],
+      "returncode": 0,
+      "seconds": 1723.385416629957,
+      "output": "pair_a0_r60.json",
+      "log": "pair_a0_r60.log"
+    },
+    {
+      "tag": "twisted_a0_r80",
+      "cpu": 24,
+      "command": [
+        "taskset",
+        "-c",
+        "24",
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/fdtd.py",
+        "--device",
+        "twisted",
+        "--angle",
+        "0",
+        "--resolution",
+        "80",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/fdtd/twisted_a0_r80.json"
+      ],
+      "returncode": 0,
+      "seconds": 1787.9540247679688,
+      "output": "twisted_a0_r80.json",
+      "log": "twisted_a0_r80.log"
+    },
+    {
+      "tag": "fin_a30_r80",
+      "cpu": 4,
+      "error": "Command '['taskset', '-c', '4', '/home/mengren/anaconda3/envs/photonics-meep/bin/python', '-B', '/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/fdtd.py', '--device', 'fin', '--angle', '30', '--resolution', '80', '--output', '/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/fdtd/fin_a30_r80.json']' timed out after 1799.9999747700058 seconds",
+      "seconds": 1800.0252578619402
+    },
+    {
+      "tag": "pair_a0_r80",
+      "cpu": 16,
+      "error": "Command '['taskset', '-c', '16', '/home/mengren/anaconda3/envs/photonics-meep/bin/python', '-B', '/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/fdtd.py', '--device', 'pair', '--angle', '0', '--resolution', '80', '--output', '/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/fdtd/pair_a0_r80.json']' timed out after 1799.9999932799255 seconds",
+      "seconds": 1800.030794235994
+    },
+    {
+      "tag": "vacuum_r40",
+      "cpu": 16,
+      "command": [
+        "taskset",
+        "-c",
+        "16",
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/fdtd.py",
+        "--device",
+        "vacuum",
+        "--resolution",
+        "40",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/fdtd/vacuum_r40.json"
+      ],
+      "returncode": 0,
+      "seconds": 12.685158823034726,
+      "output": "vacuum_r40.json",
+      "log": "vacuum_r40.log"
+    },
+    {
+      "tag": "fin_a30_r60_courant",
+      "cpu": 28,
+      "command": [
+        "taskset",
+        "-c",
+        "28",
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/fdtd.py",
+        "--device",
+        "fin",
+        "--angle",
+        "30",
+        "--resolution",
+        "60",
+        "--courant",
+        "0.25",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/fdtd/fin_a30_r60_courant.json"
+      ],
+      "returncode": 0,
+      "seconds": 684.746943464037,
+      "output": "fin_a30_r60_courant.json",
+      "log": "fin_a30_r60_courant.log"
+    },
+    {
+      "tag": "twisted_a0_r60_duration",
+      "cpu": 24,
+      "command": [
+        "taskset",
+        "-c",
+        "24",
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/fdtd.py",
+        "--device",
+        "twisted",
+        "--angle",
+        "0",
+        "--resolution",
+        "60",
+        "--after-sources",
+        "80",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/fdtd/twisted_a0_r60_duration.json"
+      ],
+      "returncode": 0,
+      "seconds": 361.09501159202773,
+      "output": "twisted_a0_r60_duration.json",
+      "log": "twisted_a0_r60_duration.log"
+    },
+    {
+      "tag": "twisted_a0_r60_pml",
+      "cpu": 4,
+      "command": [
+        "taskset",
+        "-c",
+        "4",
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/fdtd.py",
+        "--device",
+        "twisted",
+        "--angle",
+        "0",
+        "--resolution",
+        "60",
+        "--pml",
+        "1.2",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/fdtd/twisted_a0_r60_pml.json"
+      ],
+      "returncode": 0,
+      "seconds": 380.69063657405786,
+      "output": "twisted_a0_r60_pml.json",
+      "log": "twisted_a0_r60_pml.log"
+    },
+    {
+      "tag": "fin_a30_r60_bandwidth",
+      "cpu": 20,
+      "command": [
+        "taskset",
+        "-c",
+        "20",
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/fdtd.py",
+        "--device",
+        "fin",
+        "--angle",
+        "30",
+        "--resolution",
+        "60",
+        "--frequency-width",
+        "0.3",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/fdtd/fin_a30_r60_bandwidth.json"
+      ],
+      "returncode": 0,
+      "seconds": 806.8238402130082,
+      "output": "fin_a30_r60_bandwidth.json",
+      "log": "fin_a30_r60_bandwidth.log"
+    },
+    {
+      "tag": "pair_a0_r60_duration",
+      "cpu": 0,
+      "command": [
+        "taskset",
+        "-c",
+        "0",
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/fdtd.py",
+        "--device",
+        "pair",
+        "--angle",
+        "0",
+        "--resolution",
+        "60",
+        "--after-sources",
+        "80",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/fdtd/pair_a0_r60_duration.json"
+      ],
+      "returncode": 0,
+      "seconds": 772.6403357320232,
+      "output": "pair_a0_r60_duration.json",
+      "log": "pair_a0_r60_duration.log"
+    },
+    {
+      "tag": "pair_a0_r60_pml",
+      "cpu": 12,
+      "command": [
+        "taskset",
+        "-c",
+        "12",
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/fdtd.py",
+        "--device",
+        "pair",
+        "--angle",
+        "0",
+        "--resolution",
+        "60",
+        "--pml",
+        "1.2",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/fdtd/pair_a0_r60_pml.json"
+      ],
+      "returncode": 0,
+      "seconds": 588.1399273689603,
+      "output": "pair_a0_r60_pml.json",
+      "log": "pair_a0_r60_pml.log"
+    }
+  ],
+  "finished_singapore": "2026-11-29T05:19:03.384043+08:00"
+}

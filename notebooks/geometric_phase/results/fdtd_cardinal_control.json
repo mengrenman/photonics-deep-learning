@@ -1,0 +1,25 @@
+{
+  "description": "Separate corrected-cardinal 90-degree control at resolution40; original resolution60 evidence remains unchanged.",
+  "source_hashes": {
+    "results/fdtd/fin_r40.json": "305eaf08c4853cff80a5224d08f75f689c373a3fbe84bdfa94b50deb1110f60c",
+    "results/fdtd/fin_a90_r40_exact.json": "4fe0c8b16ef0b2eafd2669b4f7738b9964a31cc43ddb63459fdda396eca4e0bb"
+  },
+  "driver_sha256": "6c0cb26eefb269d203dc17960b8d93922d168c1068ccef3463084838ac812187",
+  "rotation_matrix": [
+    [
+      0.0,
+      -1.0
+    ],
+    [
+      1.0,
+      0.0
+    ]
+  ],
+  "metric": "maximum absolute entry of J90 - Q J0 Q.T",
+  "errors": {
+    "reflection": 5.890401654755922e-17,
+    "transmission": 3.3306690738754696e-16
+  },
+  "target": 1e-10,
+  "passed": true
+}

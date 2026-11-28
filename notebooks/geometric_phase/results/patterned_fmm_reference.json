@@ -1,0 +1,1952 @@
+{
+  "purpose": "Complex Jones amplitudes for a bounded aligned-fin FMM/FDTD comparison",
+  "timestamp_singapore": "2026-11-29T04:36:18.776017+08:00",
+  "source_hashes": {
+    "campaigns/patterned_fmm_reference.py": "e9e3694703b0a58f3d82f08e442a4fbb9093feca2651b64acf9d97006d2539db",
+    "../fourier_modal/crossed.py": "1532203b70694f0fa38453b59c758beaeb89db5a20aaca8f710d1812bbcdc0e5",
+    "../fourier_modal/fmm.py": "f5d14d95cbe5873a48b0c306e4f7cbf64487c2c3dba247c31ec27d89671f5373"
+  },
+  "python": "/home/mengren/anaconda3/envs/photonics-dl/bin/python",
+  "python_version": "3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]",
+  "conventions": {
+    "time": "exp(-i omega t)",
+    "basis": "laboratory Ex,Ey electric amplitudes",
+    "reference_planes": "physical layer entrance z=0 and exit z=depth",
+    "circular": "C_sigma=(1,i sigma)/sqrt(2)",
+    "power": "squared amplitudes; equal vacuum exteriors, zero propagating order only"
+  },
+  "geometry": {
+    "period_x": 0.55,
+    "period_y": 0.55,
+    "width_x": 0.28,
+    "width_y": 0.18,
+    "depth": 0.43,
+    "eps_in": 6.25,
+    "eps_out": 1.0,
+    "eps_cover": 1.0,
+    "eps_substrate": 1.0,
+    "wavelength": 1.0,
+    "theta": 0.0,
+    "phi": 0.0,
+    "rule": "li"
+  },
+  "host_memory_before": {
+    "MemTotal_bytes": 197861629952,
+    "MemAvailable_bytes": 175562305536,
+    "SwapTotal_bytes": 8589930496,
+    "SwapFree_bytes": 1867612160
+  },
+  "load_average_before": [
+    2.5576171875,
+    1.60693359375,
+    1.3837890625
+  ],
+  "resource_policy": {
+    "concurrent_cases": 1,
+    "address_space_limit_bytes": 2147483648,
+    "case_wall_timeout_seconds": 120,
+    "affinity": [
+      16,
+      20,
+      24,
+      28
+    ],
+    "environment": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1"
+    }
+  },
+  "controls": [
+    {
+      "kind": "homogeneous_control",
+      "Mx": 3,
+      "My": 3,
+      "fourier_orders": 49,
+      "eigenproblem_dimension": 98,
+      "solve_wall_seconds": 0.026451800018548965,
+      "peak_process_rss_bytes": 48517120,
+      "affinity": [
+        16,
+        20,
+        24,
+        28
+      ],
+      "numpy_version": "2.5.4",
+      "zero_order_indices": [
+        24,
+        73
+      ],
+      "propagating_order_count_per_exterior": 1,
+      "zero_order_reflection": [
+        [
+          [
+            -0.25569584554142977,
+            0.3460905880507832
+          ],
+          [
+            1.8023202099776473e-15,
+            -5.119177392864968e-16
+          ]
+        ],
+        [
+          [
+            1.716947722590138e-15,
+            -5.758286369147455e-16
+          ],
+          [
+            -0.25569584554143143,
+            0.34609058805078374
+          ]
+        ]
+      ],
+      "zero_order_transmission": [
+        [
+          [
+            0.7260285932128249,
+            0.5363985656887266
+          ],
+          [
+            1.938394382273177e-15,
+            -1.4160231932840529e-15
+          ]
+        ],
+        [
+          [
+            1.949915516869879e-15,
+            -1.2996700339770407e-15
+          ],
+          [
+            0.7260285932128231,
+            0.5363985656887278
+          ]
+        ]
+      ],
+      "reflected_power_per_incident_linear": [
+        0.18515906056448367,
+        0.18515906056448486
+      ],
+      "transmitted_power_per_incident_linear": [
+        0.8148409394355166,
+        0.8148409394355153
+      ],
+      "lossless_flux_defect": 5.224060798634977e-16,
+      "cross_linear_amplitude_max": 2.400519623986977e-15,
+      "circular_input_sigma": 1,
+      "circular_co_amplitude": [
+        0.7260285932128239,
+        0.5363985656887271
+      ],
+      "circular_cross_amplitude": [
+        2.275957200481571e-15,
+        1.3322676295501878e-15
+      ],
+      "circular_co_power": 0.8148409394355158,
+      "circular_cross_power": 6.954918215171186e-30,
+      "x_input_efficiency_crosscheck": 5.551115123125783e-17,
+      "homogeneous_control": {
+        "geometry": {
+          "period_x": 0.55,
+          "period_y": 0.55,
+          "width_x": 0.55,
+          "width_y": 0.55,
+          "depth": 0.43,
+          "eps_in": 6.25,
+          "eps_out": 1.0,
+          "eps_cover": 1.0,
+          "eps_substrate": 1.0,
+          "wavelength": 1.0,
+          "theta": 0.0,
+          "phi": 0.0,
+          "rule": "li"
+        },
+        "exact_reflection": [
+          [
+            [
+              -0.2556958455414317,
+              0.34609058805078385
+            ],
+            [
+              -0.0,
+              0.0
+            ]
+          ],
+          [
+            [
+              -0.0,
+              0.0
+            ],
+            [
+              -0.2556958455414317,
+              0.34609058805078385
+            ]
+          ]
+        ],
+        "exact_transmission": [
+          [
+            [
+              0.7260285932128228,
+              0.5363985656887281
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.7260285932128228,
+              0.5363985656887281
+            ]
+          ]
+        ],
+        "max_absolute_matrix_error": 2.620220423123142e-15,
+        "tolerance": 2e-11,
+        "passed": true
+      },
+      "process_wall_seconds": 0.13877434702590108,
+      "stderr": ""
+    }
+  ],
+  "cases": [
+    {
+      "kind": "rectangular_fin",
+      "Mx": 3,
+      "My": 3,
+      "fourier_orders": 49,
+      "eigenproblem_dimension": 98,
+      "solve_wall_seconds": 0.028732661972753704,
+      "peak_process_rss_bytes": 46772224,
+      "affinity": [
+        16,
+        20,
+        24,
+        28
+      ],
+      "numpy_version": "2.5.4",
+      "zero_order_indices": [
+        24,
+        73
+      ],
+      "propagating_order_count_per_exterior": 1,
+      "zero_order_reflection": [
+        [
+          [
+            -0.09665277370977084,
+            0.19107365472960394
+          ],
+          [
+            -3.8395251003826103e-17,
+            -5.25414715966661e-16
+          ]
+        ],
+        [
+          [
+            -1.1859369388522228e-15,
+            -2.1912746943777039e-16
+          ],
+          [
+            -0.009091999228824817,
+            0.08624576393013729
+          ]
+        ]
+      ],
+      "zero_order_transmission": [
+        [
+          [
+            -0.8716356802383508,
+            -0.44090854010543706
+          ],
+          [
+            5.17066470194207e-16,
+            -7.075083377008867e-16
+          ]
+        ],
+        [
+          [
+            2.0094829622197606e-15,
+            -7.64859684185177e-15
+          ],
+          [
+            -0.9907424040981967,
+            -0.10444372875312238
+          ]
+        ]
+      ],
+      "reflected_power_per_incident_linear": [
+        0.04585090019752008,
+        0.00752099624586992
+      ],
+      "transmitted_power_per_incident_linear": [
+        0.9541490998024803,
+        0.9924790037541307
+      ],
+      "lossless_flux_defect": 7.468995663688912e-15,
+      "cross_linear_amplitude_max": 7.908163846597792e-15,
+      "circular_input_sigma": 1,
+      "circular_co_amplitude": [
+        -0.931189042168277,
+        -0.2726761344292804
+      ],
+      "circular_cross_amplitude": [
+        0.05955336192992722,
+        -0.16823240567615605
+      ],
+      "circular_co_power": 0.9414653065415681,
+      "circular_cross_power": 0.03184874523674364,
+      "x_input_efficiency_crosscheck": 6.938893903907228e-18,
+      "process_wall_seconds": 0.13386609498411417,
+      "stderr": ""
+    },
+    {
+      "kind": "rectangular_fin",
+      "Mx": 5,
+      "My": 5,
+      "fourier_orders": 121,
+      "eigenproblem_dimension": 242,
+      "solve_wall_seconds": 0.2466970079112798,
+      "peak_process_rss_bytes": 86831104,
+      "affinity": [
+        16,
+        20,
+        24,
+        28
+      ],
+      "numpy_version": "2.5.4",
+      "zero_order_indices": [
+        60,
+        181
+      ],
+      "propagating_order_count_per_exterior": 1,
+      "zero_order_reflection": [
+        [
+          [
+            -0.10125967377884945,
+            0.19538034118664924
+          ],
+          [
+            -2.508935716397221e-14,
+            2.4569668301722802e-14
+          ]
+        ],
+        [
+          [
+            -4.600337852043279e-15,
+            3.395245860350774e-15
+          ],
+          [
+            -0.009537750202611724,
+            0.08750313967887674
+          ]
+        ]
+      ],
+      "zero_order_transmission": [
+        [
+          [
+            -0.8660802591214493,
+            -0.448862991907456
+          ],
+          [
+            3.641778559417684e-14,
+            -1.0252264079548165e-13
+          ]
+        ],
+        [
+          [
+            7.357270619144451e-15,
+            -2.0187003972860273e-14
+          ],
+          [
+            -0.9902534651314095,
+            -0.10793658630255319
+          ]
+        ]
+      ],
+      "reflected_power_per_incident_linear": [
+        0.048426999256010475,
+        0.007747768132588434
+      ],
+      "transmitted_power_per_incident_linear": [
+        0.9515730007439895,
+        0.9922522318674122
+      ],
+      "lossless_flux_defect": 8.839952517675847e-14,
+      "cross_linear_amplitude_max": 1.0879865340739651e-13,
+      "circular_input_sigma": 1,
+      "circular_co_amplitude": [
+        -0.9281668621263881,
+        -0.27839978910498997
+      ],
+      "circular_cross_amplitude": [
+        0.06208660300504154,
+        -0.17046320280242946
+      ],
+      "circular_co_power": 0.9390001665232485,
+      "circular_cross_power": 0.03291244978236783,
+      "x_input_efficiency_crosscheck": 0.0,
+      "process_wall_seconds": 0.35676861298270524,
+      "stderr": ""
+    },
+    {
+      "kind": "rectangular_fin",
+      "Mx": 7,
+      "My": 7,
+      "fourier_orders": 225,
+      "eigenproblem_dimension": 450,
+      "solve_wall_seconds": 1.187280273064971,
+      "peak_process_rss_bytes": 198819840,
+      "affinity": [
+        16,
+        20,
+        24,
+        28
+      ],
+      "numpy_version": "2.5.4",
+      "zero_order_indices": [
+        112,
+        337
+      ],
+      "propagating_order_count_per_exterior": 1,
+      "zero_order_reflection": [
+        [
+          [
+            -0.1023464370380413,
+            0.19616849672349432
+          ],
+          [
+            6.182485113167963e-14,
+            -3.5196851496584516e-14
+          ]
+        ],
+        [
+          [
+            5.94101753743315e-14,
+            -3.9601746932439514e-14
+          ],
+          [
+            -0.009675480898607133,
+            0.08794864858764945
+          ]
+        ]
+      ],
+      "zero_order_transmission": [
+        [
+          [
+            -0.8646145461770897,
+            -0.4510929108929163
+          ],
+          [
+            -9.90364580623405e-14,
+            2.973731343073067e-13
+          ]
+        ],
+        [
+          [
+            -9.230801408836351e-14,
+            2.733181290943806e-13
+          ],
+          [
+            -0.9901045077666027,
+            -0.1089242120983164
+          ]
+        ]
+      ],
+      "reflected_power_per_incident_linear": [
+        0.04895687228113735,
+        0.007828579719013164
+      ],
+      "transmitted_power_per_incident_linear": [
+        0.9510431277188592,
+        0.9921714202809857
+      ],
+      "lossless_flux_defect": 2.7345434459338016e-14,
+      "cross_linear_amplitude_max": 3.1343101479158886e-13,
+      "circular_input_sigma": 1,
+      "circular_co_amplitude": [
+        -0.927359526971858,
+        -0.2800085614956197
+      ],
+      "circular_cross_amplitude": [
+        0.06274498079447116,
+        -0.1710843493973956
+      ],
+      "circular_co_power": 0.9384004867763145,
+      "circular_cross_power": 0.0332067872236287,
+      "x_input_efficiency_crosscheck": 6.938893903907228e-18,
+      "process_wall_seconds": 1.2976286769844592,
+      "stderr": ""
+    },
+    {
+      "kind": "rectangular_fin",
+      "Mx": 9,
+      "My": 9,
+      "fourier_orders": 361,
+      "eigenproblem_dimension": 722,
+      "solve_wall_seconds": 4.184593686950393,
+      "peak_process_rss_bytes": 450134016,
+      "affinity": [
+        16,
+        20,
+        24,
+        28
+      ],
+      "numpy_version": "2.5.4",
+      "zero_order_indices": [
+        180,
+        541
+      ],
+      "propagating_order_count_per_exterior": 1,
+      "zero_order_reflection": [
+        [
+          [
+            -0.10281278848963506,
+            0.19650432638287224
+          ],
+          [
+            -3.13390130835224e-14,
+            3.478947841266283e-14
+          ]
+        ],
+        [
+          [
+            7.85121145409924e-15,
+            -3.3238514051339008e-15
+          ],
+          [
+            -0.009920859344200277,
+            0.08873111149127047
+          ]
+        ]
+      ],
+      "zero_order_transmission": [
+        [
+          [
+            -0.8639855621924656,
+            -0.4520448302533375
+          ],
+          [
+            4.1753727234319876e-14,
+            -1.1347888995249666e-13
+          ]
+        ],
+        [
+          [
+            -1.0004377833371933e-14,
+            4.1523966699157236e-14
+          ],
+          [
+            -0.9898384108616933,
+            -0.11067197832420977
+          ]
+        ]
+      ],
+      "reflected_power_per_incident_linear": [
+        0.049184419764200814,
+        0.007971633596603675
+      ],
+      "transmitted_power_per_incident_linear": [
+        0.9508155802357996,
+        0.992028366403397
+      ],
+      "lossless_flux_defect": 1.6549357591728845e-13,
+      "cross_linear_amplitude_max": 1.2091663327602548e-13,
+      "circular_input_sigma": 1,
+      "circular_co_amplitude": [
+        -0.9269119865270018,
+        -0.2813584042887477
+      ],
+      "circular_cross_amplitude": [
+        0.0629264243346499,
+        -0.17068642596454797
+      ],
+      "circular_co_power": 0.9383283824313431,
+      "circular_cross_power": 0.03309359088809554,
+      "x_input_efficiency_crosscheck": 0.0,
+      "process_wall_seconds": 4.296230720006861,
+      "stderr": ""
+    },
+    {
+      "kind": "rectangular_fin",
+      "Mx": 9,
+      "My": 5,
+      "fourier_orders": 209,
+      "eigenproblem_dimension": 418,
+      "solve_wall_seconds": 0.9293232510099187,
+      "peak_process_rss_bytes": 178491392,
+      "affinity": [
+        16,
+        20,
+        24,
+        28
+      ],
+      "numpy_version": "2.5.4",
+      "zero_order_indices": [
+        104,
+        313
+      ],
+      "propagating_order_count_per_exterior": 1,
+      "zero_order_reflection": [
+        [
+          [
+            -0.10260891576622273,
+            0.1964529687800543
+          ],
+          [
+            5.741376364497072e-14,
+            -4.0685045286922056e-14
+          ]
+        ],
+        [
+          [
+            5.776473548054816e-14,
+            -4.640870461636142e-14
+          ],
+          [
+            -0.009553123270635233,
+            0.08749687887136845
+          ]
+        ]
+      ],
+      "zero_order_transmission": [
+        [
+          [
+            -0.8643334262725674,
+            -0.45144808083621984
+          ],
+          [
+            -8.830272909468351e-14,
+            2.632791000246069e-13
+          ]
+        ],
+        [
+          [
+            -8.619455752391682e-14,
+            2.5402763620830187e-13
+          ],
+          [
+            -0.9902342759163142,
+            -0.10811620056235087
+          ]
+        ]
+      ],
+      "reflected_power_per_incident_linear": [
+        0.04912235853721678,
+        0.007746965976454874
+      ],
+      "transmitted_power_per_incident_linear": [
+        0.9508776414627818,
+        0.9922530340235455
+      ],
+      "lossless_flux_defect": 1.0128362441545604e-14,
+      "cross_linear_amplitude_max": 2.7769273752717414e-13,
+      "circular_input_sigma": 1,
+      "circular_co_amplitude": [
+        -0.9272838510944452,
+        -0.27978214069928636
+      ],
+      "circular_cross_amplitude": [
+        0.06295042482161478,
+        -0.17166594013702174
+      ],
+      "circular_co_power": 0.9381333867548205,
+      "circular_cross_power": 0.03343195098834931,
+      "x_input_efficiency_crosscheck": 0.0,
+      "process_wall_seconds": 1.0364357680082321,
+      "stderr": ""
+    },
+    {
+      "kind": "rectangular_fin",
+      "Mx": 5,
+      "My": 9,
+      "fourier_orders": 209,
+      "eigenproblem_dimension": 418,
+      "solve_wall_seconds": 0.9537892740918323,
+      "peak_process_rss_bytes": 177905664,
+      "affinity": [
+        16,
+        20,
+        24,
+        28
+      ],
+      "numpy_version": "2.5.4",
+      "zero_order_indices": [
+        104,
+        313
+      ],
+      "propagating_order_count_per_exterior": 1,
+      "zero_order_reflection": [
+        [
+          [
+            -0.10152635170310356,
+            0.19543104040368708
+          ],
+          [
+            -6.93644922409449e-15,
+            3.1391466721201437e-15
+          ]
+        ],
+        [
+          [
+            -1.2210893755763146e-14,
+            -1.0563934774459255e-15
+          ],
+          [
+            -0.009931400151183885,
+            0.0887726194335769
+          ]
+        ]
+      ],
+      "zero_order_transmission": [
+        [
+          [
+            -0.865611216806696,
+            -0.4496847003123703
+          ],
+          [
+            9.876592489643679e-15,
+            -3.5829149866676744e-14
+          ]
+        ],
+        [
+          [
+            2.2907891486958625e-14,
+            -7.086571414018715e-14
+          ],
+          [
+            -0.9898273641176325,
+            -0.11073652773081977
+          ]
+        ]
+      ],
+      "reflected_power_per_incident_linear": [
+        0.04850089164340986,
+        0.007979210670061609
+      ],
+      "transmitted_power_per_incident_linear": [
+        0.951499108356595,
+        0.9920207893299389
+      ],
+      "lossless_flux_defect": 4.048049313310742e-14,
+      "cross_linear_amplitude_max": 7.447631122025978e-14,
+      "circular_input_sigma": 1,
+      "circular_co_amplitude": [
+        -0.9277192904621816,
+        -0.28021061402160147
+      ],
+      "circular_cross_amplitude": [
+        0.06210807365552162,
+        -0.16947408629075883
+      ],
+      "circular_co_power": 0.9391810701060167,
+      "circular_cross_power": 0.03257887873728727,
+      "x_input_efficiency_crosscheck": 0.0,
+      "process_wall_seconds": 1.0601329480996355,
+      "stderr": ""
+    },
+    {
+      "kind": "rectangular_fin",
+      "Mx": 11,
+      "My": 11,
+      "fourier_orders": 529,
+      "eigenproblem_dimension": 1058,
+      "solve_wall_seconds": 12.372581646079198,
+      "peak_process_rss_bytes": 817319936,
+      "affinity": [
+        16,
+        20,
+        24,
+        28
+      ],
+      "numpy_version": "2.5.4",
+      "zero_order_indices": [
+        264,
+        793
+      ],
+      "propagating_order_count_per_exterior": 1,
+      "zero_order_reflection": [
+        [
+          [
+            -0.10296239914189846,
+            0.19665072551351032
+          ],
+          [
+            -1.0329041282721398e-13,
+            2.892191105246173e-13
+          ]
+        ],
+        [
+          [
+            -1.245026291841353e-13,
+            4.0969355523533375e-14
+          ],
+          [
+            -0.009953606445244484,
+            0.0888397558435089
+          ]
+        ]
+      ],
+      "zero_order_transmission": [
+        [
+          [
+            -0.8638136463186821,
+            -0.4522756028701733
+          ],
+          [
+            2.9116251268143856e-14,
+            -3.877516736044867e-14
+          ]
+        ],
+        [
+          [
+            2.0658169685842073e-13,
+            -6.462137507561293e-13
+          ],
+          [
+            -0.989803091023557,
+            -0.11089754055257822
+          ]
+        ]
+      ],
+      "reflected_power_per_incident_linear": [
+        0.04927276348204558,
+        0.007991576499601085
+      ],
+      "transmitted_power_per_incident_linear": [
+        0.9507272365179558,
+        0.9920084235003989
+      ],
+      "lossless_flux_defect": 6.402858084281434e-13,
+      "cross_linear_amplitude_max": 6.784306959028381e-13,
+      "circular_input_sigma": 1,
+      "circular_co_amplitude": [
+        -0.9268083686714232,
+        -0.28158657171146445
+      ],
+      "circular_cross_amplitude": [
+        0.06299472235277997,
+        -0.17068903115867964
+      ],
+      "circular_co_power": 0.9382647496076005,
+      "circular_cross_power": 0.03310308040219255,
+      "x_input_efficiency_crosscheck": 1.1102230246251565e-16,
+      "process_wall_seconds": 12.483452374930494,
+      "stderr": ""
+    },
+    {
+      "kind": "rectangular_fin",
+      "Mx": 13,
+      "My": 13,
+      "fourier_orders": 729,
+      "eigenproblem_dimension": 1458,
+      "solve_wall_seconds": 30.520444993046112,
+      "peak_process_rss_bytes": 1443106816,
+      "affinity": [
+        16,
+        20,
+        24,
+        28
+      ],
+      "numpy_version": "2.5.4",
+      "zero_order_indices": [
+        364,
+        1093
+      ],
+      "propagating_order_count_per_exterior": 1,
+      "zero_order_reflection": [
+        [
+          [
+            -0.10307049930791937,
+            0.19671890310898674
+          ],
+          [
+            2.586198267047637e-13,
+            -3.14697714440671e-13
+          ]
+        ],
+        [
+          [
+            3.19149456766936e-13,
+            -2.0973738088563772e-13
+          ],
+          [
+            -0.009958793944845563,
+            0.08885806670065985
+          ]
+        ]
+      ],
+      "zero_order_transmission": [
+        [
+          [
+            -0.8636606836144688,
+            -0.4525133908633103
+          ],
+          [
+            -3.3834865581051814e-13,
+            9.064772449930501e-13
+          ]
+        ],
+        [
+          [
+            -4.976440376100138e-13,
+            1.4787074898961458e-12
+          ],
+          [
+            -0.9897975503855205,
+            -0.11093185140530828
+          ]
+        ]
+      ],
+      "reflected_power_per_incident_linear": [
+        0.04932185466798673,
+        0.007994933594614806
+      ],
+      "transmitted_power_per_incident_linear": [
+        0.9506781453320226,
+        0.9920050664053863
+      ],
+      "lossless_flux_defect": 6.044379486271278e-13,
+      "cross_linear_amplitude_max": 1.560200445085104e-12,
+      "circular_input_sigma": 1,
+      "circular_co_amplitude": [
+        -0.9267291169997084,
+        -0.28172262113422963
+      ],
+      "circular_cross_amplitude": [
+        0.06306843338433332,
+        -0.17079076972941898
+      ],
+      "circular_co_power": 0.9381944915538,
+      "circular_cross_power": 0.03314711431432151,
+      "x_input_efficiency_crosscheck": 1.1102230246251565e-16,
+      "process_wall_seconds": 30.629090558039024,
+      "stderr": ""
+    },
+    {
+      "kind": "rectangular_fin",
+      "Mx": 13,
+      "My": 9,
+      "fourier_orders": 513,
+      "eigenproblem_dimension": 1026,
+      "solve_wall_seconds": 10.944526238017716,
+      "peak_process_rss_bytes": 771682304,
+      "affinity": [
+        16,
+        20,
+        24,
+        28
+      ],
+      "numpy_version": "2.5.4",
+      "zero_order_indices": [
+        256,
+        769
+      ],
+      "propagating_order_count_per_exterior": 1,
+      "zero_order_reflection": [
+        [
+          [
+            -0.10307964407137961,
+            0.196704177498527
+          ],
+          [
+            3.5409621503659014e-14,
+            -5.26266643928445e-14
+          ]
+        ],
+        [
+          [
+            4.7031437781337996e-14,
+            -8.50139903425936e-15
+          ],
+          [
+            -0.009921720821246788,
+            0.08872463131968279
+          ]
+        ]
+      ],
+      "zero_order_transmission": [
+        [
+          [
+            -0.8636320256712431,
+            -0.45257240058109016
+          ],
+          [
+            -3.901142604710651e-14,
+            1.0139159748788853e-13
+          ]
+        ],
+        [
+          [
+            -8.128108070409264e-14,
+            2.436637963646834e-13
+          ],
+          [
+            -0.9898370219738231,
+            -0.11068951704261018
+          ]
+        ]
+      ],
+      "reflected_power_per_incident_linear": [
+        0.04931794646725432,
+        0.007970500746868399
+      ],
+      "transmitted_power_per_incident_linear": [
+        0.9506820535327453,
+        0.9920294992531329
+      ],
+      "lossless_flux_defect": 1.5029904229217743e-13,
+      "cross_linear_amplitude_max": 2.5686311478932726e-13,
+      "circular_input_sigma": 1,
+      "circular_co_amplitude": [
+        -0.9267345238224618,
+        -0.28163095881182904
+      ],
+      "circular_cross_amplitude": [
+        0.0631024981511174,
+        -0.17094144176930012
+      ],
+      "circular_co_power": 0.9381528746057152,
+      "circular_cross_power": 0.0332029017870788,
+      "x_input_efficiency_crosscheck": 1.1102230246251565e-16,
+      "process_wall_seconds": 11.051831724937074,
+      "stderr": ""
+    },
+    {
+      "kind": "rectangular_fin",
+      "Mx": 9,
+      "My": 13,
+      "fourier_orders": 513,
+      "eigenproblem_dimension": 1026,
+      "solve_wall_seconds": 11.336191417067312,
+      "peak_process_rss_bytes": 770691072,
+      "affinity": [
+        16,
+        20,
+        24,
+        28
+      ],
+      "numpy_version": "2.5.4",
+      "zero_order_indices": [
+        256,
+        769
+      ],
+      "propagating_order_count_per_exterior": 1,
+      "zero_order_reflection": [
+        [
+          [
+            -0.10282462541002935,
+            0.19652112709403524
+          ],
+          [
+            7.373185513186359e-13,
+            -6.550067819184007e-13
+          ]
+        ],
+        [
+          [
+            1.7561312416053924e-13,
+            -1.2732699937184698e-13
+          ],
+          [
+            -0.009960929737899277,
+            0.08886918019677137
+          ]
+        ]
+      ],
+      "zero_order_transmission": [
+        [
+          [
+            -0.863975954347887,
+            -0.4520531974487625
+          ],
+          [
+            -1.174084034389926e-12,
+            2.957046720980702e-12
+          ]
+        ],
+        [
+          [
+            -2.7077459424404593e-13,
+            8.063289680477973e-13
+          ],
+          [
+            -0.9897954462544305,
+            -0.11094153083450582
+          ]
+        ]
+      ],
+      "reflected_power_per_incident_linear": [
+        0.049193456985022796,
+        0.007996951310089588
+      ],
+      "transmitted_power_per_incident_linear": [
+        0.9508065430149919,
+        0.9920030486899106
+      ],
+      "lossless_flux_defect": 2.3560575687549336e-12,
+      "cross_linear_amplitude_max": 3.1816031540517503e-12,
+      "circular_input_sigma": 1,
+      "circular_co_amplitude": [
+        -0.9268857003022339,
+        -0.28149736414208576
+      ],
+      "circular_cross_amplitude": [
+        0.06290974595138993,
+        -0.17055583330785076
+      ],
+      "circular_co_power": 0.9383578674437046,
+      "circular_cross_power": 0.033046928411003804,
+      "x_input_efficiency_crosscheck": 1.3877787807814457e-17,
+      "process_wall_seconds": 11.445035221986473,
+      "stderr": ""
+    }
+  ],
+  "failures": [],
+  "status": "completed_requested_truncations",
+  "run_batches": [
+    {
+      "timestamp_singapore": "2026-11-29T04:33:57.636640+08:00",
+      "source_hashes": {
+        "campaigns/patterned_fmm_reference.py": "02ce4aceafe1fb4113da70d1bd6419515560d006a4e65904ccb3106acc4cc7ea",
+        "../fourier_modal/crossed.py": "1532203b70694f0fa38453b59c758beaeb89db5a20aaca8f710d1812bbcdc0e5",
+        "../fourier_modal/fmm.py": "f5d14d95cbe5873a48b0c306e4f7cbf64487c2c3dba247c31ec27d89671f5373"
+      },
+      "host_memory_before": {
+        "MemTotal_bytes": 197861629952,
+        "MemAvailable_bytes": 176099487744,
+        "SwapTotal_bytes": 8589930496,
+        "SwapFree_bytes": 1867522048
+      },
+      "load_average_before": [
+        1.47509765625,
+        1.1845703125,
+        1.2421875
+      ],
+      "case_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "control_indices": [
+        0
+      ],
+      "status": "completed_requested_truncations",
+      "convergence_at_end": {
+        "square_successive_changes": [
+          {
+            "from_truncation": [
+              3,
+              3
+            ],
+            "to_truncation": [
+              5,
+              5
+            ],
+            "zero_order_reflection_max_absolute_change": 0.006306431358999628,
+            "zero_order_transmission_max_absolute_change": 0.009702371218251639,
+            "maximum_change": 0.009702371218251639
+          },
+          {
+            "from_truncation": [
+              5,
+              5
+            ],
+            "to_truncation": [
+              7,
+              7
+            ],
+            "zero_order_reflection_max_absolute_change": 0.001342476641058926,
+            "zero_order_transmission_max_absolute_change": 0.0026684926675896404,
+            "maximum_change": 0.0026684926675896404
+          },
+          {
+            "from_truncation": [
+              7,
+              7
+            ],
+            "to_truncation": [
+              9,
+              9
+            ],
+            "zero_order_reflection_max_absolute_change": 0.0008200358389148302,
+            "zero_order_transmission_max_absolute_change": 0.0017679067688020009,
+            "maximum_change": 0.0017679067688020009
+          }
+        ],
+        "independent_axis_changes": [
+          {
+            "from_truncation": [
+              5,
+              5
+            ],
+            "to_truncation": [
+              9,
+              5
+            ],
+            "zero_order_reflection_max_absolute_change": 0.0017236542271073247,
+            "zero_order_transmission_max_absolute_change": 0.0031199534886838087,
+            "maximum_change": 0.0031199534886838087
+          },
+          {
+            "from_truncation": [
+              5,
+              5
+            ],
+            "to_truncation": [
+              5,
+              9
+            ],
+            "zero_order_reflection_max_absolute_change": 0.0013291121583991425,
+            "zero_order_transmission_max_absolute_change": 0.00283217832695353,
+            "maximum_change": 0.00283217832695353
+          },
+          {
+            "from_truncation": [
+              9,
+              5
+            ],
+            "to_truncation": [
+              9,
+              9
+            ],
+            "zero_order_reflection_max_absolute_change": 0.00128785091521932,
+            "zero_order_transmission_max_absolute_change": 0.0025862538756824486,
+            "maximum_change": 0.0025862538756824486
+          },
+          {
+            "from_truncation": [
+              5,
+              9
+            ],
+            "to_truncation": [
+              9,
+              9
+            ],
+            "zero_order_reflection_max_absolute_change": 0.0016753693320748471,
+            "zero_order_transmission_max_absolute_change": 0.0028658273260994795,
+            "maximum_change": 0.0028658273260994795
+          }
+        ],
+        "proposed_absolute_amplitude_target": 0.002,
+        "requested_truncations_complete": true,
+        "final_comparisons_meet_proposed_target": false,
+        "status": "finite_truncation_comparison_not_continuum_certification",
+        "interpretation": "The requested truncations do not yet establish the proposed complex-amplitude target. Refine both axes further before treating the largest case as a converged reference."
+      }
+    },
+    {
+      "timestamp_singapore": "2026-11-29T04:36:18.776017+08:00",
+      "source_hashes": {
+        "campaigns/patterned_fmm_reference.py": "e9e3694703b0a58f3d82f08e442a4fbb9093feca2651b64acf9d97006d2539db",
+        "../fourier_modal/crossed.py": "1532203b70694f0fa38453b59c758beaeb89db5a20aaca8f710d1812bbcdc0e5",
+        "../fourier_modal/fmm.py": "f5d14d95cbe5873a48b0c306e4f7cbf64487c2c3dba247c31ec27d89671f5373"
+      },
+      "host_memory_before": {
+        "MemTotal_bytes": 197861629952,
+        "MemAvailable_bytes": 175562305536,
+        "SwapTotal_bytes": 8589930496,
+        "SwapFree_bytes": 1867612160
+      },
+      "load_average_before": [
+        2.5576171875,
+        1.60693359375,
+        1.3837890625
+      ],
+      "case_indices": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "control_indices": [],
+      "status": "completed_requested_truncations",
+      "convergence_at_end": {
+        "square_successive_changes": [
+          {
+            "from_truncation": [
+              3,
+              3
+            ],
+            "to_truncation": [
+              5,
+              5
+            ],
+            "zero_order_reflection_max_absolute_change": 0.006306431358999628,
+            "zero_order_transmission_max_absolute_change": 0.009702371218251639,
+            "maximum_change": 0.009702371218251639,
+            "circular_channels": {
+              "co": {
+                "absolute_amplitude_change": 0.006472541622296739,
+                "phase_comparison_observable": true,
+                "wrapped_phase_change_rad": 0.006545113643297701
+              },
+              "cross": {
+                "absolute_amplitude_change": 0.0033754653254382716,
+                "phase_comparison_observable": true,
+                "wrapped_phase_change_rad": 0.009059911856769244
+              }
+            }
+          },
+          {
+            "from_truncation": [
+              5,
+              5
+            ],
+            "to_truncation": [
+              7,
+              7
+            ],
+            "zero_order_reflection_max_absolute_change": 0.001342476641058926,
+            "zero_order_transmission_max_absolute_change": 0.0026684926675896404,
+            "maximum_change": 0.0026684926675896404,
+            "circular_channels": {
+              "co": {
+                "absolute_amplitude_change": 0.0017999829600839814,
+                "phase_comparison_observable": true,
+                "wrapped_phase_change_rad": 0.0018301604424405444
+              },
+              "cross": {
+                "absolute_amplitude_change": 0.0009051433069145872,
+                "phase_comparison_observable": true,
+                "wrapped_phase_change_rad": 0.0022282500160203064
+              }
+            }
+          },
+          {
+            "from_truncation": [
+              7,
+              7
+            ],
+            "to_truncation": [
+              9,
+              9
+            ],
+            "zero_order_reflection_max_absolute_change": 0.0008200358389148302,
+            "zero_order_transmission_max_absolute_change": 0.0017679067688020009,
+            "maximum_change": 0.0017679067688020009,
+            "circular_channels": {
+              "co": {
+                "absolute_amplitude_change": 0.001422099861451951,
+                "phase_comparison_observable": true,
+                "wrapped_phase_change_rad": 0.001467559057918983
+              },
+              "cross": {
+                "absolute_amplitude_change": 0.0004373383320517933,
+                "phase_comparison_observable": true,
+                "wrapped_phase_change_rad": 0.0016895818109231068
+              }
+            }
+          },
+          {
+            "from_truncation": [
+              9,
+              9
+            ],
+            "to_truncation": [
+              11,
+              11
+            ],
+            "zero_order_reflection_max_absolute_change": 0.00020932284328822195,
+            "zero_order_transmission_max_absolute_change": 0.00028776912332630333,
+            "maximum_change": 0.00028776912332630333,
+            "circular_channels": {
+              "co": {
+                "absolute_amplitude_change": 0.0002505933614122743,
+                "phase_comparison_observable": true,
+                "wrapped_phase_change_rad": 0.00025646995315127655
+              },
+              "cross": {
+                "absolute_amplitude_change": 6.834768699056155e-05,
+                "phase_comparison_observable": true,
+                "wrapped_phase_change_rad": 0.0003472564160325553
+              }
+            }
+          },
+          {
+            "from_truncation": [
+              11,
+              11
+            ],
+            "to_truncation": [
+              13,
+              13
+            ],
+            "zero_order_reflection_max_absolute_change": 0.00012780387481877746,
+            "zero_order_transmission_max_absolute_change": 0.00028273789728362135,
+            "maximum_change": 0.00028273789728362135,
+            "circular_channels": {
+              "co": {
+                "absolute_amplitude_change": 0.00015744927089173308,
+                "phase_comparison_observable": true,
+                "wrapped_phase_change_rad": 0.00015817870975265446
+              },
+              "cross": {
+                "absolute_amplitude_change": 0.0001256346009216458,
+                "phase_comparison_observable": true,
+                "wrapped_phase_change_rad": 0.000186344295918065
+              }
+            }
+          }
+        ],
+        "independent_axis_changes": [
+          {
+            "from_truncation": [
+              5,
+              5
+            ],
+            "to_truncation": [
+              9,
+              5
+            ],
+            "zero_order_reflection_max_absolute_change": 0.0017236542271073247,
+            "zero_order_transmission_max_absolute_change": 0.0031199534886838087,
+            "maximum_change": 0.0031199534886838087,
+            "circular_channels": {
+              "co": {
+                "absolute_amplitude_change": 0.001640306194826629,
+                "phase_comparison_observable": true,
+                "wrapped_phase_change_rad": 0.0016289558760226696
+              },
+              "cross": {
+                "absolute_amplitude_change": 0.0014807988475177966,
+                "phase_comparison_observable": true,
+                "wrapped_phase_change_rad": 0.002187923630102776
+              }
+            }
+          },
+          {
+            "from_truncation": [
+              5,
+              5
+            ],
+            "to_truncation": [
+              5,
+              9
+            ],
+            "zero_order_reflection_max_absolute_change": 0.0013291121583991425,
+            "zero_order_transmission_max_absolute_change": 0.00283217832695353,
+            "maximum_change": 0.00283217832695353,
+            "circular_channels": {
+              "co": {
+                "absolute_amplitude_change": 0.0018653169364002504,
+                "phase_comparison_observable": true,
+                "wrapped_phase_change_rad": 0.0019224477625906522
+              },
+              "cross": {
+                "absolute_amplitude_change": 0.0009893495148285678,
+                "phase_comparison_observable": true,
+                "wrapped_phase_change_rad": 0.0019871860410241395
+              }
+            }
+          },
+          {
+            "from_truncation": [
+              9,
+              5
+            ],
+            "to_truncation": [
+              9,
+              9
+            ],
+            "zero_order_reflection_max_absolute_change": 0.00128785091521932,
+            "zero_order_transmission_max_absolute_change": 0.0025862538756824486,
+            "maximum_change": 0.0025862538756824486,
+            "circular_channels": {
+              "co": {
+                "absolute_amplitude_change": 0.0016195339329515201,
+                "phase_comparison_observable": true,
+                "wrapped_phase_change_rad": 0.001668763624336858
+              },
+              "cross": {
+                "absolute_amplitude_change": 0.0009798081635971044,
+                "phase_comparison_observable": true,
+                "wrapped_phase_change_rad": 0.0017299081968406254
+              }
+            }
+          },
+          {
+            "from_truncation": [
+              5,
+              9
+            ],
+            "to_truncation": [
+              9,
+              9
+            ],
+            "zero_order_reflection_max_absolute_change": 0.0016753693320748471,
+            "zero_order_transmission_max_absolute_change": 0.0028658273260994795,
+            "maximum_change": 0.0028658273260994795,
+            "circular_channels": {
+              "co": {
+                "absolute_amplitude_change": 0.001403268378148818,
+                "phase_comparison_observable": true,
+                "wrapped_phase_change_rad": 0.0013752717377688384
+              },
+              "cross": {
+                "absolute_amplitude_change": 0.0014626911221009293,
+                "phase_comparison_observable": true,
+                "wrapped_phase_change_rad": 0.0019306457859192198
+              }
+            }
+          },
+          {
+            "from_truncation": [
+              9,
+              9
+            ],
+            "to_truncation": [
+              13,
+              9
+            ],
+            "zero_order_reflection_max_absolute_change": 0.00033339521582751775,
+            "zero_order_transmission_max_absolute_change": 0.0006350736355440435,
+            "maximum_change": 0.0006350736355440435,
+            "circular_channels": {
+              "co": {
+                "absolute_amplitude_change": 0.0003252368053507256,
+                "phase_comparison_observable": true,
+                "wrapped_phase_change_rad": 0.0003224809021984624
+              },
+              "cross": {
+                "absolute_amplitude_change": 0.0003098952234527331,
+                "phase_comparison_observable": true,
+                "wrapped_phase_change_rad": 0.00042253207031463095
+              }
+            }
+          },
+          {
+            "from_truncation": [
+              9,
+              9
+            ],
+            "to_truncation": [
+              9,
+              13
+            ],
+            "zero_order_reflection_max_absolute_change": 0.00014376579527094344,
+            "zero_order_transmission_max_absolute_change": 0.0002729551488507776,
+            "maximum_change": 0.0002729551488507776,
+            "circular_channels": {
+              "co": {
+                "absolute_amplitude_change": 0.00014142420744795329,
+                "phase_comparison_observable": true,
+                "wrapped_phase_change_rad": 0.00014514882758334037
+              },
+              "cross": {
+                "absolute_amplitude_change": 0.00013165337235104032,
+                "phase_comparison_observable": true,
+                "wrapped_phase_change_rad": 0.00016241047751056566
+              }
+            }
+          },
+          {
+            "from_truncation": [
+              13,
+              9
+            ],
+            "to_truncation": [
+              13,
+              13
+            ],
+            "zero_order_reflection_max_absolute_change": 0.00013848977359307924,
+            "zero_order_transmission_max_absolute_change": 0.00024552789989616447,
+            "maximum_change": 0.00024552789989616447,
+            "circular_channels": {
+              "co": {
+                "absolute_amplitude_change": 9.18216482108551e-05,
+                "phase_comparison_observable": true,
+                "wrapped_phase_change_rad": 9.2167760705409e-05
+              },
+              "cross": {
+                "absolute_amplitude_change": 0.00015447482622744403,
+                "phase_comparison_observable": true,
+                "wrapped_phase_change_rad": 0.00011106864163596653
+              }
+            }
+          },
+          {
+            "from_truncation": [
+              9,
+              13
+            ],
+            "to_truncation": [
+              13,
+              13
+            ],
+            "zero_order_reflection_max_absolute_change": 0.000315546075484589,
+            "zero_order_transmission_max_absolute_change": 0.0005578293772680354,
+            "maximum_change": 0.0005578293772680354,
+            "circular_channels": {
+              "co": {
+                "absolute_amplitude_change": 0.00027433381698126945,
+                "phase_comparison_observable": true,
+                "wrapped_phase_change_rad": 0.0002694998353205303
+              },
+              "cross": {
+                "absolute_amplitude_change": 0.00028350806611707305,
+                "phase_comparison_observable": true,
+                "wrapped_phase_change_rad": 0.00037119023444011226
+              }
+            }
+          }
+        ],
+        "matrix_difference_metric": "maximum absolute entry among the complex R and T differences; not a Frobenius norm",
+        "proposed_absolute_amplitude_target": 0.002,
+        "proposed_converted_phase_target_rad": 0.01,
+        "minimum_channel_power_for_phase_comparison": 0.001,
+        "requested_truncations_complete": true,
+        "final_comparisons_meet_proposed_target": true,
+        "final_converted_phase_comparisons_meet_proposed_target": true,
+        "status": "finite_truncation_comparison_not_continuum_certification",
+        "interpretation": "The selected finite truncations agree within the proposed target; higher-order stability and an independent solver remain required."
+      }
+    }
+  ],
+  "source_provenance_note": "Top-level source hashes describe the latest runner. Each run batch preserves its own hashes and raw-row indices; earlier row values are retained unchanged.",
+  "convergence": {
+    "square_successive_changes": [
+      {
+        "from_truncation": [
+          3,
+          3
+        ],
+        "to_truncation": [
+          5,
+          5
+        ],
+        "zero_order_reflection_max_absolute_change": 0.006306431358999628,
+        "zero_order_transmission_max_absolute_change": 0.009702371218251639,
+        "maximum_change": 0.009702371218251639,
+        "circular_channels": {
+          "co": {
+            "absolute_amplitude_change": 0.006472541622296739,
+            "phase_comparison_observable": true,
+            "wrapped_phase_change_rad": 0.006545113643297701
+          },
+          "cross": {
+            "absolute_amplitude_change": 0.0033754653254382716,
+            "phase_comparison_observable": true,
+            "wrapped_phase_change_rad": 0.009059911856769244
+          }
+        }
+      },
+      {
+        "from_truncation": [
+          5,
+          5
+        ],
+        "to_truncation": [
+          7,
+          7
+        ],
+        "zero_order_reflection_max_absolute_change": 0.001342476641058926,
+        "zero_order_transmission_max_absolute_change": 0.0026684926675896404,
+        "maximum_change": 0.0026684926675896404,
+        "circular_channels": {
+          "co": {
+            "absolute_amplitude_change": 0.0017999829600839814,
+            "phase_comparison_observable": true,
+            "wrapped_phase_change_rad": 0.0018301604424405444
+          },
+          "cross": {
+            "absolute_amplitude_change": 0.0009051433069145872,
+            "phase_comparison_observable": true,
+            "wrapped_phase_change_rad": 0.0022282500160203064
+          }
+        }
+      },
+      {
+        "from_truncation": [
+          7,
+          7
+        ],
+        "to_truncation": [
+          9,
+          9
+        ],
+        "zero_order_reflection_max_absolute_change": 0.0008200358389148302,
+        "zero_order_transmission_max_absolute_change": 0.0017679067688020009,
+        "maximum_change": 0.0017679067688020009,
+        "circular_channels": {
+          "co": {
+            "absolute_amplitude_change": 0.001422099861451951,
+            "phase_comparison_observable": true,
+            "wrapped_phase_change_rad": 0.001467559057918983
+          },
+          "cross": {
+            "absolute_amplitude_change": 0.0004373383320517933,
+            "phase_comparison_observable": true,
+            "wrapped_phase_change_rad": 0.0016895818109231068
+          }
+        }
+      },
+      {
+        "from_truncation": [
+          9,
+          9
+        ],
+        "to_truncation": [
+          11,
+          11
+        ],
+        "zero_order_reflection_max_absolute_change": 0.00020932284328822195,
+        "zero_order_transmission_max_absolute_change": 0.00028776912332630333,
+        "maximum_change": 0.00028776912332630333,
+        "circular_channels": {
+          "co": {
+            "absolute_amplitude_change": 0.0002505933614122743,
+            "phase_comparison_observable": true,
+            "wrapped_phase_change_rad": 0.00025646995315127655
+          },
+          "cross": {
+            "absolute_amplitude_change": 6.834768699056155e-05,
+            "phase_comparison_observable": true,
+            "wrapped_phase_change_rad": 0.0003472564160325553
+          }
+        }
+      },
+      {
+        "from_truncation": [
+          11,
+          11
+        ],
+        "to_truncation": [
+          13,
+          13
+        ],
+        "zero_order_reflection_max_absolute_change": 0.00012780387481877746,
+        "zero_order_transmission_max_absolute_change": 0.00028273789728362135,
+        "maximum_change": 0.00028273789728362135,
+        "circular_channels": {
+          "co": {
+            "absolute_amplitude_change": 0.00015744927089173308,
+            "phase_comparison_observable": true,
+            "wrapped_phase_change_rad": 0.00015817870975265446
+          },
+          "cross": {
+            "absolute_amplitude_change": 0.0001256346009216458,
+            "phase_comparison_observable": true,
+            "wrapped_phase_change_rad": 0.000186344295918065
+          }
+        }
+      }
+    ],
+    "independent_axis_changes": [
+      {
+        "from_truncation": [
+          5,
+          5
+        ],
+        "to_truncation": [
+          9,
+          5
+        ],
+        "zero_order_reflection_max_absolute_change": 0.0017236542271073247,
+        "zero_order_transmission_max_absolute_change": 0.0031199534886838087,
+        "maximum_change": 0.0031199534886838087,
+        "circular_channels": {
+          "co": {
+            "absolute_amplitude_change": 0.001640306194826629,
+            "phase_comparison_observable": true,
+            "wrapped_phase_change_rad": 0.0016289558760226696
+          },
+          "cross": {
+            "absolute_amplitude_change": 0.0014807988475177966,
+            "phase_comparison_observable": true,
+            "wrapped_phase_change_rad": 0.002187923630102776
+          }
+        }
+      },
+      {
+        "from_truncation": [
+          5,
+          5
+        ],
+        "to_truncation": [
+          5,
+          9
+        ],
+        "zero_order_reflection_max_absolute_change": 0.0013291121583991425,
+        "zero_order_transmission_max_absolute_change": 0.00283217832695353,
+        "maximum_change": 0.00283217832695353,
+        "circular_channels": {
+          "co": {
+            "absolute_amplitude_change": 0.0018653169364002504,
+            "phase_comparison_observable": true,
+            "wrapped_phase_change_rad": 0.0019224477625906522
+          },
+          "cross": {
+            "absolute_amplitude_change": 0.0009893495148285678,
+            "phase_comparison_observable": true,
+            "wrapped_phase_change_rad": 0.0019871860410241395
+          }
+        }
+      },
+      {
+        "from_truncation": [
+          9,
+          5
+        ],
+        "to_truncation": [
+          9,
+          9
+        ],
+        "zero_order_reflection_max_absolute_change": 0.00128785091521932,
+        "zero_order_transmission_max_absolute_change": 0.0025862538756824486,
+        "maximum_change": 0.0025862538756824486,
+        "circular_channels": {
+          "co": {
+            "absolute_amplitude_change": 0.0016195339329515201,
+            "phase_comparison_observable": true,
+            "wrapped_phase_change_rad": 0.001668763624336858
+          },
+          "cross": {
+            "absolute_amplitude_change": 0.0009798081635971044,
+            "phase_comparison_observable": true,
+            "wrapped_phase_change_rad": 0.0017299081968406254
+          }
+        }
+      },
+      {
+        "from_truncation": [
+          5,
+          9
+        ],
+        "to_truncation": [
+          9,
+          9
+        ],
+        "zero_order_reflection_max_absolute_change": 0.0016753693320748471,
+        "zero_order_transmission_max_absolute_change": 0.0028658273260994795,
+        "maximum_change": 0.0028658273260994795,
+        "circular_channels": {
+          "co": {
+            "absolute_amplitude_change": 0.001403268378148818,
+            "phase_comparison_observable": true,
+            "wrapped_phase_change_rad": 0.0013752717377688384
+          },
+          "cross": {
+            "absolute_amplitude_change": 0.0014626911221009293,
+            "phase_comparison_observable": true,
+            "wrapped_phase_change_rad": 0.0019306457859192198
+          }
+        }
+      },
+      {
+        "from_truncation": [
+          9,
+          9
+        ],
+        "to_truncation": [
+          13,
+          9
+        ],
+        "zero_order_reflection_max_absolute_change": 0.00033339521582751775,
+        "zero_order_transmission_max_absolute_change": 0.0006350736355440435,
+        "maximum_change": 0.0006350736355440435,
+        "circular_channels": {
+          "co": {
+            "absolute_amplitude_change": 0.0003252368053507256,
+            "phase_comparison_observable": true,
+            "wrapped_phase_change_rad": 0.0003224809021984624
+          },
+          "cross": {
+            "absolute_amplitude_change": 0.0003098952234527331,
+            "phase_comparison_observable": true,
+            "wrapped_phase_change_rad": 0.00042253207031463095
+          }
+        }
+      },
+      {
+        "from_truncation": [
+          9,
+          9
+        ],
+        "to_truncation": [
+          9,
+          13
+        ],
+        "zero_order_reflection_max_absolute_change": 0.00014376579527094344,
+        "zero_order_transmission_max_absolute_change": 0.0002729551488507776,
+        "maximum_change": 0.0002729551488507776,
+        "circular_channels": {
+          "co": {
+            "absolute_amplitude_change": 0.00014142420744795329,
+            "phase_comparison_observable": true,
+            "wrapped_phase_change_rad": 0.00014514882758334037
+          },
+          "cross": {
+            "absolute_amplitude_change": 0.00013165337235104032,
+            "phase_comparison_observable": true,
+            "wrapped_phase_change_rad": 0.00016241047751056566
+          }
+        }
+      },
+      {
+        "from_truncation": [
+          13,
+          9
+        ],
+        "to_truncation": [
+          13,
+          13
+        ],
+        "zero_order_reflection_max_absolute_change": 0.00013848977359307924,
+        "zero_order_transmission_max_absolute_change": 0.00024552789989616447,
+        "maximum_change": 0.00024552789989616447,
+        "circular_channels": {
+          "co": {
+            "absolute_amplitude_change": 9.18216482108551e-05,
+            "phase_comparison_observable": true,
+            "wrapped_phase_change_rad": 9.2167760705409e-05
+          },
+          "cross": {
+            "absolute_amplitude_change": 0.00015447482622744403,
+            "phase_comparison_observable": true,
+            "wrapped_phase_change_rad": 0.00011106864163596653
+          }
+        }
+      },
+      {
+        "from_truncation": [
+          9,
+          13
+        ],
+        "to_truncation": [
+          13,
+          13
+        ],
+        "zero_order_reflection_max_absolute_change": 0.000315546075484589,
+        "zero_order_transmission_max_absolute_change": 0.0005578293772680354,
+        "maximum_change": 0.0005578293772680354,
+        "circular_channels": {
+          "co": {
+            "absolute_amplitude_change": 0.00027433381698126945,
+            "phase_comparison_observable": true,
+            "wrapped_phase_change_rad": 0.0002694998353205303
+          },
+          "cross": {
+            "absolute_amplitude_change": 0.00028350806611707305,
+            "phase_comparison_observable": true,
+            "wrapped_phase_change_rad": 0.00037119023444011226
+          }
+        }
+      }
+    ],
+    "matrix_difference_metric": "maximum absolute entry among the complex R and T differences; not a Frobenius norm",
+    "proposed_absolute_amplitude_target": 0.002,
+    "proposed_converted_phase_target_rad": 0.01,
+    "minimum_channel_power_for_phase_comparison": 0.001,
+    "requested_truncations_complete": true,
+    "final_comparisons_meet_proposed_target": true,
+    "final_converted_phase_comparisons_meet_proposed_target": true,
+    "status": "finite_truncation_comparison_not_continuum_certification",
+    "interpretation": "The selected finite truncations agree within the proposed target; higher-order stability and an independent solver remain required."
+  }
+}

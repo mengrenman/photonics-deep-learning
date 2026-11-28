@@ -1,0 +1,145 @@
+{
+  "scope": "Validation of exact 1D vacuum reduction with unchanged two-source full 3D device FDTD. No high-resolution retries run by this validation.",
+  "input_files": [
+    {
+      "path": "results/fdtd/slab_r20.json",
+      "sha256": "168a6573a48d39662b80974438635b98d2f340968e2c155e0c88e31af046f854"
+    },
+    {
+      "path": "results/fdtd/fin_r40.json",
+      "sha256": "305eaf08c4853cff80a5224d08f75f689c373a3fbe84bdfa94b50deb1110f60c"
+    },
+    {
+      "path": "results/fdtd/pair_a0_r40.json",
+      "sha256": "f5eb77193bb78767f932a71ca7993241b689dc15ed13f519495663aa5c8ea8cc"
+    },
+    {
+      "path": "results/fdtd/twisted_a0_r40.json",
+      "sha256": "4d1a12716791551a41d4a31b9074cd2db7957b414fe4d376039382d006d09273"
+    },
+    {
+      "path": "results/fdtd/fin_r40.json",
+      "sha256": "305eaf08c4853cff80a5224d08f75f689c373a3fbe84bdfa94b50deb1110f60c"
+    },
+    {
+      "path": "results/fdtd_reduced_reference/fin_r40_validation.json",
+      "sha256": "ec57ce62b40ace6abc6d405fa55d8708926ae6c6b4dac48a8bdc5514b0f7c5e9"
+    }
+  ],
+  "source_hash_at_import": "9bbb39a5b876a872cc541c5713ee93c2c07555c77130f3894874553e7e52de07",
+  "frozen_source_hash_at_import": "fb7e2bfeaaeb5822c9229d3ca395812440fe85d91206c83d32d5d25c787420c2",
+  "reference_checks": [
+    {
+      "tag": "slab_r20",
+      "settings": {
+        "resolution": 20,
+        "pml": 0.6,
+        "gap": 0.4,
+        "padding": 0.4,
+        "after_sources": 40.0,
+        "courant": 0.5,
+        "wavelength": 1.0,
+        "frequency_width": 0.5
+      },
+      "period_area": 0.30250000000000005,
+      "maximum_absolute_field_difference": 2.7894008272968645e-16,
+      "maximum_area_scaled_flux_difference": 3.191891195797325e-16,
+      "target": 1e-09,
+      "passed": true,
+      "new_1d_seconds": 0.05752478598151356
+    },
+    {
+      "tag": "fin_r40",
+      "settings": {
+        "resolution": 40,
+        "pml": 0.6,
+        "gap": 0.4,
+        "padding": 0.4,
+        "after_sources": 40.0,
+        "courant": 0.5,
+        "wavelength": 1.0,
+        "frequency_width": 0.5
+      },
+      "period_area": 0.30250000000000005,
+      "maximum_absolute_field_difference": 3.376611507232129e-16,
+      "maximum_area_scaled_flux_difference": 6.522560269672795e-16,
+      "target": 1e-09,
+      "passed": true,
+      "new_1d_seconds": 0.07251419906970114
+    },
+    {
+      "tag": "pair_a0_r40",
+      "settings": {
+        "resolution": 40,
+        "pml": 0.6,
+        "gap": 0.4,
+        "padding": 0.4,
+        "after_sources": 40.0,
+        "courant": 0.5,
+        "wavelength": 1.0,
+        "frequency_width": 0.5
+      },
+      "period_area": 0.6400000000000001,
+      "maximum_absolute_field_difference": 3.376611507232129e-16,
+      "maximum_area_scaled_flux_difference": 1.2212453270876722e-15,
+      "target": 1e-09,
+      "passed": true,
+      "new_1d_seconds": 0.07258857903070748
+    },
+    {
+      "tag": "twisted_a0_r40",
+      "settings": {
+        "resolution": 40,
+        "pml": 0.6,
+        "gap": 0.4,
+        "padding": 0.4,
+        "after_sources": 40.0,
+        "courant": 0.5,
+        "wavelength": 1.0,
+        "frequency_width": 0.5
+      },
+      "period_area": 0.30250000000000005,
+      "maximum_absolute_field_difference": 2.9504581591051765e-16,
+      "maximum_area_scaled_flux_difference": 1.2212453270876722e-15,
+      "target": 1e-09,
+      "passed": true,
+      "new_1d_seconds": 0.07193495496176183
+    }
+  ],
+  "full_device_check": {
+    "case": "fin_r40",
+    "reflection_max_entry_difference": 1.235434935934258e-16,
+    "transmission_max_entry_difference": 8.355534721610419e-16,
+    "actual_3d_field_maximum_difference": 0.0,
+    "target": 1e-09,
+    "old_elapsed_seconds": 12.232242621015757,
+    "new_elapsed_seconds": 6.849211419932544,
+    "reflectance_flux_changes": [
+      2.4571442498524942e-06,
+      1.3525813270008971e-06
+    ],
+    "transmittance_flux_changes": [
+      8.215650382226158e-15,
+      8.548717289613705e-15
+    ],
+    "old_flux_vs_amplitude_error": 8.873338913084616e-07,
+    "new_flux_vs_amplitude_error": 3.3444781411956503e-06,
+    "flux_note": "The new reflection monitor subtracts scalar incident flux from total net flux; unlike the prior monitor, it does not subtract Fourier fields. Small finite-grid discrepancies are retained, not forced to zero.",
+    "passed": true
+  },
+  "tests": {
+    "path": "../../tests/test_geometric_phase_fdtd_reduced_reference.py",
+    "passed": 5,
+    "seconds": 0.95,
+    "command": "taskset -c 8 env OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 /home/mengren/anaconda3/envs/photonics-meep/bin/python -B -m pytest --noconftest -q tests/test_geometric_phase_fdtd_reduced_reference.py"
+  },
+  "acceptance": {
+    "all_absolute_reference_checks_passed": true,
+    "full_device_jones_and_fields_passed": true
+  },
+  "limitations": [
+    "The high-resolution retry speed is unmeasured; the reduced method halves the number of expensive 3D simulations, not a guaranteed wall-clock ratio.",
+    "The 1D reference assumes normal incidence and transversely uniform vacuum. It is not a general substrate, oblique-wave, or patterned-source reduction.",
+    "Frozen a006f39 geometry retains the nominal-cardinal floating-point-axis issue; reference optimization does not change geometry."
+  ]
+}

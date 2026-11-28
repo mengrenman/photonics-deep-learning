@@ -1,0 +1,4 @@
+{"time_singapore": "2026-11-29T05:07:19.535157+08:00", "pid": 2242402, "job": "fin_a30_r60_courant.json", "signal": "SIGSTOP", "reason": "Temporarily reduce simultaneous solver work; preserve state while oldest larger jobs finish."}
+{"time_singapore": "2026-11-29T05:07:19.535465+08:00", "pid": 2245188, "job": "fin_a30_r60_bandwidth.json", "signal": "SIGSTOP", "reason": "Temporarily reduce simultaneous solver work; preserve state while oldest larger jobs finish."}
+{"time_singapore": "2026-11-29T05:11:56.541138+08:00", "pid": 2242402, "job": "fin_a30_r60_courant.json", "signal": "SIGCONT", "reason": "Oldest jobs exited; resume one control while limiting active solvers."}
+{"time_singapore": "2026-11-29T05:16:33.095462+08:00", "pid": 2245188, "job": "fin_a30_r60_bandwidth.json", "signal": "SIGCONT", "reason": "A boundary control finished; restore final paused job while keeping about six solvers active."}

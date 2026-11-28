@@ -18,6 +18,18 @@ import time
 import meep as mp
 import numpy as np
 
+SOURCE_SHA256_AT_IMPORT = hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
+
+
+def rotation_components(angle_degrees):
+    """Keep cardinal axes exact for Meep's interface-normal classification."""
+    angle = float(angle_degrees) % 360.0
+    quarter = round(angle / 90.0)
+    if abs(angle - 90.0 * quarter) < 1e-12:
+        return ((1.0, 0.0), (0.0, 1.0), (-1.0, 0.0), (0.0, -1.0))[quarter % 4]
+    radians = np.deg2rad(angle)
+    return float(np.cos(radians)), float(np.sin(radians))
+
 
 def encode(a):
     a = np.asarray(a, dtype=complex)
@@ -50,13 +62,13 @@ def device(name, angle=0.0):
 def geometry(spec):
     blocks = []
     for b in spec["blocks"]:
-        a = np.deg2rad(b["angle_deg"])
+        c, s = rotation_components(b["angle_deg"])
         size = list(b["size"])
         if spec.get("uniform_slab"):
             size[:2] = [mp.inf, mp.inf]
         blocks.append(mp.Block(size=mp.Vector3(*size), center=mp.Vector3(*b["center"]),
-                               e1=mp.Vector3(np.cos(a), np.sin(a)),
-                               e2=mp.Vector3(-np.sin(a), np.cos(a)),
+                               e1=mp.Vector3(c, s),
+                               e2=mp.Vector3(-s, c),
                                material=mp.Medium(epsilon=b["epsilon"])))
     return blocks
 
@@ -93,8 +105,8 @@ def validate(spec, settings):
         if abs(b["center"][2]) + b["size"][2] / 2 > spec["height"] / 2 + 1e-12:
             raise ValueError("Blocks must lie within the declared bounding faces.")
         if not spec.get("uniform_slab"):
-            a = np.deg2rad(b["angle_deg"])
-            extent = np.abs([[np.cos(a), -np.sin(a)], [np.sin(a), np.cos(a)]]) @ np.array(b["size"][:2]) / 2
+            c, s = rotation_components(b["angle_deg"])
+            extent = np.abs([[c, -s], [s, c]]) @ np.array(b["size"][:2]) / 2
             if np.any(np.abs(b["center"][:2]) + extent > np.array(spec["period"]) / 2 + 1e-12):
                 raise ValueError("Blocks crossing the periodic seam are not supported by this driver.")
 
@@ -187,7 +199,8 @@ def run(spec, settings):
                 peak_process_rss_bytes=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss * 1024,
                 provenance=dict(meep_version=mp.__version__, single_precision=mp.is_single_precision(),
                                 python=platform.python_version(), numpy=np.__version__,
-                                source_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
+                                source_sha256=SOURCE_SHA256_AT_IMPORT,
+                                source_hash_capture="module import, before simulations",
                                 cpu_affinity=sorted(os.sched_getaffinity(0)),
                                 engine="Meep C++ FDTD, serial conda-forge build",
                                 time_convention="exp(-i omega t)", phase_reference="device bounding faces",
@@ -220,7 +233,9 @@ def main():
         block["center"][1] += args.shift_y
     record = run(spec, settings)
     args.output.parent.mkdir(parents=True, exist_ok=True)
-    args.output.write_text(json.dumps(record, indent=2) + "\n")
+    serialized = json.dumps(record, indent=2, allow_nan=False) + "\n"
+    with args.output.open("x", encoding="utf-8") as stream:
+        stream.write(serialized)
     print(json.dumps(dict(output=str(args.output), seconds=record["elapsed_seconds"],
                           converted_power=record["converted_power"],
                           flux_defect=record["flux_matrix_defect"],

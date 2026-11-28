@@ -44,7 +44,8 @@ TOPICS = {
         "Geometric phase in polarization optics",
         "Polarization loops, parallel transport, and curvature; rotated wave plates and "
         "conversion efficiency; ideal Jones models against full-wave anisotropic layers "
-        "and an independent C++ finite-element solver.",
+        "and an independent C++ finite-element solver; three-dimensional FDTD of patterned "
+        "devices, field maps, and numerical convergence limits.",
     ),
     "bayesian_inverse_scattering": (
         "Bayesian inverse scattering",

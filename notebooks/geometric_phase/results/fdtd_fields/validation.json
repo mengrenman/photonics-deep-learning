@@ -1,0 +1,70 @@
+{
+  "status": "data_integrity_and_source_comparisons_passed",
+  "created_utc": "2026-11-28T21:24:26.986501+00:00",
+  "cases": [
+    {
+      "stem": "vacuum_r20",
+      "metadata_sha256": "6e8d819c0c1d18ade4607617c0f7244ac7660f062c803c57fce3b5217c4ab616",
+      "npz_sha256": "c981a1ce2913b0f82383a1f32a4a76d9e0c44f2dba87388e74a32fb25fd47044",
+      "max_field_identity_error": 0.0,
+      "empty_circular_polarization_error": 1.2274608877851511e-16,
+      "flux_balance_error": 0.0,
+      "data_integrity_passed": true,
+      "interpretation": "Illustrative fields; no pointwise interface convergence certificate.",
+      "max_actual_minus_empty_field": 0.0
+    },
+    {
+      "stem": "fin_a30_r60",
+      "metadata_sha256": "f99ab18f34d26c0fa534a8ae999e52b2fc72f8667b081d7b63e61226b51c0853",
+      "npz_sha256": "75d398b99d468dd7c5488471edb52643ef7a806832612d02fe1a7a84853f7758",
+      "max_field_identity_error": 0.0,
+      "empty_circular_polarization_error": 1.1407604593667482e-16,
+      "flux_balance_error": 4.241308713126557e-07,
+      "data_integrity_passed": true,
+      "interpretation": "Illustrative fields; no pointwise interface convergence certificate.",
+      "matched_jones_file": "results/fdtd/fin_a30_r60.json",
+      "matched_jones_sha256": "0c7636842bbc0ab176b9c165711d1fa3ad15c80520997fb7d53aec13b9a76f78",
+      "direct_circular_vs_jones_max_error": 1.453183507945835e-10,
+      "source_comparison_tolerance": 0.0002,
+      "source_comparison_passed": true
+    },
+    {
+      "stem": "twisted_r60",
+      "metadata_sha256": "b139ba03d1c604654c28b047d9545ab0ba2f893dd8ca60fdd26be70ce34c703e",
+      "npz_sha256": "979cd3580b6a773cf766a36462ff6b1cd24b2e914c12a97c229c721e69eb7f4d",
+      "max_field_identity_error": 0.0,
+      "empty_circular_polarization_error": 3.1401849173675503e-16,
+      "flux_balance_error": 3.093468583514891e-07,
+      "data_integrity_passed": true,
+      "interpretation": "Illustrative fields; no pointwise interface convergence certificate.",
+      "matched_jones_file": "results/fdtd/twisted_a0_r60.json",
+      "matched_jones_sha256": "37447e4a9fa01bd281063c8bdb533a2c3ba1c76b0d1f93c055fbf219d6e953de",
+      "direct_circular_vs_jones_max_error": 2.5264033644763656e-09,
+      "source_comparison_tolerance": 0.0002,
+      "source_comparison_passed": true
+    },
+    {
+      "stem": "pair_r60",
+      "metadata_sha256": "02781c30ccfa4e935ec30b223eaab9fa0a549b8c92b4b9cfe462db1cf1cd132b",
+      "npz_sha256": "e45565008473c403c07f8486fbc6cae8a9adf956f47ea8475a16abf4f0cf1153",
+      "max_field_identity_error": 0.0,
+      "empty_circular_polarization_error": 1.6132789130561027e-16,
+      "flux_balance_error": 0.00458902806914141,
+      "data_integrity_passed": true,
+      "interpretation": "Illustrative fields; no pointwise interface convergence certificate.",
+      "matched_jones_file": "results/fdtd/pair_a0_r60_duration.json",
+      "matched_jones_sha256": "be39a3b135abb77c7e1263559be5d657c8bbff34e4fae8990fcaf346e4788158",
+      "direct_circular_vs_jones_max_error": 0.00010827304753156897,
+      "source_comparison_tolerance": 0.0002,
+      "source_comparison_passed": true,
+      "steady_state_temporal_convergence_established": false
+    }
+  ],
+  "pair_time_window_change": 0.005430200886883094,
+  "scope": "Integrity and source/extraction checks, not a spatial or temporal convergence certificate for pointwise near fields. Pair window80 remains an unconverged temporal illustration.",
+  "executed_driver_snapshot": "campaigns/snapshots/fdtd_a006f39.py",
+  "executed_driver_sha256": "fb7e2bfeaaeb5822c9229d3ca395812440fe85d91206c83d32d5d25c787420c2",
+  "current_driver_sha256_at_validation": "6c0cb26eefb269d203dc17960b8d93922d168c1068ccef3463084838ac812187",
+  "resource_events_file": "pair_r60_resource_events.json",
+  "resource_events_sha256": "d45a768e2eb88f1cd890e66ed698a5798e9148a02e4d57ec49cbd9bab760e60a"
+}

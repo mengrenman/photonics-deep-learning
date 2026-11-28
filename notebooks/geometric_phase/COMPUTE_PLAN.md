@@ -8,7 +8,9 @@ The user confirmed on November 29, 2026 that workstation memory stability has be
 authorized exploring FDTD or FEM, with C++ considered for their implementation. The baseline now
 includes a C++17 finite-element solver for the exact normal-incidence vector Maxwell reduction of
 uniform slabs and stacks, with independent validation. It is not yet a patterned-device solver.
-No large campaign has been launched merely to keep the workstation busy.
+The subsequent study now uses Meep's existing C++ FDTD engine for actual 3D patterned cells.
+Notebook 04 and `FDTD_REPRODUCING.md` record the executed comparisons and their unresolved
+precision gates. The planned 90-case screening grid remains a separate, unlaunched campaign.
 
 ## Models and independent comparisons
 
@@ -23,14 +25,12 @@ No large campaign has been launched merely to keep the workstation busy.
    Arbitrarily rotated shapes, tensor-valued patterned materials, and complete q-plates are not
    existing capabilities. A rotated single-cell response does not validate a spatially patterned
    device, where coupling and diffraction matter.
-4. Extend the independent C++ work once the first patterned geometry is specified.
-   FDTD is attractive for broadband response from a pulse; FEM is attractive for curved boundaries
-   and frequency-domain anisotropic problems. Select one on the basis of the required geometry,
-   constitutive model, validation references, and a measured representative workload. Implementing
-   both at once is not required. The current slab FEM is an independently validated starting point,
-   not a substitute for a vector solver in the patterned geometry. A 2-D scalar implementation
-   cannot validate general polarization conversion: that comparison needs the appropriate vector
-   formulation.
+4. Use the new 3D Meep setup for rotated fins, paired cells, and twisted layers. It drives an existing
+   C++ vector FDTD engine through Python; no new in-house 3D time-stepper is claimed. A future
+   independent patterned-device FEM should use the appropriate curl-conforming vector formulation,
+   with validated periodic and outgoing boundaries. The earlier one-dimensional slab FEM remains
+   a control for its exact reduction. A scalar two-dimensional calculation does not cover general
+   polarization conversion in these devices.
 
 Any C++ path should first pass vacuum propagation, homogeneous-slab Fresnel/Jones comparisons,
 polarization conventions, and boundary-treatment checks. For FDTD, independently refine mesh,
@@ -45,6 +45,12 @@ The recorded hardware is a Threadripper 3990X (64 cores, 128 hardware threads) a
 the hardware description is not a resource reservation. Read `~/work/RUNNING.md` again before a run.
 
 The current Berreman and FMM implementations use NumPy CPU linear algebra and have no GPU path.
+The installed Meep build is serial CPU code. Independent pinned processes supplied concurrency in
+the initial FDTD study; larger concurrent batches had substantially longer per-case elapsed times.
+Two finest-grid attempts reached their wall-time limits, and retained-state scheduling pauses
+were recorded before retries. Those timings include contention and pauses and are not standalone
+solver benchmarks. An independently checked 1D vacuum reference now avoids two redundant 3D empty
+simulations per Jones matrix while retaining both fully 3D device runs.
 For a crossed truncation with N Fourier orders, the eigenproblem has dimension 2N; dense storage
 and eigensolve costs grow rapidly. The JAX scattering testbed's CPU/MPS settings are not a scheduler
 configuration for these routines.

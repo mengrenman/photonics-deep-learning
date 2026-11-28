@@ -1,0 +1,381 @@
+{
+  "device": {
+    "name": "twisted",
+    "period": [
+      0.55,
+      0.55
+    ],
+    "height": 0.65,
+    "blocks": [
+      {
+        "size": [
+          0.28,
+          0.18,
+          0.25
+        ],
+        "center": [
+          0.0,
+          0.0,
+          -0.2
+        ],
+        "angle_deg": 0.0,
+        "epsilon": 6.25
+      },
+      {
+        "size": [
+          0.28,
+          0.18,
+          0.25
+        ],
+        "center": [
+          0.0,
+          0.0,
+          0.2
+        ],
+        "angle_deg": 40.0,
+        "epsilon": 6.25
+      }
+    ]
+  },
+  "settings": {
+    "resolution": 60,
+    "pml": 0.6,
+    "gap": 0.4,
+    "padding": 0.4,
+    "after_sources": 40.0,
+    "courant": 0.5,
+    "wavelength": 1.0,
+    "frequency_width": 0.5
+  },
+  "slices": [
+    {
+      "name": "xy_bottom",
+      "center": [
+        0.0,
+        0.0,
+        -0.2
+      ],
+      "size": [
+        0.55,
+        0.55,
+        0.0
+      ],
+      "varying_axes": [
+        "x",
+        "y"
+      ],
+      "field_shape": [
+        34,
+        34,
+        3
+      ],
+      "component_order": [
+        "Ex",
+        "Ey",
+        "Ez"
+      ],
+      "array_axis_order": [
+        "x",
+        "y",
+        "component"
+      ],
+      "coordinate_lengths": {
+        "x": 34,
+        "y": 34,
+        "z": 1
+      },
+      "intensity_range": [
+        0.3639298680212183,
+        2.9178143682384508
+      ]
+    },
+    {
+      "name": "xy_top",
+      "center": [
+        0.0,
+        0.0,
+        0.2
+      ],
+      "size": [
+        0.55,
+        0.55,
+        0.0
+      ],
+      "varying_axes": [
+        "x",
+        "y"
+      ],
+      "field_shape": [
+        34,
+        34,
+        3
+      ],
+      "component_order": [
+        "Ex",
+        "Ey",
+        "Ez"
+      ],
+      "array_axis_order": [
+        "x",
+        "y",
+        "component"
+      ],
+      "coordinate_lengths": {
+        "x": 34,
+        "y": 34,
+        "z": 1
+      },
+      "intensity_range": [
+        0.36965227442522064,
+        2.4058656127030353
+      ]
+    },
+    {
+      "name": "xz",
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.55,
+        0.0,
+        1.4500000000000002
+      ],
+      "varying_axes": [
+        "x",
+        "z"
+      ],
+      "field_shape": [
+        34,
+        90,
+        3
+      ],
+      "component_order": [
+        "Ex",
+        "Ey",
+        "Ez"
+      ],
+      "array_axis_order": [
+        "x",
+        "z",
+        "component"
+      ],
+      "coordinate_lengths": {
+        "x": 34,
+        "y": 1,
+        "z": 90
+      },
+      "intensity_range": [
+        0.2533957562212619,
+        2.7026639299592166
+      ]
+    }
+  ],
+  "source": {
+    "polarization": "C+=(1,i,0)/sqrt(2), laboratory components; exp(-i omega t)",
+    "current_components": [
+      "Ex",
+      "Ey"
+    ],
+    "current_amplitudes": [
+      [
+        0.7071067811865475,
+        0.0
+      ],
+      [
+        0.0,
+        0.7071067811865475
+      ]
+    ],
+    "gaussian_frequency": 1.0,
+    "gaussian_fwidth": 0.5,
+    "gaussian_cutoff": 5.0,
+    "force_complex_fields": true,
+    "empty_polarization_error": 3.1401849173675503e-16,
+    "empty_longitudinal_fraction": 7.295878026527555e-19
+  },
+  "normalization": {
+    "quantity": "sum(|Ex|^2+|Ey|^2+|Ez|^2)/|E_inc|^2",
+    "interpretation": "Electric-field enhancement, not Poynting flux or local electromagnetic energy density.",
+    "incident_amplitude_at_front_monitor": [
+      -0.332904134733172,
+      -0.9413842889195752
+    ],
+    "incident_amplitude_at_entrance_face": [
+      0.8226569042635863,
+      0.5659197471501667
+    ],
+    "phase_reference": "empty incident C+ amplitude at physical entrance face, using exp(+ik gap)",
+    "empty_port_fields": [
+      [
+        [
+          -0.23539877115486602,
+          -0.6656592143975077
+        ],
+        [
+          0.6656592143975077,
+          -0.23539877115486602
+        ],
+        [
+          -5.344471508762488e-19,
+          4.950590216908872e-19
+        ]
+      ],
+      [
+        [
+          0.42782420736851756,
+          0.5616771919547504
+        ],
+        [
+          -0.5616771919547505,
+          0.42782420736851756
+        ],
+        [
+          -4.039243321695009e-20,
+          8.067898486272346e-20
+        ]
+      ]
+    ],
+    "device_port_fields": [
+      [
+        [
+          -0.047832934394944085,
+          -0.6047908651489924
+        ],
+        [
+          0.6859193373423627,
+          -0.07562014208269206
+        ],
+        [
+          -4.480174266469027e-20,
+          -1.7920697065876107e-19
+        ]
+      ],
+      [
+        [
+          -0.12277307228754125,
+          0.6172782590623227
+        ],
+        [
+          -0.7317775109048821,
+          -0.024502360978908636
+        ],
+        [
+          0.0,
+          7.168278826350443e-19
+        ]
+      ]
+    ]
+  },
+  "circular_response": {
+    "reflection_vector": [
+      [
+        -0.18621337507306598,
+        -0.06577485124747955
+      ],
+      [
+        -0.016163904626723184,
+        -0.16048580426466752
+      ]
+    ],
+    "transmission_vector": [
+      [
+        0.13690841467460507,
+        -0.6152575426670482
+      ],
+      [
+        0.7321241466302645,
+        0.04111052052731738
+      ]
+    ],
+    "co_amplitude": [
+      0.12587839626088795,
+      -0.9527427293487156
+    ],
+    "cross_amplitude": [
+      0.06773934057493819,
+      0.08263716815663291
+    ],
+    "converted_power": 0.011417519822475092,
+    "unconverted_power": 0.9235640789720531,
+    "reflectance": 0.06501873414956881,
+    "transmittance": 0.9349815751972896,
+    "flux_balance_error": 3.093468583514891e-07,
+    "flux_vs_amplitude_error": 2.3597238718586766e-08
+  },
+  "grid": {
+    "nominal_cell": [
+      0.55,
+      0.55,
+      3.45
+    ],
+    "monitor_z": [
+      -0.7250000000000001,
+      0.7250000000000001
+    ],
+    "source_z": -0.925,
+    "final_time": 60.0,
+    "time_steps": 7200,
+    "dt": 0.008333333333333333,
+    "coordinate_source": "Meep get_array_metadata(dft_cell=monitor); arrays are centered-grid samples.",
+    "epsilon_display": "Meep scalar dielectric display values on the matching centered grid; geometry is specified separately."
+  },
+  "scope": "Actual three-dimensional near fields from periodic devices illuminated by a circular plane-wave pulse.",
+  "limitation": "Illustrative field maps at the stated grid and recording window. No pointwise convergence certificate, especially at sharp material interfaces; far-field convergence does not establish one.",
+  "provenance": {
+    "engine": "Meep C++ FDTD, serial conda-forge build",
+    "meep": "1.35.1",
+    "python": "3.12.16",
+    "numpy": "2.5.5",
+    "single_precision": false,
+    "script_sha256": "75024309a33aa3db035137aa5df5d416fe8dfe69dfb5a4d4e0bba79405799151",
+    "fdtd_driver_sha256": "fb7e2bfeaaeb5822c9229d3ca395812440fe85d91206c83d32d5d25c787420c2",
+    "cpu_affinity": [
+      44
+    ],
+    "reference_seconds": 376.66311078798026,
+    "device_seconds": 297.9067233479582,
+    "elapsed_seconds": 675.0002827780554,
+    "peak_process_rss_bytes": 195424256
+  },
+  "artifact": {
+    "npz_filename": "twisted_r60.npz",
+    "npz_sha256": "979cd3580b6a773cf766a36462ff6b1cd24b2e914c12a97c229c721e69eb7f4d",
+    "array_keys": [
+      "xy_bottom_x",
+      "xy_bottom_y",
+      "xy_bottom_z",
+      "xy_bottom_E",
+      "xy_bottom_E_empty",
+      "xy_bottom_E_raw",
+      "xy_bottom_E_empty_raw",
+      "xy_bottom_intensity",
+      "xy_bottom_intensity_empty",
+      "xy_bottom_epsilon_display",
+      "xy_bottom_weights",
+      "xy_top_x",
+      "xy_top_y",
+      "xy_top_z",
+      "xy_top_E",
+      "xy_top_E_empty",
+      "xy_top_E_raw",
+      "xy_top_E_empty_raw",
+      "xy_top_intensity",
+      "xy_top_intensity_empty",
+      "xy_top_epsilon_display",
+      "xy_top_weights",
+      "xz_x",
+      "xz_y",
+      "xz_z",
+      "xz_E",
+      "xz_E_empty",
+      "xz_E_raw",
+      "xz_E_empty_raw",
+      "xz_intensity",
+      "xz_intensity_empty",
+      "xz_epsilon_display",
+      "xz_weights"
+    ]
+  }
+}

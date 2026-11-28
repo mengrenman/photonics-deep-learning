@@ -1,0 +1,106 @@
+{
+  "status": "complete",
+  "reason": "Two original jobs reached 1800-second limits under concurrent load.",
+  "method": "Full 3D device runs; independently validated exact 1D vacuum reference.",
+  "driver_sha256": "9bbb39a5b876a872cc541c5713ee93c2c07555c77130f3894874553e7e52de07",
+  "driver": "fdtd_reduced_reference.py",
+  "cpu": 8,
+  "python": "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+  "started_singapore": "2026-11-29T05:15:24.520045+08:00",
+  "jobs": [
+    {
+      "tag": "fin_a30_r80",
+      "device": "fin",
+      "angle": 30,
+      "resolution": 80
+    },
+    {
+      "tag": "pair_a0_r80",
+      "device": "pair",
+      "resolution": 80
+    },
+    {
+      "tag": "pair_a0_r60_padding_duration",
+      "device": "pair",
+      "resolution": 60,
+      "padding": 0.8,
+      "after_sources": 80
+    }
+  ],
+  "completed": [
+    {
+      "tag": "fin_a30_r80",
+      "command": [
+        "taskset",
+        "-c",
+        "8",
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/fdtd_reduced_reference.py",
+        "--device",
+        "fin",
+        "--angle",
+        "30",
+        "--resolution",
+        "80",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/fdtd_retry/fin_a30_r80.json"
+      ],
+      "returncode": 0,
+      "seconds": 314.0671168860281,
+      "output": "fin_a30_r80.json",
+      "log": "fin_a30_r80.log",
+      "source_verified": true
+    },
+    {
+      "tag": "pair_a0_r80",
+      "command": [
+        "taskset",
+        "-c",
+        "8",
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/fdtd_reduced_reference.py",
+        "--device",
+        "pair",
+        "--resolution",
+        "80",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/fdtd_retry/pair_a0_r80.json"
+      ],
+      "returncode": 0,
+      "seconds": 399.4392135780072,
+      "output": "pair_a0_r80.json",
+      "log": "pair_a0_r80.log",
+      "source_verified": true
+    },
+    {
+      "tag": "pair_a0_r60_padding_duration",
+      "command": [
+        "taskset",
+        "-c",
+        "8",
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/fdtd_reduced_reference.py",
+        "--device",
+        "pair",
+        "--resolution",
+        "60",
+        "--padding",
+        "0.8",
+        "--after-sources",
+        "80",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/fdtd_retry/pair_a0_r60_padding_duration.json"
+      ],
+      "returncode": 0,
+      "seconds": 257.4930708949687,
+      "output": "pair_a0_r60_padding_duration.json",
+      "log": "pair_a0_r60_padding_duration.log",
+      "source_verified": true
+    }
+  ],
+  "additional_control": "For the pair, increase outer air padding at the longer recording window; keep source and monitor positions fixed.",
+  "finished_singapore": "2026-11-29T05:31:35.521706+08:00"
+}

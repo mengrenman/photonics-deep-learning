@@ -5,10 +5,12 @@ inside a fixed array preserve the converted-channel phase, and when do coupling 
 change it?** This differs from rigidly rotating the entire uniform slab. The slab's exact
 rotation law does not automatically apply when the lattice and neighboring elements remain fixed.
 
-The user has confirmed memory stability and authorized exploring C++ FDTD or FEM. This document
-is a staged plan; only the small resource probe described below has been run. It does not launch
-a campaign or claim a converged patterned-device result. The proposed inputs are recorded in
-`campaigns/patterned_cells_plan.json`.
+The user has confirmed memory stability and authorized exploring C++ FDTD or FEM. This staged plan
+has since been followed by the initial 3D Meep study in notebook 04: a rotated fin, a periodic pair,
+and twisted layers, with stored fields and separate convergence controls. Several precision gates
+remain unmet, so this is not a converged patterned-device claim. The proposed 90-case screening
+grid in `campaigns/patterned_cells_plan.json` remains unlaunched. Reproduction instructions and
+the actual bounded run records are linked from `FDTD_REPRODUCING.md`.
 
 ## What exists, and what needs implementation
 
@@ -83,23 +85,25 @@ individual-element orientation or by the coupled stack.
 
 ## Independent C++ solver for the complex geometry
 
-For the first rotated-fin comparison, evaluate a **three-dimensional vector frequency-domain
+The first rotated-fin comparison now uses Meep's existing C++ FDTD engine, through Python.
+For an independent patterned-device check, evaluate a **three-dimensional vector frequency-domain
 FEM** implementation using curl-conforming edge elements, periodic side conditions, and validated
-outgoing boundaries or Floquet ports. This is the initial candidate because the question concerns
+outgoing boundaries or Floquet ports. This is a useful candidate because the question concerns
 complex amplitudes at selected frequencies and rotated or rounded boundaries. A mature C++ mesh
 and sparse-solver library may be preferable to implementing those components from scratch; select
 it after confirming licensing, supported elements, and actual benchmark behavior.
 
-Evaluate C++ **FDTD** as the alternative when a broadband spectrum is the main deliverable. It
-requires a vector Yee or otherwise independently validated formulation, stable time stepping,
-absorbing boundaries, and convergence of mesh, source bandwidth, and observation window.
+The current **FDTD** path can also support later broadband studies. Its vector Yee formulation,
+stable time stepping, and absorbing boundaries still require problem-specific convergence of
+mesh, source bandwidth, and observation window.
 High-Q resonances can require long time records. Geometry staircasing or subpixel averaging must
 be tested for rotated fins. C++ alone does not imply GPU support; CUDA or another supported backend
 would be a separate implementation and validation decision.
 
-Choose one new complex-geometry solver after the small benchmark comparison; do not build both
-simultaneously merely to consume resources. Validate against the slab and lamellar controls, then
-against converged FMM for supported rectangular cells, before interpreting rotated-cell results.
+An independent FEM implementation should begin with a small benchmark comparison. Validate against
+the slab and lamellar controls, then against converged FMM for supported rectangular cells, before
+interpreting rotated-cell results. The current FDTD study's unmet precision gates remain explicit;
+adding another solver does not resolve them by itself.
 
 ## Observables, normalization, and convergence gates
 

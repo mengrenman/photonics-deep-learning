@@ -4,13 +4,15 @@ This series starts with an observable interference experiment, develops its geom
 vectors, and tests rotated wave plates against Maxwell calculations. It separates polarization,
 amplitude, geometric phase, and the total phase of an optical apparatus. The first two notebooks
 use small NumPy arrays. The third compares analytic slab optics, the existing Berreman solver,
-and an independent C++ finite-element discretization.
+and an independent C++ finite-element discretization. The fourth notebook follows actual 3D FDTD
+calculations of patterned cells, including their field maps and numerical limitations.
 
 | # | Notebook | Question | Method | Run time |
 |---|---|---|---|---|
 | 01 | `01_polarization_loop` | How can a closed polarization loop shift interference fringes, and why is that shift a holonomy? | Ideal Jones projectors, Poincaré-sphere geometry, connection and curvature, independent algebraic checks | About 3 s on the workstation, one BLAS thread |
 | 02 | `02_rotated_waveplates` | How does a rotated wave plate control phase, and why is phase control different from efficient polarization conversion? | Jones matrices, circular channels, interference, SU(2)/SO(3), and two-plate holonomy | About 2 s on the workstation, one BLAS thread |
 | 03 | `03_fullwave_waveplates` | Which ideal wave-plate conclusions survive interfaces, loss, and Maxwell discretization? | Fresnel and Berreman references, independent C++ vector slab FEM, mesh refinement, and an oblique-incidence control | About 3 s with the compiled solver cached, one BLAS thread |
+| 04 | `04_patterned_devices_fdtd` | How do rotated fins, paired fins, and twisted layers behave in a three-dimensional Maxwell calculation, and which phase changes are numerically resolved? | Meep C++ FDTD engine, independent FMM reference, field maps, phase animation, and separate mesh/time/boundary controls | Analysis reads saved simulations; FDTD runs separately |
 
 ## Reading order and scope
 
@@ -36,9 +38,22 @@ Maxwell reduction discretized along the stacking direction. It is not a three-di
 device simulation. The notebook compares complex reflection and transmission over multiple conforming
 mesh families, including layers whose tensors cannot be diagonalized by one common rotation.
 
+Notebook 04 introduces real variation in all three coordinates. It studies a rotated rectangular
+fin, a periodic array of fin pairs, and two twisted patterned layers, using Meep's C++ FDTD engine
+through Python. The computational cell repeats in x/y and has PML only in z. It records the complete
+zero-order reflection and transmission Jones matrices; the chosen periods allow no higher
+propagating exterior orders at the measured wavelength. The fields and geometry are also shown
+directly, with shared scales and fixed physical coordinates.
+
+The phase-cycle animation reconstructs a monochromatic field from the saved complex DFT fields.
+Static plots are embedded in the notebook and exported as PNG/SVG under `figures/`; the GIF is
+linked separately. The paired-device field map is a finite-window illustration whose temporal
+convergence has not been established. A clean-looking image or small energy defect is not an
+accuracy certificate.
+
 ## Rebuilding
 
-The canonical sources are `_build/nb01.py` through `_build/nb03.py`, in percent format. Do not edit a generated notebook
+The canonical sources are `_build/nb01.py` through `_build/nb04.py`, in percent format. Do not edit a generated notebook
 directly. The builder needs `numpy`, `matplotlib`, `nbformat`, `nbclient`, and `ipykernel`; HTML
 export also needs `nbconvert`. It executes with the invoking Python interpreter, regardless of
 the default kernelspec. Run from the repository root:
@@ -58,6 +73,8 @@ thread and the worktree's `src` on PYTHONPATH. CPU affinity should be set by the
 Execution writes a notebook-specific JSON record in `results/`, in addition to the embedded outputs.
 It records computed values, versions, conventions, and PASS/FAIL checks. Randomized checks use fixed
 seeds. [REPRODUCING.md](REPRODUCING.md) gives the complete Python/C++ setup and pinned commands.
+Notebook 04 reads the stored JSON/NPZ records and needs no Meep installation for analysis.
+[FDTD_REPRODUCING.md](FDTD_REPRODUCING.md) covers the separate simulation environment and commands.
 
 ## How the notebooks are checked
 
@@ -107,10 +124,32 @@ rotation covariance, and a small linear-system residual can all hold on an inacc
 The normal-incidence C++ comparison does not independently verify the oblique-incidence Berreman
 calculation. Its isotropic oblique controls are checked against analytic admittance formulas.
 
+The 3D FDTD study checks mesh refinement, recording duration, PML thickness, outer padding,
+Courant factor, source bandwidth, and subpixel translation separately. Its FMM reference follows
+both square and rectangular truncations. The exact homogeneous 1D reduction agrees with matching
+3D slab runs and reaches the analytic Fresnel target on a finer longitudinal grid. Replacing the
+empty 3D reference by its exact 1D reduction was independently checked before use in two retries.
+The patterned device itself remains fully 3D in those retries.
+
+Notebook 04 analyzes 28 stored scattering records and passes 287 analysis and provenance checks.
+Its 40 numerical acceptance gates are separate: 31 pass and nine remain unmet. The eight embedded
+figures are also exported as PNG/SVG, and the phase animation uses the saved complex fields.
+The exact values and input hashes are in `results/patterned_devices_checks.json`. The optional
+Meep modules pass 86 focused tests, recorded in `results/fdtd_tests.json`; those tests do not
+establish three-dimensional device convergence. The existing polarization helpers and updated
+notebook navigation pass 33 tests, recorded in `results/focused_tests_3d.json`.
+
+Numerical precision gates are reported separately from code and record-integrity checks. Some
+gates fail: the unrotated fin has nonmonotonic phase errors, and the pair remains sensitive to its
+recording window. These observations prevent a resolved claim that the fixed-lattice device
+violates the ideal twice-angle phase law. The initial 90-degree geometry also exposed a distinct
+cardinal-axis input issue in interface averaging; exact cardinal vectors fix that control. Its
+original records are retained, together with a separate corrected comparison.
+
 ## Following this notebook
 
-The baseline now reaches rotated retarders and a full-wave slab comparison. The next substantial
-campaign concerns patterned cells, where rotating an inclusion inside a fixed lattice need not
-preserve the slab's rotation symmetry. The resource strategy is in `COMPUTE_PLAN.md`, with concrete
+The series now reaches full-wave slabs and an initial 3D patterned-cell study. Further quantitative
+phase conclusions require the unresolved accuracy gates to pass, especially mesh registration and
+the pair's recording window. The resource strategy is in `COMPUTE_PLAN.md`, with concrete
 geometry stages and workload measurements in `COMPLEX_GEOMETRY_PLAN.md`. Planned geometries are
 distinguished from supported solvers and from completed convergence studies.

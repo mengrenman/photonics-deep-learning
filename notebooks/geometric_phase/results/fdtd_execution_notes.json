@@ -1,0 +1,35 @@
+{
+  "recorded_at_utc": "2026-11-28T21:38:21.772295+00:00",
+  "scope": "Execution-session observations supplementing the preserved per-job manifests.",
+  "observations": [
+    {
+      "tool_session_id": 26362,
+      "campaign": "results/fdtd/campaign.json",
+      "shell_exit_status_on_final_poll": 143
+    },
+    {
+      "tool_session_id": 94937,
+      "campaign": "results/fdtd_retry/manifest.json",
+      "shell_exit_status_on_final_poll": 143
+    }
+  ],
+  "interpretation": "The outer tool-owned shell sessions did not report a clean exit. Their finalized manifests and per-job numerical records remain intact. The cause of the outer-shell status has not been established; successful child results are assessed from their own exit statuses, outputs, and source hashes.",
+  "manifest_sha256": {
+    "results/fdtd/campaign.json": "fd27e8b33c820d1030262d289b24bbaf6a04e022c367a2393f0349299b29a940",
+    "results/fdtd_retry/manifest.json": "f1ae6f48eefeac95443c0d403ec66be898cedf7009723ac74ff38c7fa2123353"
+  },
+  "child_summary": {
+    "results/fdtd/campaign.json": {
+      "status": "failed_jobs_retained",
+      "recorded": 18,
+      "successful": 16,
+      "failed_or_time_limited": 2
+    },
+    "results/fdtd_retry/manifest.json": {
+      "status": "complete",
+      "recorded": 3,
+      "successful": 3,
+      "failed_or_time_limited": 0
+    }
+  }
+}

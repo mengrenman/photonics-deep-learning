@@ -41,6 +41,7 @@ export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
 taskset -c 0,4,8,12 bash notebooks/geometric_phase/_build/build.sh nb01 01_polarization_loop
 taskset -c 0,4,8,12 bash notebooks/geometric_phase/_build/build.sh nb02 02_rotated_waveplates
 taskset -c 0,4,8,12 bash notebooks/geometric_phase/_build/build.sh nb03 03_fullwave_waveplates
+taskset -c 0,4,8,12 bash notebooks/geometric_phase/_build/build.sh nb04 04_patterned_devices_fdtd
 taskset -c 0,4,8,12 "$PYTHON" -B scripts/notebook_toc.py
 taskset -c 0,4,8,12 "$PYTHON" -B -m pytest -q \
   tests/test_geometric_phase_waveplates.py tests/test_geometric_phase_fem.py \
@@ -52,6 +53,10 @@ notebook. Notebook metadata contains the source digest and execution time. Store
 the explicitly stated model and discretization; an assembled-system residual alone is not an
 estimate of continuum error.
 
+Notebook 04 analyzes the stored 3D simulation records and exports its figures. It does not launch
+Meep. Recomputing the full-wave records requires the separate environment and resource controls in
+[`FDTD_REPRODUCING.md`](FDTD_REPRODUCING.md). The optional Meep tests also run in that environment.
+
 ## Session authorization and shared resources
 
 The user confirmed memory stability on November 29, 2026. The earlier hardware-fault warning is
@@ -61,4 +66,4 @@ that confirmation. Check live workload and `~/work/RUNNING.md` before any substa
 The user's latest authorization allows commits, PR creation, and merges, but requires approval
 before each push to GitHub. Stage explicit paths. The restrictions on private references, deletion,
 and unrelated uncommitted work continue to apply. No heavy simulation is required merely to read
-or reproduce the three introductory notebooks.
+or read the four notebooks. Rebuilding notebook 04's plots uses its saved numerical data.

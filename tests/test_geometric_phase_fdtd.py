@@ -51,6 +51,26 @@ def test_finite_fin_rotation_preserves_dimensions_and_positive_z_axis():
     np.testing.assert_allclose(vector(block.size), [0.28, 0.18, 0.43])
 
 
+@pytest.mark.parametrize("angle, cosine, sine", [
+    (0, 1, 0), (90, 0, 1), (180, -1, 0), (270, 0, -1),
+    (-90, 0, -1), (450, 0, 1),
+])
+def test_cardinal_fin_axes_are_exact_for_interface_classification(angle, cosine, sine):
+    block = fdtd.geometry(fdtd.device("fin", angle=angle))[0]
+    np.testing.assert_array_equal(vector(block.e1), [cosine, sine, 0])
+    np.testing.assert_array_equal(vector(block.e2), [-sine, cosine, 0])
+    np.testing.assert_array_equal(vector(block.e3), [0, 0, 1])
+
+
+def test_nearby_noncardinal_rotation_is_not_rounded_to_a_quarter_turn():
+    angle = 90.0 + 1e-7
+    block = fdtd.geometry(fdtd.device("fin", angle=angle))[0]
+    assert block.e1.x != 0
+    np.testing.assert_allclose(vector(block.e1),
+                               [np.cos(np.deg2rad(angle)), np.sin(np.deg2rad(angle)), 0],
+                               rtol=0, atol=1e-15)
+
+
 def test_slab_fills_transverse_cell_while_vacuum_has_no_objects():
     assert fdtd.geometry(fdtd.device("vacuum")) == []
     slab = fdtd.geometry(fdtd.device("slab"))[0]
@@ -82,7 +102,7 @@ def test_pair_is_separated_and_contained_in_one_period():
     assert max(b for _, b in bounds) < spec["period"][0] / 2
 
 
-@pytest.mark.parametrize("key", ["resolution", "pml", "gap", "after_sources", "wavelength"])
+@pytest.mark.parametrize("key", ["resolution", "pml", "gap", "after_sources", "wavelength", "frequency_width"])
 @pytest.mark.parametrize("value", [0.0, -1.0, np.nan, np.inf])
 def test_invalid_simulation_scales_are_rejected(settings, key, value):
     settings[key] = value
@@ -129,7 +149,8 @@ def test_invalid_bounding_height_is_rejected(settings, height):
 
 
 @pytest.mark.parametrize("change", [
-    {"epsilon": 0}, {"epsilon": -1}, {"epsilon": np.nan}, {"epsilon": np.inf},
+    {"epsilon": 0}, {"epsilon": -1}, {"epsilon": 0.5},
+    {"epsilon": np.nan}, {"epsilon": np.inf},
     {"size": [0.28, 0, 0.43]}, {"size": [0.28, 0.18, np.nan]},
     {"center": [0, 0, 0.1]}, {"center": [0, np.nan, 0]},
     {"center": [0.25, 0, 0]}, {"size": [0.28, 0.18]},
@@ -152,6 +173,31 @@ def test_single_precision_engine_is_rejected(settings, monkeypatch):
 def test_unknown_device_is_rejected():
     with pytest.raises(ValueError, match="Unknown device"):
         fdtd.device("unknown")
+
+
+def test_output_created_during_simulation_is_preserved(tmp_path, monkeypatch):
+    destination = tmp_path / "result.json"
+    prior_evidence = '{"prior_evidence": true}\n'
+
+    def simulated_race(spec, settings):
+        destination.write_text(prior_evidence)
+        return dict(elapsed_seconds=0, converted_power=0, flux_matrix_defect=0,
+                    flux_vs_amplitude_error=0)
+
+    monkeypatch.setattr(fdtd, "run", simulated_race)
+    monkeypatch.setattr(sys, "argv", ["fdtd.py", "--output", str(destination)])
+    with pytest.raises(FileExistsError):
+        fdtd.main()
+    assert destination.read_text() == prior_evidence
+
+
+def test_nonfinite_result_is_rejected_before_output_creation(tmp_path, monkeypatch):
+    destination = tmp_path / "result.json"
+    monkeypatch.setattr(fdtd, "run", lambda spec, settings: dict(converted_power=np.nan))
+    monkeypatch.setattr(sys, "argv", ["fdtd.py", "--output", str(destination)])
+    with pytest.raises(ValueError, match="JSON"):
+        fdtd.main()
+    assert not destination.exists()
 
 
 @pytest.mark.parametrize("gap", [0.23, 0.61])

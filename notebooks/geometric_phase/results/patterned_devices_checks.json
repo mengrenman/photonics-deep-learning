@@ -1,0 +1,3520 @@
+{
+  "model": "3D periodic scalar-dielectric devices in vacuum; stored Meep C++ FDTD outputs",
+  "analysis_runs_fdtd": false,
+  "conventions": {
+    "time": "exp(-i omega t)",
+    "basis": "laboratory Ex,Ey",
+    "reference_planes": "physical device bounding faces",
+    "circular": "C_sigma=(1,i sigma)/sqrt(2)",
+    "matrix_difference_metric": "maximum absolute complex entry across R and T"
+  },
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.5.4",
+    "matplotlib": "3.11.2"
+  },
+  "input_file_sha256": {
+    "results/fdtd/campaign.json": "fd27e8b33c820d1030262d289b24bbaf6a04e022c367a2393f0349299b29a940",
+    "results/fdtd_retry/manifest.json": "f1ae6f48eefeac95443c0d403ec66be898cedf7009723ac74ff38c7fa2123353",
+    "results/fdtd_reduced_reference_validation.json": "6dc4f3db07d93a944f2d138c8a8a55181696a98b8b200dfed0db797f8e0e666e",
+    "results/patterned_fmm_reference.json": "6e2d980e85516afe1ff6a55c485a76b977e54ff7d6bca9397dc9ab683e52def3",
+    "results/fdtd_slab_control.json": "97f94169ba8b796d03222d1e1a8b3d041bc82f6a632d982df55cd858b26a925b",
+    "results/fdtd_grid_diagnostics.json": "42a10e1db0796299dedfe3e20e1f5fb61bbf30d359d652bcece58f33d907d357",
+    "results/fdtd_fields/validation.json": "23e55ab6b7bd092507e11719a8da0eb76ccaba9d37949c95f1ba163240f513f7",
+    "results/fdtd/fin_a30_r40.json": "9ede7a40f3672fad8adb684188f23dac0418454ab5a9fea61d0b0db551e41846",
+    "results/fdtd/fin_a30_r60.json": "0c7636842bbc0ab176b9c165711d1fa3ad15c80520997fb7d53aec13b9a76f78",
+    "results/fdtd/fin_a30_r60_bandwidth.json": "8fce70b1a2f86b69acac66de69ec32108da22e089ee1a66c8ef48398b2420eac",
+    "results/fdtd/fin_a30_r60_courant.json": "2e66d57b5d3e671800f4ece2ce25a241a6588c0a8cb72ab24ea0fcb9556648ba",
+    "results/fdtd/fin_a30_r60_duration.json": "1c3e0436269b65861ac4ec92d1adce40f10e51a19ede9fc39dce4e9462f6a041",
+    "results/fdtd/fin_a30_r60_padding.json": "7e405b3c7b1ec060005898b5d1dd2677c0f010d6a48d1e18dd9f3a2d76f1dd31",
+    "results/fdtd/fin_a30_r60_pml.json": "1ee26870331798cd52130e68d9cac404e17aba028d8087cde35f17d8e09d58ec",
+    "results/fdtd/fin_a30_r60_shift.json": "0de0dc650a28421ba1b3c5797c1cd134ca4da73377e6eb761668a5c12a904892",
+    "results/fdtd/fin_a90_r40_exact.json": "4fe0c8b16ef0b2eafd2669b4f7738b9964a31cc43ddb63459fdda396eca4e0bb",
+    "results/fdtd/fin_a90_r60.json": "7a90da072b9d2f0220b3717856e9ae22cebcd3aa9ab81b177047eb3a3ed64f09",
+    "results/fdtd/fin_r40.json": "305eaf08c4853cff80a5224d08f75f689c373a3fbe84bdfa94b50deb1110f60c",
+    "results/fdtd/fin_r60.json": "0a09adf145473f8168651acf013cb3eea48badf04c3799c9bc7cc40dd9ad5a7d",
+    "results/fdtd/fin_r80.json": "d5fdb6509f40143e19aabddf32381016cf4f20d42f813f9990796ac88a3defc1",
+    "results/fdtd/pair_a0_r40.json": "f5eb77193bb78767f932a71ca7993241b689dc15ed13f519495663aa5c8ea8cc",
+    "results/fdtd/pair_a0_r60.json": "bddaf13c32a0c292857173362179df00e2a7c6d6f607a8f2cc4f03a0dd8bc56b",
+    "results/fdtd/pair_a0_r60_duration.json": "be39a3b135abb77c7e1263559be5d657c8bbff34e4fae8990fcaf346e4788158",
+    "results/fdtd/pair_a0_r60_pml.json": "324a2ec762201c42caebfe397a1f0b59f2cd822b0b80f06639ac87eaca1124b1",
+    "results/fdtd/slab_r20.json": "168a6573a48d39662b80974438635b98d2f340968e2c155e0c88e31af046f854",
+    "results/fdtd/slab_r40.json": "d962df41a2240dd6daa9be9f111063cca0060ad0d1e159cd978fcee683818e2c",
+    "results/fdtd/twisted_a0_r40.json": "4d1a12716791551a41d4a31b9074cd2db7957b414fe4d376039382d006d09273",
+    "results/fdtd/twisted_a0_r60.json": "37447e4a9fa01bd281063c8bdb533a2c3ba1c76b0d1f93c055fbf219d6e953de",
+    "results/fdtd/twisted_a0_r60_duration.json": "56d92a139cf6b8af011aff518e2caa3707761b52d4bad261c4c8842dc8e556bc",
+    "results/fdtd/twisted_a0_r60_pml.json": "2f0e96f8cd85fa3047592a4d395a81ae3384adf7c5798e4f94e4ce0e33c20719",
+    "results/fdtd/twisted_a0_r80.json": "b119cb443dca8948fbde4e4621344e2b7a80a3aba4dc92fe9ff2accb77796294",
+    "results/fdtd/vacuum_r40.json": "849e9e5c2b2070e3409f475d4873c16f248fdcd015c0be72f5ae10e241da6f14",
+    "results/fdtd_retry/fin_a30_r80.json": "1ba22cc6d89bb6b03f39d06d49a3d8b1033f2728307eb50b0e079a744bbd510d",
+    "results/fdtd_retry/pair_a0_r60_padding_duration.json": "32a1f4176d179002260b2a7e157a4869abb25ec215cae6245e1811e2b66be9fb",
+    "results/fdtd_retry/pair_a0_r80.json": "298b7fea92b988306aff069bfd693c1728a1fb146f69f2a53fd269cd2eb1f63e",
+    "campaigns/snapshots/fdtd_a006f39.py": "fb7e2bfeaaeb5822c9229d3ca395812440fe85d91206c83d32d5d25c787420c2",
+    "results/fdtd_fields/fin_a30_r60.json": "f99ab18f34d26c0fa534a8ae999e52b2fc72f8667b081d7b63e61226b51c0853",
+    "results/fdtd_fields/fin_a30_r60.npz": "75d398b99d468dd7c5488471edb52643ef7a806832612d02fe1a7a84853f7758",
+    "results/fdtd_fields/pair_r60.json": "02781c30ccfa4e935ec30b223eaab9fa0a549b8c92b4b9cfe462db1cf1cd132b",
+    "results/fdtd_fields/pair_r60.npz": "e45565008473c403c07f8486fbc6cae8a9adf956f47ea8475a16abf4f0cf1153",
+    "results/fdtd_fields/twisted_r60.json": "b139ba03d1c604654c28b047d9545ab0ba2f893dd8ca60fdd26be70ce34c703e",
+    "results/fdtd_fields/twisted_r60.npz": "979cd3580b6a773cf766a36462ff6b1cd24b2e914c12a97c229c721e69eb7f4d"
+  },
+  "frozen_campaign_driver_sha256": "fb7e2bfeaaeb5822c9229d3ca395812440fe85d91206c83d32d5d25c787420c2",
+  "retry_driver_sha256": "9bbb39a5b876a872cc541c5713ee93c2c07555c77130f3894874553e7e52de07",
+  "corrected_driver_sha256": "6c0cb26eefb269d203dc17960b8d93922d168c1068ccef3463084838ac812187",
+  "simulation_source_sha256": {
+    "fin_a30_r40": "651be84215c3991fbba1d50fd77ee32466a5d33b22e8e0d1522f3ebfac22f32e",
+    "fin_a30_r60": "fb7e2bfeaaeb5822c9229d3ca395812440fe85d91206c83d32d5d25c787420c2",
+    "fin_a30_r60_bandwidth": "fb7e2bfeaaeb5822c9229d3ca395812440fe85d91206c83d32d5d25c787420c2",
+    "fin_a30_r60_courant": "fb7e2bfeaaeb5822c9229d3ca395812440fe85d91206c83d32d5d25c787420c2",
+    "fin_a30_r60_duration": "fb7e2bfeaaeb5822c9229d3ca395812440fe85d91206c83d32d5d25c787420c2",
+    "fin_a30_r60_padding": "fb7e2bfeaaeb5822c9229d3ca395812440fe85d91206c83d32d5d25c787420c2",
+    "fin_a30_r60_pml": "fb7e2bfeaaeb5822c9229d3ca395812440fe85d91206c83d32d5d25c787420c2",
+    "fin_a30_r60_shift": "fb7e2bfeaaeb5822c9229d3ca395812440fe85d91206c83d32d5d25c787420c2",
+    "fin_a90_r40_exact": "6c0cb26eefb269d203dc17960b8d93922d168c1068ccef3463084838ac812187",
+    "fin_a90_r60": "fb7e2bfeaaeb5822c9229d3ca395812440fe85d91206c83d32d5d25c787420c2",
+    "fin_r40": "2d4e692909856833e42835d2b85bd811f6714b107e29465d96342e9ebfad562a",
+    "fin_r60": "651be84215c3991fbba1d50fd77ee32466a5d33b22e8e0d1522f3ebfac22f32e",
+    "fin_r80": "fb7e2bfeaaeb5822c9229d3ca395812440fe85d91206c83d32d5d25c787420c2",
+    "pair_a0_r40": "651be84215c3991fbba1d50fd77ee32466a5d33b22e8e0d1522f3ebfac22f32e",
+    "pair_a0_r60": "fb7e2bfeaaeb5822c9229d3ca395812440fe85d91206c83d32d5d25c787420c2",
+    "pair_a0_r60_duration": "fb7e2bfeaaeb5822c9229d3ca395812440fe85d91206c83d32d5d25c787420c2",
+    "pair_a0_r60_pml": "fb7e2bfeaaeb5822c9229d3ca395812440fe85d91206c83d32d5d25c787420c2",
+    "slab_r20": "2d4e692909856833e42835d2b85bd811f6714b107e29465d96342e9ebfad562a",
+    "slab_r40": "2d4e692909856833e42835d2b85bd811f6714b107e29465d96342e9ebfad562a",
+    "twisted_a0_r40": "651be84215c3991fbba1d50fd77ee32466a5d33b22e8e0d1522f3ebfac22f32e",
+    "twisted_a0_r60": "fb7e2bfeaaeb5822c9229d3ca395812440fe85d91206c83d32d5d25c787420c2",
+    "twisted_a0_r60_duration": "fb7e2bfeaaeb5822c9229d3ca395812440fe85d91206c83d32d5d25c787420c2",
+    "twisted_a0_r60_pml": "fb7e2bfeaaeb5822c9229d3ca395812440fe85d91206c83d32d5d25c787420c2",
+    "twisted_a0_r80": "fb7e2bfeaaeb5822c9229d3ca395812440fe85d91206c83d32d5d25c787420c2",
+    "vacuum_r40": "fb7e2bfeaaeb5822c9229d3ca395812440fe85d91206c83d32d5d25c787420c2",
+    "fin_a30_r80": "9bbb39a5b876a872cc541c5713ee93c2c07555c77130f3894874553e7e52de07",
+    "pair_a0_r60_padding_duration": "9bbb39a5b876a872cc541c5713ee93c2c07555c77130f3894874553e7e52de07",
+    "pair_a0_r80": "9bbb39a5b876a872cc541c5713ee93c2c07555c77130f3894874553e7e52de07"
+  },
+  "simulation_record_paths": {
+    "fin_a30_r40": "results/fdtd/fin_a30_r40.json",
+    "fin_a30_r60": "results/fdtd/fin_a30_r60.json",
+    "fin_a30_r60_bandwidth": "results/fdtd/fin_a30_r60_bandwidth.json",
+    "fin_a30_r60_courant": "results/fdtd/fin_a30_r60_courant.json",
+    "fin_a30_r60_duration": "results/fdtd/fin_a30_r60_duration.json",
+    "fin_a30_r60_padding": "results/fdtd/fin_a30_r60_padding.json",
+    "fin_a30_r60_pml": "results/fdtd/fin_a30_r60_pml.json",
+    "fin_a30_r60_shift": "results/fdtd/fin_a30_r60_shift.json",
+    "fin_a90_r40_exact": "results/fdtd/fin_a90_r40_exact.json",
+    "fin_a90_r60": "results/fdtd/fin_a90_r60.json",
+    "fin_r40": "results/fdtd/fin_r40.json",
+    "fin_r60": "results/fdtd/fin_r60.json",
+    "fin_r80": "results/fdtd/fin_r80.json",
+    "pair_a0_r40": "results/fdtd/pair_a0_r40.json",
+    "pair_a0_r60": "results/fdtd/pair_a0_r60.json",
+    "pair_a0_r60_duration": "results/fdtd/pair_a0_r60_duration.json",
+    "pair_a0_r60_pml": "results/fdtd/pair_a0_r60_pml.json",
+    "slab_r20": "results/fdtd/slab_r20.json",
+    "slab_r40": "results/fdtd/slab_r40.json",
+    "twisted_a0_r40": "results/fdtd/twisted_a0_r40.json",
+    "twisted_a0_r60": "results/fdtd/twisted_a0_r60.json",
+    "twisted_a0_r60_duration": "results/fdtd/twisted_a0_r60_duration.json",
+    "twisted_a0_r60_pml": "results/fdtd/twisted_a0_r60_pml.json",
+    "twisted_a0_r80": "results/fdtd/twisted_a0_r80.json",
+    "vacuum_r40": "results/fdtd/vacuum_r40.json",
+    "fin_a30_r80": "results/fdtd_retry/fin_a30_r80.json",
+    "pair_a0_r60_padding_duration": "results/fdtd_retry/pair_a0_r60_padding_duration.json",
+    "pair_a0_r80": "results/fdtd_retry/pair_a0_r80.json"
+  },
+  "engine_versions": [
+    "1.35.1"
+  ],
+  "campaign_status": "failed_jobs_retained",
+  "original_attempts": [
+    {
+      "tag": "fin_a30_r60",
+      "cpu": 0,
+      "command": [
+        "taskset",
+        "-c",
+        "0",
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/fdtd.py",
+        "--device",
+        "fin",
+        "--angle",
+        "30",
+        "--resolution",
+        "60",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/fdtd/fin_a30_r60.json"
+      ],
+      "returncode": 0,
+      "seconds": 600.2687885630876,
+      "output": "fin_a30_r60.json",
+      "log": "fin_a30_r60.log"
+    },
+    {
+      "tag": "fin_a90_r60",
+      "cpu": 28,
+      "command": [
+        "taskset",
+        "-c",
+        "28",
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/fdtd.py",
+        "--device",
+        "fin",
+        "--angle",
+        "90",
+        "--resolution",
+        "60",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/fdtd/fin_a90_r60.json"
+      ],
+      "returncode": 0,
+      "seconds": 604.6725717700319,
+      "output": "fin_a90_r60.json",
+      "log": "fin_a90_r60.log"
+    },
+    {
+      "tag": "twisted_a0_r60",
+      "cpu": 20,
+      "command": [
+        "taskset",
+        "-c",
+        "20",
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/fdtd.py",
+        "--device",
+        "twisted",
+        "--angle",
+        "0",
+        "--resolution",
+        "60",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/fdtd/twisted_a0_r60.json"
+      ],
+      "returncode": 0,
+      "seconds": 618.7290066559799,
+      "output": "twisted_a0_r60.json",
+      "log": "twisted_a0_r60.log"
+    },
+    {
+      "tag": "fin_a30_r60_duration",
+      "cpu": 28,
+      "command": [
+        "taskset",
+        "-c",
+        "28",
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/fdtd.py",
+        "--device",
+        "fin",
+        "--angle",
+        "30",
+        "--resolution",
+        "60",
+        "--after-sources",
+        "80",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/fdtd/fin_a30_r60_duration.json"
+      ],
+      "returncode": 0,
+      "seconds": 623.9989877810003,
+      "output": "fin_a30_r60_duration.json",
+      "log": "fin_a30_r60_duration.log"
+    },
+    {
+      "tag": "fin_a30_r60_pml",
+      "cpu": 0,
+      "command": [
+        "taskset",
+        "-c",
+        "0",
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/fdtd.py",
+        "--device",
+        "fin",
+        "--angle",
+        "30",
+        "--resolution",
+        "60",
+        "--pml",
+        "1.2",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/fdtd/fin_a30_r60_pml.json"
+      ],
+      "returncode": 0,
+      "seconds": 704.3804400290828,
+      "output": "fin_a30_r60_pml.json",
+      "log": "fin_a30_r60_pml.log"
+    },
+    {
+      "tag": "fin_a30_r60_padding",
+      "cpu": 20,
+      "command": [
+        "taskset",
+        "-c",
+        "20",
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/fdtd.py",
+        "--device",
+        "fin",
+        "--angle",
+        "30",
+        "--resolution",
+        "60",
+        "--padding",
+        "0.8",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/fdtd/fin_a30_r60_padding.json"
+      ],
+      "returncode": 0,
+      "seconds": 762.3419283309486,
+      "output": "fin_a30_r60_padding.json",
+      "log": "fin_a30_r60_padding.log"
+    },
+    {
+      "tag": "fin_a30_r60_shift",
+      "cpu": 0,
+      "command": [
+        "taskset",
+        "-c",
+        "0",
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/fdtd.py",
+        "--device",
+        "fin",
+        "--angle",
+        "30",
+        "--resolution",
+        "60",
+        "--shift-x",
+        "0.0075",
+        "--shift-y",
+        "0.0075",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/fdtd/fin_a30_r60_shift.json"
+      ],
+      "returncode": 0,
+      "seconds": 194.626005899976,
+      "output": "fin_a30_r60_shift.json",
+      "log": "fin_a30_r60_shift.log"
+    },
+    {
+      "tag": "pair_a0_r60",
+      "cpu": 12,
+      "command": [
+        "taskset",
+        "-c",
+        "12",
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/fdtd.py",
+        "--device",
+        "pair",
+        "--angle",
+        "0",
+        "--resolution",
+        "60",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/fdtd/pair_a0_r60.json"
+      ],
+      "returncode": 0,
+      "seconds": 1723.385416629957,
+      "output": "pair_a0_r60.json",
+      "log": "pair_a0_r60.log"
+    },
+    {
+      "tag": "twisted_a0_r80",
+      "cpu": 24,
+      "command": [
+        "taskset",
+        "-c",
+        "24",
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/fdtd.py",
+        "--device",
+        "twisted",
+        "--angle",
+        "0",
+        "--resolution",
+        "80",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/fdtd/twisted_a0_r80.json"
+      ],
+      "returncode": 0,
+      "seconds": 1787.9540247679688,
+      "output": "twisted_a0_r80.json",
+      "log": "twisted_a0_r80.log"
+    },
+    {
+      "tag": "fin_a30_r80",
+      "cpu": 4,
+      "error": "Command '['taskset', '-c', '4', '/home/mengren/anaconda3/envs/photonics-meep/bin/python', '-B', '/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/fdtd.py', '--device', 'fin', '--angle', '30', '--resolution', '80', '--output', '/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/fdtd/fin_a30_r80.json']' timed out after 1799.9999747700058 seconds",
+      "seconds": 1800.0252578619402
+    },
+    {
+      "tag": "pair_a0_r80",
+      "cpu": 16,
+      "error": "Command '['taskset', '-c', '16', '/home/mengren/anaconda3/envs/photonics-meep/bin/python', '-B', '/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/fdtd.py', '--device', 'pair', '--angle', '0', '--resolution', '80', '--output', '/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/fdtd/pair_a0_r80.json']' timed out after 1799.9999932799255 seconds",
+      "seconds": 1800.030794235994
+    },
+    {
+      "tag": "vacuum_r40",
+      "cpu": 16,
+      "command": [
+        "taskset",
+        "-c",
+        "16",
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/fdtd.py",
+        "--device",
+        "vacuum",
+        "--resolution",
+        "40",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/fdtd/vacuum_r40.json"
+      ],
+      "returncode": 0,
+      "seconds": 12.685158823034726,
+      "output": "vacuum_r40.json",
+      "log": "vacuum_r40.log"
+    },
+    {
+      "tag": "fin_a30_r60_courant",
+      "cpu": 28,
+      "command": [
+        "taskset",
+        "-c",
+        "28",
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/fdtd.py",
+        "--device",
+        "fin",
+        "--angle",
+        "30",
+        "--resolution",
+        "60",
+        "--courant",
+        "0.25",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/fdtd/fin_a30_r60_courant.json"
+      ],
+      "returncode": 0,
+      "seconds": 684.746943464037,
+      "output": "fin_a30_r60_courant.json",
+      "log": "fin_a30_r60_courant.log"
+    },
+    {
+      "tag": "twisted_a0_r60_duration",
+      "cpu": 24,
+      "command": [
+        "taskset",
+        "-c",
+        "24",
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/fdtd.py",
+        "--device",
+        "twisted",
+        "--angle",
+        "0",
+        "--resolution",
+        "60",
+        "--after-sources",
+        "80",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/fdtd/twisted_a0_r60_duration.json"
+      ],
+      "returncode": 0,
+      "seconds": 361.09501159202773,
+      "output": "twisted_a0_r60_duration.json",
+      "log": "twisted_a0_r60_duration.log"
+    },
+    {
+      "tag": "twisted_a0_r60_pml",
+      "cpu": 4,
+      "command": [
+        "taskset",
+        "-c",
+        "4",
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/fdtd.py",
+        "--device",
+        "twisted",
+        "--angle",
+        "0",
+        "--resolution",
+        "60",
+        "--pml",
+        "1.2",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/fdtd/twisted_a0_r60_pml.json"
+      ],
+      "returncode": 0,
+      "seconds": 380.69063657405786,
+      "output": "twisted_a0_r60_pml.json",
+      "log": "twisted_a0_r60_pml.log"
+    },
+    {
+      "tag": "fin_a30_r60_bandwidth",
+      "cpu": 20,
+      "command": [
+        "taskset",
+        "-c",
+        "20",
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/fdtd.py",
+        "--device",
+        "fin",
+        "--angle",
+        "30",
+        "--resolution",
+        "60",
+        "--frequency-width",
+        "0.3",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/fdtd/fin_a30_r60_bandwidth.json"
+      ],
+      "returncode": 0,
+      "seconds": 806.8238402130082,
+      "output": "fin_a30_r60_bandwidth.json",
+      "log": "fin_a30_r60_bandwidth.log"
+    },
+    {
+      "tag": "pair_a0_r60_duration",
+      "cpu": 0,
+      "command": [
+        "taskset",
+        "-c",
+        "0",
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/fdtd.py",
+        "--device",
+        "pair",
+        "--angle",
+        "0",
+        "--resolution",
+        "60",
+        "--after-sources",
+        "80",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/fdtd/pair_a0_r60_duration.json"
+      ],
+      "returncode": 0,
+      "seconds": 772.6403357320232,
+      "output": "pair_a0_r60_duration.json",
+      "log": "pair_a0_r60_duration.log"
+    },
+    {
+      "tag": "pair_a0_r60_pml",
+      "cpu": 12,
+      "command": [
+        "taskset",
+        "-c",
+        "12",
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/fdtd.py",
+        "--device",
+        "pair",
+        "--angle",
+        "0",
+        "--resolution",
+        "60",
+        "--pml",
+        "1.2",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/fdtd/pair_a0_r60_pml.json"
+      ],
+      "returncode": 0,
+      "seconds": 588.1399273689603,
+      "output": "pair_a0_r60_pml.json",
+      "log": "pair_a0_r60_pml.log"
+    }
+  ],
+  "retry_campaign_status": "complete",
+  "retry_attempts": [
+    {
+      "tag": "fin_a30_r80",
+      "command": [
+        "taskset",
+        "-c",
+        "8",
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/fdtd_reduced_reference.py",
+        "--device",
+        "fin",
+        "--angle",
+        "30",
+        "--resolution",
+        "80",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/fdtd_retry/fin_a30_r80.json"
+      ],
+      "returncode": 0,
+      "seconds": 314.0671168860281,
+      "output": "fin_a30_r80.json",
+      "log": "fin_a30_r80.log",
+      "source_verified": true
+    },
+    {
+      "tag": "pair_a0_r80",
+      "command": [
+        "taskset",
+        "-c",
+        "8",
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/fdtd_reduced_reference.py",
+        "--device",
+        "pair",
+        "--resolution",
+        "80",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/fdtd_retry/pair_a0_r80.json"
+      ],
+      "returncode": 0,
+      "seconds": 399.4392135780072,
+      "output": "pair_a0_r80.json",
+      "log": "pair_a0_r80.log",
+      "source_verified": true
+    },
+    {
+      "tag": "pair_a0_r60_padding_duration",
+      "command": [
+        "taskset",
+        "-c",
+        "8",
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/fdtd_reduced_reference.py",
+        "--device",
+        "pair",
+        "--resolution",
+        "60",
+        "--padding",
+        "0.8",
+        "--after-sources",
+        "80",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/fdtd_retry/pair_a0_r60_padding_duration.json"
+      ],
+      "returncode": 0,
+      "seconds": 257.4930708949687,
+      "output": "pair_a0_r60_padding_duration.json",
+      "log": "pair_a0_r60_padding_duration.log",
+      "source_verified": true
+    }
+  ],
+  "reduced_reference_validation": {
+    "all_absolute_reference_checks_passed": true,
+    "full_device_jones_and_fields_passed": true
+  },
+  "targets": {
+    "max_complex_entry_change": 0.002,
+    "converted_phase_change_rad": 0.01,
+    "phase_minimum_power": 0.001,
+    "boundary_time_change_target": 0.0002,
+    "note": "Targets are tested, never inferred from energy balance."
+  },
+  "scalar_control_scope": "One-dimensional homogeneous-slab reduction using the same Meep engine; independent analytic Fresnel reference.",
+  "cardinal_material_diagnostics": [
+    {
+      "variant": "floating_90",
+      "sampled_entries": 23625,
+      "maximum_difference": 0.3221217391304342,
+      "entries_above_1e_minus_10": 8
+    },
+    {
+      "variant": "exact_90",
+      "sampled_entries": 23625,
+      "maximum_difference": 2.220446049250313e-16,
+      "entries_above_1e_minus_10": 0
+    }
+  ],
+  "corrected_cardinal_scattering": {
+    "tag": "fin_a90_r40_exact",
+    "reference_tag": "fin_r40",
+    "resolution": 40,
+    "matrix_covariance_difference": 3.3306690738754696e-16,
+    "source_sha256": "6c0cb26eefb269d203dc17960b8d93922d168c1068ccef3463084838ac812187"
+  },
+  "aligned_fin_fmm_comparisons": [
+    {
+      "resolution": 40,
+      "max_complex_entry_error": 0.009059395710288036,
+      "converted_phase_error_rad": 0.006575726546402837,
+      "converted_power": 0.03381800819509716
+    },
+    {
+      "resolution": 60,
+      "max_complex_entry_error": 0.0015225738186672344,
+      "converted_phase_error_rad": 0.0007705677626542513,
+      "converted_power": 0.03331012396401527
+    },
+    {
+      "resolution": 80,
+      "max_complex_entry_error": 0.010930756244140376,
+      "converted_phase_error_rad": 0.011356857609108923,
+      "converted_power": 0.03329660407049659
+    }
+  ],
+  "grid_comparisons": [
+    {
+      "device": "Rotated fin",
+      "tags": [
+        "fin_a30_r40",
+        "fin_a30_r60",
+        "fin_a30_r80"
+      ],
+      "resolutions": [
+        40,
+        60,
+        80
+      ],
+      "successive_matrix_changes": [
+        0.005189849094535107,
+        0.003693417131509084
+      ],
+      "converted_powers": [
+        0.03163453591915864,
+        0.03129847088072194,
+        0.03126790274735387
+      ],
+      "phase_relative_to_coarsest_rad": [
+        1.9268864621078184e-17,
+        -0.02001441637863183,
+        -0.025106448844156207
+      ],
+      "amplitude_passed": false,
+      "phase_passed": true
+    },
+    {
+      "device": "Periodic fin pair",
+      "tags": [
+        "pair_a0_r40",
+        "pair_a0_r60",
+        "pair_a0_r80"
+      ],
+      "resolutions": [
+        40,
+        60,
+        80
+      ],
+      "successive_matrix_changes": [
+        0.003341892432413583,
+        0.0027550584929906673
+      ],
+      "converted_powers": [
+        0.01731939723436162,
+        0.017067469041731353,
+        0.017525755712771464
+      ],
+      "phase_relative_to_coarsest_rad": [
+        -0.0,
+        0.01331756062284689,
+        0.014530630655009282
+      ],
+      "amplitude_passed": false,
+      "phase_passed": true
+    },
+    {
+      "device": "Twisted layers",
+      "tags": [
+        "twisted_a0_r40",
+        "twisted_a0_r60",
+        "twisted_a0_r80"
+      ],
+      "resolutions": [
+        40,
+        60,
+        80
+      ],
+      "successive_matrix_changes": [
+        0.01284175152936198,
+        0.010732410832709791
+      ],
+      "converted_powers": [
+        0.011662802668087188,
+        0.011417520244155053,
+        0.011379992525129529
+      ],
+      "phase_relative_to_coarsest_rad": [
+        0.0,
+        0.002170445984729585,
+        0.016640254053197284
+      ],
+      "amplitude_passed": false,
+      "phase_passed": false
+    }
+  ],
+  "numerical_controls": [
+    {
+      "baseline": "fin_a30_r60",
+      "perturbed": "fin_a30_r60_pml",
+      "max_complex_entry_change": 1.1737743607557866e-06,
+      "converted_phase_change_rad": 3.836277535375912e-08,
+      "amplitude_passed": true,
+      "phase_passed": true
+    },
+    {
+      "baseline": "fin_a30_r60",
+      "perturbed": "fin_a30_r60_duration",
+      "max_complex_entry_change": 3.387536919352424e-10,
+      "converted_phase_change_rad": 3.816086292791451e-10,
+      "amplitude_passed": true,
+      "phase_passed": true
+    },
+    {
+      "baseline": "fin_a30_r60",
+      "perturbed": "fin_a30_r60_padding",
+      "max_complex_entry_change": 1.5838528156866217e-06,
+      "converted_phase_change_rad": 9.100765934026496e-07,
+      "amplitude_passed": true,
+      "phase_passed": true
+    },
+    {
+      "baseline": "fin_a30_r60",
+      "perturbed": "fin_a30_r60_courant",
+      "max_complex_entry_change": 0.00021383390521658848,
+      "converted_phase_change_rad": 0.00025190683161955955,
+      "amplitude_passed": false,
+      "phase_passed": true
+    },
+    {
+      "baseline": "fin_a30_r60",
+      "perturbed": "fin_a30_r60_shift",
+      "max_complex_entry_change": 0.0017637325729864416,
+      "converted_phase_change_rad": 0.005655357152093461,
+      "amplitude_passed": false,
+      "phase_passed": true
+    },
+    {
+      "baseline": "fin_a30_r60",
+      "perturbed": "fin_a30_r60_bandwidth",
+      "max_complex_entry_change": 5.960009341267392e-10,
+      "converted_phase_change_rad": 5.101623772048403e-10,
+      "amplitude_passed": true,
+      "phase_passed": true
+    },
+    {
+      "baseline": "pair_a0_r60",
+      "perturbed": "pair_a0_r60_duration",
+      "max_complex_entry_change": 0.005430200886883094,
+      "converted_phase_change_rad": 0.0002243021012063169,
+      "amplitude_passed": false,
+      "phase_passed": true
+    },
+    {
+      "baseline": "pair_a0_r60",
+      "perturbed": "pair_a0_r60_pml",
+      "max_complex_entry_change": 7.494965885112458e-06,
+      "converted_phase_change_rad": 1.045403821046081e-05,
+      "amplitude_passed": true,
+      "phase_passed": true
+    },
+    {
+      "baseline": "twisted_a0_r60",
+      "perturbed": "twisted_a0_r60_duration",
+      "max_complex_entry_change": 1.2936710638446334e-07,
+      "converted_phase_change_rad": 6.066792191163716e-08,
+      "amplitude_passed": true,
+      "phase_passed": true
+    },
+    {
+      "baseline": "twisted_a0_r60",
+      "perturbed": "twisted_a0_r60_pml",
+      "max_complex_entry_change": 1.125564210038413e-06,
+      "converted_phase_change_rad": 8.711873945178688e-07,
+      "amplitude_passed": true,
+      "phase_passed": true
+    },
+    {
+      "baseline": "pair_a0_r60_duration",
+      "perturbed": "pair_a0_r60_padding_duration",
+      "max_complex_entry_change": 1.0317978877982567e-05,
+      "converted_phase_change_rad": 2.987663535983576e-07,
+      "amplitude_passed": true,
+      "phase_passed": true
+    }
+  ],
+  "field_maps": [
+    {
+      "stem": "fin_a30_r60",
+      "slices": [
+        "xy",
+        "xz"
+      ],
+      "maximum_intensity": {
+        "xy": 2.8798292562229983,
+        "xz": 2.958208385414861
+      },
+      "scale": "shared linear electric-field enhancement",
+      "shared_vmin": 0.0,
+      "shared_vmax": 5.847564722111346,
+      "settings": {
+        "resolution": 60,
+        "pml": 0.6,
+        "gap": 0.4,
+        "padding": 0.4,
+        "after_sources": 40.0,
+        "courant": 0.5,
+        "wavelength": 1.0,
+        "frequency_width": 0.5
+      },
+      "provenance": {
+        "engine": "Meep C++ FDTD, serial conda-forge build",
+        "meep": "1.35.1",
+        "python": "3.12.16",
+        "numpy": "2.5.5",
+        "single_precision": false,
+        "script_sha256": "75024309a33aa3db035137aa5df5d416fe8dfe69dfb5a4d4e0bba79405799151",
+        "fdtd_driver_sha256": "fb7e2bfeaaeb5822c9229d3ca395812440fe85d91206c83d32d5d25c787420c2",
+        "cpu_affinity": [
+          36
+        ],
+        "reference_seconds": 322.2960992109729,
+        "device_seconds": 250.4193869290175,
+        "elapsed_seconds": 573.152390014031,
+        "peak_process_rss_bytes": 191975424
+      }
+    },
+    {
+      "stem": "pair_r60",
+      "slices": [
+        "xy",
+        "xz"
+      ],
+      "maximum_intensity": {
+        "xy": 5.64994813155931,
+        "xz": 5.847564722111346
+      },
+      "scale": "shared linear electric-field enhancement",
+      "shared_vmin": 0.0,
+      "shared_vmax": 5.847564722111346,
+      "settings": {
+        "resolution": 60,
+        "pml": 0.6,
+        "gap": 0.4,
+        "padding": 0.4,
+        "after_sources": 80.0,
+        "courant": 0.5,
+        "wavelength": 1.0,
+        "frequency_width": 0.5
+      },
+      "provenance": {
+        "engine": "Meep C++ FDTD, serial conda-forge build",
+        "meep": "1.35.1",
+        "python": "3.12.16",
+        "numpy": "2.5.5",
+        "single_precision": false,
+        "script_sha256": "75024309a33aa3db035137aa5df5d416fe8dfe69dfb5a4d4e0bba79405799151",
+        "fdtd_driver_sha256": "fb7e2bfeaaeb5822c9229d3ca395812440fe85d91206c83d32d5d25c787420c2",
+        "cpu_affinity": [
+          40
+        ],
+        "reference_seconds": 1582.8295607980108,
+        "device_seconds": 330.15283958008513,
+        "elapsed_seconds": 1913.7702315499773,
+        "peak_process_rss_bytes": 246870016
+      }
+    },
+    {
+      "stem": "twisted_r60",
+      "slices": [
+        "xy_bottom",
+        "xy_top",
+        "xz"
+      ],
+      "maximum_intensity": {
+        "xy_bottom": 2.9178143682384508,
+        "xy_top": 2.4058656127030353,
+        "xz": 2.7026639299592166
+      },
+      "scale": "shared linear electric-field enhancement",
+      "shared_vmin": 0.0,
+      "shared_vmax": 5.847564722111346,
+      "settings": {
+        "resolution": 60,
+        "pml": 0.6,
+        "gap": 0.4,
+        "padding": 0.4,
+        "after_sources": 40.0,
+        "courant": 0.5,
+        "wavelength": 1.0,
+        "frequency_width": 0.5
+      },
+      "provenance": {
+        "engine": "Meep C++ FDTD, serial conda-forge build",
+        "meep": "1.35.1",
+        "python": "3.12.16",
+        "numpy": "2.5.5",
+        "single_precision": false,
+        "script_sha256": "75024309a33aa3db035137aa5df5d416fe8dfe69dfb5a4d4e0bba79405799151",
+        "fdtd_driver_sha256": "fb7e2bfeaaeb5822c9229d3ca395812440fe85d91206c83d32d5d25c787420c2",
+        "cpu_affinity": [
+          44
+        ],
+        "reference_seconds": 376.66311078798026,
+        "device_seconds": 297.9067233479582,
+        "elapsed_seconds": 675.0002827780554,
+        "peak_process_rss_bytes": 195424256
+      }
+    }
+  ],
+  "field_source_comparisons": [
+    {
+      "field_capture": "fin_a30_r60",
+      "matching_jones_record": "fin_a30_r60",
+      "max_complex_vector_entry_change": 1.453183507945835e-10
+    },
+    {
+      "field_capture": "pair_r60",
+      "matching_jones_record": "pair_a0_r60_duration",
+      "max_complex_vector_entry_change": 0.00010827304753156897
+    },
+    {
+      "field_capture": "twisted_r60",
+      "matching_jones_record": "twisted_a0_r60",
+      "max_complex_vector_entry_change": 2.5264033644763656e-09
+    }
+  ],
+  "figure_files": [
+    "figures/04_periodic_geometries.png",
+    "figures/04_periodic_geometries.svg",
+    "figures/04_fields_fin_a30_r60.png",
+    "figures/04_fields_fin_a30_r60.svg",
+    "figures/04_fields_pair_r60.png",
+    "figures/04_fields_pair_r60.svg",
+    "figures/04_fields_twisted_r60.png",
+    "figures/04_fields_twisted_r60.svg",
+    "figures/04_reference_convergence.png",
+    "figures/04_reference_convergence.svg",
+    "figures/04_device_mesh_convergence.png",
+    "figures/04_device_mesh_convergence.svg",
+    "figures/04_boundary_time_controls.png",
+    "figures/04_boundary_time_controls.svg",
+    "figures/04_orientation_phase.png",
+    "figures/04_orientation_phase.svg"
+  ],
+  "orientation_comparisons": [
+    {
+      "angle_deg": 0.0,
+      "tag": "fin_r60",
+      "converted_power": 0.03331012396401527,
+      "predicted_converted_power": 0.03331012396401527,
+      "matrix_covariance_difference": 0.0,
+      "converted_amplitude_difference": 0.0,
+      "orientation_phase_residual_rad": -0.0
+    },
+    {
+      "angle_deg": 30.0,
+      "tag": "fin_a30_r60",
+      "converted_power": 0.03129847088072194,
+      "predicted_converted_power": 0.033310123964015274,
+      "matrix_covariance_difference": 0.010516658135210308,
+      "converted_amplitude_difference": 0.005687853319579641,
+      "orientation_phase_residual_rad": -0.005638853450161477
+    },
+    {
+      "angle_deg": 90.0,
+      "tag": "fin_a90_r60",
+      "converted_power": 0.03324712535874677,
+      "predicted_converted_power": 0.03331012396401527,
+      "matrix_covariance_difference": 0.00043540240844674354,
+      "converted_amplitude_difference": 0.0003192246107758745,
+      "orientation_phase_residual_rad": 0.0014718130264446013
+    }
+  ],
+  "orientation_grid_dependence": [
+    {
+      "resolution": 40,
+      "phase_residual_rad": 0.020180721712218942,
+      "converted_amplitude_difference": 0.007053391155483051
+    },
+    {
+      "resolution": 60,
+      "phase_residual_rad": -0.005638853450161477,
+      "converted_amplitude_difference": 0.005687853319579641
+    },
+    {
+      "resolution": 80,
+      "phase_residual_rad": -0.02285831128744913,
+      "converted_amplitude_difference": 0.006981302765829089
+    }
+  ],
+  "measured_outputs": {
+    "fin_a30_r40": {
+      "resolution": 40,
+      "co_amplitude": [
+        -0.9248699582497046,
+        -0.2879915776880453
+      ],
+      "cross_amplitude": [
+        0.17569416636667823,
+        -0.02767843608075851
+      ],
+      "converted_power": 0.03163453591915864,
+      "unconverted_power": 0.9383235884920599,
+      "reflected_power": 0.030039478226359554,
+      "flux_matrix_defect": 3.6458534970499553e-06,
+      "flux_vs_amplitude_error": 7.171956100879284e-07
+    },
+    "fin_a30_r60": {
+      "resolution": 60,
+      "co_amplitude": [
+        -0.9244124287547083,
+        -0.290320235933927
+      ],
+      "cross_amplitude": [
+        0.17417246195312985,
+        -0.031022965330662317
+      ],
+      "converted_power": 0.03129847088072194,
+      "unconverted_power": 0.9388241778289098,
+      "reflected_power": 0.029876860377613248,
+      "flux_matrix_defect": 7.424241284106473e-07,
+      "flux_vs_amplitude_error": 1.528829936536802e-07
+    },
+    "fin_a30_r60_bandwidth": {
+      "resolution": 60,
+      "co_amplitude": [
+        -0.92441242863885,
+        -0.2903202362473153
+      ],
+      "cross_amplitude": [
+        0.17417246207960302,
+        -0.03102296526151402
+      ],
+      "converted_power": 0.031298470920487854,
+      "unconverted_power": 0.9388241777966739,
+      "reflected_power": 0.02987686026657035,
+      "flux_matrix_defect": 7.425389602057416e-07,
+      "flux_vs_amplitude_error": 1.5289555553577028e-07
+    },
+    "fin_a30_r60_courant": {
+      "resolution": 60,
+      "co_amplitude": [
+        -0.9243287104224793,
+        -0.29047609649883777
+      ],
+      "cross_amplitude": [
+        0.17424631663106088,
+        -0.030990835699337888
+      ],
+      "converted_power": 0.03132221075683528,
+      "unconverted_power": 0.9387599275484858,
+      "reflected_power": 0.02991737050847257,
+      "flux_matrix_defect": 7.428745640958602e-07,
+      "flux_vs_amplitude_error": 1.530719272030412e-07
+    },
+    "fin_a30_r60_duration": {
+      "resolution": 60,
+      "co_amplitude": [
+        -0.9244124286510407,
+        -0.2903202359014476
+      ],
+      "cross_amplitude": [
+        0.17417246215428334,
+        -0.031022965435065414
+      ],
+      "converted_power": 0.03129847095727053,
+      "unconverted_power": 0.9388241776183875,
+      "reflected_power": 0.029876860370929233,
+      "flux_matrix_defect": 7.427092017800506e-07,
+      "flux_vs_amplitude_error": 1.5288237040916863e-07
+    },
+    "fin_a30_r60_padding": {
+      "resolution": 60,
+      "co_amplitude": [
+        -0.9244122051742762,
+        -0.2903204569640062
+      ],
+      "cross_amplitude": [
+        0.1741725867524475,
+        -0.031022824020283113
+      ],
+      "converted_power": 0.03129850558623231,
+      "unconverted_power": 0.9388238928069577,
+      "reflected_power": 0.02987735954481837,
+      "flux_matrix_defect": 3.7003773686515404e-07,
+      "flux_vs_amplitude_error": 6.87971985560698e-08
+    },
+    "fin_a30_r60_pml": {
+      "resolution": 60,
+      "co_amplitude": [
+        -0.9244124640856788,
+        -0.2903204657176383
+      ],
+      "cross_amplitude": [
+        0.17417260053321454,
+        -0.031022983120317316
+      ],
+      "converted_power": 0.03129852025818622,
+      "unconverted_power": 0.9388243765714627,
+      "reflected_power": 0.029877032733156353,
+      "flux_matrix_defect": 1.0341276530063017e-07,
+      "flux_vs_amplitude_error": 2.740966322661853e-08
+    },
+    "fin_a30_r60_shift": {
+      "resolution": 60,
+      "co_amplitude": [
+        -0.9237839015086934,
+        -0.2916645148867332
+      ],
+      "cross_amplitude": [
+        0.17501770356177826,
+        -0.030153344378674507
+      ],
+      "converted_power": 0.03154042073725743,
+      "unconverted_power": 0.9384448859307366,
+      "reflected_power": 0.03001420168939847,
+      "flux_matrix_defect": 7.431960439635653e-07,
+      "flux_vs_amplitude_error": 1.535796477561413e-07
+    },
+    "fin_a90_r40_exact": {
+      "resolution": 40,
+      "co_amplitude": [
+        -0.9284549008066849,
+        -0.2748813393256414
+      ],
+      "cross_amplitude": [
+        -0.06256773415150974,
+        0.1729256685349031
+      ],
+      "converted_power": 0.03381800819509718,
+      "unconverted_power": 0.9375882535414095,
+      "reflected_power": 0.02859137624288554,
+      "flux_matrix_defect": 3.581415434959649e-06,
+      "flux_vs_amplitude_error": 8.873338913084616e-07
+    },
+    "fin_a90_r60": {
+      "resolution": 60,
+      "co_amplitude": [
+        -0.9268147011735972,
+        -0.28094617022865853
+      ],
+      "cross_amplitude": [
+        -0.06328343757653626,
+        0.17100389436279925
+      ],
+      "converted_power": 0.03324712535874677,
+      "unconverted_power": 0.9379162408776548,
+      "reflected_power": 0.028836145214790235,
+      "flux_matrix_defect": 7.351926238277025e-07,
+      "flux_vs_amplitude_error": 1.8979918754713498e-07
+    },
+    "fin_r40": {
+      "resolution": 40,
+      "co_amplitude": [
+        -0.928454900806685,
+        -0.2748813393256414
+      ],
+      "cross_amplitude": [
+        0.06256773415150962,
+        -0.1729256685349031
+      ],
+      "converted_power": 0.03381800819509716,
+      "unconverted_power": 0.9375882535414097,
+      "reflected_power": 0.02859137624288554,
+      "flux_matrix_defect": 3.5814154344519806e-06,
+      "flux_vs_amplitude_error": 8.873338913084616e-07
+    },
+    "fin_r60": {
+      "resolution": 60,
+      "co_amplitude": [
+        -0.9268962146924993,
+        -0.2806800597028972
+      ],
+      "cross_amplitude": [
+        0.06309137316951696,
+        -0.17125887596151046
+      ],
+      "converted_power": 0.03331012396401527,
+      "unconverted_power": 0.9379178887261057,
+      "reflected_power": 0.02877149967797975,
+      "flux_matrix_defect": 7.343227835138891e-07,
+      "flux_vs_amplitude_error": 1.8966043642543173e-07
+    },
+    "fin_r80": {
+      "resolution": 80,
+      "co_amplitude": [
+        -0.9230602304076818,
+        -0.2913624857265941
+      ],
+      "cross_amplitude": [
+        0.06515038636292247,
+        -0.17044656414037368
+      ],
+      "converted_power": 0.03329660407049659,
+      "unconverted_power": 0.9369322870490624,
+      "reflected_power": 0.02977093601993688,
+      "flux_matrix_defect": 2.5857703802118634e-07,
+      "flux_vs_amplitude_error": 7.081324682883805e-08
+    },
+    "pair_a0_r40": {
+      "resolution": 40,
+      "co_amplitude": [
+        -0.9839954307834525,
+        0.12092479545356943
+      ],
+      "cross_amplitude": [
+        -0.01547286525315128,
+        -0.1306904268690689
+      ],
+      "converted_power": 0.01731939723436162,
+      "unconverted_power": 0.9828698139582,
+      "reflected_power": 0.00038247541544344767,
+      "flux_matrix_defect": 0.001435802289390225,
+      "flux_vs_amplitude_error": 3.585565115338252e-05
+    },
+    "pair_a0_r60": {
+      "resolution": 60,
+      "co_amplitude": [
+        -0.982915479864049,
+        0.11854203612045393
+      ],
+      "cross_amplitude": [
+        -0.013630834950159265,
+        -0.12992947848849726
+      ],
+      "converted_power": 0.017067469041731353,
+      "unconverted_power": 0.9801750548839568,
+      "reflected_power": 0.0004053316039664554,
+      "flux_matrix_defect": 0.006189012796116275,
+      "flux_vs_amplitude_error": 2.4569120647417514e-05
+    },
+    "pair_a0_r60_duration": {
+      "resolution": 60,
+      "co_amplitude": [
+        -0.9817036098426795,
+        0.12087847226900951
+      ],
+      "cross_amplitude": [
+        -0.013356822293649373,
+        -0.12704296199132803
+      ],
+      "converted_power": 0.01631831889331415,
+      "unconverted_power": 0.9783535826362376,
+      "reflected_power": 0.0005567484229815136,
+      "flux_matrix_defect": 0.008828543624927186,
+      "flux_vs_amplitude_error": 2.0143090172763597e-05
+    },
+    "pair_a0_r60_pml": {
+      "resolution": 60,
+      "co_amplitude": [
+        -0.9829099144621473,
+        0.11854181603773789
+      ],
+      "cross_amplitude": [
+        -0.013629813807923719,
+        -0.12993283498933883
+      ],
+      "converted_power": 0.017068313432805425,
+      "unconverted_power": 0.9801640620975106,
+      "reflected_power": 0.00040529896683893775,
+      "flux_matrix_defect": 0.006200214297299796,
+      "flux_vs_amplitude_error": 2.417909351836887e-05
+    },
+    "slab_r20": {
+      "resolution": 20,
+      "co_amplitude": [
+        0.5711844774217489,
+        0.6178240068689624
+      ],
+      "cross_amplitude": [
+        -5.551115123125783e-17,
+        5.551115123125783e-17
+      ],
+      "converted_power": 6.162975822039156e-33,
+      "unconverted_power": 0.707958210711176,
+      "reflected_power": 0.29186790862877093,
+      "flux_matrix_defect": 0.0002459043876805134,
+      "flux_vs_amplitude_error": 8.277681914531376e-05
+    },
+    "slab_r40": {
+      "resolution": 40,
+      "co_amplitude": [
+        0.6880498685589886,
+        0.5616545659948838
+      ],
+      "cross_amplitude": [
+        0.0,
+        0.0
+      ],
+      "converted_power": 0.0,
+      "unconverted_power": 0.7888684731269429,
+      "reflected_power": 0.21112435980568134,
+      "flux_matrix_defect": 1.0135763884829556e-05,
+      "flux_vs_amplitude_error": 3.745385020181846e-06
+    },
+    "twisted_a0_r40": {
+      "resolution": 40,
+      "co_amplitude": [
+        0.13688628138501988,
+        -0.9519547991389932
+      ],
+      "cross_amplitude": [
+        0.06864420997824947,
+        0.08337130864121772
+      ],
+      "converted_power": 0.011662802668087188,
+      "unconverted_power": 0.9249557936351798,
+      "reflected_power": 0.06338152483047851,
+      "flux_matrix_defect": 1.9948727499947202e-07,
+      "flux_vs_amplitude_error": 2.015941558131118e-08
+    },
+    "twisted_a0_r60": {
+      "resolution": 60,
+      "co_amplitude": [
+        0.1258783965272881,
+        -0.9527427290445135
+      ],
+      "cross_amplitude": [
+        0.06773934032356763,
+        0.0826371709140804
+      ],
+      "converted_power": 0.011417520244155053,
+      "unconverted_power": 0.9235640784594684,
+      "reflected_power": 0.06501871853761142,
+      "flux_matrix_defect": 3.426067870617638e-07,
+      "flux_vs_amplitude_error": 2.4067173698405497e-08
+    },
+    "twisted_a0_r60_duration": {
+      "resolution": 60,
+      "co_amplitude": [
+        0.1258782603195137,
+        -0.9527426037930193
+      ],
+      "cross_amplitude": [
+        0.06773932166557477,
+        0.08263715837828284
+      ],
+      "converted_power": 0.01141751564454961,
+      "unconverted_power": 0.9235638055033696,
+      "reflected_power": 0.06501870530049003,
+      "flux_matrix_defect": 3.068063155073416e-08,
+      "flux_vs_amplitude_error": 2.4302918122387496e-08
+    },
+    "twisted_a0_r60_pml": {
+      "resolution": 60,
+      "co_amplitude": [
+        0.1258786691069566,
+        -0.9527424563888598
+      ],
+      "cross_amplitude": [
+        0.06773927099765067,
+        0.08263723318074018
+      ],
+      "converted_power": 0.011417521143061184,
+      "unconverted_power": 0.9235636275420169,
+      "reflected_power": 0.065019236848369,
+      "flux_matrix_defect": 4.1348512251020825e-07,
+      "flux_vs_amplitude_error": 6.490948734061419e-08
+    },
+    "twisted_a0_r80": {
+      "resolution": 80,
+      "co_amplitude": [
+        0.13604242407281328,
+        -0.9507101977650022
+      ],
+      "cross_amplitude": [
+        0.06642710874800886,
+        0.08347114320835514
+      ],
+      "converted_power": 0.011379992525129529,
+      "unconverted_power": 0.9223574212819767,
+      "reflected_power": 0.06626295043690339,
+      "flux_matrix_defect": 3.837664939336772e-07,
+      "flux_vs_amplitude_error": 2.515925123791618e-08
+    },
+    "vacuum_r40": {
+      "resolution": 40,
+      "co_amplitude": [
+        -0.9048270524660192,
+        0.4257792915650728
+      ],
+      "cross_amplitude": [
+        0.0,
+        0.0
+      ],
+      "converted_power": 0.0,
+      "unconverted_power": 0.9999999999999996,
+      "reflected_power": 0.0,
+      "flux_matrix_defect": 1.5700924586837752e-16,
+      "flux_vs_amplitude_error": 2.220446049250313e-16
+    },
+    "fin_a30_r80": {
+      "resolution": 80,
+      "co_amplitude": [
+        -0.9256221725387279,
+        -0.28699077506997606
+      ],
+      "cross_amplitude": [
+        0.1739272380308603,
+        -0.031893864900797625
+      ],
+      "converted_power": 0.03126790274735387,
+      "unconverted_power": 0.9391401112705803,
+      "reflected_power": 0.029591816462765548,
+      "flux_matrix_defect": 2.56828908032087e-07,
+      "flux_vs_amplitude_error": 2.4981333383161664e-07
+    },
+    "pair_a0_r60_padding_duration": {
+      "resolution": 60,
+      "co_amplitude": [
+        -0.9817011836299291,
+        0.12087892204756405
+      ],
+      "cross_amplitude": [
+        -0.013356175506532675,
+        -0.1270364451070074
+      ],
+      "converted_power": 0.01631664580958701,
+      "unconverted_power": 0.9783489277357847,
+      "reflected_power": 0.0005566480918189935,
+      "flux_matrix_defect": 0.008835479956321517,
+      "flux_vs_amplitude_error": 2.08057822427268e-05
+    },
+    "pair_a0_r80": {
+      "resolution": 80,
+      "co_amplitude": [
+        -0.9827416455951699,
+        0.11754066344638012
+      ],
+      "cross_amplitude": [
+        -0.013652900942134394,
+        -0.13167898089154445
+      ],
+      "converted_power": 0.017525755712771464,
+      "unconverted_power": 0.9795969495505176,
+      "reflected_power": 0.0004227678661178229,
+      "flux_matrix_defect": 0.006364173030055722,
+      "flux_vs_amplitude_error": 2.1638319040632602e-05
+    }
+  },
+  "numerical_acceptance_gates": [
+    {
+      "name": "direct circular field source versus Jones columns: fin_a30_r60",
+      "value": 1.453183507945835e-10,
+      "target": 0.0002,
+      "passed": true,
+      "category": "field_source"
+    },
+    {
+      "name": "direct circular field source versus Jones columns: pair_r60",
+      "value": 0.00010827304753156897,
+      "target": 0.0002,
+      "passed": true,
+      "category": "field_source"
+    },
+    {
+      "name": "direct circular field source versus Jones columns: twisted_r60",
+      "value": 2.5264033644763656e-09,
+      "target": 0.0002,
+      "passed": true,
+      "category": "field_source"
+    },
+    {
+      "name": "finest scalar slab versus Fresnel",
+      "value": 0.0012841492687669554,
+      "target": 0.002,
+      "passed": true,
+      "category": "reference"
+    },
+    {
+      "name": "vacuum face-phase control",
+      "value": 1.2269308515722102e-33,
+      "target": 0.002,
+      "passed": true,
+      "category": "reference"
+    },
+    {
+      "name": "aligned fin, finest FDTD versus M13 FMM",
+      "value": 0.010930756244140376,
+      "target": 0.002,
+      "passed": false,
+      "category": "independent_solver"
+    },
+    {
+      "name": "aligned fin, converted phase versus M13 FMM",
+      "value": 0.011356857609108923,
+      "target": 0.01,
+      "passed": false,
+      "category": "independent_solver"
+    },
+    {
+      "name": "FMM (11, 11) to (13, 13)",
+      "value": 0.00028273789728362135,
+      "target": 0.002,
+      "passed": true,
+      "category": "fourier_refinement"
+    },
+    {
+      "name": "FMM (13, 9) to (13, 13)",
+      "value": 0.00024552789989616447,
+      "target": 0.002,
+      "passed": true,
+      "category": "fourier_refinement"
+    },
+    {
+      "name": "FMM (9, 13) to (13, 13)",
+      "value": 0.0005578293772680354,
+      "target": 0.002,
+      "passed": true,
+      "category": "fourier_refinement"
+    },
+    {
+      "name": "Rotated fin: finest two grid amplitudes",
+      "value": 0.003693417131509084,
+      "target": 0.002,
+      "passed": false,
+      "category": "grid"
+    },
+    {
+      "name": "Rotated fin: finest two converted phases",
+      "value": 0.005092032465524396,
+      "target": 0.01,
+      "passed": true,
+      "category": "grid"
+    },
+    {
+      "name": "Periodic fin pair: finest two grid amplitudes",
+      "value": 0.0027550584929906673,
+      "target": 0.002,
+      "passed": false,
+      "category": "grid"
+    },
+    {
+      "name": "Periodic fin pair: finest two converted phases",
+      "value": 0.0012130700321624007,
+      "target": 0.01,
+      "passed": true,
+      "category": "grid"
+    },
+    {
+      "name": "Twisted layers: finest two grid amplitudes",
+      "value": 0.010732410832709791,
+      "target": 0.002,
+      "passed": false,
+      "category": "grid"
+    },
+    {
+      "name": "Twisted layers: finest two converted phases",
+      "value": 0.014469808068467703,
+      "target": 0.01,
+      "passed": false,
+      "category": "grid"
+    },
+    {
+      "name": "fin_a30_r60_pml",
+      "value": 1.1737743607557866e-06,
+      "target": 0.0002,
+      "passed": true,
+      "category": "numerical_control"
+    },
+    {
+      "name": "fin_a30_r60_pml: converted phase",
+      "value": 3.836277535375912e-08,
+      "target": 0.01,
+      "passed": true,
+      "category": "numerical_control"
+    },
+    {
+      "name": "fin_a30_r60_duration",
+      "value": 3.387536919352424e-10,
+      "target": 0.0002,
+      "passed": true,
+      "category": "numerical_control"
+    },
+    {
+      "name": "fin_a30_r60_duration: converted phase",
+      "value": 3.816086292791451e-10,
+      "target": 0.01,
+      "passed": true,
+      "category": "numerical_control"
+    },
+    {
+      "name": "fin_a30_r60_padding",
+      "value": 1.5838528156866217e-06,
+      "target": 0.0002,
+      "passed": true,
+      "category": "numerical_control"
+    },
+    {
+      "name": "fin_a30_r60_padding: converted phase",
+      "value": 9.100765934026496e-07,
+      "target": 0.01,
+      "passed": true,
+      "category": "numerical_control"
+    },
+    {
+      "name": "fin_a30_r60_courant",
+      "value": 0.00021383390521658848,
+      "target": 0.0002,
+      "passed": false,
+      "category": "numerical_control"
+    },
+    {
+      "name": "fin_a30_r60_courant: converted phase",
+      "value": 0.00025190683161955955,
+      "target": 0.01,
+      "passed": true,
+      "category": "numerical_control"
+    },
+    {
+      "name": "fin_a30_r60_shift",
+      "value": 0.0017637325729864416,
+      "target": 0.0002,
+      "passed": false,
+      "category": "numerical_control"
+    },
+    {
+      "name": "fin_a30_r60_shift: converted phase",
+      "value": 0.005655357152093461,
+      "target": 0.01,
+      "passed": true,
+      "category": "numerical_control"
+    },
+    {
+      "name": "fin_a30_r60_bandwidth",
+      "value": 5.960009341267392e-10,
+      "target": 0.0002,
+      "passed": true,
+      "category": "numerical_control"
+    },
+    {
+      "name": "fin_a30_r60_bandwidth: converted phase",
+      "value": 5.101623772048403e-10,
+      "target": 0.01,
+      "passed": true,
+      "category": "numerical_control"
+    },
+    {
+      "name": "pair_a0_r60_duration",
+      "value": 0.005430200886883094,
+      "target": 0.0002,
+      "passed": false,
+      "category": "numerical_control"
+    },
+    {
+      "name": "pair_a0_r60_duration: converted phase",
+      "value": 0.0002243021012063169,
+      "target": 0.01,
+      "passed": true,
+      "category": "numerical_control"
+    },
+    {
+      "name": "pair_a0_r60_pml",
+      "value": 7.494965885112458e-06,
+      "target": 0.0002,
+      "passed": true,
+      "category": "numerical_control"
+    },
+    {
+      "name": "pair_a0_r60_pml: converted phase",
+      "value": 1.045403821046081e-05,
+      "target": 0.01,
+      "passed": true,
+      "category": "numerical_control"
+    },
+    {
+      "name": "twisted_a0_r60_duration",
+      "value": 1.2936710638446334e-07,
+      "target": 0.0002,
+      "passed": true,
+      "category": "numerical_control"
+    },
+    {
+      "name": "twisted_a0_r60_duration: converted phase",
+      "value": 6.066792191163716e-08,
+      "target": 0.01,
+      "passed": true,
+      "category": "numerical_control"
+    },
+    {
+      "name": "twisted_a0_r60_pml",
+      "value": 1.125564210038413e-06,
+      "target": 0.0002,
+      "passed": true,
+      "category": "numerical_control"
+    },
+    {
+      "name": "twisted_a0_r60_pml: converted phase",
+      "value": 8.711873945178688e-07,
+      "target": 0.01,
+      "passed": true,
+      "category": "numerical_control"
+    },
+    {
+      "name": "pair_a0_r60_padding_duration",
+      "value": 1.0317978877982567e-05,
+      "target": 0.0002,
+      "passed": true,
+      "category": "numerical_control"
+    },
+    {
+      "name": "pair_a0_r60_padding_duration: converted phase",
+      "value": 2.987663535983576e-07,
+      "target": 0.01,
+      "passed": true,
+      "category": "numerical_control"
+    },
+    {
+      "name": "square-lattice 90-degree covariance control",
+      "value": 0.00043540240844674354,
+      "target": 0.002,
+      "passed": true,
+      "category": "symmetry"
+    },
+    {
+      "name": "corrected exact-cardinal 90-degree covariance at resolution 40",
+      "value": 3.3306690738754696e-16,
+      "target": 0.002,
+      "passed": true,
+      "category": "symmetry"
+    }
+  ],
+  "all_numerical_acceptance_gates_passed": false,
+  "animation": {
+    "path": "figures/04_field_phase_cycle.gif",
+    "interpretation": "harmonic phase reconstruction from saved complex fields, not a pulse-transient movie",
+    "source_sha256": "daa1941cdd6063533b7a8fe5882b840135082979510d75625c2109b2d4abd4bf",
+    "gif_sha256": "e8fe325ac40976d85a97885625b1990cc9e56fb4a6dc9869d34a9c0d68bea1bb"
+  },
+  "checks": [
+    {
+      "name": "campaign matches its frozen driver",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "campaign source provenance: fin_a30_r60",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "successful original is not replaced: fin_a30_r60",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "failed original has an explicit retained retry: fin_a30_r80",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "campaign source provenance: pair_a0_r60",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "successful original is not replaced: pair_a0_r60",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "failed original has an explicit retained retry: pair_a0_r80",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "campaign source provenance: twisted_a0_r60",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "successful original is not replaced: twisted_a0_r60",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "campaign source provenance: twisted_a0_r80",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "successful original is not replaced: twisted_a0_r80",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "campaign source provenance: fin_a90_r60",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "successful original is not replaced: fin_a90_r60",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "campaign source provenance: fin_a30_r60_pml",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "successful original is not replaced: fin_a30_r60_pml",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "campaign source provenance: fin_a30_r60_duration",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "successful original is not replaced: fin_a30_r60_duration",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "campaign source provenance: fin_a30_r60_padding",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "successful original is not replaced: fin_a30_r60_padding",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "campaign source provenance: fin_a30_r60_courant",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "successful original is not replaced: fin_a30_r60_courant",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "campaign source provenance: fin_a30_r60_shift",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "successful original is not replaced: fin_a30_r60_shift",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "campaign source provenance: fin_a30_r60_bandwidth",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "successful original is not replaced: fin_a30_r60_bandwidth",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "campaign source provenance: pair_a0_r60_duration",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "successful original is not replaced: pair_a0_r60_duration",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "campaign source provenance: pair_a0_r60_pml",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "successful original is not replaced: pair_a0_r60_pml",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "campaign source provenance: twisted_a0_r60_duration",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "successful original is not replaced: twisted_a0_r60_duration",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "campaign source provenance: twisted_a0_r60_pml",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "successful original is not replaced: twisted_a0_r60_pml",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "campaign source provenance: vacuum_r40",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "successful original is not replaced: vacuum_r40",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "retry driver matches its own manifest",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "separate retry source provenance: fin_a30_r80",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "retry retains frozen 3D device solver: fin_a30_r80",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "separate retry source provenance: pair_a0_r80",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "retry retains frozen 3D device solver: pair_a0_r80",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "separate retry source provenance: pair_a0_r60_padding_duration",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "retry retains frozen 3D device solver: pair_a0_r60_padding_duration",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "reduced-reference validation matches retry source",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "exact-cardinal control uses its corrected driver",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "FMM source provenance: campaigns/patterned_fmm_reference.py",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "FMM source provenance: ../fourier_modal/crossed.py",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "FMM source provenance: ../fourier_modal/fmm.py",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "matched slab input digest at resolution 20",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "matched slab input digest at resolution 40",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "grid diagnostic input digest: results/fdtd/fin_r40.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "grid diagnostic input digest: results/fdtd/fin_r60.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "grid diagnostic input digest: results/fdtd/fin_r80.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "grid diagnostic input digest: results/fdtd/fin_a90_r60.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "grid diagnostic input digest: results/patterned_fmm_reference.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "finite matrix entries: fin_a30_r40",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "double-precision engine: fin_a30_r40",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "reflection reconstructed from monitors: fin_a30_r40",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "transmission reconstructed from monitors: fin_a30_r40",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular amplitudes: fin_a30_r40",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular powers: fin_a30_r40",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "orthogonal-channel power identity: fin_a30_r40",
+      "error": 2.220446049250313e-16,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "finite matrix entries: fin_a30_r60",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "double-precision engine: fin_a30_r60",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "reflection reconstructed from monitors: fin_a30_r60",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "transmission reconstructed from monitors: fin_a30_r60",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular amplitudes: fin_a30_r60",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular powers: fin_a30_r60",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "orthogonal-channel power identity: fin_a30_r60",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "finite matrix entries: fin_a30_r60_bandwidth",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "double-precision engine: fin_a30_r60_bandwidth",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "reflection reconstructed from monitors: fin_a30_r60_bandwidth",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "transmission reconstructed from monitors: fin_a30_r60_bandwidth",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular amplitudes: fin_a30_r60_bandwidth",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular powers: fin_a30_r60_bandwidth",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "orthogonal-channel power identity: fin_a30_r60_bandwidth",
+      "error": 1.1102230246251565e-16,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "finite matrix entries: fin_a30_r60_courant",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "double-precision engine: fin_a30_r60_courant",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "reflection reconstructed from monitors: fin_a30_r60_courant",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "transmission reconstructed from monitors: fin_a30_r60_courant",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular amplitudes: fin_a30_r60_courant",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular powers: fin_a30_r60_courant",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "orthogonal-channel power identity: fin_a30_r60_courant",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "finite matrix entries: fin_a30_r60_duration",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "double-precision engine: fin_a30_r60_duration",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "reflection reconstructed from monitors: fin_a30_r60_duration",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "transmission reconstructed from monitors: fin_a30_r60_duration",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular amplitudes: fin_a30_r60_duration",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular powers: fin_a30_r60_duration",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "orthogonal-channel power identity: fin_a30_r60_duration",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "finite matrix entries: fin_a30_r60_padding",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "double-precision engine: fin_a30_r60_padding",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "reflection reconstructed from monitors: fin_a30_r60_padding",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "transmission reconstructed from monitors: fin_a30_r60_padding",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular amplitudes: fin_a30_r60_padding",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular powers: fin_a30_r60_padding",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "orthogonal-channel power identity: fin_a30_r60_padding",
+      "error": 1.1102230246251565e-16,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "finite matrix entries: fin_a30_r60_pml",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "double-precision engine: fin_a30_r60_pml",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "reflection reconstructed from monitors: fin_a30_r60_pml",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "transmission reconstructed from monitors: fin_a30_r60_pml",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular amplitudes: fin_a30_r60_pml",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular powers: fin_a30_r60_pml",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "orthogonal-channel power identity: fin_a30_r60_pml",
+      "error": 3.3306690738754696e-16,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "finite matrix entries: fin_a30_r60_shift",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "double-precision engine: fin_a30_r60_shift",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "reflection reconstructed from monitors: fin_a30_r60_shift",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "transmission reconstructed from monitors: fin_a30_r60_shift",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular amplitudes: fin_a30_r60_shift",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular powers: fin_a30_r60_shift",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "orthogonal-channel power identity: fin_a30_r60_shift",
+      "error": 4.440892098500626e-16,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "finite matrix entries: fin_a90_r40_exact",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "double-precision engine: fin_a90_r40_exact",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "reflection reconstructed from monitors: fin_a90_r40_exact",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "transmission reconstructed from monitors: fin_a90_r40_exact",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular amplitudes: fin_a90_r40_exact",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular powers: fin_a90_r40_exact",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "orthogonal-channel power identity: fin_a90_r40_exact",
+      "error": 1.1102230246251565e-16,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "finite matrix entries: fin_a90_r60",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "double-precision engine: fin_a90_r60",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "reflection reconstructed from monitors: fin_a90_r60",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "transmission reconstructed from monitors: fin_a90_r60",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular amplitudes: fin_a90_r60",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular powers: fin_a90_r60",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "orthogonal-channel power identity: fin_a90_r60",
+      "error": 1.1102230246251565e-16,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "finite matrix entries: fin_r40",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "double-precision engine: fin_r40",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "reflection reconstructed from monitors: fin_r40",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "transmission reconstructed from monitors: fin_r40",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular amplitudes: fin_r40",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular powers: fin_r40",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "orthogonal-channel power identity: fin_r40",
+      "error": 1.1102230246251565e-16,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "finite matrix entries: fin_r60",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "double-precision engine: fin_r60",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "reflection reconstructed from monitors: fin_r60",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "transmission reconstructed from monitors: fin_r60",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular amplitudes: fin_r60",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular powers: fin_r60",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "orthogonal-channel power identity: fin_r60",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "finite matrix entries: fin_r80",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "double-precision engine: fin_r80",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "reflection reconstructed from monitors: fin_r80",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "transmission reconstructed from monitors: fin_r80",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular amplitudes: fin_r80",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular powers: fin_r80",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "orthogonal-channel power identity: fin_r80",
+      "error": 1.1102230246251565e-16,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "finite matrix entries: pair_a0_r40",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "double-precision engine: pair_a0_r40",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "reflection reconstructed from monitors: pair_a0_r40",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "transmission reconstructed from monitors: pair_a0_r40",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular amplitudes: pair_a0_r40",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular powers: pair_a0_r40",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "orthogonal-channel power identity: pair_a0_r40",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "finite matrix entries: pair_a0_r60",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "double-precision engine: pair_a0_r60",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "reflection reconstructed from monitors: pair_a0_r60",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "transmission reconstructed from monitors: pair_a0_r60",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular amplitudes: pair_a0_r60",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular powers: pair_a0_r60",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "orthogonal-channel power identity: pair_a0_r60",
+      "error": 2.220446049250313e-16,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "finite matrix entries: pair_a0_r60_duration",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "double-precision engine: pair_a0_r60_duration",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "reflection reconstructed from monitors: pair_a0_r60_duration",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "transmission reconstructed from monitors: pair_a0_r60_duration",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular amplitudes: pair_a0_r60_duration",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular powers: pair_a0_r60_duration",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "orthogonal-channel power identity: pair_a0_r60_duration",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "finite matrix entries: pair_a0_r60_pml",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "double-precision engine: pair_a0_r60_pml",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "reflection reconstructed from monitors: pair_a0_r60_pml",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "transmission reconstructed from monitors: pair_a0_r60_pml",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular amplitudes: pair_a0_r60_pml",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular powers: pair_a0_r60_pml",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "orthogonal-channel power identity: pair_a0_r60_pml",
+      "error": 1.1102230246251565e-16,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "finite matrix entries: slab_r20",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "double-precision engine: slab_r20",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "reflection reconstructed from monitors: slab_r20",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "transmission reconstructed from monitors: slab_r20",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular amplitudes: slab_r20",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular powers: slab_r20",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "orthogonal-channel power identity: slab_r20",
+      "error": 4.440892098500626e-16,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "finite matrix entries: slab_r40",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "double-precision engine: slab_r40",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "reflection reconstructed from monitors: slab_r40",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "transmission reconstructed from monitors: slab_r40",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular amplitudes: slab_r40",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular powers: slab_r40",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "orthogonal-channel power identity: slab_r40",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "finite matrix entries: twisted_a0_r40",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "double-precision engine: twisted_a0_r40",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "reflection reconstructed from monitors: twisted_a0_r40",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "transmission reconstructed from monitors: twisted_a0_r40",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular amplitudes: twisted_a0_r40",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular powers: twisted_a0_r40",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "orthogonal-channel power identity: twisted_a0_r40",
+      "error": 1.1102230246251565e-16,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "finite matrix entries: twisted_a0_r60",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "double-precision engine: twisted_a0_r60",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "reflection reconstructed from monitors: twisted_a0_r60",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "transmission reconstructed from monitors: twisted_a0_r60",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular amplitudes: twisted_a0_r60",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular powers: twisted_a0_r60",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "orthogonal-channel power identity: twisted_a0_r60",
+      "error": 2.220446049250313e-16,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "finite matrix entries: twisted_a0_r60_duration",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "double-precision engine: twisted_a0_r60_duration",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "reflection reconstructed from monitors: twisted_a0_r60_duration",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "transmission reconstructed from monitors: twisted_a0_r60_duration",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular amplitudes: twisted_a0_r60_duration",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular powers: twisted_a0_r60_duration",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "orthogonal-channel power identity: twisted_a0_r60_duration",
+      "error": 2.220446049250313e-16,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "finite matrix entries: twisted_a0_r60_pml",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "double-precision engine: twisted_a0_r60_pml",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "reflection reconstructed from monitors: twisted_a0_r60_pml",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "transmission reconstructed from monitors: twisted_a0_r60_pml",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular amplitudes: twisted_a0_r60_pml",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular powers: twisted_a0_r60_pml",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "orthogonal-channel power identity: twisted_a0_r60_pml",
+      "error": 2.220446049250313e-16,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "finite matrix entries: twisted_a0_r80",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "double-precision engine: twisted_a0_r80",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "reflection reconstructed from monitors: twisted_a0_r80",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "transmission reconstructed from monitors: twisted_a0_r80",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular amplitudes: twisted_a0_r80",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular powers: twisted_a0_r80",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "orthogonal-channel power identity: twisted_a0_r80",
+      "error": 2.220446049250313e-16,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "finite matrix entries: vacuum_r40",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "double-precision engine: vacuum_r40",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "reflection reconstructed from monitors: vacuum_r40",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "transmission reconstructed from monitors: vacuum_r40",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular amplitudes: vacuum_r40",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular powers: vacuum_r40",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "orthogonal-channel power identity: vacuum_r40",
+      "error": 2.220446049250313e-16,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "finite matrix entries: fin_a30_r80",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "double-precision engine: fin_a30_r80",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "reflection reconstructed from monitors: fin_a30_r80",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "transmission reconstructed from monitors: fin_a30_r80",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular amplitudes: fin_a30_r80",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular powers: fin_a30_r80",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "orthogonal-channel power identity: fin_a30_r80",
+      "error": 1.1102230246251565e-16,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "finite matrix entries: pair_a0_r60_padding_duration",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "double-precision engine: pair_a0_r60_padding_duration",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "reflection reconstructed from monitors: pair_a0_r60_padding_duration",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "transmission reconstructed from monitors: pair_a0_r60_padding_duration",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular amplitudes: pair_a0_r60_padding_duration",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular powers: pair_a0_r60_padding_duration",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "orthogonal-channel power identity: pair_a0_r60_padding_duration",
+      "error": 2.220446049250313e-16,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "finite matrix entries: pair_a0_r80",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "double-precision engine: pair_a0_r80",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "reflection reconstructed from monitors: pair_a0_r80",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "transmission reconstructed from monitors: pair_a0_r80",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular amplitudes: pair_a0_r80",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "stored circular powers: pair_a0_r80",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "orthogonal-channel power identity: pair_a0_r80",
+      "error": 3.3306690738754696e-16,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "field source is incident C+: fin_a30_r60",
+      "error": 1.1407604593667482e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "field capture uses frozen original device driver: fin_a30_r60",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "field artifact digest: fin_a30_r60",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "electric-field norm identity: fin_a30_r60/xy",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "finite field intensity: fin_a30_r60/xy",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "field normalization: fin_a30_r60/xy",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "electric-field norm identity: fin_a30_r60/xz",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "finite field intensity: fin_a30_r60/xz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "field normalization: fin_a30_r60/xz",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "field source is incident C+: pair_r60",
+      "error": 1.6132789130561027e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "field capture uses frozen original device driver: pair_r60",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "field artifact digest: pair_r60",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "electric-field norm identity: pair_r60/xy",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "finite field intensity: pair_r60/xy",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "field normalization: pair_r60/xy",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "electric-field norm identity: pair_r60/xz",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "finite field intensity: pair_r60/xz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "field normalization: pair_r60/xz",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "field source is incident C+: twisted_r60",
+      "error": 3.1401849173675503e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "field capture uses frozen original device driver: twisted_r60",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "field artifact digest: twisted_r60",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "electric-field norm identity: twisted_r60/xy_bottom",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "finite field intensity: twisted_r60/xy_bottom",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "field normalization: twisted_r60/xy_bottom",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "electric-field norm identity: twisted_r60/xy_top",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "finite field intensity: twisted_r60/xy_top",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "field normalization: twisted_r60/xy_top",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "electric-field norm identity: twisted_r60/xz",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "finite field intensity: twisted_r60/xz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "field normalization: twisted_r60/xz",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "saved analytic slab reflection",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "saved analytic slab transmission",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "recomputed slab error at resolution 20",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "recomputed slab error at resolution 40",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "recomputed slab error at resolution 80",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "recomputed slab error at resolution 160",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    },
+    {
+      "name": "recomputed slab error at resolution 240",
+      "error": 0.0,
+      "tolerance": 3e-12,
+      "passed": true
+    }
+  ]
+}

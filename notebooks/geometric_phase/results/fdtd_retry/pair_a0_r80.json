@@ -1,0 +1,377 @@
+{
+  "device": {
+    "name": "pair",
+    "period": [
+      0.8,
+      0.8
+    ],
+    "height": 0.43,
+    "blocks": [
+      {
+        "size": [
+          0.24,
+          0.1,
+          0.43
+        ],
+        "center": [
+          -0.17,
+          0.0,
+          0.0
+        ],
+        "angle_deg": 20.0,
+        "epsilon": 6.25
+      },
+      {
+        "size": [
+          0.24,
+          0.1,
+          0.43
+        ],
+        "center": [
+          0.17,
+          0.0,
+          0.0
+        ],
+        "angle_deg": -20.0,
+        "epsilon": 6.25
+      }
+    ]
+  },
+  "settings": {
+    "resolution": 80,
+    "pml": 0.6,
+    "gap": 0.4,
+    "padding": 0.4,
+    "after_sources": 40.0,
+    "courant": 0.5,
+    "wavelength": 1.0,
+    "frequency_width": 0.5
+  },
+  "reflection": [
+    [
+      [
+        -0.0030567303183598395,
+        -0.027610185949825918
+      ],
+      [
+        -1.7287048481823282e-19,
+        1.6628767857990394e-19
+      ]
+    ],
+    [
+      [
+        -2.543686225486026e-19,
+        -4.937104678746644e-21
+      ],
+      [
+        0.0027511946156830135,
+        0.008142523687355036
+      ]
+    ]
+  ],
+  "transmission": [
+    [
+      [
+        -0.9963945465373044,
+        -0.014138317445164347
+      ],
+      [
+        1.6654762230205092e-19,
+        1.726202572693534e-19
+      ]
+    ],
+    [
+      [
+        -1.3566715182856172e-18,
+        -2.4290539869209945e-20
+      ],
+      [
+        -0.9690887446530357,
+        0.2492196443379246
+      ]
+    ]
+  ],
+  "co_amplitude": [
+    -0.9827416455951699,
+    0.11754066344638012
+  ],
+  "cross_amplitude": [
+    -0.013652900942134394,
+    -0.13167898089154445
+  ],
+  "converted_power": 0.017525755712771464,
+  "unconverted_power": 0.9795969495505176,
+  "flux_matrix_defect": 0.006364173030055722,
+  "flux_vs_amplitude_error": 2.1638319040632602e-05,
+  "columns": [
+    {
+      "polarization": "Ex",
+      "reference_fields": [
+        [
+          [
+            -0.16350999664738125,
+            -0.47187095416231983
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.16363612853855025,
+            -0.47223487983156476
+          ]
+        ],
+        [
+          [
+            0.4479890823802928,
+            -0.2206880318503645
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.4483351636175308,
+            -0.2208584090849575
+          ]
+        ]
+      ],
+      "device_fields": [
+        [
+          [
+            -0.16171618789283024,
+            -0.458114719921461
+          ],
+          [
+            1.2705494208814503e-19,
+            0.0
+          ],
+          [
+            0.0,
+            2.1175823681357505e-20
+          ],
+          [
+            -0.1654370632222142,
+            -0.48600156331379557
+          ]
+        ],
+        [
+          [
+            0.4976431674163477,
+            -0.0018482916528680703
+          ],
+          [
+            6.776263578034402e-19,
+            0.0
+          ],
+          [
+            -1.6940658945086004e-19,
+            -1.6940658945086004e-19
+          ],
+          [
+            0.4980210931707487,
+            -0.001849446213024421
+          ]
+        ]
+      ],
+      "reference_flux": [
+        0.1599448059146006,
+        0.15994480591658713
+      ],
+      "reference_flux_per_unit_area": [
+        0.2499137592415634,
+        0.24991375924466736
+      ],
+      "device_flux": [
+        -0.0001268849002896144,
+        0.15882433719214936
+      ],
+      "device_net_flux": [
+        0.159817921014311,
+        0.15882433719214936
+      ],
+      "reflectance": 0.0007933042874637774,
+      "transmittance": 0.9929946538869033,
+      "reference_seconds": 0.13652136106975377,
+      "reference_reused": false,
+      "device_seconds": 200.4316612900002,
+      "final_time": 60.0,
+      "time_steps": 9600,
+      "dt": 0.00625,
+      "nominal_cell": [
+        0.8,
+        0.8,
+        3.2375
+      ],
+      "monitor_z": [
+        -0.615,
+        0.615
+      ],
+      "source_z": -0.815
+    },
+    {
+      "polarization": "Ey",
+      "reference_fields": [
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.16350999664738125,
+            -0.47187095416231983
+          ],
+          [
+            0.16363612853855025,
+            0.47223487983156476
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.4479890823802928,
+            -0.2206880318503645
+          ],
+          [
+            -0.4483351636175308,
+            0.2208584090849575
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      "device_fields": [
+        [
+          [
+            8.470329472543002e-20,
+            -8.470329472543002e-20
+          ],
+          [
+            -0.16496258727740315,
+            -0.4759098811072348
+          ],
+          [
+            0.16218121951172845,
+            0.46819285961414236
+          ],
+          [
+            0.0,
+            -8.470329472543002e-20
+          ]
+        ],
+        [
+          [
+            -8.470329472543002e-20,
+            -8.470329472543002e-20
+          ],
+          [
+            0.48165448803195293,
+            -0.13310329360985673
+          ],
+          [
+            -0.48202765367724054,
+            0.13320604356582155
+          ],
+          [
+            -2.5410988417629005e-19,
+            8.470329472543002e-20
+          ]
+        ]
+      ],
+      "reference_flux": [
+        0.1599448059146006,
+        0.15994480591658713
+      ],
+      "reference_flux_per_unit_area": [
+        0.2499137592415634,
+        0.24991375924466736
+      ],
+      "device_flux": [
+        -1.1125306250858724e-05,
+        0.1601443493662716
+      ],
+      "device_net_flux": [
+        0.15993368060834975,
+        0.1601443493662716
+      ],
+      "reflectance": 6.955715871635658e-05,
+      "transmittance": 1.0012475769284344,
+      "reference_seconds": 0.0,
+      "reference_reused": true,
+      "device_seconds": 198.13277752895374,
+      "final_time": 60.0,
+      "time_steps": 9600,
+      "dt": 0.00625,
+      "nominal_cell": [
+        0.8,
+        0.8,
+        3.2375
+      ],
+      "monitor_z": [
+        -0.615,
+        0.615
+      ],
+      "source_z": -0.815
+    }
+  ],
+  "elapsed_seconds": 398.71379856800195,
+  "peak_process_rss_bytes": 277602304,
+  "empty_reference": {
+    "dimensions": 1,
+    "computed_polarization": "Ex/Hy",
+    "derived_polarization": "Ey/-Hx by exact vacuum rotation",
+    "run_count": 1,
+    "device_3d_run_count": 2,
+    "area": 0.6400000000000001,
+    "final_time": 60.0,
+    "time_steps": 9600,
+    "dt": 0.00625,
+    "nominal_cell": [
+      0.0,
+      0.0,
+      3.2375
+    ],
+    "seconds": 0.13652136106975377
+  },
+  "flux_method": "Device front monitor stores total net flux. Incident flux is the 1D vacuum flux multiplied by transverse period area; subtracting it gives the signed reflected flux. No 1D Fourier-flux data are loaded into a 3D monitor.",
+  "provenance": {
+    "meep_version": "1.35.1",
+    "single_precision": false,
+    "python": "3.12.16",
+    "numpy": "2.5.5",
+    "source_sha256": "9bbb39a5b876a872cc541c5713ee93c2c07555c77130f3894874553e7e52de07",
+    "source_hash_capture": "module import, before simulations",
+    "frozen_3d_driver": "campaigns/snapshots/fdtd_a006f39.py",
+    "frozen_3d_driver_sha256": "fb7e2bfeaaeb5822c9229d3ca395812440fe85d91206c83d32d5d25c787420c2",
+    "cpu_affinity": [
+      8
+    ],
+    "engine": "Meep C++ FDTD, serial conda-forge build",
+    "time_convention": "exp(-i omega t)",
+    "phase_reference": "device bounding faces",
+    "periodic_directions": [
+      "x",
+      "y"
+    ],
+    "pml_direction": "z",
+    "material_model": "lossless nondispersive scalar dielectric in vacuum",
+    "limitation": "The frozen 3D geometry retains its original floating-point cardinal axes; this optimization does not alter material initialization."
+  }
+}

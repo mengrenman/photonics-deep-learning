@@ -1,0 +1,27 @@
+{
+  "scope": "Optional Meep checks after the exact-cardinal and output-integrity patch. No 3D device simulations are launched by these tests.",
+  "working_directory": "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase",
+  "command": "taskset -c 32 env PYTHONPATH=/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/src OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 /home/mengren/anaconda3/envs/photonics-meep/bin/python -B -m pytest --noconftest -q tests/test_geometric_phase_fdtd.py tests/test_geometric_phase_fdtd_reduced_reference.py",
+  "exit_status": 0,
+  "test_count": 86,
+  "pytest_elapsed_seconds": 1.01,
+  "stdout": "........................................................................ [ 83%]\n..............                                                           [100%]\n86 passed in 1.01s\n\nElapsed run time = 0.4445 s\n",
+  "environment": {
+    "collected_at_utc": "2026-11-28T21:25:13.468715+00:00",
+    "python": "3.12.16",
+    "meep": "1.35.1",
+    "numpy": "2.5.5",
+    "pytest": "9.2.0",
+    "single_precision": false,
+    "cpu_affinity": [
+      32
+    ],
+    "source_sha256": {
+      "notebooks/geometric_phase/fdtd.py": "6c0cb26eefb269d203dc17960b8d93922d168c1068ccef3463084838ac812187",
+      "notebooks/geometric_phase/fdtd_reduced_reference.py": "9bbb39a5b876a872cc541c5713ee93c2c07555c77130f3894874553e7e52de07",
+      "notebooks/geometric_phase/campaigns/snapshots/fdtd_a006f39.py": "fb7e2bfeaaeb5822c9229d3ca395812440fe85d91206c83d32d5d25c787420c2",
+      "tests/test_geometric_phase_fdtd.py": "f5e8fdbdfcc8cf3a7021fb3ca9fb524bd7e7171d0d4e62c1bab322774d583dc4",
+      "tests/test_geometric_phase_fdtd_reduced_reference.py": "7a3ab4b4bb2bb0e582628d6b8ad5a68f3cf7a8c880b6b0a49ef400f8ea6210d3"
+    }
+  }
+}

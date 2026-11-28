@@ -1,0 +1,31 @@
+{
+  "pid": 2226715,
+  "command": "/home/mengren/anaconda3/envs/photonics-meep/bin/python -B notebooks/geometric_phase/campaigns/fdtd_field_maps.py --device pair --resolution 60 --output-stem notebooks/geometric_phase/results/fdtd_fields/pair_r60 ",
+  "events": [
+    {
+      "action": "SIGSTOP",
+      "timestamp_utc": "2026-11-28T21:07:27.283835+00:00",
+      "pid": 2226715,
+      "reason": "Root-requested temporary resource admission pause to reduce memory-bandwidth contention; preserve live process state while older large cases finish.",
+      "process_cpu_seconds_at_pause": 1094.48,
+      "cpu_affinity": [
+        40
+      ]
+    },
+    {
+      "action": "SIGCONT",
+      "timestamp_utc": "2026-11-28T21:15:07.415734+00:00",
+      "pid": 2226715,
+      "preceding_pause_seconds": 460.131899,
+      "reason": "Root admitted this preserved field capture after a numerical control finished."
+    },
+    {
+      "action": "COMPLETED",
+      "timestamp_utc": "2026-11-28T21:21:31.647394+00:00",
+      "stored_total_wall_seconds": 1913.7702315499773,
+      "wall_seconds_excluding_admission_pauses": 1453.6383325499773,
+      "result_npz_sha256": "e45565008473c403c07f8486fbc6cae8a9adf956f47ea8475a16abf4f0cf1153"
+    }
+  ],
+  "total_paused_seconds": 460.131899
+}

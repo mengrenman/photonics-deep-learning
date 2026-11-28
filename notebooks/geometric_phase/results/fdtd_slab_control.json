@@ -1,0 +1,2222 @@
+{
+  "scope": "One-dimensional homogeneous-slab reduction using the same Meep engine; independent analytic Fresnel reference.",
+  "limitation": "This validates the longitudinal homogeneous control, not three-dimensional patterned-geometry convergence. Meep's 1D Ex/Hy channel is lifted to a diagonal 2x2 matrix by slab isotropy; the second polarization is not simulated independently here.",
+  "conventions": {
+    "time": "exp(-i omega t)",
+    "phase_reference": "physical slab faces",
+    "normalization": "empty-reference E-field subtraction for reflection; empty-exit division for transmission"
+  },
+  "physical": {
+    "index": 2.5,
+    "thickness": 0.43,
+    "wavelength": 1.0,
+    "exterior_index": 1.0
+  },
+  "settings": {
+    "pml": 0.6,
+    "gap": 0.4,
+    "padding": 0.4,
+    "after_sources": 40.0,
+    "gaussian_frequency": 1.0,
+    "gaussian_fwidth": 0.5,
+    "gaussian_cutoff": 5.0,
+    "eps_averaging": true,
+    "dft_decimation_factor": 1,
+    "explicit_zero_bloch_vector": true,
+    "length_rounding": "ceil((height+2*(gap+padding+pml))*resolution)/resolution"
+  },
+  "metric": "Maximum absolute entrywise error across the complex reflection and transmission matrices.",
+  "planned_amplitude_target": 0.002,
+  "analytic_reflection": [
+    [
+      [
+        -0.2556958455414317,
+        0.34609058805078385
+      ],
+      [
+        -0.0,
+        0.0
+      ]
+    ],
+    [
+      [
+        -0.0,
+        0.0
+      ],
+      [
+        -0.2556958455414317,
+        0.34609058805078385
+      ]
+    ]
+  ],
+  "analytic_transmission": [
+    [
+      [
+        0.7260285932128228,
+        0.5363985656887281
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.7260285932128228,
+        0.5363985656887281
+      ]
+    ]
+  ],
+  "refinement_ladder": [
+    {
+      "resolution": 20,
+      "courant": 0.5,
+      "reflection": [
+        [
+          [
+            -0.4058314360549261,
+            0.3566072827892987
+          ],
+          [
+            -0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            -0.0,
+            0.0
+          ],
+          [
+            -0.4058314360549261,
+            0.3566072827892987
+          ]
+        ]
+      ],
+      "transmission": [
+        [
+          [
+            0.5711844774217493,
+            0.617824006868963
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.5711844774217493,
+            0.617824006868963
+          ]
+        ]
+      ],
+      "reflection_error_max_entry": 0.15050347639526063,
+      "transmission_error_max_entry": 0.17494799989286888,
+      "max_complex_amplitude_error": 0.17494799989286888,
+      "target_passed": false,
+      "flux_matrix_defect": 0.00024590438768035643,
+      "columns": [
+        {
+          "polarization": "Ex",
+          "reference_fields": [
+            [
+              [
+                -0.18629347162560977,
+                -0.4536834064427755
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                -0.18864329961499413,
+                -0.45929897245028395
+              ]
+            ],
+            [
+              [
+                0.43261513889730857,
+                -0.23091095496291014
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.43811543249619894,
+                -0.23378695443950756
+              ]
+            ]
+          ],
+          "device_fields": [
+            [
+              [
+                -0.0010103089826239402,
+                -0.6430884573740563
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                -0.376283289245734,
+                -0.2674925416741536
+              ]
+            ],
+            [
+              [
+                -0.29502516911947363,
+                -0.28845608914375204
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                -0.2987281219146572,
+                -0.2921387930147401
+              ]
+            ]
+          ],
+          "reference_flux": [
+            0.24741838510091782,
+            0.24741838512469932
+          ],
+          "device_flux": [
+            -0.07223396712262965,
+            0.17516189135054322
+          ],
+          "reflectance": 0.291950685447917,
+          "transmittance": 0.7079582677829754,
+          "cell_length": 3.25,
+          "monitor_z": [
+            -0.615,
+            0.615
+          ],
+          "source_z": -0.815,
+          "final_time": 60.0,
+          "time_steps": 2400,
+          "dt": 0.025,
+          "reference_seconds": 0.057075437041930854,
+          "device_seconds": 0.03930787101853639
+        }
+      ]
+    },
+    {
+      "resolution": 40,
+      "courant": 0.5,
+      "reflection": [
+        [
+          [
+            -0.29265398447628316,
+            0.3542287469642139
+          ],
+          [
+            -0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            -0.0,
+            0.0
+          ],
+          [
+            -0.29265398447628316,
+            0.3542287469642139
+          ]
+        ]
+      ],
+      "transmission": [
+        [
+          [
+            0.6880498685589894,
+            0.5616545659948842
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.6880498685589894,
+            0.5616545659948842
+          ]
+        ]
+      ],
+      "reflection_error_max_entry": 0.03784354190648681,
+      "transmission_error_max_entry": 0.04560974761820375,
+      "max_complex_amplitude_error": 0.04560974761820375,
+      "target_passed": false,
+      "flux_matrix_defect": 1.0135763882788435e-05,
+      "columns": [
+        {
+          "polarization": "Ex",
+          "reference_fields": [
+            [
+              [
+                -0.17181826491507254,
+                -0.4672503314166881
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                -0.1723496500976901,
+                -0.4686928048962871
+              ]
+            ],
+            [
+              [
+                0.44336628631560954,
+                -0.22642075774436077
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.4447440420475473,
+                -0.22712216178595948
+              ]
+            ]
+          ],
+          "device_fields": [
+            [
+              [
+                -0.03296750105002856,
+                -0.649037165922376
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                -0.31163239912453233,
+                -0.2863419983273409
+              ]
+            ],
+            [
+              [
+                -0.35139654764535927,
+                -0.2683908476932906
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                -0.3524867144094367,
+                -0.26922574532127147
+              ]
+            ]
+          ],
+          "reference_flux": [
+            0.2491627078002091,
+            0.24916270779732838
+          ],
+          "device_flux": [
+            -0.05260525038204318,
+            0.19655660179427797
+          ],
+          "reflectance": 0.21112810519070396,
+          "transmittance": 0.7888684608218306,
+          "cell_length": 3.25,
+          "monitor_z": [
+            -0.615,
+            0.615
+          ],
+          "source_z": -0.815,
+          "final_time": 60.0,
+          "time_steps": 4800,
+          "dt": 0.0125,
+          "reference_seconds": 0.0698060899740085,
+          "device_seconds": 0.0694780129706487
+        }
+      ]
+    },
+    {
+      "resolution": 80,
+      "courant": 0.5,
+      "reflection": [
+        [
+          [
+            -0.26360691312706547,
+            0.3476674778265899
+          ],
+          [
+            -0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            -0.0,
+            0.0
+          ],
+          [
+            -0.26360691312706547,
+            0.3476674778265899
+          ]
+        ]
+      ],
+      "transmission": [
+        [
+          [
+            0.7178194395627404,
+            0.542562012999428
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.7178194395627404,
+            0.542562012999428
+          ]
+        ]
+      ],
+      "reflection_error_max_entry": 0.008066695216103481,
+      "transmission_error_max_entry": 0.010265392657002138,
+      "max_complex_amplitude_error": 0.010265392657002138,
+      "target_passed": false,
+      "flux_matrix_defect": 6.14403893107081e-07,
+      "columns": [
+        {
+          "polarization": "Ex",
+          "reference_fields": [
+            [
+              [
+                -0.16350999664738125,
+                -0.47187095416231983
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                -0.16363612853855025,
+                -0.47223487983156476
+              ]
+            ],
+            [
+              [
+                0.4479890823802928,
+                -0.2206880318503645
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.4483351636175308,
+                -0.2208584090849575
+              ]
+            ]
+          ],
+          "device_fields": [
+            [
+              [
+                -0.03525947307254893,
+                -0.64801711980278
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                -0.2919857980790165,
+                -0.2959526804876182
+              ]
+            ],
+            [
+              [
+                -0.3632699932684839,
+                -0.2644931301793465
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                -0.36355050910334724,
+                -0.2646975290119656
+              ]
+            ]
+          ],
+          "reference_flux": [
+            0.2499137592415634,
+            0.24991375924466736
+          ],
+          "device_flux": [
+            -0.04757396451229433,
+            0.20233974329721222
+          ],
+          "reflectance": 0.1903615257386047,
+          "transmittance": 0.809638268452119,
+          "cell_length": 3.2375,
+          "monitor_z": [
+            -0.615,
+            0.615
+          ],
+          "source_z": -0.815,
+          "final_time": 60.0,
+          "time_steps": 9600,
+          "dt": 0.00625,
+          "reference_seconds": 0.13251384405884892,
+          "device_seconds": 0.13335912802722305
+        }
+      ]
+    },
+    {
+      "resolution": 160,
+      "courant": 0.5,
+      "reflection": [
+        [
+          [
+            -0.2580464155610225,
+            0.3467767475256727
+          ],
+          [
+            -0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            -0.0,
+            0.0
+          ],
+          [
+            -0.2580464155610225,
+            0.3467767475256727
+          ]
+        ]
+      ],
+      "transmission": [
+        [
+          [
+            0.7236373012502184,
+            0.5380585469736986
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.7236373012502184,
+            0.5380585469736986
+          ]
+        ]
+      ],
+      "reflection_error_max_entry": 0.002448671934330673,
+      "transmission_error_max_entry": 0.0029109818132149775,
+      "max_complex_amplitude_error": 0.0029109818132149775,
+      "target_passed": false,
+      "flux_matrix_defect": 1.2643809179218766e-08,
+      "columns": [
+        {
+          "polarization": "Ex",
+          "reference_fields": [
+            [
+              [
+                -0.15909818998312444,
+                -0.4738694733121712
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                -0.15912883096405603,
+                -0.4739608194164136
+              ]
+            ],
+            [
+              [
+                0.45027376215042325,
+                -0.21706684430646273
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.4503606092342376,
+                -0.21710873050912619
+              ]
+            ]
+          ],
+          "device_fields": [
+            [
+              [
+                -0.03180754588436782,
+                -0.6484612638712403
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                -0.28644407735335936,
+                -0.2993353629908205
+              ]
+            ],
+            [
+              [
+                -0.36422851658408617,
+                -0.2655501290576197
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                -0.36429875294569874,
+                -0.26560136426483405
+              ]
+            ]
+          ],
+          "reference_flux": [
+            0.24994736225575231,
+            0.249947362255051
+          ],
+          "device_flux": [
+            -0.04670069227312712,
+            0.20324667890418216
+          ],
+          "reflectance": 0.1868421088810764,
+          "transmittance": 0.8131579268149485,
+          "cell_length": 3.23125,
+          "monitor_z": [
+            -0.615,
+            0.615
+          ],
+          "source_z": -0.815,
+          "final_time": 60.0,
+          "time_steps": 19200,
+          "dt": 0.003125,
+          "reference_seconds": 0.26350791100412607,
+          "device_seconds": 0.2625337589997798
+        }
+      ]
+    },
+    {
+      "resolution": 240,
+      "courant": 0.5,
+      "reflection": [
+        [
+          [
+            -0.25672627489901245,
+            0.34638592707003735
+          ],
+          [
+            -0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            -0.0,
+            0.0
+          ],
+          [
+            -0.25672627489901245,
+            0.34638592707003735
+          ]
+        ]
+      ],
+      "transmission": [
+        [
+          [
+            0.7249777252301327,
+            0.5371366143506954
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.7249777252301327,
+            0.5371366143506954
+          ]
+        ]
+      ],
+      "reflection_error_max_entry": 0.001071918745641607,
+      "transmission_error_max_entry": 0.0012841492687669554,
+      "max_complex_amplitude_error": 0.0012841492687669554,
+      "target_passed": true,
+      "flux_matrix_defect": 4.985340115384582e-08,
+      "columns": [
+        {
+          "polarization": "Ex",
+          "reference_fields": [
+            [
+              [
+                -0.15758551315921873,
+                -0.474453825275842
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                -0.15759898351084745,
+                -0.47449446840057025
+              ]
+            ],
+            [
+              [
+                0.4509975294677522,
+                -0.21573324327543209
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.4510361861388442,
+                -0.21575175869135987
+              ]
+            ]
+          ],
+          "device_fields": [
+            [
+              [
+                -0.030369278007640096,
+                -0.6484587223916702
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                -0.28482617220669065,
+                -0.3004746650826797
+              ]
+            ],
+            [
+              [
+                -0.3641436348574434,
+                -0.26622801375523003
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                -0.3641748359299081,
+                -0.2662508470016557
+              ]
+            ]
+          ],
+          "reference_flux": [
+            0.2499764518789369,
+            0.2499764518781747
+          ],
+          "device_flux": [
+            -0.04646852829876644,
+            0.2035079358504005
+          ],
+          "reflectance": 0.18589162278881793,
+          "transmittance": 0.814108426299208,
+          "cell_length": 3.2333333333333334,
+          "monitor_z": [
+            -0.615,
+            0.615
+          ],
+          "source_z": -0.815,
+          "final_time": 60.0,
+          "time_steps": 28800,
+          "dt": 0.0020833333333333333,
+          "reference_seconds": 0.37886098702438176,
+          "device_seconds": 0.3781486509833485
+        }
+      ]
+    }
+  ],
+  "observed_error_orders": [
+    1.939512078775302,
+    2.1515533746636133,
+    1.8182110812399725,
+    2.0184078711739706
+  ],
+  "matched_3d_comparisons": [
+    {
+      "source": "results/fdtd/slab_r20.json",
+      "sha256": "168a6573a48d39662b80974438635b98d2f340968e2c155e0c88e31af046f854",
+      "source_provenance": {
+        "meep_version": "1.35.1",
+        "single_precision": false,
+        "python": "3.12.16",
+        "numpy": "2.5.5",
+        "source_sha256": "2d4e692909856833e42835d2b85bd811f6714b107e29465d96342e9ebfad562a",
+        "cpu_affinity": [
+          0
+        ],
+        "engine": "Meep C++ FDTD, serial conda-forge build",
+        "time_convention": "exp(-i omega t)",
+        "phase_reference": "device bounding faces",
+        "periodic_directions": [
+          "x",
+          "y"
+        ],
+        "pml_direction": "z",
+        "material_model": "lossless nondispersive scalar dielectric in vacuum"
+      },
+      "source_settings": {
+        "resolution": 20,
+        "pml": 0.6,
+        "gap": 0.4,
+        "after_sources": 40.0,
+        "courant": 0.5,
+        "wavelength": 1.0
+      },
+      "resolution": 20,
+      "max_complex_amplitude_difference": 6.004449063730082e-16,
+      "comparison_tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "source": "results/fdtd/slab_r40.json",
+      "sha256": "d962df41a2240dd6daa9be9f111063cca0060ad0d1e159cd978fcee683818e2c",
+      "source_provenance": {
+        "meep_version": "1.35.1",
+        "single_precision": false,
+        "python": "3.12.16",
+        "numpy": "2.5.5",
+        "source_sha256": "2d4e692909856833e42835d2b85bd811f6714b107e29465d96342e9ebfad562a",
+        "cpu_affinity": [
+          0
+        ],
+        "engine": "Meep C++ FDTD, serial conda-forge build",
+        "time_convention": "exp(-i omega t)",
+        "phase_reference": "device bounding faces",
+        "periodic_directions": [
+          "x",
+          "y"
+        ],
+        "pml_direction": "z",
+        "material_model": "lossless nondispersive scalar dielectric in vacuum"
+      },
+      "source_settings": {
+        "resolution": 40,
+        "pml": 0.6,
+        "gap": 0.4,
+        "after_sources": 40.0,
+        "courant": 0.5,
+        "wavelength": 1.0
+      },
+      "resolution": 40,
+      "max_complex_amplitude_difference": 7.021666937153402e-16,
+      "comparison_tolerance": 1e-09,
+      "passed": true
+    }
+  ],
+  "courant_control": {
+    "result": {
+      "resolution": 160,
+      "courant": 0.25,
+      "reflection": [
+        [
+          [
+            -0.2581340785995562,
+            0.3467811113195767
+          ],
+          [
+            -0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            -0.0,
+            0.0
+          ],
+          [
+            -0.2581340785995562,
+            0.3467811113195767
+          ]
+        ]
+      ],
+      "transmission": [
+        [
+          [
+            0.72358163809182,
+            0.5380885431272587
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.72358163809182,
+            0.5380885431272587
+          ]
+        ]
+      ],
+      "reflection_error_max_entry": 0.0025341276271086967,
+      "transmission_error_max_entry": 0.00297382129707625,
+      "max_complex_amplitude_error": 0.00297382129707625,
+      "target_passed": false,
+      "flux_matrix_defect": 1.2630256141115408e-08,
+      "columns": [
+        {
+          "polarization": "Ex",
+          "reference_fields": [
+            [
+              [
+                -0.1567648817337635,
+                -0.47465282251435925
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                -0.15679507369542134,
+                -0.4747443216860088
+              ]
+            ],
+            [
+              [
+                0.4513625526466155,
+                -0.21480768172100156
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.4514496119262005,
+                -0.21484913316289422
+              ]
+            ]
+          ],
+          "device_fields": [
+            [
+              [
+                -0.028570762537564624,
+                -0.648620223336748
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                -0.285013969962175,
+                -0.30074337488183156
+              ]
+            ],
+            [
+              [
+                -0.3628682828193201,
+                -0.26739245239438747
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                -0.3629382584295639,
+                -0.2674440440994458
+              ]
+            ]
+          ],
+          "reference_flux": [
+            0.24995338452476323,
+            0.24995338452433308
+          ],
+          "device_flux": [
+            -0.046713884356599664,
+            0.20323950908732474
+          ],
+          "reflectance": 0.18689038536292216,
+          "transmittance": 0.8131096503217754,
+          "cell_length": 3.23125,
+          "monitor_z": [
+            -0.615,
+            0.615
+          ],
+          "source_z": -0.815,
+          "final_time": 60.0,
+          "time_steps": 38400,
+          "dt": 0.0015625,
+          "reference_seconds": 0.4832981040235609,
+          "device_seconds": 0.48344480199739337
+        }
+      ]
+    },
+    "max_complex_amplitude_change": 8.777158436649883e-05,
+    "comparison_resolution": 160,
+    "comparison_courant": 0.5,
+    "note": "The Courant change isolates a temporal-discretization contribution at fixed spatial grid."
+  },
+  "acceptance": {
+    "final_fresnel_target_passed": true,
+    "all_matched_3d_controls_passed": true,
+    "all_errors_decrease": true
+  },
+  "interpretation": "The high-index slab accumulates longitudinal numerical phase error. Small flux defects do not establish complex-amplitude accuracy; finer dz is required than for the initial patterned-fin comparison.",
+  "provenance": {
+    "python": "3.12.16",
+    "numpy": "2.5.5",
+    "meep": "1.35.1",
+    "single_precision": false,
+    "script_sha256": "a527d95f77c9ae417eafbf2a8611ac2e70bb16e0b16874362aee189b25c6f2de",
+    "fdtd_driver_sha256": "fb7e2bfeaaeb5822c9229d3ca395812440fe85d91206c83d32d5d25c787420c2",
+    "cpu_affinity": [
+      32
+    ],
+    "peak_process_rss_bytes": 694411264,
+    "elapsed_seconds": 2.7600535929668695,
+    "executed_script_sha256": "f8cf84e1f43fc2f6170eb894ab0fab59d016d0337457d23615ce2a459d7ae9fc",
+    "prose_only_hash_update": "After execution, corrected only the prior-attempt explanation: explicit zero Bloch vector matches the outer boundary specification. Current script_sha256 describes this prose-only revision; executed_script_sha256 retains the executed source digest. No simulation rerun or numerical changes."
+  },
+  "prior_attempts": [
+    {
+      "scope": "One-dimensional homogeneous-slab reduction using the same Meep engine; independent analytic Fresnel reference.",
+      "limitation": "This validates the longitudinal homogeneous control, not three-dimensional patterned-geometry convergence. Meep's 1D Ex/Hy channel is lifted to a diagonal 2x2 matrix by slab isotropy; the second polarization is not simulated independently here.",
+      "conventions": {
+        "time": "exp(-i omega t)",
+        "phase_reference": "physical slab faces",
+        "normalization": "empty-reference E-field subtraction for reflection; empty-exit division for transmission"
+      },
+      "physical": {
+        "index": 2.5,
+        "thickness": 0.43,
+        "wavelength": 1.0,
+        "exterior_index": 1.0
+      },
+      "settings": {
+        "pml": 0.6,
+        "gap": 0.4,
+        "padding": 0.4,
+        "after_sources": 40.0,
+        "gaussian_frequency": 1.0,
+        "gaussian_fwidth": 0.5,
+        "gaussian_cutoff": 5.0,
+        "eps_averaging": true,
+        "dft_decimation_factor": 1,
+        "length_rounding": "ceil((height+2*(gap+padding+pml))*resolution)/resolution"
+      },
+      "metric": "Maximum absolute entrywise error across the complex reflection and transmission matrices.",
+      "planned_amplitude_target": 0.002,
+      "analytic_reflection": [
+        [
+          [
+            -0.2556958455414317,
+            0.34609058805078385
+          ],
+          [
+            -0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            -0.0,
+            0.0
+          ],
+          [
+            -0.2556958455414317,
+            0.34609058805078385
+          ]
+        ]
+      ],
+      "analytic_transmission": [
+        [
+          [
+            0.7260285932128228,
+            0.5363985656887281
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.7260285932128228,
+            0.5363985656887281
+          ]
+        ]
+      ],
+      "refinement_ladder": [
+        {
+          "resolution": 20,
+          "courant": 0.5,
+          "reflection": [
+            [
+              [
+                -0.40583151726498373,
+                0.35660712266537553
+              ],
+              [
+                -0.0,
+                0.0
+              ]
+            ],
+            [
+              [
+                -0.0,
+                0.0
+              ],
+              [
+                -0.40583151726498373,
+                0.35660712266537553
+              ]
+            ]
+          ],
+          "transmission": [
+            [
+              [
+                0.5711843463544853,
+                0.6178241067260883
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.5711843463544853,
+                0.6178241067260883
+              ]
+            ]
+          ],
+          "reflection_error_max_entry": 0.15050354621796153,
+          "transmission_error_max_entry": 0.17494816237489483,
+          "max_complex_amplitude_error": 0.17494816237489483,
+          "target_passed": false,
+          "flux_matrix_defect": 0.00024600992532042607,
+          "columns": [
+            {
+              "polarization": "Ex",
+              "reference_fields": [
+                [
+                  [
+                    -0.1862935071222213,
+                    -0.45368345388604153
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    -0.18864335925009787,
+                    -0.4592989278318526
+                  ]
+                ],
+                [
+                  [
+                    0.4326150914906968,
+                    -0.23091101832457853
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.43811547430505177,
+                    -0.2337869857205023
+                  ]
+                ]
+              ],
+              "device_fields": [
+                [
+                  [
+                    -0.0010102828898669938,
+                    -0.6430884572653905
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    -0.37628329092310475,
+                    -0.26749254673270695
+                  ]
+                ],
+                [
+                  [
+                    -0.29502514619811004,
+                    -0.28845608718203863
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    -0.298728123764397,
+                    -0.29213879399265297
+                  ]
+                ]
+              ],
+              "reference_flux": [
+                0.24741840476462662,
+                0.24741840478840904
+              ],
+              "device_flux": [
+                -0.07223394912723934,
+                0.17516188465244464
+              ],
+              "reflectance": 0.29195058951235553,
+              "transmittance": 0.7079581844456648,
+              "cell_length": 3.25,
+              "monitor_z": [
+                -0.615,
+                0.615
+              ],
+              "source_z": -0.815,
+              "final_time": 60.0,
+              "time_steps": 2400,
+              "dt": 0.025,
+              "reference_seconds": 0.05320071603637189,
+              "device_seconds": 0.036259835003875196
+            }
+          ]
+        },
+        {
+          "resolution": 40,
+          "courant": 0.5,
+          "reflection": [
+            [
+              [
+                -0.29265403543731255,
+                0.354228689812894
+              ],
+              [
+                -0.0,
+                0.0
+              ]
+            ],
+            [
+              [
+                -0.0,
+                0.0
+              ],
+              [
+                -0.29265403543731255,
+                0.354228689812894
+              ]
+            ]
+          ],
+          "transmission": [
+            [
+              [
+                0.6880497732966394,
+                0.561654602288515
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.6880497732966394,
+                0.561654602288515
+              ]
+            ]
+          ],
+          "reflection_error_max_entry": 0.037843579385021836,
+          "transmission_error_max_entry": 0.04560984703938024,
+          "max_complex_amplitude_error": 0.04560984703938024,
+          "target_passed": false,
+          "flux_matrix_defect": 1.0278575263629264e-05,
+          "columns": [
+            {
+              "polarization": "Ex",
+              "reference_fields": [
+                [
+                  [
+                    -0.17181827050040271,
+                    -0.4672503562120647
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    -0.17234967215579639,
+                    -0.4686927999275457
+                  ]
+                ],
+                [
+                  [
+                    0.44336628073027856,
+                    -0.2264207825397368
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.44474406410565354,
+                    -0.2271221667547002
+                  ]
+                ]
+              ],
+              "device_fields": [
+                [
+                  [
+                    -0.03296747195746776,
+                    -0.649037171532571
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    -0.3116323988747044,
+                    -0.28634199703181024
+                  ]
+                ],
+                [
+                  [
+                    -0.35139651855279813,
+                    -0.2683908533034854
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    -0.35248671465926645,
+                    -0.2692257466168026
+                  ]
+                ]
+              ],
+              "reference_flux": [
+                0.2491627218838513,
+                0.2491627218809711
+              ],
+              "device_flux": [
+                -0.052605247943012315,
+                0.19655659346696125
+              ],
+              "reflectance": 0.211128083468018,
+              "transmittance": 0.7888683828107296,
+              "cell_length": 3.25,
+              "monitor_z": [
+                -0.615,
+                0.615
+              ],
+              "source_z": -0.815,
+              "final_time": 60.0,
+              "time_steps": 4800,
+              "dt": 0.0125,
+              "reference_seconds": 0.06343304901383817,
+              "device_seconds": 0.06327754992526025
+            }
+          ]
+        },
+        {
+          "resolution": 80,
+          "courant": 0.5,
+          "reflection": [
+            [
+              [
+                -0.2636069539883245,
+                0.3476674295446049
+              ],
+              [
+                -0.0,
+                0.0
+              ]
+            ],
+            [
+              [
+                -0.0,
+                0.0
+              ],
+              [
+                -0.2636069539883245,
+                0.3476674295446049
+              ]
+            ]
+          ],
+          "transmission": [
+            [
+              [
+                0.7178193581460751,
+                0.5425620426152095
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.7178193581460751,
+                0.5425620426152095
+              ]
+            ]
+          ],
+          "reflection_error_max_entry": 0.008066725850996447,
+          "transmission_error_max_entry": 0.01026547554691876,
+          "max_complex_amplitude_error": 0.01026547554691876,
+          "target_passed": false,
+          "flux_matrix_defect": 7.512681634599563e-07,
+          "columns": [
+            {
+              "polarization": "Ex",
+              "reference_fields": [
+                [
+                  [
+                    -0.1635099997976292,
+                    -0.4718709753413566
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    -0.1636361487887209,
+                    -0.47223487681947884
+                  ]
+                ],
+                [
+                  [
+                    0.4479890790035713,
+                    -0.22068805455197865
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.44833518214196166,
+                    -0.22085841184035004
+                  ]
+                ]
+              ],
+              "device_fields": [
+                [
+                  [
+                    -0.03525944855268112,
+                    -0.6480171236763368
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    -0.29198579826521925,
+                    -0.2959526792814005
+                  ]
+                ],
+                [
+                  [
+                    -0.3632699695505349,
+                    -0.26449313350471115
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    -0.36355050985413495,
+                    -0.2646975315888552
+                  ]
+                ]
+              ],
+              "reference_flux": [
+                0.2499137716644182,
+                0.24991377166752263
+              ],
+              "device_flux": [
+                -0.04757396211868357,
+                0.20233973650026027
+              ],
+              "reflectance": 0.19036150669826002,
+              "transmittance": 0.809638201008973,
+              "cell_length": 3.2375,
+              "monitor_z": [
+                -0.615,
+                0.615
+              ],
+              "source_z": -0.815,
+              "final_time": 60.0,
+              "time_steps": 9600,
+              "dt": 0.00625,
+              "reference_seconds": 0.12054979603271931,
+              "device_seconds": 0.12279002892319113
+            }
+          ]
+        },
+        {
+          "resolution": 160,
+          "courant": 0.5,
+          "reflection": [
+            [
+              [
+                -0.2580464563808961,
+                0.3467767047847116
+              ],
+              [
+                -0.0,
+                0.0
+              ]
+            ],
+            [
+              [
+                -0.0,
+                0.0
+              ],
+              [
+                -0.2580464563808961,
+                0.3467767047847116
+              ]
+            ]
+          ],
+          "transmission": [
+            [
+              [
+                0.7236372239095551,
+                0.5380585759282165
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.7236372239095551,
+                0.5380585759282165
+              ]
+            ]
+          ],
+          "reflection_error_max_entry": 0.0024486991426435627,
+          "transmission_error_max_entry": 0.002911061857779235,
+          "max_complex_amplitude_error": 0.002911061857779235,
+          "target_passed": false,
+          "flux_matrix_defect": 1.1371760746176757e-07,
+          "columns": [
+            {
+              "polarization": "Ex",
+              "reference_fields": [
+                [
+                  [
+                    -0.1590981927422237,
+                    -0.47386949285184865
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    -0.15912884889477785,
+                    -0.4739608168845063
+                  ]
+                ],
+                [
+                  [
+                    0.45027375929406477,
+                    -0.21706686453492757
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.4503606263838273,
+                    -0.21710873293073374
+                  ]
+                ]
+              ],
+              "device_fields": [
+                [
+                  [
+                    -0.03180752183227344,
+                    -0.6484612681053052
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    -0.286444077242533,
+                    -0.29933536129428895
+                  ]
+                ],
+                [
+                  [
+                    -0.3642284929266985,
+                    -0.26555013301171165
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    -0.3642987535323339,
+                    -0.26560136663215494
+                  ]
+                ]
+              ],
+              "reference_flux": [
+                0.24994737361037153,
+                0.24994737360967145
+              ],
+              "device_flux": [
+                -0.04670069057124536,
+                0.20324667217741596
+              ],
+              "reflectance": 0.18684209358424528,
+              "transmittance": 0.8131578629620437,
+              "cell_length": 3.23125,
+              "monitor_z": [
+                -0.615,
+                0.615
+              ],
+              "source_z": -0.815,
+              "final_time": 60.0,
+              "time_steps": 19200,
+              "dt": 0.003125,
+              "reference_seconds": 0.24086593301035464,
+              "device_seconds": 0.24031647702213377
+            }
+          ]
+        },
+        {
+          "resolution": 240,
+          "courant": 0.5,
+          "reflection": [
+            [
+              [
+                -0.2567263158285396,
+                0.34638588615768545
+              ],
+              [
+                -0.0,
+                0.0
+              ]
+            ],
+            [
+              [
+                -0.0,
+                0.0
+              ],
+              [
+                -0.2567263158285396,
+                0.34638588615768545
+              ]
+            ]
+          ],
+          "transmission": [
+            [
+              [
+                0.7249776480288118,
+                0.5371366416372492
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.7249776480288118,
+                0.5371366416372492
+              ]
+            ]
+          ],
+          "reflection_error_max_entry": 0.001071946819833849,
+          "transmission_error_max_entry": 0.0012842281283249614,
+          "max_complex_amplitude_error": 0.0012842281283249614,
+          "target_passed": true,
+          "flux_matrix_defect": 7.735907939409267e-08,
+          "columns": [
+            {
+              "polarization": "Ex",
+              "reference_fields": [
+                [
+                  [
+                    -0.15758551537638144,
+                    -0.47445384415399283
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    -0.15759900015837014,
+                    -0.47449446644538756
+                  ]
+                ],
+                [
+                  [
+                    0.45099752725059,
+                    -0.21573326215358213
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.45103620278636963,
+                    -0.21575176064654308
+                  ]
+                ]
+              ],
+              "device_fields": [
+                [
+                  [
+                    -0.03036925355413335,
+                    -0.6484587264500052
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    -0.2848261718546326,
+                    -0.30047466296134934
+                  ]
+                ],
+                [
+                  [
+                    -0.36414361040393384,
+                    -0.266228017813581
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    -0.36417483628196645,
+                    -0.2662508491229862
+                  ]
+                ]
+              ],
+              "reference_flux": [
+                0.2499764628823795,
+                0.24997646288161796
+              ],
+              "device_flux": [
+                -0.04646852697926856,
+                0.20350792871810405
+              ],
+              "reflectance": 0.18589160932776788,
+              "transmittance": 0.8141083619319787,
+              "cell_length": 3.2333333333333334,
+              "monitor_z": [
+                -0.615,
+                0.615
+              ],
+              "source_z": -0.815,
+              "final_time": 60.0,
+              "time_steps": 28800,
+              "dt": 0.0020833333333333333,
+              "reference_seconds": 0.35289537301287055,
+              "device_seconds": 0.3468932480318472
+            }
+          ]
+        }
+      ],
+      "observed_error_orders": [
+        1.9395102738536463,
+        2.1515448702043427,
+        1.8181830606325367,
+        2.018324236335
+      ],
+      "matched_3d_comparisons": [
+        {
+          "source": "results/fdtd/slab_r20.json",
+          "sha256": "168a6573a48d39662b80974438635b98d2f340968e2c155e0c88e31af046f854",
+          "source_provenance": {
+            "meep_version": "1.35.1",
+            "single_precision": false,
+            "python": "3.12.16",
+            "numpy": "2.5.5",
+            "source_sha256": "2d4e692909856833e42835d2b85bd811f6714b107e29465d96342e9ebfad562a",
+            "cpu_affinity": [
+              0
+            ],
+            "engine": "Meep C++ FDTD, serial conda-forge build",
+            "time_convention": "exp(-i omega t)",
+            "phase_reference": "device bounding faces",
+            "periodic_directions": [
+              "x",
+              "y"
+            ],
+            "pml_direction": "z",
+            "material_model": "lossless nondispersive scalar dielectric in vacuum"
+          },
+          "source_settings": {
+            "resolution": 20,
+            "pml": 0.6,
+            "gap": 0.4,
+            "after_sources": 40.0,
+            "courant": 0.5,
+            "wavelength": 1.0
+          },
+          "resolution": 20,
+          "max_complex_amplitude_difference": 1.7954036966214426e-07,
+          "comparison_tolerance": 1e-09,
+          "passed": false
+        },
+        {
+          "source": "results/fdtd/slab_r40.json",
+          "sha256": "d962df41a2240dd6daa9be9f111063cca0060ad0d1e159cd978fcee683818e2c",
+          "source_provenance": {
+            "meep_version": "1.35.1",
+            "single_precision": false,
+            "python": "3.12.16",
+            "numpy": "2.5.5",
+            "source_sha256": "2d4e692909856833e42835d2b85bd811f6714b107e29465d96342e9ebfad562a",
+            "cpu_affinity": [
+              0
+            ],
+            "engine": "Meep C++ FDTD, serial conda-forge build",
+            "time_convention": "exp(-i omega t)",
+            "phase_reference": "device bounding faces",
+            "periodic_directions": [
+              "x",
+              "y"
+            ],
+            "pml_direction": "z",
+            "material_model": "lossless nondispersive scalar dielectric in vacuum"
+          },
+          "source_settings": {
+            "resolution": 40,
+            "pml": 0.6,
+            "gap": 0.4,
+            "after_sources": 40.0,
+            "courant": 0.5,
+            "wavelength": 1.0
+          },
+          "resolution": 40,
+          "max_complex_amplitude_difference": 1.0194186019812296e-07,
+          "comparison_tolerance": 1e-09,
+          "passed": false
+        }
+      ],
+      "courant_control": {
+        "result": {
+          "resolution": 160,
+          "courant": 0.25,
+          "reflection": [
+            [
+              [
+                -0.2581341193669095,
+                0.3467810685828519
+              ],
+              [
+                -0.0,
+                0.0
+              ]
+            ],
+            [
+              [
+                -0.0,
+                0.0
+              ],
+              [
+                -0.2581341193669095,
+                0.3467810685828519
+              ]
+            ]
+          ],
+          "transmission": [
+            [
+              [
+                0.7235815608049732,
+                0.5380885720443249
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.7235815608049732,
+                0.5380885720443249
+              ]
+            ]
+          ],
+          "reflection_error_max_entry": 0.0025341552070019435,
+          "transmission_error_max_entry": 0.0029739013243589288,
+          "max_complex_amplitude_error": 0.0029739013243589288,
+          "target_passed": false,
+          "flux_matrix_defect": 1.1368798295725713e-07,
+          "columns": [
+            {
+              "polarization": "Ex",
+              "reference_fields": [
+                [
+                  [
+                    -0.15676488439077904,
+                    -0.4746528420578801
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    -0.15679509163135857,
+                    -0.47474431924755267
+                  ]
+                ],
+                [
+                  [
+                    0.45136254989592767,
+                    -0.21480770195352125
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.45144962908083935,
+                    -0.21484913549513188
+                  ]
+                ]
+              ],
+              "device_fields": [
+                [
+                  [
+                    -0.02857073848526494,
+                    -0.6486202274399029
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    -0.2850139698608754,
+                    -0.300743373188899
+                  ]
+                ],
+                [
+                  [
+                    -0.36286825916279,
+                    -0.2673924562199105
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    -0.3629382590027482,
+                    -0.26744404646505293
+                  ]
+                ]
+              ],
+              "reference_flux": [
+                0.24995339587542584,
+                0.24995339587499588
+              ],
+              "device_flux": [
+                -0.0467138826523996,
+                0.20323950236418659
+              ],
+              "reflectance": 0.18689037005794995,
+              "transmittance": 0.8131095864999915,
+              "cell_length": 3.23125,
+              "monitor_z": [
+                -0.615,
+                0.615
+              ],
+              "source_z": -0.815,
+              "final_time": 60.0,
+              "time_steps": 38400,
+              "dt": 0.0015625,
+              "reference_seconds": 0.44371983397286385,
+              "device_seconds": 0.44599537702742964
+            }
+          ]
+        },
+        "max_complex_amplitude_change": 8.777153212169375e-05,
+        "comparison_resolution": 160,
+        "comparison_courant": 0.5,
+        "note": "The Courant change isolates a temporal-discretization contribution at fixed spatial grid."
+      },
+      "acceptance": {
+        "final_fresnel_target_passed": true,
+        "all_matched_3d_controls_passed": false,
+        "all_errors_decrease": true
+      },
+      "interpretation": "The high-index slab accumulates longitudinal numerical phase error. Small flux defects do not establish complex-amplitude accuracy; finer dz is required than for the initial patterned-fin comparison.",
+      "provenance": {
+        "python": "3.12.16",
+        "numpy": "2.5.5",
+        "meep": "1.35.1",
+        "single_precision": false,
+        "script_sha256": "6249c6c5dbfd821285330650a33911488258b1c77d98a78a50fe1f4501b4a7af",
+        "fdtd_driver_sha256": "fb7e2bfeaaeb5822c9229d3ca395812440fe85d91206c83d32d5d25c787420c2",
+        "cpu_affinity": [
+          32
+        ],
+        "peak_process_rss_bytes": 694411264,
+        "elapsed_seconds": 2.5397063550772145
+      },
+      "superseded_reason": "The first 1D construction omitted the explicit zero Bloch vector used by the 3D driver. Adding it matches the outer boundary specification used by the 3D driver and restores roundoff-level 1D/3D agreement. The original 1e-9 comparison tolerance is unchanged."
+    }
+  ]
+}
