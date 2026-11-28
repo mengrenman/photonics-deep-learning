@@ -8,7 +8,7 @@ The repository has two parts so far:
   differentiable 2-D forward model and Markov chain Monte Carlo that put uncertainties on the
   reconstruction of a scatterer's permittivity. Most of this README describes it.
 - **Exploratory notebooks** in [`notebooks/`](notebooks/README.md), one folder per topic, listed
-  by theme under [Notebooks](#notebooks) below.
+  by theme under [Table of contents](#table-of-contents) below.
 
 Deep learning is, so far, an object of study rather than a tool: the testbed follows a chapter of a
 book on AI and deep learning in electromagnetics, and [results/SPAN_TEST.md](results/SPAN_TEST.md)
@@ -16,7 +16,7 @@ tests that chapter's network-based reconstruction. No network is trained in the 
 learned priors and a neural surrogate for the forward model are among the later milestones in
 [docs/DESIGN.md](docs/DESIGN.md), section 10.
 
-## Notebooks
+## Table of contents
 
 One folder per topic under [`notebooks/`](notebooks/README.md), grouped here by theme. Each folder's
 README gives the reading order, the main findings and the known limits, and
