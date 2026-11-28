@@ -7,8 +7,9 @@ Each topic folder notebooks/<topic>/ has a README whose first table lists its no
     | 01 | `01_some_stem` | The question the notebook asks | ... | ... |
 
 This script reads those tables and writes, between the marker comments below, a themed table of contents:
-a compact one (topics and notebook links) in the top-level README.md and a full one (with each notebook's
-question) in notebooks/README.md. Topics are grouped by the themes in THEMES; a topic folder that does not
+a book-style one in the top-level README.md (themes as parts, topics as numbered chapters, each notebook
+on its own line under the title of its first heading) and a full one (with each notebook's question) in
+notebooks/README.md. Topics are grouped by the themes in THEMES; a topic folder that does not
 exist in this checkout is skipped, and a topic folder missing from TOPICS is an error.
 
     python scripts/notebook_toc.py           # rewrite both tables of contents
@@ -18,6 +19,7 @@ The check also fails if a listed notebook does not exist or a notebook in a topi
 """
 
 import argparse
+import json
 import pathlib
 import re
 import sys
@@ -125,11 +127,6 @@ def topics_present():
     return [(theme, [t for t in ts if t in folders]) for theme, ts in THEMES if any(t in folders for t in ts)]
 
 
-def label(stem):
-    """'02_transformation_optics_cylindrical_cloak' -> '02 transformation optics cylindrical cloak'."""
-    return stem.replace("_", " ")
-
-
 def toc_full():
     """The table of contents for notebooks/README.md: themes, topics with summaries, notebooks with questions."""
     out = []
@@ -144,17 +141,52 @@ def toc_full():
     return "\n".join(out).rstrip("\n")
 
 
+# LaTeX in notebook titles, spelled out for link text (GitHub does not render math inside a link).
+TITLE_MATH = {r"$\Omega d$": "Ωd"}
+
+
+def notebook_title(folder, stem):
+    """The notebook's title: the first '# ' heading of its first markdown cell, without LaTeX."""
+    path = NOTEBOOKS / folder / f"{stem}.ipynb"
+    cells = json.loads(path.read_text(encoding="utf-8"))["cells"]
+    source = next(("".join(c["source"]) for c in cells if c["cell_type"] == "markdown"), "")
+    heading = next((l[2:].strip() for l in source.splitlines() if l.startswith("# ")), None)
+    if not heading:
+        raise TocError(f"{path.relative_to(ROOT)}: the first markdown cell has no '# ' title")
+    for tex, text in TITLE_MATH.items():
+        heading = heading.replace(tex, text)
+    if "$" in heading or "[" in heading or "]" in heading:
+        raise TocError(f"{path.relative_to(ROOT)}: title has math or brackets the TOC cannot show "
+                       f"(add it to TITLE_MATH): {heading}")
+    return heading
+
+
+def roman(n):
+    """1 -> 'I', 4 -> 'IV', ..., up to 39."""
+    numerals = [(10, "X"), (9, "IX"), (5, "V"), (4, "IV"), (1, "I")]
+    out = ""
+    for value, symbol in numerals:
+        while n >= value:
+            out, n = out + symbol, n - value
+    return out
+
+
 def toc_compact():
-    """The table of contents for README.md: themes, topics, and links to their notebooks."""
-    out = []
-    for theme, folders in topics_present():
-        out += [f"**{theme}**", ""]
+    """The table of contents for README.md, laid out like a book's: the themes as parts, the topics as
+    chapters numbered through the whole list, and each notebook on its own line as a numbered section with
+    its title. Lines of a chapter are joined by hard line breaks and indented with em spaces, so GitHub
+    shows them without bullets."""
+    out, chapter = [], 0
+    for part, (theme, folders) in enumerate(topics_present(), start=1):
+        out += [f"### Part {roman(part)}. {theme}", ""]
         for folder in folders:
+            chapter += 1
             title, _ = TOPICS[folder]
-            rows = read_table(folder)
-            links = ", ".join(f"[{label(stem)}](notebooks/{folder}/{stem}.ipynb)" for _, stem, _ in rows)
-            out.append(f"- [{title}](notebooks/{folder}/README.md) ({len(rows)} notebooks): {links}")
-        out.append("")
+            lines = [f"**{chapter}&ensp;[{title}](notebooks/{folder}/README.md)**"]
+            for num, stem, _ in read_table(folder):
+                lines.append(f"&emsp;{chapter}.{int(num)}&ensp;"
+                             f"[{notebook_title(folder, stem)}](notebooks/{folder}/{stem}.ipynb)")
+            out += ["\\\n".join(lines), ""]
     return "\n".join(out).rstrip("\n")
 
 
