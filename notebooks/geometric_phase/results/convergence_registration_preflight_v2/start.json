@@ -1,0 +1,34 @@
+{
+  "started_utc": "2026-11-29T17:23:44.515806+00:00",
+  "source_sha256": "ed129d95669185f91a21deea594dc4b8c5b831fae6b60bbf785d361567102146",
+  "driver_sha256": "d5bf5ef89f4151e26fa78dfcff30063703e97eeca7075655aacd37f935df9078",
+  "cases": {},
+  "executions": [],
+  "comparisons": [],
+  "declared_cases": [
+    "r40_minus_super",
+    "r40_minus_primitive",
+    "r40_plus_super",
+    "r40_plus_primitive",
+    "r60_minus_super",
+    "r60_minus_primitive",
+    "r60_plus_super",
+    "r60_plus_primitive"
+  ],
+  "coordinate_tolerance": 1e-12,
+  "material_tolerance": 1e-12,
+  "resource_policy": {
+    "cpu": 62,
+    "concurrent_children": 1,
+    "address_space_bytes": 2147483648,
+    "case_wall_seconds": 600,
+    "minimum_host_reserve_bytes": 68719476736
+  },
+  "scope": "Zero-step serial native coordinate/material registration on seven finite planes per electric row.",
+  "limitations": [
+    "No scattering, full-volume, or MPI equivalence is certified.",
+    "Both translation signs are predeclared; placement is not selected by scattering agreement.",
+    "Frozen production driver uses PML thickness 2, R_asymptotic 1e-30, and pulse width .05; no fields advance.",
+    "Physical axes follow the native integer mapping verified by the frozen initialization API."
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "timestamp_utc": "2026-11-29T17:22:44.881452+00:00",
+  "command": [
+    "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+    "-B",
+    "-m",
+    "pytest",
+    "--noconftest",
+    "-q",
+    "tests/test_geometric_phase_fdtd_convergence.py",
+    "tests/test_geometric_phase_fdtd_convergence_v2.py"
+  ],
+  "cwd": "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase",
+  "returncode": 0,
+  "stdout": ".....................................................................    [100%]\n69 passed in 1.45s\n\nElapsed run time = 0.5503 s\n",
+  "stderr": "",
+  "captured_tool_chunk": "0c67b9",
+  "affinity": [
+    1
+  ],
+  "python": "3.12.16",
+  "meep": "1.35.1",
+  "numpy": "2.5.5",
+  "pytest": "9.2.0",
+  "environment": {
+    "PYTHONPATH": "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/src",
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1"
+  },
+  "source_sha256": {
+    "notebooks/geometric_phase/fdtd_convergence_v2.py": "d5bf5ef89f4151e26fa78dfcff30063703e97eeca7075655aacd37f935df9078",
+    "notebooks/geometric_phase/campaigns/convergence_slab_reference_v2.py": "6424e143a83a084132175dc87cb4ba70773aabadb956e3d0eee89c1309a460f9",
+    "tests/test_geometric_phase_fdtd_convergence_v2.py": "c13cc29849a290aec325cb8175eede945c895264c16955922c1b8545d3a9eace",
+    "tests/test_geometric_phase_fdtd_convergence.py": "d803c270682a8df9f551d43be30811bac2015357d2e57961ec1dd3fe1a6b13df",
+    "notebooks/geometric_phase/campaigns/snapshots/convergence_v1/fdtd_convergence.py": "434f453ccd53a0f16692a4ff4812b470d2d3f362b9b53edcdac0bd02cf7bd575"
+  },
+  "test_count": 69,
+  "scope": "No grids were initialized or fields advanced. Existing49 tests plus20v2 tests include shared PML factories, default compatibility, phase extraction, CLI settings and source provenance.",
+  "development_test_note": "The first v2 test run had18passes/2failures because the test inspected a nonexistent GaussianSource.fwidth attribute. The test was corrected to the public width attribute; numerical code was unchanged by that correction."
+}

@@ -1,0 +1,323 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-11-29T18:10:43.503102+00:00",
+  "purpose": "Preserve a completed bounded read-only diagnosis; this receipt performs no further profiling.",
+  "observation_time_note": "Recorded from tool outputs during the active November30 preflight; creation time is later than the observations. No finer observation timestamp was collected.",
+  "scope": {
+    "service": "photonics-convergence-production-preflight-20261130-v2.service",
+    "cgroup": "/user.slice/user-1000.slice/user@1000.service/app.slice/photonics-convergence-production-preflight-20261130-v2.service",
+    "ownership": "PIDs were enumerated only from this cgroup and their /proc/PID/cgroup membership was rechecked. The two-second sample selected Python executables running fdtd_convergence_v2.py, excluding the MPI launcher.",
+    "rank_pids": [
+      2506914,
+      2506915,
+      2506916,
+      2506917,
+      2506918,
+      2506919,
+      2506920,
+      2506921,
+      2506922,
+      2506923,
+      2506924,
+      2506925,
+      2506926,
+      2506927,
+      2506928,
+      2506929,
+      2506930,
+      2506931,
+      2506932,
+      2506933,
+      2506934,
+      2506935,
+      2506936,
+      2506937,
+      2506938,
+      2506939,
+      2506940,
+      2506941,
+      2506942,
+      2506943,
+      2506944,
+      2506945,
+      2506946,
+      2506947,
+      2506948,
+      2506949,
+      2506950,
+      2506951,
+      2506952,
+      2506953,
+      2506954,
+      2506955,
+      2506956,
+      2506957,
+      2506958,
+      2506959,
+      2506960,
+      2506961,
+      2506962,
+      2506963,
+      2506964,
+      2506965,
+      2506966,
+      2506967,
+      2506968,
+      2506969,
+      2506970,
+      2506971,
+      2506972,
+      2506973,
+      2506974,
+      2506975,
+      2506976,
+      2506977
+    ],
+    "single_rank_inspection_pid": 2506914,
+    "diagnostic_cpu_affinity": [
+      127
+    ],
+    "no_process_signals_sent": true,
+    "no_debugger_or_strace_attach": true,
+    "no_environment_or_kernel_settings_changed": true,
+    "no_new_field_jobs": true
+  },
+  "service_snapshot": {
+    "active_state": "active",
+    "sub_state": "running",
+    "main_pid": 2503847,
+    "exec_start_local": "2026-11-30 01:49:36 +08",
+    "memory_current_bytes": 8569778176,
+    "cpu_usage_nanoseconds": 64975094654000
+  },
+  "meep_build": {
+    "name": "pymeep",
+    "version": "1.35.1",
+    "build": "mpi_mpich_py312hb754349_0",
+    "build_number": 0,
+    "package_sha256": "54e88cae337c5ba5d1d0d61087f1ba248bfcc4c0f71554b2798fa395cdef0620",
+    "library": "/home/mengren/anaconda3/envs/photonics-meep-mpi/lib/libmeep.so",
+    "library_sha256": "9d4ef98b5fc487cecefbfd716c09278b0b5956cd88fa7537094b4315cdb82141",
+    "configure_command": "./configure --prefix=\"${PREFIX}\" --with-libctl=no ${WITH_MPI} || cat config.log",
+    "mpi_selection": "WITH_MPI=\"--with-mpi\" for the MPI package",
+    "openmp_configure_flag_present": false,
+    "openmp_undefined_symbols": [],
+    "openmp_runtime_dependencies": [],
+    "active_rank_openmp_runtime_mappings": [],
+    "selected_active_library_mappings": [
+      "/home/mengren/anaconda3/envs/photonics-meep-mpi/lib/libmeep.so.39.0.1",
+      "/home/mengren/anaconda3/envs/photonics-meep-mpi/lib/libmpi.so.12.5.2",
+      "/home/mengren/anaconda3/envs/photonics-meep-mpi/lib/libucp.so.0.0.0",
+      "/home/mengren/anaconda3/envs/photonics-meep-mpi/lib/libucs.so.0.0.0"
+    ],
+    "conclusion": "The installed engine was built with MPI without OpenMP. OMP_NUM_THREADS alone cannot enable Meep OpenMP field updates in this build. This is build/binary evidence, not a hybrid performance benchmark."
+  },
+  "source_evidence_sha256": {
+    "/home/mengren/anaconda3/pkgs/pymeep-1.35.1-mpi_mpich_py312hb754349_0/info/recipe/build.sh": "89565e4ac63b386b542d7b2536e6caa690f6967b3d8d68ad451f6d112b711f92",
+    "/home/mengren/anaconda3/pkgs/pymeep-1.35.1-mpi_mpich_py312hb754349_0/info/recipe/meta.yaml": "59d64ad7d1c46ec985de0da7faffb2b05a8846a71e1c2fa90cfd0a1b665f00d5",
+    "/home/mengren/anaconda3/envs/photonics-meep-mpi/conda-meta/pymeep-1.35.1-mpi_mpich_py312hb754349_0.json": "9ce796137b235ef116c4d3f3ea1ee0a8367ccde9f6a7d78c9b11fc69f67c8b60",
+    "/home/mengren/anaconda3/envs/photonics-meep-mpi/include/meep/meep-config.h": "a17766424ce590e81a34d90a75c279c717eb8db2d8476551b98e273a0cb4f040",
+    "/home/mengren/anaconda3/envs/photonics-meep-mpi/lib/pkgconfig/meep.pc": "0cb665e2e7e4aa71230f74ca4037096919060cea9e14df156474f89ddcf9aab9"
+  },
+  "profiling_permissions": {
+    "available_tools": [
+      "/usr/bin/perf",
+      "/usr/bin/strace",
+      "/usr/bin/gdb",
+      "/usr/bin/ldd",
+      "/usr/bin/readelf",
+      "/usr/bin/nm"
+    ],
+    "perf_event_paranoid": 4,
+    "ptrace_scope": 1,
+    "effective_capabilities_hex": "0000000000000000",
+    "CAP_SYS_PTRACE": false,
+    "CAP_SYS_ADMIN": false,
+    "CAP_PERFMON": false,
+    "perf_attempt": {
+      "command": [
+        "/usr/bin/perf",
+        "stat",
+        "-e",
+        "task-clock,context-switches,cpu-migrations,page-faults",
+        "-p",
+        "2506914",
+        "--",
+        "sleep",
+        "1"
+      ],
+      "ownership_assertion": "The target /proc/2506914/cgroup was exactly 0::/user.slice/user-1000.slice/user@1000.service/app.slice/photonics-convergence-production-preflight-20261130-v2.service",
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "Error:\nNo supported events found.\nAccess to performance monitoring and observability operations is limited.\nConsider adjusting /proc/sys/kernel/perf_event_paranoid setting to open\naccess to performance monitoring and observability operations for processes\nwithout CAP_PERFMON, CAP_SYS_PTRACE or CAP_SYS_ADMIN Linux capability.\nMore information can be found at 'Perf events and tool security' document:\nhttps://www.kernel.org/doc/html/latest/admin-guide/perf-security.html\nperf_event_paranoid setting is 4:\n  -1: Allow use of (almost) all events by all users\n      Ignore mlock limit after perf_event_mlock_kb without CAP_IPC_LOCK\n>= 0: Disallow raw and ftrace function tracepoint access\n>= 1: Disallow CPU event access\n>= 2: Disallow kernel profiling\nTo make the adjusted perf_event_paranoid setting permanent preserve it\nin /etc/sysctl.conf (e.g. kernel.perf_event_paranoid = <setting>)\n",
+      "counters_collected": false
+    }
+  },
+  "rank_thread_observation": {
+    "pid": 2506914,
+    "threads": [
+      {
+        "tid": 2506914,
+        "name": "python",
+        "state": "R",
+        "user_ticks": 83399,
+        "system_ticks": 101,
+        "wchan": "0"
+      },
+      {
+        "tid": 2506986,
+        "name": "cuda00003c00011",
+        "state": "S",
+        "user_ticks": 0,
+        "system_ticks": 0,
+        "wchan": "poll_schedule_timeout.constprop.0"
+      },
+      {
+        "tid": 2507061,
+        "name": "async",
+        "state": "S",
+        "user_ticks": 0,
+        "system_ticks": 0,
+        "wchan": "ep_poll"
+      }
+    ],
+    "ticks_per_second": 100,
+    "note": "The two helper-thread names do not establish GPU computation or OpenMP support."
+  },
+  "proc_interval": {
+    "interval_seconds": 2.0922491049859673,
+    "rank_count": 64,
+    "cpu_core_equivalents_total": 62.401747329640116,
+    "per_rank_cpu_min_median_max": [
+      0.9702477564274619,
+      0.9750273020256268,
+      0.9798068476237916
+    ],
+    "system_cpu_seconds": 0.0,
+    "major_faults": 0,
+    "minor_faults": 0,
+    "read_bytes": 0,
+    "write_bytes": 0,
+    "run_queue_wait_seconds": 0.039405249,
+    "states_after": {
+      "R": 64
+    },
+    "method": "Read /proc/PID/stat, io and schedstat twice around time.sleep(2), with membership and start-time checks. CPU fractions use100 ticks/second and the measured whole sampling interval."
+  },
+  "cgroup_pressure_snapshot": {
+    "cpu.pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=1248535\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=1181473\n",
+    "memory.pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=36\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=36\n",
+    "io.pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=39822\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=35235\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n"
+  },
+  "command_evidence": [
+    {
+      "command": [
+        "systemctl",
+        "--user",
+        "show",
+        "photonics-convergence-production-preflight-20261130-v2.service",
+        "-p",
+        "ActiveState",
+        "-p",
+        "SubState",
+        "-p",
+        "MainPID",
+        "-p",
+        "ControlGroup",
+        "-p",
+        "ExecMainStartTimestamp",
+        "-p",
+        "MemoryCurrent",
+        "-p",
+        "CPUUsageNSec"
+      ],
+      "tool_chunk": "e8b8e3"
+    },
+    {
+      "command": [
+        "cat",
+        "/proc/sys/kernel/perf_event_paranoid",
+        "/proc/sys/kernel/yama/ptrace_scope"
+      ],
+      "tool_chunk": "87bf9b"
+    },
+    {
+      "command": [
+        "readelf",
+        "-d",
+        "/home/mengren/anaconda3/envs/photonics-meep-mpi/lib/libmeep.so"
+      ],
+      "tool_chunk": "3aac39"
+    },
+    {
+      "command": [
+        "nm",
+        "-D",
+        "--undefined-only",
+        "/home/mengren/anaconda3/envs/photonics-meep-mpi/lib/libmeep.so"
+      ],
+      "tool_chunk": "3aac39"
+    },
+    {
+      "command": [
+        "cat",
+        "/home/mengren/anaconda3/pkgs/pymeep-1.35.1-mpi_mpich_py312hb754349_0/info/recipe/build.sh"
+      ],
+      "tool_chunk": "d5b761"
+    },
+    {
+      "command": [
+        "taskset",
+        "-c",
+        "127",
+        "/home/mengren/anaconda3/envs/photonics-dl/bin/python",
+        "-B",
+        "-"
+      ],
+      "description": "Read-only ownership/thread/library probe and the exact perf subprocess command stored above.",
+      "tool_chunk": "be1ad4"
+    },
+    {
+      "command": [
+        "taskset",
+        "-c",
+        "127",
+        "/home/mengren/anaconda3/envs/photonics-dl/bin/python",
+        "-B",
+        "-"
+      ],
+      "description": "Two-snapshot /proc sampling with the method and complete aggregate results stored above.",
+      "tool_chunk": "3b436e"
+    },
+    {
+      "command": [
+        "taskset",
+        "-c",
+        "127",
+        "/home/mengren/anaconda3/envs/photonics-dl/bin/python",
+        "-B",
+        "-"
+      ],
+      "description": "Read CapEff, decode capabilities, and inspect/hash the already identified Meep library.",
+      "tool_chunk": "3a2850"
+    }
+  ],
+  "primary_documentation": [
+    {
+      "url": "https://meep.readthedocs.io/en/master/Parallel_Meep/",
+      "claim": "Hybrid MPI/OpenMP requires compiling Meep with --with-openmp; this describes upstream capability, not this installed build."
+    },
+    {
+      "url": "https://github.com/NanoComp/meep/blob/master/configure.ac",
+      "claim": "OpenMP is an explicit configure option; the default is disabled."
+    }
+  ],
+  "limitations": [
+    "This short interval rules out sustained observed disk-I/O/page-fault blocking and substantial scheduler starvation only during that interval.",
+    "Busy user-mode CPU time cannot distinguish useful FDTD work from MPI busy-waiting or memory-bandwidth stalls.",
+    "Hardware counters and call-stack profiling were unavailable under current permissions; no cache-causality claim is supported.",
+    "No isolated scaling or hybrid benchmark was performed. The1D reference and3D device have different computational workloads.",
+    "No process was paused, restarted, signaled or attached with a debugger; observations concern only the named owned service."
+  ]
+}

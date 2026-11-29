@@ -1,0 +1,216 @@
+{
+  "tag": "r120_minus_super",
+  "resolution": 120,
+  "family": "minus",
+  "kind": "super",
+  "translation_x": -1e-09,
+  "candidate_primitive_offset": 0.0,
+  "primitive_center_x": null,
+  "device": {
+    "name": "aligned",
+    "period": [
+      2.2,
+      0.55
+    ],
+    "height": 0.43,
+    "blocks": [
+      {
+        "size": [
+          0.28,
+          0.18,
+          0.43
+        ],
+        "center": [
+          -0.825000001,
+          0.0,
+          0.0
+        ],
+        "angle_deg": 0.0,
+        "epsilon": 6.25
+      },
+      {
+        "size": [
+          0.28,
+          0.18,
+          0.43
+        ],
+        "center": [
+          -0.27500000100000005,
+          0.0,
+          0.0
+        ],
+        "angle_deg": 0.0,
+        "epsilon": 6.25
+      },
+      {
+        "size": [
+          0.28,
+          0.18,
+          0.43
+        ],
+        "center": [
+          0.274999999,
+          0.0,
+          0.0
+        ],
+        "angle_deg": 0.0,
+        "epsilon": 6.25
+      },
+      {
+        "size": [
+          0.28,
+          0.18,
+          0.43
+        ],
+        "center": [
+          0.8249999990000001,
+          0.0,
+          0.0
+        ],
+        "angle_deg": 0.0,
+        "epsilon": 6.25
+      }
+    ]
+  },
+  "settings": {
+    "resolution": 120,
+    "wavelength": 1.0,
+    "pml": 2.0,
+    "padding": 0.6,
+    "courant": 0.5,
+    "frequency_width": 0.2
+  },
+  "layout": {
+    "layout_gap": 1.0,
+    "nominal_cell": [
+      2.2,
+      0.55,
+      7.633333333333334
+    ],
+    "source_z": -1.415,
+    "physical_faces": [
+      -0.215,
+      0.215
+    ],
+    "nominal_pml_inner_z": [
+      -1.8166666666666669,
+      1.8166666666666669
+    ]
+  },
+  "native_grid": {
+    "origin": [
+      -1.1,
+      -0.275,
+      -3.8166666666666664
+    ],
+    "resolution": 120,
+    "dimensions": 3,
+    "rows": [
+      {
+        "component": "ex",
+        "integer_yee_shift": [
+          1,
+          0,
+          0
+        ],
+        "physical_yee_shift": [
+          0.004166666666666667,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "component": "ey",
+        "integer_yee_shift": [
+          0,
+          1,
+          0
+        ],
+        "physical_yee_shift": [
+          0.0,
+          0.004166666666666667,
+          0.0
+        ]
+      },
+      {
+        "component": "ez",
+        "integer_yee_shift": [
+          0,
+          0,
+          1
+        ],
+        "physical_yee_shift": [
+          0.0,
+          0.0,
+          0.004166666666666667
+        ]
+      }
+    ],
+    "native_grid_cells": [
+      264,
+      66,
+      916
+    ],
+    "fin_center_offsets_in_grid_cells": [
+      [
+        32.999999880000004,
+        33.0,
+        458.0
+      ],
+      [
+        98.99999988000002,
+        33.0,
+        458.0
+      ],
+      [
+        164.99999988000002,
+        33.0,
+        458.0
+      ],
+      [
+        230.99999988000002,
+        33.0,
+        458.0
+      ]
+    ],
+    "registration_verified": false,
+    "interpretation": "Coordinates are evidence for a separate native material comparison; centered primitive and supercell grids are not declared equivalent.",
+    "time_steps": 0,
+    "simulation_time": 0.0,
+    "coordinate_formula": "integer/(2*resolution)"
+  },
+  "source_sha256": "89d19b7117e9f0c167038ac710474d59733ab8e43733e95e39034c08a19148bc",
+  "dependency_sha256": {
+    "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/convergence_v1/fdtd_convergence.py": "434f453ccd53a0f16692a4ff4812b470d2d3f362b9b53edcdac0bd02cf7bd575",
+    "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/fdtd_diffraction.py": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+    "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/diffraction.py": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+  },
+  "api_sha256": {
+    "/home/mengren/anaconda3/envs/photonics-meep/lib/python3.12/site-packages/meep/__init__.py": "0d09825086fff57a7f3b824c04bf83f3376275c125b3b46a27a3586d7fdab7eb",
+    "/home/mengren/anaconda3/envs/photonics-meep/lib/python3.12/site-packages/meep/simulation.py": "740b379e6696c55274ecd59f81a4563b2d928510d285f9540e5068358f2ee534",
+    "/home/mengren/anaconda3/envs/photonics-meep/include/meep.hpp": "cab8adce61e9348d7e9b17a168c3dd653895e7a7cc0564ff32b65798d6ef15f1",
+    "/home/mengren/anaconda3/envs/photonics-meep/include/meep/vec.hpp": "8d600dbbd895cd324b5fc6da140686264d56f1eb71431dcc9757035ee429f8a9"
+  },
+  "artifact": {
+    "path": "r120_minus_super.npz",
+    "sha256": "43efa36872382b4c12fa45db7fe5f5b6a4d9132d97217d02f54570e46b0b7c0b"
+  },
+  "elapsed_seconds": 34.238731659948826,
+  "environment": {
+    "cpu_affinity": [
+      63
+    ],
+    "meep": "1.35.1",
+    "numpy": "2.5.5",
+    "python": "3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]",
+    "executable": "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+    "thread_environment": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1"
+    },
+    "address_space_limit_bytes": 17179869184,
+    "peak_rss_bytes": 1504301056
+  }
+}

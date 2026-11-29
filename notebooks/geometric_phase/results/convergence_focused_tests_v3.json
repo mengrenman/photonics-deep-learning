@@ -1,0 +1,29 @@
+{
+  "created_utc": "2026-11-29T17:11:43.177126+00:00",
+  "command": [
+    "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+    "-B",
+    "-m",
+    "pytest",
+    "--noconftest",
+    "-q",
+    "tests/test_geometric_phase_fdtd_convergence.py",
+    "tests/test_geometric_phase_convergence_campaign.py",
+    "tests/test_geometric_phase_vacuum_orders.py",
+    "tests/test_yee_exterior.py",
+    "tests/test_convergence_prerequisites.py",
+    "tests/test_geometric_phase_convergence_scaling.py"
+  ],
+  "scope": "New Meep campaign tests only; repository JAX conftest omitted because the separate Meep environment has no JAX.",
+  "exit_code": 0,
+  "stdout": "........................................................................ [ 61%]\n.............................................                            [100%]\n117 passed in 1.00s\n\nElapsed run time = 0.3170 s\n",
+  "stderr": "",
+  "test_sha256": {
+    "tests/test_geometric_phase_fdtd_convergence.py": "d803c270682a8df9f551d43be30811bac2015357d2e57961ec1dd3fe1a6b13df",
+    "tests/test_geometric_phase_convergence_campaign.py": "b057b51f5f66e7696d7af8948a34f26bd63da0cb9169c35bbe122eb5b19b6457",
+    "tests/test_geometric_phase_vacuum_orders.py": "5e82d99f077c79f3d71d427343835ac59b50009bc9785acc39ac94d42475b471",
+    "tests/test_yee_exterior.py": "d2107b31da655e12fe2e29e3cbe5f2e1adebd1df315523e3fbe295a4060b898b",
+    "tests/test_convergence_prerequisites.py": "7f237eaf064c0075fcf79cc7dacc0d275c208b96a60f7fe1dde3247e9ef38c50",
+    "tests/test_geometric_phase_convergence_scaling.py": "637658e5ff49be3dbc8a45cd718fe767c336b838c997f80073bc0dd06d670f06"
+  }
+}

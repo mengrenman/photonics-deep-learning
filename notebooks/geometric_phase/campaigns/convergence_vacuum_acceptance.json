@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "purpose": "Independent nonzero-order exterior phase transport; no device-data fit.",
+  "required_resolutions": [
+    40,
+    60
+  ],
+  "required_source_orders": [
+    1,
+    2
+  ],
+  "required_inputs": [
+    0,
+    1
+  ],
+  "required_order_signs": [
+    -1,
+    1
+  ],
+  "required_groups": [
+    "all_planes",
+    "front_planes",
+    "back_planes"
+  ],
+  "required_windows": [
+    40.0,
+    80.0,
+    160.0
+  ],
+  "relative_complex_transfer": 0.0002,
+  "relative_complex_window_change": 0.0002,
+  "undesired_coefficient_norm_ratio": 1e-08,
+  "relative_component_amplitude": 1e-06,
+  "absolute_channel_amplitude": 1e-14,
+  "admission": "All required groups and desired channels must pass at the last window; final 80-to-160 window comparison and undesired-order checks must pass. Earlier transient measurements remain reported. No adjustment of wave number to measured phase is allowed."
+}

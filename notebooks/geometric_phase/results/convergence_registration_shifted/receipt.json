@@ -1,0 +1,2917 @@
+{
+  "started_utc": "2026-11-29T16:45:29.531940+00:00",
+  "source_sha256": "c2ed80eca910b7b4705df6084506d8c87690b0582f6f4cc96e84ea2a18cfb342",
+  "sampler_source_sha256": "19d955f1c019313724e0bfe5207c79fbc1bf4eca8ef4c5c0c0f92692b68e7c4c",
+  "command": [
+    "notebooks/geometric_phase/campaigns/convergence_native_registration_shifted.py"
+  ],
+  "cases": {
+    "minus/r40_super": {
+      "tag": "r40_super",
+      "resolution": 40,
+      "kind": "super",
+      "primitive_center_x": 0.0,
+      "device": {
+        "name": "aligned",
+        "period": [
+          2.2,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.825000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.27500000100000005,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.274999999,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.8249999990000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "settings": {
+        "resolution": 40,
+        "wavelength": 1.0,
+        "pml": 1.0,
+        "gap": 1.0,
+        "padding": 0.6,
+        "courant": 0.5,
+        "frequency_width": 0.2
+      },
+      "layout_gap": 1.0,
+      "monitor_gaps": [
+        0.6,
+        0.8,
+        1.0
+      ],
+      "nominal_cell": [
+        2.2,
+        0.55,
+        5.65
+      ],
+      "source_z": -1.415,
+      "outer_monitor_z": [
+        -1.215,
+        1.215
+      ],
+      "grid_origin": [
+        -1.1,
+        -0.275,
+        -2.825
+      ],
+      "grid_origin_integer": [
+        -88,
+        -22,
+        -226
+      ],
+      "geometry_center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rows": [
+        {
+          "component": "ex",
+          "integer_stagger": [
+            1,
+            0,
+            0
+          ],
+          "physical_stagger": [
+            0.0125,
+            0.0,
+            0.0
+          ],
+          "coordinate_mapping_max_error": 2.220446049250313e-16,
+          "shape": [
+            88,
+            22,
+            7,
+            3
+          ],
+          "owned_points": 12936,
+          "excluded_points": 616
+        },
+        {
+          "component": "ey",
+          "integer_stagger": [
+            0,
+            1,
+            0
+          ],
+          "physical_stagger": [
+            0.0,
+            0.0125,
+            0.0
+          ],
+          "coordinate_mapping_max_error": 2.220446049250313e-16,
+          "shape": [
+            88,
+            22,
+            7,
+            3
+          ],
+          "owned_points": 13398,
+          "excluded_points": 154
+        },
+        {
+          "component": "ez",
+          "integer_stagger": [
+            0,
+            0,
+            1
+          ],
+          "physical_stagger": [
+            0.0,
+            0.0,
+            0.0125
+          ],
+          "coordinate_mapping_max_error": 2.220446049250313e-16,
+          "shape": [
+            88,
+            22,
+            7,
+            3
+          ],
+          "owned_points": 12789,
+          "excluded_points": 763
+        }
+      ],
+      "time_steps": 0,
+      "simulation_time": 0.0,
+      "artifact": {
+        "path": "r40_super.npz",
+        "sha256": "3d9ac74fb336e50e8c84808dffab121c98fb6a854ec30cb42241f843791a5191"
+      },
+      "dependency_sha256": {
+        "campaigns/snapshots/diffraction_v3/fdtd_diffraction.py": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+        "campaigns/snapshots/diffraction_v3/diffraction.py": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+      },
+      "api_sha256": {
+        "/home/mengren/anaconda3/envs/photonics-meep/lib/python3.12/site-packages/meep/__init__.py": "0d09825086fff57a7f3b824c04bf83f3376275c125b3b46a27a3586d7fdab7eb",
+        "/home/mengren/anaconda3/envs/photonics-meep/lib/python3.12/site-packages/meep/simulation.py": "740b379e6696c55274ecd59f81a4563b2d928510d285f9540e5068358f2ee534",
+        "/home/mengren/anaconda3/envs/photonics-meep/include/meep.hpp": "cab8adce61e9348d7e9b17a168c3dd653895e7a7cc0564ff32b65798d6ef15f1",
+        "/home/mengren/anaconda3/envs/photonics-meep/include/meep/vec.hpp": "8d600dbbd895cd324b5fc6da140686264d56f1eb71431dcc9757035ee429f8a9"
+      },
+      "environment": {
+        "meep": "1.35.1",
+        "numpy": "2.5.5",
+        "python": "3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]",
+        "executable": "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "cpu_affinity": [
+          63
+        ],
+        "address_space_limit_bytes": 2147483648,
+        "peak_rss_bytes": 167190528
+      },
+      "elapsed_seconds": 1.2468030150048435,
+      "sampling": "Full transverse finite grid, seven native planes near center and faces per electric row; native ownership retained.",
+      "untranslated_device": {
+        "name": "aligned",
+        "period": [
+          2.2,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.8250000000000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.275,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.275,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.8250000000000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "translation_x": -1e-09,
+      "sampler_source_sha256": "19d955f1c019313724e0bfe5207c79fbc1bf4eca8ef4c5c0c0f92692b68e7c4c",
+      "source_sha256": "c2ed80eca910b7b4705df6084506d8c87690b0582f6f4cc96e84ea2a18cfb342",
+      "input_sha256": {
+        "results/convergence_registration_probe/receipt.json": "4162d2c728f46e83d53c6f31198b2b5d5c376c1cb36e437a251ae751b6517da9"
+      }
+    },
+    "minus/r40_primitive_zero": {
+      "tag": "r40_primitive_zero",
+      "resolution": 40,
+      "kind": "primitive_zero",
+      "primitive_center_x": -1e-09,
+      "device": {
+        "name": "primitive_zero",
+        "period": [
+          0.55,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -1e-09,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "settings": {
+        "resolution": 40,
+        "wavelength": 1.0,
+        "pml": 1.0,
+        "gap": 1.0,
+        "padding": 0.6,
+        "courant": 0.5,
+        "frequency_width": 0.2
+      },
+      "layout_gap": 1.0,
+      "monitor_gaps": [
+        0.6,
+        0.8,
+        1.0
+      ],
+      "nominal_cell": [
+        0.55,
+        0.55,
+        5.65
+      ],
+      "source_z": -1.415,
+      "outer_monitor_z": [
+        -1.215,
+        1.215
+      ],
+      "grid_origin": [
+        -0.275,
+        -0.275,
+        -2.825
+      ],
+      "grid_origin_integer": [
+        -22,
+        -22,
+        -226
+      ],
+      "geometry_center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rows": [
+        {
+          "component": "ex",
+          "integer_stagger": [
+            1,
+            0,
+            0
+          ],
+          "physical_stagger": [
+            0.0125,
+            0.0,
+            0.0
+          ],
+          "coordinate_mapping_max_error": 2.7755575615628914e-17,
+          "shape": [
+            22,
+            22,
+            7,
+            3
+          ],
+          "owned_points": 3234,
+          "excluded_points": 154
+        },
+        {
+          "component": "ey",
+          "integer_stagger": [
+            0,
+            1,
+            0
+          ],
+          "physical_stagger": [
+            0.0,
+            0.0125,
+            0.0
+          ],
+          "coordinate_mapping_max_error": 2.7755575615628914e-17,
+          "shape": [
+            22,
+            22,
+            7,
+            3
+          ],
+          "owned_points": 3234,
+          "excluded_points": 154
+        },
+        {
+          "component": "ez",
+          "integer_stagger": [
+            0,
+            0,
+            1
+          ],
+          "physical_stagger": [
+            0.0,
+            0.0,
+            0.0125
+          ],
+          "coordinate_mapping_max_error": 2.7755575615628914e-17,
+          "shape": [
+            22,
+            22,
+            7,
+            3
+          ],
+          "owned_points": 3087,
+          "excluded_points": 301
+        }
+      ],
+      "time_steps": 0,
+      "simulation_time": 0.0,
+      "artifact": {
+        "path": "r40_primitive_zero.npz",
+        "sha256": "a8ba6b43ddc9bc234156fb97ef0665bd95e61b1a9096d54269364c5559f55a30"
+      },
+      "dependency_sha256": {
+        "campaigns/snapshots/diffraction_v3/fdtd_diffraction.py": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+        "campaigns/snapshots/diffraction_v3/diffraction.py": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+      },
+      "api_sha256": {
+        "/home/mengren/anaconda3/envs/photonics-meep/lib/python3.12/site-packages/meep/__init__.py": "0d09825086fff57a7f3b824c04bf83f3376275c125b3b46a27a3586d7fdab7eb",
+        "/home/mengren/anaconda3/envs/photonics-meep/lib/python3.12/site-packages/meep/simulation.py": "740b379e6696c55274ecd59f81a4563b2d928510d285f9540e5068358f2ee534",
+        "/home/mengren/anaconda3/envs/photonics-meep/include/meep.hpp": "cab8adce61e9348d7e9b17a168c3dd653895e7a7cc0564ff32b65798d6ef15f1",
+        "/home/mengren/anaconda3/envs/photonics-meep/include/meep/vec.hpp": "8d600dbbd895cd324b5fc6da140686264d56f1eb71431dcc9757035ee429f8a9"
+      },
+      "environment": {
+        "meep": "1.35.1",
+        "numpy": "2.5.5",
+        "python": "3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]",
+        "executable": "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "cpu_affinity": [
+          63
+        ],
+        "address_space_limit_bytes": 2147483648,
+        "peak_rss_bytes": 134635520
+      },
+      "elapsed_seconds": 0.2580447599757463,
+      "sampling": "Full transverse finite grid, seven native planes near center and faces per electric row; native ownership retained.",
+      "untranslated_device": {
+        "name": "primitive_zero",
+        "period": [
+          0.55,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "translation_x": -1e-09,
+      "sampler_source_sha256": "19d955f1c019313724e0bfe5207c79fbc1bf4eca8ef4c5c0c0f92692b68e7c4c",
+      "source_sha256": "c2ed80eca910b7b4705df6084506d8c87690b0582f6f4cc96e84ea2a18cfb342",
+      "input_sha256": {
+        "results/convergence_registration_probe/receipt.json": "4162d2c728f46e83d53c6f31198b2b5d5c376c1cb36e437a251ae751b6517da9"
+      }
+    },
+    "minus/r60_super": {
+      "tag": "r60_super",
+      "resolution": 60,
+      "kind": "super",
+      "primitive_center_x": 0.0,
+      "device": {
+        "name": "aligned",
+        "period": [
+          2.2,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.825000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.27500000100000005,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.274999999,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.8249999990000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "settings": {
+        "resolution": 60,
+        "wavelength": 1.0,
+        "pml": 1.0,
+        "gap": 1.0,
+        "padding": 0.6,
+        "courant": 0.5,
+        "frequency_width": 0.2
+      },
+      "layout_gap": 1.0,
+      "monitor_gaps": [
+        0.6,
+        0.8,
+        1.0
+      ],
+      "nominal_cell": [
+        2.2,
+        0.55,
+        5.633333333333334
+      ],
+      "source_z": -1.415,
+      "outer_monitor_z": [
+        -1.215,
+        1.215
+      ],
+      "grid_origin": [
+        -1.1,
+        -0.26666666666666666,
+        -2.8166666666666664
+      ],
+      "grid_origin_integer": [
+        -132,
+        -32,
+        -338
+      ],
+      "geometry_center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rows": [
+        {
+          "component": "ex",
+          "integer_stagger": [
+            1,
+            0,
+            0
+          ],
+          "physical_stagger": [
+            0.008333333333333333,
+            0.0,
+            0.0
+          ],
+          "coordinate_mapping_max_error": 1.1102230246251565e-16,
+          "shape": [
+            132,
+            33,
+            7,
+            3
+          ],
+          "owned_points": 29568,
+          "excluded_points": 924
+        },
+        {
+          "component": "ey",
+          "integer_stagger": [
+            0,
+            1,
+            0
+          ],
+          "physical_stagger": [
+            0.0,
+            0.008333333333333333,
+            0.0
+          ],
+          "coordinate_mapping_max_error": 2.220446049250313e-16,
+          "shape": [
+            132,
+            33,
+            7,
+            3
+          ],
+          "owned_points": 30261,
+          "excluded_points": 231
+        },
+        {
+          "component": "ez",
+          "integer_stagger": [
+            0,
+            0,
+            1
+          ],
+          "physical_stagger": [
+            0.0,
+            0.0,
+            0.008333333333333333
+          ],
+          "coordinate_mapping_max_error": 2.220446049250313e-16,
+          "shape": [
+            132,
+            33,
+            7,
+            3
+          ],
+          "owned_points": 29344,
+          "excluded_points": 1148
+        }
+      ],
+      "time_steps": 0,
+      "simulation_time": 0.0,
+      "artifact": {
+        "path": "r60_super.npz",
+        "sha256": "9abcbe06e7c43bebe9d5cb0b017cbb4bd9c5d3d528aba8f4584a7980828d460d"
+      },
+      "dependency_sha256": {
+        "campaigns/snapshots/diffraction_v3/fdtd_diffraction.py": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+        "campaigns/snapshots/diffraction_v3/diffraction.py": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+      },
+      "api_sha256": {
+        "/home/mengren/anaconda3/envs/photonics-meep/lib/python3.12/site-packages/meep/__init__.py": "0d09825086fff57a7f3b824c04bf83f3376275c125b3b46a27a3586d7fdab7eb",
+        "/home/mengren/anaconda3/envs/photonics-meep/lib/python3.12/site-packages/meep/simulation.py": "740b379e6696c55274ecd59f81a4563b2d928510d285f9540e5068358f2ee534",
+        "/home/mengren/anaconda3/envs/photonics-meep/include/meep.hpp": "cab8adce61e9348d7e9b17a168c3dd653895e7a7cc0564ff32b65798d6ef15f1",
+        "/home/mengren/anaconda3/envs/photonics-meep/include/meep/vec.hpp": "8d600dbbd895cd324b5fc6da140686264d56f1eb71431dcc9757035ee429f8a9"
+      },
+      "environment": {
+        "meep": "1.35.1",
+        "numpy": "2.5.5",
+        "python": "3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]",
+        "executable": "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "cpu_affinity": [
+          63
+        ],
+        "address_space_limit_bytes": 2147483648,
+        "peak_rss_bytes": 264896512
+      },
+      "elapsed_seconds": 3.5811071390053257,
+      "sampling": "Full transverse finite grid, seven native planes near center and faces per electric row; native ownership retained.",
+      "untranslated_device": {
+        "name": "aligned",
+        "period": [
+          2.2,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.8250000000000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.275,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.275,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.8250000000000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "translation_x": -1e-09,
+      "sampler_source_sha256": "19d955f1c019313724e0bfe5207c79fbc1bf4eca8ef4c5c0c0f92692b68e7c4c",
+      "source_sha256": "c2ed80eca910b7b4705df6084506d8c87690b0582f6f4cc96e84ea2a18cfb342",
+      "input_sha256": {
+        "results/convergence_registration_probe/receipt.json": "4162d2c728f46e83d53c6f31198b2b5d5c376c1cb36e437a251ae751b6517da9"
+      }
+    },
+    "minus/r60_primitive_plus_half": {
+      "tag": "r60_primitive_plus_half",
+      "resolution": 60,
+      "kind": "primitive_plus_half",
+      "primitive_center_x": 0.008333332333333334,
+      "device": {
+        "name": "primitive_plus_half",
+        "period": [
+          0.55,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.008333332333333334,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "settings": {
+        "resolution": 60,
+        "wavelength": 1.0,
+        "pml": 1.0,
+        "gap": 1.0,
+        "padding": 0.6,
+        "courant": 0.5,
+        "frequency_width": 0.2
+      },
+      "layout_gap": 1.0,
+      "monitor_gaps": [
+        0.6,
+        0.8,
+        1.0
+      ],
+      "nominal_cell": [
+        0.55,
+        0.55,
+        5.633333333333334
+      ],
+      "source_z": -1.415,
+      "outer_monitor_z": [
+        -1.215,
+        1.215
+      ],
+      "grid_origin": [
+        -0.26666666666666666,
+        -0.26666666666666666,
+        -2.8166666666666664
+      ],
+      "grid_origin_integer": [
+        -32,
+        -32,
+        -338
+      ],
+      "geometry_center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rows": [
+        {
+          "component": "ex",
+          "integer_stagger": [
+            1,
+            0,
+            0
+          ],
+          "physical_stagger": [
+            0.008333333333333333,
+            0.0,
+            0.0
+          ],
+          "coordinate_mapping_max_error": 5.551115123125783e-17,
+          "shape": [
+            33,
+            33,
+            7,
+            3
+          ],
+          "owned_points": 7392,
+          "excluded_points": 231
+        },
+        {
+          "component": "ey",
+          "integer_stagger": [
+            0,
+            1,
+            0
+          ],
+          "physical_stagger": [
+            0.0,
+            0.008333333333333333,
+            0.0
+          ],
+          "coordinate_mapping_max_error": 5.551115123125783e-17,
+          "shape": [
+            33,
+            33,
+            7,
+            3
+          ],
+          "owned_points": 7392,
+          "excluded_points": 231
+        },
+        {
+          "component": "ez",
+          "integer_stagger": [
+            0,
+            0,
+            1
+          ],
+          "physical_stagger": [
+            0.0,
+            0.0,
+            0.008333333333333333
+          ],
+          "coordinate_mapping_max_error": 2.7755575615628914e-17,
+          "shape": [
+            33,
+            33,
+            7,
+            3
+          ],
+          "owned_points": 7168,
+          "excluded_points": 455
+        }
+      ],
+      "time_steps": 0,
+      "simulation_time": 0.0,
+      "artifact": {
+        "path": "r60_primitive_plus_half.npz",
+        "sha256": "ac716769591e3769d62114df19ac862319b0301a75e7f8ef2b7fe468bad47d43"
+      },
+      "dependency_sha256": {
+        "campaigns/snapshots/diffraction_v3/fdtd_diffraction.py": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+        "campaigns/snapshots/diffraction_v3/diffraction.py": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+      },
+      "api_sha256": {
+        "/home/mengren/anaconda3/envs/photonics-meep/lib/python3.12/site-packages/meep/__init__.py": "0d09825086fff57a7f3b824c04bf83f3376275c125b3b46a27a3586d7fdab7eb",
+        "/home/mengren/anaconda3/envs/photonics-meep/lib/python3.12/site-packages/meep/simulation.py": "740b379e6696c55274ecd59f81a4563b2d928510d285f9540e5068358f2ee534",
+        "/home/mengren/anaconda3/envs/photonics-meep/include/meep.hpp": "cab8adce61e9348d7e9b17a168c3dd653895e7a7cc0564ff32b65798d6ef15f1",
+        "/home/mengren/anaconda3/envs/photonics-meep/include/meep/vec.hpp": "8d600dbbd895cd324b5fc6da140686264d56f1eb71431dcc9757035ee429f8a9"
+      },
+      "environment": {
+        "meep": "1.35.1",
+        "numpy": "2.5.5",
+        "python": "3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]",
+        "executable": "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "cpu_affinity": [
+          63
+        ],
+        "address_space_limit_bytes": 2147483648,
+        "peak_rss_bytes": 159469568
+      },
+      "elapsed_seconds": 0.7485149529529735,
+      "sampling": "Full transverse finite grid, seven native planes near center and faces per electric row; native ownership retained.",
+      "untranslated_device": {
+        "name": "primitive_plus_half",
+        "period": [
+          0.55,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.008333333333333333,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "translation_x": -1e-09,
+      "sampler_source_sha256": "19d955f1c019313724e0bfe5207c79fbc1bf4eca8ef4c5c0c0f92692b68e7c4c",
+      "source_sha256": "c2ed80eca910b7b4705df6084506d8c87690b0582f6f4cc96e84ea2a18cfb342",
+      "input_sha256": {
+        "results/convergence_registration_probe/receipt.json": "4162d2c728f46e83d53c6f31198b2b5d5c376c1cb36e437a251ae751b6517da9"
+      }
+    },
+    "plus/r40_super": {
+      "tag": "r40_super",
+      "resolution": 40,
+      "kind": "super",
+      "primitive_center_x": 0.0,
+      "device": {
+        "name": "aligned",
+        "period": [
+          2.2,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.8249999990000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.274999999,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.27500000100000005,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.825000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "settings": {
+        "resolution": 40,
+        "wavelength": 1.0,
+        "pml": 1.0,
+        "gap": 1.0,
+        "padding": 0.6,
+        "courant": 0.5,
+        "frequency_width": 0.2
+      },
+      "layout_gap": 1.0,
+      "monitor_gaps": [
+        0.6,
+        0.8,
+        1.0
+      ],
+      "nominal_cell": [
+        2.2,
+        0.55,
+        5.65
+      ],
+      "source_z": -1.415,
+      "outer_monitor_z": [
+        -1.215,
+        1.215
+      ],
+      "grid_origin": [
+        -1.1,
+        -0.275,
+        -2.825
+      ],
+      "grid_origin_integer": [
+        -88,
+        -22,
+        -226
+      ],
+      "geometry_center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rows": [
+        {
+          "component": "ex",
+          "integer_stagger": [
+            1,
+            0,
+            0
+          ],
+          "physical_stagger": [
+            0.0125,
+            0.0,
+            0.0
+          ],
+          "coordinate_mapping_max_error": 2.220446049250313e-16,
+          "shape": [
+            88,
+            22,
+            7,
+            3
+          ],
+          "owned_points": 12936,
+          "excluded_points": 616
+        },
+        {
+          "component": "ey",
+          "integer_stagger": [
+            0,
+            1,
+            0
+          ],
+          "physical_stagger": [
+            0.0,
+            0.0125,
+            0.0
+          ],
+          "coordinate_mapping_max_error": 2.220446049250313e-16,
+          "shape": [
+            88,
+            22,
+            7,
+            3
+          ],
+          "owned_points": 13398,
+          "excluded_points": 154
+        },
+        {
+          "component": "ez",
+          "integer_stagger": [
+            0,
+            0,
+            1
+          ],
+          "physical_stagger": [
+            0.0,
+            0.0,
+            0.0125
+          ],
+          "coordinate_mapping_max_error": 2.220446049250313e-16,
+          "shape": [
+            88,
+            22,
+            7,
+            3
+          ],
+          "owned_points": 12789,
+          "excluded_points": 763
+        }
+      ],
+      "time_steps": 0,
+      "simulation_time": 0.0,
+      "artifact": {
+        "path": "r40_super.npz",
+        "sha256": "f7c739079eb4a9c22502512b98ab55897f846f9527b7c4690763e8458786a193"
+      },
+      "dependency_sha256": {
+        "campaigns/snapshots/diffraction_v3/fdtd_diffraction.py": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+        "campaigns/snapshots/diffraction_v3/diffraction.py": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+      },
+      "api_sha256": {
+        "/home/mengren/anaconda3/envs/photonics-meep/lib/python3.12/site-packages/meep/__init__.py": "0d09825086fff57a7f3b824c04bf83f3376275c125b3b46a27a3586d7fdab7eb",
+        "/home/mengren/anaconda3/envs/photonics-meep/lib/python3.12/site-packages/meep/simulation.py": "740b379e6696c55274ecd59f81a4563b2d928510d285f9540e5068358f2ee534",
+        "/home/mengren/anaconda3/envs/photonics-meep/include/meep.hpp": "cab8adce61e9348d7e9b17a168c3dd653895e7a7cc0564ff32b65798d6ef15f1",
+        "/home/mengren/anaconda3/envs/photonics-meep/include/meep/vec.hpp": "8d600dbbd895cd324b5fc6da140686264d56f1eb71431dcc9757035ee429f8a9"
+      },
+      "environment": {
+        "meep": "1.35.1",
+        "numpy": "2.5.5",
+        "python": "3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]",
+        "executable": "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "cpu_affinity": [
+          63
+        ],
+        "address_space_limit_bytes": 2147483648,
+        "peak_rss_bytes": 167481344
+      },
+      "elapsed_seconds": 1.2017389429965988,
+      "sampling": "Full transverse finite grid, seven native planes near center and faces per electric row; native ownership retained.",
+      "untranslated_device": {
+        "name": "aligned",
+        "period": [
+          2.2,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.8250000000000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.275,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.275,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.8250000000000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "translation_x": 1e-09,
+      "sampler_source_sha256": "19d955f1c019313724e0bfe5207c79fbc1bf4eca8ef4c5c0c0f92692b68e7c4c",
+      "source_sha256": "c2ed80eca910b7b4705df6084506d8c87690b0582f6f4cc96e84ea2a18cfb342",
+      "input_sha256": {
+        "results/convergence_registration_probe/receipt.json": "4162d2c728f46e83d53c6f31198b2b5d5c376c1cb36e437a251ae751b6517da9"
+      }
+    },
+    "plus/r40_primitive_zero": {
+      "tag": "r40_primitive_zero",
+      "resolution": 40,
+      "kind": "primitive_zero",
+      "primitive_center_x": 1e-09,
+      "device": {
+        "name": "primitive_zero",
+        "period": [
+          0.55,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              1e-09,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "settings": {
+        "resolution": 40,
+        "wavelength": 1.0,
+        "pml": 1.0,
+        "gap": 1.0,
+        "padding": 0.6,
+        "courant": 0.5,
+        "frequency_width": 0.2
+      },
+      "layout_gap": 1.0,
+      "monitor_gaps": [
+        0.6,
+        0.8,
+        1.0
+      ],
+      "nominal_cell": [
+        0.55,
+        0.55,
+        5.65
+      ],
+      "source_z": -1.415,
+      "outer_monitor_z": [
+        -1.215,
+        1.215
+      ],
+      "grid_origin": [
+        -0.275,
+        -0.275,
+        -2.825
+      ],
+      "grid_origin_integer": [
+        -22,
+        -22,
+        -226
+      ],
+      "geometry_center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rows": [
+        {
+          "component": "ex",
+          "integer_stagger": [
+            1,
+            0,
+            0
+          ],
+          "physical_stagger": [
+            0.0125,
+            0.0,
+            0.0
+          ],
+          "coordinate_mapping_max_error": 2.7755575615628914e-17,
+          "shape": [
+            22,
+            22,
+            7,
+            3
+          ],
+          "owned_points": 3234,
+          "excluded_points": 154
+        },
+        {
+          "component": "ey",
+          "integer_stagger": [
+            0,
+            1,
+            0
+          ],
+          "physical_stagger": [
+            0.0,
+            0.0125,
+            0.0
+          ],
+          "coordinate_mapping_max_error": 2.7755575615628914e-17,
+          "shape": [
+            22,
+            22,
+            7,
+            3
+          ],
+          "owned_points": 3234,
+          "excluded_points": 154
+        },
+        {
+          "component": "ez",
+          "integer_stagger": [
+            0,
+            0,
+            1
+          ],
+          "physical_stagger": [
+            0.0,
+            0.0,
+            0.0125
+          ],
+          "coordinate_mapping_max_error": 2.7755575615628914e-17,
+          "shape": [
+            22,
+            22,
+            7,
+            3
+          ],
+          "owned_points": 3087,
+          "excluded_points": 301
+        }
+      ],
+      "time_steps": 0,
+      "simulation_time": 0.0,
+      "artifact": {
+        "path": "r40_primitive_zero.npz",
+        "sha256": "b86e76eacda8902e6e09a48658214fd1b038ce2b01c70d6d019409de819ceff3"
+      },
+      "dependency_sha256": {
+        "campaigns/snapshots/diffraction_v3/fdtd_diffraction.py": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+        "campaigns/snapshots/diffraction_v3/diffraction.py": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+      },
+      "api_sha256": {
+        "/home/mengren/anaconda3/envs/photonics-meep/lib/python3.12/site-packages/meep/__init__.py": "0d09825086fff57a7f3b824c04bf83f3376275c125b3b46a27a3586d7fdab7eb",
+        "/home/mengren/anaconda3/envs/photonics-meep/lib/python3.12/site-packages/meep/simulation.py": "740b379e6696c55274ecd59f81a4563b2d928510d285f9540e5068358f2ee534",
+        "/home/mengren/anaconda3/envs/photonics-meep/include/meep.hpp": "cab8adce61e9348d7e9b17a168c3dd653895e7a7cc0564ff32b65798d6ef15f1",
+        "/home/mengren/anaconda3/envs/photonics-meep/include/meep/vec.hpp": "8d600dbbd895cd324b5fc6da140686264d56f1eb71431dcc9757035ee429f8a9"
+      },
+      "environment": {
+        "meep": "1.35.1",
+        "numpy": "2.5.5",
+        "python": "3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]",
+        "executable": "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "cpu_affinity": [
+          63
+        ],
+        "address_space_limit_bytes": 2147483648,
+        "peak_rss_bytes": 134524928
+      },
+      "elapsed_seconds": 0.25630947400350124,
+      "sampling": "Full transverse finite grid, seven native planes near center and faces per electric row; native ownership retained.",
+      "untranslated_device": {
+        "name": "primitive_zero",
+        "period": [
+          0.55,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "translation_x": 1e-09,
+      "sampler_source_sha256": "19d955f1c019313724e0bfe5207c79fbc1bf4eca8ef4c5c0c0f92692b68e7c4c",
+      "source_sha256": "c2ed80eca910b7b4705df6084506d8c87690b0582f6f4cc96e84ea2a18cfb342",
+      "input_sha256": {
+        "results/convergence_registration_probe/receipt.json": "4162d2c728f46e83d53c6f31198b2b5d5c376c1cb36e437a251ae751b6517da9"
+      }
+    },
+    "plus/r60_super": {
+      "tag": "r60_super",
+      "resolution": 60,
+      "kind": "super",
+      "primitive_center_x": 0.0,
+      "device": {
+        "name": "aligned",
+        "period": [
+          2.2,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.8249999990000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.274999999,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.27500000100000005,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.825000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "settings": {
+        "resolution": 60,
+        "wavelength": 1.0,
+        "pml": 1.0,
+        "gap": 1.0,
+        "padding": 0.6,
+        "courant": 0.5,
+        "frequency_width": 0.2
+      },
+      "layout_gap": 1.0,
+      "monitor_gaps": [
+        0.6,
+        0.8,
+        1.0
+      ],
+      "nominal_cell": [
+        2.2,
+        0.55,
+        5.633333333333334
+      ],
+      "source_z": -1.415,
+      "outer_monitor_z": [
+        -1.215,
+        1.215
+      ],
+      "grid_origin": [
+        -1.1,
+        -0.26666666666666666,
+        -2.8166666666666664
+      ],
+      "grid_origin_integer": [
+        -132,
+        -32,
+        -338
+      ],
+      "geometry_center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rows": [
+        {
+          "component": "ex",
+          "integer_stagger": [
+            1,
+            0,
+            0
+          ],
+          "physical_stagger": [
+            0.008333333333333333,
+            0.0,
+            0.0
+          ],
+          "coordinate_mapping_max_error": 1.1102230246251565e-16,
+          "shape": [
+            132,
+            33,
+            7,
+            3
+          ],
+          "owned_points": 29568,
+          "excluded_points": 924
+        },
+        {
+          "component": "ey",
+          "integer_stagger": [
+            0,
+            1,
+            0
+          ],
+          "physical_stagger": [
+            0.0,
+            0.008333333333333333,
+            0.0
+          ],
+          "coordinate_mapping_max_error": 2.220446049250313e-16,
+          "shape": [
+            132,
+            33,
+            7,
+            3
+          ],
+          "owned_points": 30261,
+          "excluded_points": 231
+        },
+        {
+          "component": "ez",
+          "integer_stagger": [
+            0,
+            0,
+            1
+          ],
+          "physical_stagger": [
+            0.0,
+            0.0,
+            0.008333333333333333
+          ],
+          "coordinate_mapping_max_error": 2.220446049250313e-16,
+          "shape": [
+            132,
+            33,
+            7,
+            3
+          ],
+          "owned_points": 29344,
+          "excluded_points": 1148
+        }
+      ],
+      "time_steps": 0,
+      "simulation_time": 0.0,
+      "artifact": {
+        "path": "r60_super.npz",
+        "sha256": "40cdf97ad97085141be4bfedefe4b4dad077ba2c8790c29ad224e4f521cb2aea"
+      },
+      "dependency_sha256": {
+        "campaigns/snapshots/diffraction_v3/fdtd_diffraction.py": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+        "campaigns/snapshots/diffraction_v3/diffraction.py": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+      },
+      "api_sha256": {
+        "/home/mengren/anaconda3/envs/photonics-meep/lib/python3.12/site-packages/meep/__init__.py": "0d09825086fff57a7f3b824c04bf83f3376275c125b3b46a27a3586d7fdab7eb",
+        "/home/mengren/anaconda3/envs/photonics-meep/lib/python3.12/site-packages/meep/simulation.py": "740b379e6696c55274ecd59f81a4563b2d928510d285f9540e5068358f2ee534",
+        "/home/mengren/anaconda3/envs/photonics-meep/include/meep.hpp": "cab8adce61e9348d7e9b17a168c3dd653895e7a7cc0564ff32b65798d6ef15f1",
+        "/home/mengren/anaconda3/envs/photonics-meep/include/meep/vec.hpp": "8d600dbbd895cd324b5fc6da140686264d56f1eb71431dcc9757035ee429f8a9"
+      },
+      "environment": {
+        "meep": "1.35.1",
+        "numpy": "2.5.5",
+        "python": "3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]",
+        "executable": "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "cpu_affinity": [
+          63
+        ],
+        "address_space_limit_bytes": 2147483648,
+        "peak_rss_bytes": 265211904
+      },
+      "elapsed_seconds": 3.5839001279091462,
+      "sampling": "Full transverse finite grid, seven native planes near center and faces per electric row; native ownership retained.",
+      "untranslated_device": {
+        "name": "aligned",
+        "period": [
+          2.2,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.8250000000000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.275,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.275,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.8250000000000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "translation_x": 1e-09,
+      "sampler_source_sha256": "19d955f1c019313724e0bfe5207c79fbc1bf4eca8ef4c5c0c0f92692b68e7c4c",
+      "source_sha256": "c2ed80eca910b7b4705df6084506d8c87690b0582f6f4cc96e84ea2a18cfb342",
+      "input_sha256": {
+        "results/convergence_registration_probe/receipt.json": "4162d2c728f46e83d53c6f31198b2b5d5c376c1cb36e437a251ae751b6517da9"
+      }
+    },
+    "plus/r60_primitive_plus_half": {
+      "tag": "r60_primitive_plus_half",
+      "resolution": 60,
+      "kind": "primitive_plus_half",
+      "primitive_center_x": 0.008333334333333333,
+      "device": {
+        "name": "primitive_plus_half",
+        "period": [
+          0.55,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.008333334333333333,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "settings": {
+        "resolution": 60,
+        "wavelength": 1.0,
+        "pml": 1.0,
+        "gap": 1.0,
+        "padding": 0.6,
+        "courant": 0.5,
+        "frequency_width": 0.2
+      },
+      "layout_gap": 1.0,
+      "monitor_gaps": [
+        0.6,
+        0.8,
+        1.0
+      ],
+      "nominal_cell": [
+        0.55,
+        0.55,
+        5.633333333333334
+      ],
+      "source_z": -1.415,
+      "outer_monitor_z": [
+        -1.215,
+        1.215
+      ],
+      "grid_origin": [
+        -0.26666666666666666,
+        -0.26666666666666666,
+        -2.8166666666666664
+      ],
+      "grid_origin_integer": [
+        -32,
+        -32,
+        -338
+      ],
+      "geometry_center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rows": [
+        {
+          "component": "ex",
+          "integer_stagger": [
+            1,
+            0,
+            0
+          ],
+          "physical_stagger": [
+            0.008333333333333333,
+            0.0,
+            0.0
+          ],
+          "coordinate_mapping_max_error": 5.551115123125783e-17,
+          "shape": [
+            33,
+            33,
+            7,
+            3
+          ],
+          "owned_points": 7392,
+          "excluded_points": 231
+        },
+        {
+          "component": "ey",
+          "integer_stagger": [
+            0,
+            1,
+            0
+          ],
+          "physical_stagger": [
+            0.0,
+            0.008333333333333333,
+            0.0
+          ],
+          "coordinate_mapping_max_error": 5.551115123125783e-17,
+          "shape": [
+            33,
+            33,
+            7,
+            3
+          ],
+          "owned_points": 7392,
+          "excluded_points": 231
+        },
+        {
+          "component": "ez",
+          "integer_stagger": [
+            0,
+            0,
+            1
+          ],
+          "physical_stagger": [
+            0.0,
+            0.0,
+            0.008333333333333333
+          ],
+          "coordinate_mapping_max_error": 2.7755575615628914e-17,
+          "shape": [
+            33,
+            33,
+            7,
+            3
+          ],
+          "owned_points": 7168,
+          "excluded_points": 455
+        }
+      ],
+      "time_steps": 0,
+      "simulation_time": 0.0,
+      "artifact": {
+        "path": "r60_primitive_plus_half.npz",
+        "sha256": "4f2f68b45a6e5f1bfbf98431a68500bf94573bb125d1c19db1ca306b8b3e5776"
+      },
+      "dependency_sha256": {
+        "campaigns/snapshots/diffraction_v3/fdtd_diffraction.py": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+        "campaigns/snapshots/diffraction_v3/diffraction.py": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+      },
+      "api_sha256": {
+        "/home/mengren/anaconda3/envs/photonics-meep/lib/python3.12/site-packages/meep/__init__.py": "0d09825086fff57a7f3b824c04bf83f3376275c125b3b46a27a3586d7fdab7eb",
+        "/home/mengren/anaconda3/envs/photonics-meep/lib/python3.12/site-packages/meep/simulation.py": "740b379e6696c55274ecd59f81a4563b2d928510d285f9540e5068358f2ee534",
+        "/home/mengren/anaconda3/envs/photonics-meep/include/meep.hpp": "cab8adce61e9348d7e9b17a168c3dd653895e7a7cc0564ff32b65798d6ef15f1",
+        "/home/mengren/anaconda3/envs/photonics-meep/include/meep/vec.hpp": "8d600dbbd895cd324b5fc6da140686264d56f1eb71431dcc9757035ee429f8a9"
+      },
+      "environment": {
+        "meep": "1.35.1",
+        "numpy": "2.5.5",
+        "python": "3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]",
+        "executable": "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "cpu_affinity": [
+          63
+        ],
+        "address_space_limit_bytes": 2147483648,
+        "peak_rss_bytes": 160272384
+      },
+      "elapsed_seconds": 0.7529129380127415,
+      "sampling": "Full transverse finite grid, seven native planes near center and faces per electric row; native ownership retained.",
+      "untranslated_device": {
+        "name": "primitive_plus_half",
+        "period": [
+          0.55,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.008333333333333333,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "translation_x": 1e-09,
+      "sampler_source_sha256": "19d955f1c019313724e0bfe5207c79fbc1bf4eca8ef4c5c0c0f92692b68e7c4c",
+      "source_sha256": "c2ed80eca910b7b4705df6084506d8c87690b0582f6f4cc96e84ea2a18cfb342",
+      "input_sha256": {
+        "results/convergence_registration_probe/receipt.json": "4162d2c728f46e83d53c6f31198b2b5d5c376c1cb36e437a251ae751b6517da9"
+      }
+    }
+  },
+  "executions": [
+    {
+      "sign": "minus",
+      "tag": "r40_super",
+      "command": [
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/convergence_native_registration_shifted.py",
+        "--sign=minus",
+        "--case=r40_super",
+        "--output-dir=/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/convergence_registration_shifted"
+      ],
+      "returncode": 0,
+      "wall_seconds": 2.018609583028592
+    },
+    {
+      "sign": "minus",
+      "tag": "r40_primitive_zero",
+      "command": [
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/convergence_native_registration_shifted.py",
+        "--sign=minus",
+        "--case=r40_primitive_zero",
+        "--output-dir=/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/convergence_registration_shifted"
+      ],
+      "returncode": 0,
+      "wall_seconds": 0.9677310419501737
+    },
+    {
+      "sign": "minus",
+      "tag": "r60_super",
+      "command": [
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/convergence_native_registration_shifted.py",
+        "--sign=minus",
+        "--case=r60_super",
+        "--output-dir=/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/convergence_registration_shifted"
+      ],
+      "returncode": 0,
+      "wall_seconds": 4.2710672880057245
+    },
+    {
+      "sign": "minus",
+      "tag": "r60_primitive_plus_half",
+      "command": [
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/convergence_native_registration_shifted.py",
+        "--sign=minus",
+        "--case=r60_primitive_plus_half",
+        "--output-dir=/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/convergence_registration_shifted"
+      ],
+      "returncode": 0,
+      "wall_seconds": 1.4190351970028132
+    },
+    {
+      "sign": "plus",
+      "tag": "r40_super",
+      "command": [
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/convergence_native_registration_shifted.py",
+        "--sign=plus",
+        "--case=r40_super",
+        "--output-dir=/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/convergence_registration_shifted"
+      ],
+      "returncode": 0,
+      "wall_seconds": 1.8674513529986143
+    },
+    {
+      "sign": "plus",
+      "tag": "r40_primitive_zero",
+      "command": [
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/convergence_native_registration_shifted.py",
+        "--sign=plus",
+        "--case=r40_primitive_zero",
+        "--output-dir=/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/convergence_registration_shifted"
+      ],
+      "returncode": 0,
+      "wall_seconds": 0.9161791520891711
+    },
+    {
+      "sign": "plus",
+      "tag": "r60_super",
+      "command": [
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/convergence_native_registration_shifted.py",
+        "--sign=plus",
+        "--case=r60_super",
+        "--output-dir=/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/convergence_registration_shifted"
+      ],
+      "returncode": 0,
+      "wall_seconds": 4.270446654059924
+    },
+    {
+      "sign": "plus",
+      "tag": "r60_primitive_plus_half",
+      "command": [
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/convergence_native_registration_shifted.py",
+        "--sign=plus",
+        "--case=r60_primitive_plus_half",
+        "--output-dir=/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/convergence_registration_shifted"
+      ],
+      "returncode": 0,
+      "wall_seconds": 1.467887217993848
+    }
+  ],
+  "coordinate_match_tolerance": 2e-12,
+  "material_match_tolerance": 1e-12,
+  "input_sha256": {
+    "results/convergence_registration_probe/receipt.json": "4162d2c728f46e83d53c6f31198b2b5d5c376c1cb36e437a251ae751b6517da9"
+  },
+  "scope": "Serial native registration check with both declared uniform tiny-translation signs; no field time steps.",
+  "limitations": [
+    "Finite owned planes, not every voxel or MPI partition.",
+    "Matching a native material sample does not establish scattering equivalence.",
+    "Both translation signs are retained; neither is selected by agreement with a scattering reference.",
+    "The r60 primitive uses +half a grid cell before the common tiny translation, selected from prior coordinate probes."
+  ],
+  "comparisons": [
+    {
+      "sign": "minus",
+      "translation_x": -1e-09,
+      "resolution": 40,
+      "primitive_kind": "primitive_zero",
+      "supercell_fin_index": 0,
+      "rows": [
+        {
+          "component": "ex",
+          "matched_x_points": 22,
+          "primitive_x_points": 22,
+          "maximum_nearest_x_distance": 1.1102230246251565e-16,
+          "yz_coordinate_error": 0.0,
+          "compared_owned_points": 3234,
+          "complete_coordinate_match": true,
+          "maximum_inverse_epsilon_difference_by_column": [
+            1.3322676295501878e-15,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "component": "ey",
+          "matched_x_points": 22,
+          "primitive_x_points": 22,
+          "maximum_nearest_x_distance": 1.1102230246251565e-16,
+          "yz_coordinate_error": 0.0,
+          "compared_owned_points": 3234,
+          "complete_coordinate_match": true,
+          "maximum_inverse_epsilon_difference_by_column": [
+            0.0,
+            6.439293542825908e-15,
+            0.0
+          ]
+        },
+        {
+          "component": "ez",
+          "matched_x_points": 22,
+          "primitive_x_points": 22,
+          "maximum_nearest_x_distance": 1.1102230246251565e-16,
+          "yz_coordinate_error": 0.0,
+          "compared_owned_points": 3087,
+          "complete_coordinate_match": true,
+          "maximum_inverse_epsilon_difference_by_column": [
+            0.0,
+            0.0,
+            6.439293542825908e-15
+          ]
+        }
+      ],
+      "complete_coordinate_match": true,
+      "maximum_material_difference": 6.439293542825908e-15,
+      "matched_material_pass": true
+    },
+    {
+      "sign": "minus",
+      "translation_x": -1e-09,
+      "resolution": 40,
+      "primitive_kind": "primitive_zero",
+      "supercell_fin_index": 1,
+      "rows": [
+        {
+          "component": "ex",
+          "matched_x_points": 22,
+          "primitive_x_points": 22,
+          "maximum_nearest_x_distance": 5.551115123125783e-17,
+          "yz_coordinate_error": 0.0,
+          "compared_owned_points": 3234,
+          "complete_coordinate_match": true,
+          "maximum_inverse_epsilon_difference_by_column": [
+            8.881784197001252e-16,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "component": "ey",
+          "matched_x_points": 22,
+          "primitive_x_points": 22,
+          "maximum_nearest_x_distance": 5.551115123125783e-17,
+          "yz_coordinate_error": 0.0,
+          "compared_owned_points": 3234,
+          "complete_coordinate_match": true,
+          "maximum_inverse_epsilon_difference_by_column": [
+            0.0,
+            2.55351295663786e-15,
+            0.0
+          ]
+        },
+        {
+          "component": "ez",
+          "matched_x_points": 22,
+          "primitive_x_points": 22,
+          "maximum_nearest_x_distance": 5.551115123125783e-17,
+          "yz_coordinate_error": 0.0,
+          "compared_owned_points": 3087,
+          "complete_coordinate_match": true,
+          "maximum_inverse_epsilon_difference_by_column": [
+            0.0,
+            0.0,
+            2.55351295663786e-15
+          ]
+        }
+      ],
+      "complete_coordinate_match": true,
+      "maximum_material_difference": 2.55351295663786e-15,
+      "matched_material_pass": true
+    },
+    {
+      "sign": "minus",
+      "translation_x": -1e-09,
+      "resolution": 40,
+      "primitive_kind": "primitive_zero",
+      "supercell_fin_index": 2,
+      "rows": [
+        {
+          "component": "ex",
+          "matched_x_points": 22,
+          "primitive_x_points": 22,
+          "maximum_nearest_x_distance": 1.1102230246251565e-16,
+          "yz_coordinate_error": 0.0,
+          "compared_owned_points": 3234,
+          "complete_coordinate_match": true,
+          "maximum_inverse_epsilon_difference_by_column": [
+            8.881784197001252e-16,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "component": "ey",
+          "matched_x_points": 22,
+          "primitive_x_points": 22,
+          "maximum_nearest_x_distance": 5.551115123125783e-17,
+          "yz_coordinate_error": 0.0,
+          "compared_owned_points": 3234,
+          "complete_coordinate_match": true,
+          "maximum_inverse_epsilon_difference_by_column": [
+            0.0,
+            2.7755575615628914e-15,
+            0.0
+          ]
+        },
+        {
+          "component": "ez",
+          "matched_x_points": 22,
+          "primitive_x_points": 22,
+          "maximum_nearest_x_distance": 5.551115123125783e-17,
+          "yz_coordinate_error": 0.0,
+          "compared_owned_points": 3087,
+          "complete_coordinate_match": true,
+          "maximum_inverse_epsilon_difference_by_column": [
+            0.0,
+            0.0,
+            2.6645352591003757e-15
+          ]
+        }
+      ],
+      "complete_coordinate_match": true,
+      "maximum_material_difference": 2.7755575615628914e-15,
+      "matched_material_pass": true
+    },
+    {
+      "sign": "minus",
+      "translation_x": -1e-09,
+      "resolution": 40,
+      "primitive_kind": "primitive_zero",
+      "supercell_fin_index": 3,
+      "rows": [
+        {
+          "component": "ex",
+          "matched_x_points": 22,
+          "primitive_x_points": 22,
+          "maximum_nearest_x_distance": 1.1102230246251565e-16,
+          "yz_coordinate_error": 0.0,
+          "compared_owned_points": 3234,
+          "complete_coordinate_match": true,
+          "maximum_inverse_epsilon_difference_by_column": [
+            3.3306690738754696e-15,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "component": "ey",
+          "matched_x_points": 22,
+          "primitive_x_points": 22,
+          "maximum_nearest_x_distance": 1.1102230246251565e-16,
+          "yz_coordinate_error": 0.0,
+          "compared_owned_points": 3234,
+          "complete_coordinate_match": true,
+          "maximum_inverse_epsilon_difference_by_column": [
+            0.0,
+            6.439293542825908e-15,
+            0.0
+          ]
+        },
+        {
+          "component": "ez",
+          "matched_x_points": 22,
+          "primitive_x_points": 22,
+          "maximum_nearest_x_distance": 1.1102230246251565e-16,
+          "yz_coordinate_error": 0.0,
+          "compared_owned_points": 3087,
+          "complete_coordinate_match": true,
+          "maximum_inverse_epsilon_difference_by_column": [
+            0.0,
+            0.0,
+            6.439293542825908e-15
+          ]
+        }
+      ],
+      "complete_coordinate_match": true,
+      "maximum_material_difference": 6.439293542825908e-15,
+      "matched_material_pass": true
+    },
+    {
+      "sign": "minus",
+      "translation_x": -1e-09,
+      "resolution": 60,
+      "primitive_kind": "primitive_plus_half",
+      "supercell_fin_index": 0,
+      "rows": [
+        {
+          "component": "ex",
+          "matched_x_points": 33,
+          "primitive_x_points": 33,
+          "maximum_nearest_x_distance": 1.1102230246251565e-16,
+          "yz_coordinate_error": 0.0,
+          "compared_owned_points": 7392,
+          "complete_coordinate_match": true,
+          "maximum_inverse_epsilon_difference_by_column": [
+            1.7486012637846216e-15,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "component": "ey",
+          "matched_x_points": 33,
+          "primitive_x_points": 33,
+          "maximum_nearest_x_distance": 1.6653345369377348e-16,
+          "yz_coordinate_error": 0.0,
+          "compared_owned_points": 7392,
+          "complete_coordinate_match": true,
+          "maximum_inverse_epsilon_difference_by_column": [
+            0.0,
+            1.1102230246251565e-15,
+            0.0
+          ]
+        },
+        {
+          "component": "ez",
+          "matched_x_points": 33,
+          "primitive_x_points": 33,
+          "maximum_nearest_x_distance": 1.6653345369377348e-16,
+          "yz_coordinate_error": 0.0,
+          "compared_owned_points": 7168,
+          "complete_coordinate_match": true,
+          "maximum_inverse_epsilon_difference_by_column": [
+            0.0,
+            0.0,
+            1.1657341758564144e-15
+          ]
+        }
+      ],
+      "complete_coordinate_match": true,
+      "maximum_material_difference": 1.7486012637846216e-15,
+      "matched_material_pass": true
+    },
+    {
+      "sign": "minus",
+      "translation_x": -1e-09,
+      "resolution": 60,
+      "primitive_kind": "primitive_plus_half",
+      "supercell_fin_index": 1,
+      "rows": [
+        {
+          "component": "ex",
+          "matched_x_points": 33,
+          "primitive_x_points": 33,
+          "maximum_nearest_x_distance": 8.326672684688674e-17,
+          "yz_coordinate_error": 0.0,
+          "compared_owned_points": 7392,
+          "complete_coordinate_match": true,
+          "maximum_inverse_epsilon_difference_by_column": [
+            2.858824288409778e-15,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "component": "ey",
+          "matched_x_points": 33,
+          "primitive_x_points": 33,
+          "maximum_nearest_x_distance": 1.1102230246251565e-16,
+          "yz_coordinate_error": 0.0,
+          "compared_owned_points": 7392,
+          "complete_coordinate_match": true,
+          "maximum_inverse_epsilon_difference_by_column": [
+            0.0,
+            1.9984014443252818e-15,
+            0.0
+          ]
+        },
+        {
+          "component": "ez",
+          "matched_x_points": 33,
+          "primitive_x_points": 33,
+          "maximum_nearest_x_distance": 1.1102230246251565e-16,
+          "yz_coordinate_error": 0.0,
+          "compared_owned_points": 7168,
+          "complete_coordinate_match": true,
+          "maximum_inverse_epsilon_difference_by_column": [
+            0.0,
+            0.0,
+            1.9984014443252818e-15
+          ]
+        }
+      ],
+      "complete_coordinate_match": true,
+      "maximum_material_difference": 2.858824288409778e-15,
+      "matched_material_pass": true
+    },
+    {
+      "sign": "minus",
+      "translation_x": -1e-09,
+      "resolution": 60,
+      "primitive_kind": "primitive_plus_half",
+      "supercell_fin_index": 2,
+      "rows": [
+        {
+          "component": "ex",
+          "matched_x_points": 33,
+          "primitive_x_points": 33,
+          "maximum_nearest_x_distance": 1.1102230246251565e-16,
+          "yz_coordinate_error": 0.0,
+          "compared_owned_points": 7392,
+          "complete_coordinate_match": true,
+          "maximum_inverse_epsilon_difference_by_column": [
+            1.1379786002407855e-15,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "component": "ey",
+          "matched_x_points": 33,
+          "primitive_x_points": 33,
+          "maximum_nearest_x_distance": 5.551115123125783e-17,
+          "yz_coordinate_error": 0.0,
+          "compared_owned_points": 7392,
+          "complete_coordinate_match": true,
+          "maximum_inverse_epsilon_difference_by_column": [
+            0.0,
+            7.771561172376096e-16,
+            0.0
+          ]
+        },
+        {
+          "component": "ez",
+          "matched_x_points": 33,
+          "primitive_x_points": 33,
+          "maximum_nearest_x_distance": 5.551115123125783e-17,
+          "yz_coordinate_error": 0.0,
+          "compared_owned_points": 7168,
+          "complete_coordinate_match": true,
+          "maximum_inverse_epsilon_difference_by_column": [
+            0.0,
+            0.0,
+            8.326672684688674e-16
+          ]
+        }
+      ],
+      "complete_coordinate_match": true,
+      "maximum_material_difference": 1.1379786002407855e-15,
+      "matched_material_pass": true
+    },
+    {
+      "sign": "minus",
+      "translation_x": -1e-09,
+      "resolution": 60,
+      "primitive_kind": "primitive_plus_half",
+      "supercell_fin_index": 3,
+      "rows": [
+        {
+          "component": "ex",
+          "matched_x_points": 33,
+          "primitive_x_points": 33,
+          "maximum_nearest_x_distance": 2.220446049250313e-16,
+          "yz_coordinate_error": 0.0,
+          "compared_owned_points": 7392,
+          "complete_coordinate_match": true,
+          "maximum_inverse_epsilon_difference_by_column": [
+            4.6629367034256575e-15,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "component": "ey",
+          "matched_x_points": 33,
+          "primitive_x_points": 33,
+          "maximum_nearest_x_distance": 2.220446049250313e-16,
+          "yz_coordinate_error": 0.0,
+          "compared_owned_points": 7392,
+          "complete_coordinate_match": true,
+          "maximum_inverse_epsilon_difference_by_column": [
+            0.0,
+            3.4416913763379853e-15,
+            0.0
+          ]
+        },
+        {
+          "component": "ez",
+          "matched_x_points": 33,
+          "primitive_x_points": 33,
+          "maximum_nearest_x_distance": 2.220446049250313e-16,
+          "yz_coordinate_error": 0.0,
+          "compared_owned_points": 7168,
+          "complete_coordinate_match": true,
+          "maximum_inverse_epsilon_difference_by_column": [
+            0.0,
+            0.0,
+            3.1086244689504383e-15
+          ]
+        }
+      ],
+      "complete_coordinate_match": true,
+      "maximum_material_difference": 4.6629367034256575e-15,
+      "matched_material_pass": true
+    },
+    {
+      "sign": "plus",
+      "translation_x": 1e-09,
+      "resolution": 40,
+      "primitive_kind": "primitive_zero",
+      "supercell_fin_index": 0,
+      "rows": [
+        {
+          "component": "ex",
+          "matched_x_points": 22,
+          "primitive_x_points": 22,
+          "maximum_nearest_x_distance": 1.3877787807814457e-16,
+          "yz_coordinate_error": 0.0,
+          "compared_owned_points": 3234,
+          "complete_coordinate_match": true,
+          "maximum_inverse_epsilon_difference_by_column": [
+            3.3306690738754696e-15,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "component": "ey",
+          "matched_x_points": 22,
+          "primitive_x_points": 22,
+          "maximum_nearest_x_distance": 1.6653345369377348e-16,
+          "yz_coordinate_error": 0.0,
+          "compared_owned_points": 3234,
+          "complete_coordinate_match": true,
+          "maximum_inverse_epsilon_difference_by_column": [
+            0.0,
+            6.439293542825908e-15,
+            0.0
+          ]
+        },
+        {
+          "component": "ez",
+          "matched_x_points": 22,
+          "primitive_x_points": 22,
+          "maximum_nearest_x_distance": 1.6653345369377348e-16,
+          "yz_coordinate_error": 0.0,
+          "compared_owned_points": 3087,
+          "complete_coordinate_match": true,
+          "maximum_inverse_epsilon_difference_by_column": [
+            0.0,
+            0.0,
+            6.439293542825908e-15
+          ]
+        }
+      ],
+      "complete_coordinate_match": true,
+      "maximum_material_difference": 6.439293542825908e-15,
+      "matched_material_pass": true
+    },
+    {
+      "sign": "plus",
+      "translation_x": 1e-09,
+      "resolution": 40,
+      "primitive_kind": "primitive_zero",
+      "supercell_fin_index": 1,
+      "rows": [
+        {
+          "component": "ex",
+          "matched_x_points": 22,
+          "primitive_x_points": 22,
+          "maximum_nearest_x_distance": 1.1102230246251565e-16,
+          "yz_coordinate_error": 0.0,
+          "compared_owned_points": 3234,
+          "complete_coordinate_match": true,
+          "maximum_inverse_epsilon_difference_by_column": [
+            8.881784197001252e-16,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "component": "ey",
+          "matched_x_points": 22,
+          "primitive_x_points": 22,
+          "maximum_nearest_x_distance": 5.551115123125783e-17,
+          "yz_coordinate_error": 0.0,
+          "compared_owned_points": 3234,
+          "complete_coordinate_match": true,
+          "maximum_inverse_epsilon_difference_by_column": [
+            0.0,
+            2.7755575615628914e-15,
+            0.0
+          ]
+        },
+        {
+          "component": "ez",
+          "matched_x_points": 22,
+          "primitive_x_points": 22,
+          "maximum_nearest_x_distance": 5.551115123125783e-17,
+          "yz_coordinate_error": 0.0,
+          "compared_owned_points": 3087,
+          "complete_coordinate_match": true,
+          "maximum_inverse_epsilon_difference_by_column": [
+            0.0,
+            0.0,
+            2.6645352591003757e-15
+          ]
+        }
+      ],
+      "complete_coordinate_match": true,
+      "maximum_material_difference": 2.7755575615628914e-15,
+      "matched_material_pass": true
+    },
+    {
+      "sign": "plus",
+      "translation_x": 1e-09,
+      "resolution": 40,
+      "primitive_kind": "primitive_zero",
+      "supercell_fin_index": 2,
+      "rows": [
+        {
+          "component": "ex",
+          "matched_x_points": 22,
+          "primitive_x_points": 22,
+          "maximum_nearest_x_distance": 5.551115123125783e-17,
+          "yz_coordinate_error": 0.0,
+          "compared_owned_points": 3234,
+          "complete_coordinate_match": true,
+          "maximum_inverse_epsilon_difference_by_column": [
+            8.881784197001252e-16,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "component": "ey",
+          "matched_x_points": 22,
+          "primitive_x_points": 22,
+          "maximum_nearest_x_distance": 5.551115123125783e-17,
+          "yz_coordinate_error": 0.0,
+          "compared_owned_points": 3234,
+          "complete_coordinate_match": true,
+          "maximum_inverse_epsilon_difference_by_column": [
+            0.0,
+            2.55351295663786e-15,
+            0.0
+          ]
+        },
+        {
+          "component": "ez",
+          "matched_x_points": 22,
+          "primitive_x_points": 22,
+          "maximum_nearest_x_distance": 5.551115123125783e-17,
+          "yz_coordinate_error": 0.0,
+          "compared_owned_points": 3087,
+          "complete_coordinate_match": true,
+          "maximum_inverse_epsilon_difference_by_column": [
+            0.0,
+            0.0,
+            2.55351295663786e-15
+          ]
+        }
+      ],
+      "complete_coordinate_match": true,
+      "maximum_material_difference": 2.55351295663786e-15,
+      "matched_material_pass": true
+    },
+    {
+      "sign": "plus",
+      "translation_x": 1e-09,
+      "resolution": 40,
+      "primitive_kind": "primitive_zero",
+      "supercell_fin_index": 3,
+      "rows": [
+        {
+          "component": "ex",
+          "matched_x_points": 22,
+          "primitive_x_points": 22,
+          "maximum_nearest_x_distance": 1.1102230246251565e-16,
+          "yz_coordinate_error": 0.0,
+          "compared_owned_points": 3234,
+          "complete_coordinate_match": true,
+          "maximum_inverse_epsilon_difference_by_column": [
+            1.3322676295501878e-15,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "component": "ey",
+          "matched_x_points": 21,
+          "primitive_x_points": 22,
+          "maximum_nearest_x_distance": 0.025000000000000022,
+          "yz_coordinate_error": 0.0,
+          "compared_owned_points": 3234,
+          "complete_coordinate_match": false,
+          "maximum_inverse_epsilon_difference_by_column": [
+            0.0,
+            6.439293542825908e-15,
+            0.0
+          ]
+        },
+        {
+          "component": "ez",
+          "matched_x_points": 21,
+          "primitive_x_points": 22,
+          "maximum_nearest_x_distance": 0.025000000000000022,
+          "yz_coordinate_error": 0.0,
+          "compared_owned_points": 3087,
+          "complete_coordinate_match": false,
+          "maximum_inverse_epsilon_difference_by_column": [
+            0.0,
+            0.0,
+            6.439293542825908e-15
+          ]
+        }
+      ],
+      "complete_coordinate_match": false,
+      "maximum_material_difference": 6.439293542825908e-15,
+      "matched_material_pass": false
+    },
+    {
+      "sign": "plus",
+      "translation_x": 1e-09,
+      "resolution": 60,
+      "primitive_kind": "primitive_plus_half",
+      "supercell_fin_index": 0,
+      "rows": [
+        {
+          "component": "ex",
+          "matched_x_points": 33,
+          "primitive_x_points": 33,
+          "maximum_nearest_x_distance": 1.6653345369377348e-16,
+          "yz_coordinate_error": 0.0,
+          "compared_owned_points": 7392,
+          "complete_coordinate_match": true,
+          "maximum_inverse_epsilon_difference_by_column": [
+            4.6629367034256575e-15,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "component": "ey",
+          "matched_x_points": 33,
+          "primitive_x_points": 33,
+          "maximum_nearest_x_distance": 2.220446049250313e-16,
+          "yz_coordinate_error": 0.0,
+          "compared_owned_points": 7392,
+          "complete_coordinate_match": true,
+          "maximum_inverse_epsilon_difference_by_column": [
+            0.0,
+            3.4416913763379853e-15,
+            0.0
+          ]
+        },
+        {
+          "component": "ez",
+          "matched_x_points": 33,
+          "primitive_x_points": 33,
+          "maximum_nearest_x_distance": 2.220446049250313e-16,
+          "yz_coordinate_error": 0.0,
+          "compared_owned_points": 7168,
+          "complete_coordinate_match": true,
+          "maximum_inverse_epsilon_difference_by_column": [
+            0.0,
+            0.0,
+            3.1086244689504383e-15
+          ]
+        }
+      ],
+      "complete_coordinate_match": true,
+      "maximum_material_difference": 4.6629367034256575e-15,
+      "matched_material_pass": true
+    },
+    {
+      "sign": "plus",
+      "translation_x": 1e-09,
+      "resolution": 60,
+      "primitive_kind": "primitive_plus_half",
+      "supercell_fin_index": 1,
+      "rows": [
+        {
+          "component": "ex",
+          "matched_x_points": 33,
+          "primitive_x_points": 33,
+          "maximum_nearest_x_distance": 5.551115123125783e-17,
+          "yz_coordinate_error": 0.0,
+          "compared_owned_points": 7392,
+          "complete_coordinate_match": true,
+          "maximum_inverse_epsilon_difference_by_column": [
+            1.1379786002407855e-15,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "component": "ey",
+          "matched_x_points": 33,
+          "primitive_x_points": 33,
+          "maximum_nearest_x_distance": 1.1102230246251565e-16,
+          "yz_coordinate_error": 0.0,
+          "compared_owned_points": 7392,
+          "complete_coordinate_match": true,
+          "maximum_inverse_epsilon_difference_by_column": [
+            0.0,
+            7.771561172376096e-16,
+            0.0
+          ]
+        },
+        {
+          "component": "ez",
+          "matched_x_points": 33,
+          "primitive_x_points": 33,
+          "maximum_nearest_x_distance": 1.1102230246251565e-16,
+          "yz_coordinate_error": 0.0,
+          "compared_owned_points": 7168,
+          "complete_coordinate_match": true,
+          "maximum_inverse_epsilon_difference_by_column": [
+            0.0,
+            0.0,
+            8.326672684688674e-16
+          ]
+        }
+      ],
+      "complete_coordinate_match": true,
+      "maximum_material_difference": 1.1379786002407855e-15,
+      "matched_material_pass": true
+    },
+    {
+      "sign": "plus",
+      "translation_x": 1e-09,
+      "resolution": 60,
+      "primitive_kind": "primitive_plus_half",
+      "supercell_fin_index": 2,
+      "rows": [
+        {
+          "component": "ex",
+          "matched_x_points": 33,
+          "primitive_x_points": 33,
+          "maximum_nearest_x_distance": 1.1102230246251565e-16,
+          "yz_coordinate_error": 0.0,
+          "compared_owned_points": 7392,
+          "complete_coordinate_match": true,
+          "maximum_inverse_epsilon_difference_by_column": [
+            2.858824288409778e-15,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "component": "ey",
+          "matched_x_points": 33,
+          "primitive_x_points": 33,
+          "maximum_nearest_x_distance": 2.220446049250313e-16,
+          "yz_coordinate_error": 0.0,
+          "compared_owned_points": 7392,
+          "complete_coordinate_match": true,
+          "maximum_inverse_epsilon_difference_by_column": [
+            0.0,
+            1.9984014443252818e-15,
+            0.0
+          ]
+        },
+        {
+          "component": "ez",
+          "matched_x_points": 33,
+          "primitive_x_points": 33,
+          "maximum_nearest_x_distance": 2.220446049250313e-16,
+          "yz_coordinate_error": 0.0,
+          "compared_owned_points": 7168,
+          "complete_coordinate_match": true,
+          "maximum_inverse_epsilon_difference_by_column": [
+            0.0,
+            0.0,
+            1.9984014443252818e-15
+          ]
+        }
+      ],
+      "complete_coordinate_match": true,
+      "maximum_material_difference": 2.858824288409778e-15,
+      "matched_material_pass": true
+    },
+    {
+      "sign": "plus",
+      "translation_x": 1e-09,
+      "resolution": 60,
+      "primitive_kind": "primitive_plus_half",
+      "supercell_fin_index": 3,
+      "rows": [
+        {
+          "component": "ex",
+          "matched_x_points": 33,
+          "primitive_x_points": 33,
+          "maximum_nearest_x_distance": 1.1102230246251565e-16,
+          "yz_coordinate_error": 0.0,
+          "compared_owned_points": 7392,
+          "complete_coordinate_match": true,
+          "maximum_inverse_epsilon_difference_by_column": [
+            1.7486012637846216e-15,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "component": "ey",
+          "matched_x_points": 32,
+          "primitive_x_points": 33,
+          "maximum_nearest_x_distance": 0.016666666666666607,
+          "yz_coordinate_error": 0.0,
+          "compared_owned_points": 7392,
+          "complete_coordinate_match": false,
+          "maximum_inverse_epsilon_difference_by_column": [
+            0.0,
+            1.1102230246251565e-15,
+            0.0
+          ]
+        },
+        {
+          "component": "ez",
+          "matched_x_points": 32,
+          "primitive_x_points": 33,
+          "maximum_nearest_x_distance": 0.016666666666666607,
+          "yz_coordinate_error": 0.0,
+          "compared_owned_points": 7168,
+          "complete_coordinate_match": false,
+          "maximum_inverse_epsilon_difference_by_column": [
+            0.0,
+            0.0,
+            1.1657341758564144e-15
+          ]
+        }
+      ],
+      "complete_coordinate_match": false,
+      "maximum_material_difference": 1.7486012637846216e-15,
+      "matched_material_pass": false
+    }
+  ],
+  "all_declared_coordinate_material_pairs_passed": false,
+  "status": "complete",
+  "sources_unchanged": true
+}

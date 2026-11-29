@@ -1,0 +1,17 @@
+{
+  "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 taskset -c 62 python -B -m pytest -q tests/test_convergence_production_validation.py tests/test_convergence_prerequisites.py tests/test_yee_exterior.py",
+  "result": "36 passed in 0.32s",
+  "returncode": 0,
+  "field_steps": 0,
+  "source_sha256": {
+    "campaigns/validate_convergence_preflight_v2.py": "d019513ffdeef27b569d2d1dcde24d8683f2fee3468972dcd293a25b10e350b2",
+    "campaigns/validate_convergence_production.py": "4e2335a1c2cf10320bff382eaba9ec442b10b3b46d6fb5d20ae27a1832bbbead",
+    "campaigns/validate_convergence_prerequisites.py": "ad2cb0bea24cb9f78a25f905061517b7ce23fde029ebfb882889b5dc43368c59",
+    "yee_exterior.py": "ab84687b925cb4321c13f46dd54d539bcdb4a069e86dc06d2ed97b0cc848e7ba"
+  },
+  "test_source_sha256": {
+    "tests/test_convergence_production_validation.py": "c80beb3ed44add4bd212404dd09cdf8d9863495f5a19d343a737088dcd49bf1e",
+    "tests/test_convergence_prerequisites.py": "7f237eaf064c0075fcf79cc7dacc0d275c208b96a60f7fe1dde3247e9ef38c50",
+    "tests/test_yee_exterior.py": "d2107b31da655e12fe2e29e3cbe5f2e1adebd1df315523e3fbe295a4060b898b"
+  }
+}

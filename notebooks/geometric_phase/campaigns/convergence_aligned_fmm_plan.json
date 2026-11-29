@@ -1,0 +1,300 @@
+{
+  "schema_version": 1,
+  "purpose": "Strengthened aligned primitive-fin reference; fixed multi-family finite-truncation acceptance.",
+  "status": "prepared_not_executed",
+  "geometry": {
+    "period_x": 0.55,
+    "period_y": 0.55,
+    "width_x": 0.28,
+    "width_y": 0.18,
+    "depth": 0.43,
+    "eps_in": 6.25,
+    "eps_out": 1.0,
+    "eps_cover": 1.0,
+    "eps_substrate": 1.0,
+    "wavelength": 1.0,
+    "theta": 0.0,
+    "phi": 0.0,
+    "rule": "li"
+  },
+  "cases": [
+    {
+      "id": "vacuum_Mx3_My3",
+      "kind": "vacuum",
+      "Mx": 3,
+      "My": 3
+    },
+    {
+      "id": "slab_Mx3_My3",
+      "kind": "slab",
+      "Mx": 3,
+      "My": 3
+    },
+    {
+      "id": "fin_Mx13_My13",
+      "kind": "fin",
+      "Mx": 13,
+      "My": 13
+    },
+    {
+      "id": "fin_Mx15_My15",
+      "kind": "fin",
+      "Mx": 15,
+      "My": 15
+    },
+    {
+      "id": "fin_Mx17_My13",
+      "kind": "fin",
+      "Mx": 17,
+      "My": 13
+    },
+    {
+      "id": "fin_Mx13_My17",
+      "kind": "fin",
+      "Mx": 13,
+      "My": 17
+    },
+    {
+      "id": "fin_Mx17_My17",
+      "kind": "fin",
+      "Mx": 17,
+      "My": 17
+    },
+    {
+      "id": "fin_Mx19_My15",
+      "kind": "fin",
+      "Mx": 19,
+      "My": 15
+    },
+    {
+      "id": "fin_Mx15_My19",
+      "kind": "fin",
+      "Mx": 15,
+      "My": 19
+    },
+    {
+      "id": "fin_Mx18_My18",
+      "kind": "fin",
+      "Mx": 18,
+      "My": 18
+    },
+    {
+      "id": "fin_Mx19_My19",
+      "kind": "fin",
+      "Mx": 19,
+      "My": 19
+    },
+    {
+      "id": "fin_Mx21_My17",
+      "kind": "fin",
+      "Mx": 21,
+      "My": 17
+    },
+    {
+      "id": "fin_Mx17_My21",
+      "kind": "fin",
+      "Mx": 17,
+      "My": 21
+    },
+    {
+      "id": "fin_Mx20_My20",
+      "kind": "fin",
+      "Mx": 20,
+      "My": 20
+    },
+    {
+      "id": "fin_Mx21_My21",
+      "kind": "fin",
+      "Mx": 21,
+      "My": 21
+    }
+  ],
+  "comparisons": [
+    {
+      "left": "fin_Mx13_My13",
+      "right": "fin_Mx15_My15",
+      "family": "square",
+      "required": false
+    },
+    {
+      "left": "fin_Mx15_My15",
+      "right": "fin_Mx17_My17",
+      "family": "square",
+      "required": false
+    },
+    {
+      "left": "fin_Mx17_My17",
+      "right": "fin_Mx19_My19",
+      "family": "square",
+      "required": true
+    },
+    {
+      "left": "fin_Mx19_My19",
+      "right": "fin_Mx21_My21",
+      "family": "square",
+      "required": true
+    },
+    {
+      "left": "fin_Mx17_My13",
+      "right": "fin_Mx19_My15",
+      "family": "x_rectangle",
+      "required": false
+    },
+    {
+      "left": "fin_Mx19_My15",
+      "right": "fin_Mx21_My17",
+      "family": "x_rectangle",
+      "required": true
+    },
+    {
+      "left": "fin_Mx13_My17",
+      "right": "fin_Mx15_My19",
+      "family": "y_rectangle",
+      "required": false
+    },
+    {
+      "left": "fin_Mx15_My19",
+      "right": "fin_Mx17_My21",
+      "family": "y_rectangle",
+      "required": true
+    },
+    {
+      "left": "fin_Mx21_My17",
+      "right": "fin_Mx21_My21",
+      "family": "axis",
+      "required": true
+    },
+    {
+      "left": "fin_Mx17_My21",
+      "right": "fin_Mx21_My21",
+      "family": "axis",
+      "required": true
+    },
+    {
+      "left": "fin_Mx18_My18",
+      "right": "fin_Mx20_My20",
+      "family": "parity",
+      "required": true
+    },
+    {
+      "left": "fin_Mx20_My20",
+      "right": "fin_Mx21_My21",
+      "family": "parity",
+      "required": true
+    },
+    {
+      "left": "fin_Mx19_My19",
+      "right": "fin_Mx20_My20",
+      "family": "terminal_envelope",
+      "required": true
+    },
+    {
+      "left": "fin_Mx19_My19",
+      "right": "fin_Mx21_My21",
+      "family": "terminal_envelope",
+      "required": true
+    },
+    {
+      "left": "fin_Mx19_My19",
+      "right": "fin_Mx21_My17",
+      "family": "terminal_envelope",
+      "required": true
+    },
+    {
+      "left": "fin_Mx19_My19",
+      "right": "fin_Mx17_My21",
+      "family": "terminal_envelope",
+      "required": true
+    },
+    {
+      "left": "fin_Mx20_My20",
+      "right": "fin_Mx21_My21",
+      "family": "terminal_envelope",
+      "required": true
+    },
+    {
+      "left": "fin_Mx20_My20",
+      "right": "fin_Mx21_My17",
+      "family": "terminal_envelope",
+      "required": true
+    },
+    {
+      "left": "fin_Mx20_My20",
+      "right": "fin_Mx17_My21",
+      "family": "terminal_envelope",
+      "required": true
+    },
+    {
+      "left": "fin_Mx21_My21",
+      "right": "fin_Mx21_My17",
+      "family": "terminal_envelope",
+      "required": true
+    },
+    {
+      "left": "fin_Mx21_My21",
+      "right": "fin_Mx17_My21",
+      "family": "terminal_envelope",
+      "required": true
+    },
+    {
+      "left": "fin_Mx21_My17",
+      "right": "fin_Mx17_My21",
+      "family": "terminal_envelope",
+      "required": true
+    }
+  ],
+  "selected_reference_id": "fin_Mx21_My21",
+  "thresholds": {
+    "reference_amplitude": 0.0002,
+    "reference_phase_rad": 0.001,
+    "phase_minimum_power": 0.001,
+    "analytic_control": 2e-11,
+    "flux_defect": 1e-08,
+    "symmetry": 1e-08,
+    "historical_reproduction": 2e-10
+  },
+  "source_sha256": {
+    "campaigns/convergence_aligned_fmm.py": "cbebe1511c53b235ee231b68f94cd252120ff78b8c058bc782e850e82ca6c7cc",
+    "campaigns/validate_aligned_fmm.py": "54ce3f86aec404903357482bd000e13bfe286293c0df2d8252da0ef994bce454",
+    "../fourier_modal/crossed.py": "1532203b70694f0fa38453b59c758beaeb89db5a20aaca8f710d1812bbcdc0e5",
+    "../fourier_modal/fmm.py": "f5d14d95cbe5873a48b0c306e4f7cbf64487c2c3dba247c31ec27d89671f5373"
+  },
+  "historical_input": {
+    "path": "results/patterned_fmm_reference.json",
+    "sha256": "6e2d980e85516afe1ff6a55c485a76b977e54ff7d6bca9397dc9ab683e52def3"
+  },
+  "resource_policy": {
+    "concurrent_children": 1,
+    "blas_threads": 1,
+    "address_space_limit_bytes": 17179869184,
+    "case_wall_seconds": 1800,
+    "host_reserve_bytes": 68719476736,
+    "allocation": "Explicit one-to-four-CPU inherited affinity; root admits one reserved core before launch. No simultaneous isolated MPI scaling experiment."
+  },
+  "historical_measured_anchor": {
+    "case": "fin_Mx13_My13",
+    "solve_seconds": 30.520444993046112,
+    "peak_rss_bytes": 1443106816,
+    "note": "Measured historical case, not a prediction for larger truncations. Planned largest eigenproblem dimension3698, interface linear system dimension7396; runtime and memory unmeasured."
+  },
+  "conventions": {
+    "time": "exp(-i omega t)",
+    "faces": "Entrance z=0, exit z=.43; no arbitrary common-phase alignment.",
+    "matrix_axes": "output polarization, incident laboratory Ex/Ey, real/imaginary pair",
+    "R_lab": "Reflected transverse electric fields in fixed laboratory x,y.",
+    "R_outgoing": "Right-handed reflected output basis (x,-y); R_outgoing=diag(1,-1)R_lab.",
+    "T_outgoing": "Forward right-handed basis (x,y); T_outgoing=T_lab.",
+    "circular": "C_sigma=(1,i sigma)/sqrt(2); T_circular ordered +,- at both ports.",
+    "power": "Equal vacuum exteriors and only zero propagating order, so squared outgoing amplitudes give power."
+  },
+  "grid_registration_interpretation": "The analytic centered rectangle has exact Fourier coefficients and no Yee sampling or material-grid registration. At normal incidence its specular amplitudes are invariant under a uniform transverse translation. A registration-matched primitive FDTD and one repeated supercell tile represent this same continuum geometry, but their discrete native tensor equivalence must be checked separately. FMM truncation changes cannot establish FDTD registration equivalence or fix its corner ties.",
+  "acceptance": "All planned cases and controls plus the last two square changes, terminal rectangular-family changes, both axis refinements, even/odd checks, and the terminal-set pairwise envelope must pass fixed gates. Undefined circular-channel phases do not pass. Flux balance is diagnostic, not a truncation error estimate. A failed bounded plan requires a separately registered extension; thresholds are not relaxed.",
+  "limits": [
+    "Finite-truncation agreement does not prove a continuum error bound; larger orders and independent full-wave evidence can still change the reference.",
+    "Both truncation shapes use the same Li factorization and scattering implementation; they are not independent solver codes.",
+    "This reference covers only the normal-incidence aligned primitive rectangle, not rotated supercells or their nonzero outgoing orders.",
+    "The analytic source geometry does not discretize or emulate FDTD subpixel tensors.",
+    "Historical raw results are read-only; new cases, logs, execution receipts and manifest are written exclusively to a new directory.",
+    "Process completion and scientific acceptance are separate; validator exits2 for unresolved scientific gates and1 for artifact failures."
+  ]
+}

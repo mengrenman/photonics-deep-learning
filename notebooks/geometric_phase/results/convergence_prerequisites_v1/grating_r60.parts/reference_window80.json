@@ -1,0 +1,634 @@
+{
+  "kind": "reference",
+  "input": null,
+  "device": {
+    "name": "grating",
+    "period": [
+      2.2,
+      0.55
+    ],
+    "height": 0.2,
+    "blocks": [
+      {
+        "size": [
+          0.7,
+          0.55,
+          0.2
+        ],
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "angle_deg": 0.0,
+        "epsilon": 2.25,
+        "infinite_y": true
+      }
+    ]
+  },
+  "settings": {
+    "resolution": 60,
+    "wavelength": 1.0,
+    "pml": 1.0,
+    "padding": 0.6,
+    "courant": 0.5,
+    "frequency_width": 0.2
+  },
+  "monitor_gaps": [
+    0.6,
+    0.8,
+    1.0
+  ],
+  "layout": {
+    "layout_gap": 1.0,
+    "nominal_cell": [
+      2.2,
+      0.55,
+      5.4
+    ],
+    "source_z": -1.3,
+    "physical_faces": [
+      -0.1,
+      0.1
+    ],
+    "nominal_pml_inner_z": [
+      -1.7000000000000002,
+      1.7000000000000002
+    ]
+  },
+  "orders": [
+    {
+      "mx": -2,
+      "my": 0,
+      "kx": -5.711986642890532,
+      "ky": 0.0,
+      "kz": 2.6175611159622583,
+      "k0": 6.283185307179586
+    },
+    {
+      "mx": -1,
+      "my": 0,
+      "kx": -2.855993321445266,
+      "ky": 0.0,
+      "kz": 5.596581077069952,
+      "k0": 6.283185307179586
+    },
+    {
+      "mx": 0,
+      "my": 0,
+      "kx": 0.0,
+      "ky": 0.0,
+      "kz": 6.283185307179586,
+      "k0": 6.283185307179586
+    },
+    {
+      "mx": 1,
+      "my": 0,
+      "kx": 2.855993321445266,
+      "ky": 0.0,
+      "kz": 5.596581077069952,
+      "k0": 6.283185307179586
+    },
+    {
+      "mx": 2,
+      "my": 0,
+      "kx": 5.711986642890532,
+      "ky": 0.0,
+      "kz": 2.6175611159622583,
+      "k0": 6.283185307179586
+    }
+  ],
+  "component_order": [
+    "Ex",
+    "Ey",
+    "Hx",
+    "Hy"
+  ],
+  "driver_sha256": "434f453ccd53a0f16692a4ff4812b470d2d3f362b9b53edcdac0bd02cf7bd575",
+  "source_sha256": {
+    "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/convergence_v1/fdtd_convergence.py": "434f453ccd53a0f16692a4ff4812b470d2d3f362b9b53edcdac0bd02cf7bd575",
+    "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/fdtd_diffraction.py": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+    "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/diffraction.py": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+  },
+  "native_grid": null,
+  "after_sources": 80.0,
+  "fields": [
+    [
+      [
+        [
+          [
+            1.0277112311103074,
+            0.7082852295080461
+          ],
+          [
+            -0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0277112311103074,
+            0.7082852295080461
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -1.0291228908963403,
+            -0.7092582244248822
+          ]
+        ],
+        [
+          [
+            1.0291228908963403,
+            0.7092582244248822
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            -1.247843703388254,
+            0.027292890221500665
+          ],
+          [
+            -0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -1.247843703388254,
+            0.027292890221500665
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.2495574248388568,
+            -0.0273299315894642
+          ]
+        ],
+        [
+          [
+            -1.2495574248388568,
+            0.0273299315894642
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          [
+            0.990872673554373,
+            -0.7589668850370825
+          ],
+          [
+            -0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.990872673554373,
+            -0.7589668850370825
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.9922332260859769,
+            0.7600087688735135
+          ]
+        ],
+        [
+          [
+            0.9922332260859769,
+            -0.7600087688735135
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            -0.41105348454064317,
+            -1.1785133259664535
+          ],
+          [
+            -0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.41105348454064317,
+            -1.1785133259664535
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.41161842000232673,
+            1.1801318330005803
+          ]
+        ],
+        [
+          [
+            -0.41161842000232673,
+            -1.1801318330005803
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          [
+            -0.41613092689902376,
+            -1.1767300769900673
+          ],
+          [
+            -0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.41613092689902376,
+            -1.1767300769900673
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.4167028348658687,
+            1.178346137005625
+          ]
+        ],
+        [
+          [
+            -0.4167028348658687,
+            -1.178346137005625
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            0.9941358135332504,
+            -0.7546875975820196
+          ],
+          [
+            -0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.9941358135332504,
+            -0.7546875975820196
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.995500849015003,
+            0.7557236038531565
+          ]
+        ],
+        [
+          [
+            0.995500849015003,
+            -0.7557236038531565
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      ]
+    ]
+  ],
+  "net_flux": [
+    [
+      1.892785910308863,
+      1.8927859103040352
+    ],
+    [
+      1.892785910308288,
+      1.8927859103090774
+    ],
+    [
+      1.8927859103079103,
+      1.892785910318952
+    ]
+  ],
+  "final_time": 130.0,
+  "time_steps": 15600,
+  "dt": 0.008333333333333333,
+  "plane_metadata": [
+    {
+      "gap": 0.6,
+      "side": "front",
+      "z": [
+        -0.7
+      ],
+      "shape": [
+        4
+      ],
+      "weight_sum": 1.0
+    },
+    {
+      "gap": 0.6,
+      "side": "back",
+      "z": [
+        0.7
+      ],
+      "shape": [
+        4
+      ],
+      "weight_sum": 1.0
+    },
+    {
+      "gap": 0.8,
+      "side": "front",
+      "z": [
+        -0.9
+      ],
+      "shape": [
+        4
+      ],
+      "weight_sum": 1.0
+    },
+    {
+      "gap": 0.8,
+      "side": "back",
+      "z": [
+        0.9
+      ],
+      "shape": [
+        4
+      ],
+      "weight_sum": 1.0
+    },
+    {
+      "gap": 1.0,
+      "side": "front",
+      "z": [
+        -1.1
+      ],
+      "shape": [
+        4
+      ],
+      "weight_sum": 1.0
+    },
+    {
+      "gap": 1.0,
+      "side": "back",
+      "z": [
+        1.1
+      ],
+      "shape": [
+        4
+      ],
+      "weight_sum": 1.0
+    }
+  ],
+  "artifact": {
+    "path": "reference_window80.npz",
+    "sha256": "abd93c12172059d394f3306e780ced139c58498f3d743d9638753320739f3c4e",
+    "arrays": {
+      "plane0_fields": {
+        "shape": [
+          4
+        ],
+        "dtype": "complex128"
+      },
+      "plane0_x": {
+        "shape": [
+          1
+        ],
+        "dtype": "float64"
+      },
+      "plane0_y": {
+        "shape": [
+          1
+        ],
+        "dtype": "float64"
+      },
+      "plane0_z": {
+        "shape": [
+          1
+        ],
+        "dtype": "float64"
+      },
+      "plane0_w": {
+        "shape": [],
+        "dtype": "float64"
+      },
+      "plane1_fields": {
+        "shape": [
+          4
+        ],
+        "dtype": "complex128"
+      },
+      "plane1_x": {
+        "shape": [
+          1
+        ],
+        "dtype": "float64"
+      },
+      "plane1_y": {
+        "shape": [
+          1
+        ],
+        "dtype": "float64"
+      },
+      "plane1_z": {
+        "shape": [
+          1
+        ],
+        "dtype": "float64"
+      },
+      "plane1_w": {
+        "shape": [],
+        "dtype": "float64"
+      },
+      "plane2_fields": {
+        "shape": [
+          4
+        ],
+        "dtype": "complex128"
+      },
+      "plane2_x": {
+        "shape": [
+          1
+        ],
+        "dtype": "float64"
+      },
+      "plane2_y": {
+        "shape": [
+          1
+        ],
+        "dtype": "float64"
+      },
+      "plane2_z": {
+        "shape": [
+          1
+        ],
+        "dtype": "float64"
+      },
+      "plane2_w": {
+        "shape": [],
+        "dtype": "float64"
+      },
+      "plane3_fields": {
+        "shape": [
+          4
+        ],
+        "dtype": "complex128"
+      },
+      "plane3_x": {
+        "shape": [
+          1
+        ],
+        "dtype": "float64"
+      },
+      "plane3_y": {
+        "shape": [
+          1
+        ],
+        "dtype": "float64"
+      },
+      "plane3_z": {
+        "shape": [
+          1
+        ],
+        "dtype": "float64"
+      },
+      "plane3_w": {
+        "shape": [],
+        "dtype": "float64"
+      },
+      "plane4_fields": {
+        "shape": [
+          4
+        ],
+        "dtype": "complex128"
+      },
+      "plane4_x": {
+        "shape": [
+          1
+        ],
+        "dtype": "float64"
+      },
+      "plane4_y": {
+        "shape": [
+          1
+        ],
+        "dtype": "float64"
+      },
+      "plane4_z": {
+        "shape": [
+          1
+        ],
+        "dtype": "float64"
+      },
+      "plane4_w": {
+        "shape": [],
+        "dtype": "float64"
+      },
+      "plane5_fields": {
+        "shape": [
+          4
+        ],
+        "dtype": "complex128"
+      },
+      "plane5_x": {
+        "shape": [
+          1
+        ],
+        "dtype": "float64"
+      },
+      "plane5_y": {
+        "shape": [
+          1
+        ],
+        "dtype": "float64"
+      },
+      "plane5_z": {
+        "shape": [
+          1
+        ],
+        "dtype": "float64"
+      },
+      "plane5_w": {
+        "shape": [],
+        "dtype": "float64"
+      }
+    }
+  }
+}

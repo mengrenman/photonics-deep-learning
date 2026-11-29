@@ -1,0 +1,1379 @@
+{
+  "created_utc": "2026-11-29T17:48:47.792160+00:00",
+  "source_sha256": "abe61b60b6cc70c6d63523d87e36957b7961fd0be667ae8c2071f2aa380939e5",
+  "input_sha256": {
+    "campaigns/snapshots/convergence_v1/fdtd_convergence.py": "434f453ccd53a0f16692a4ff4812b470d2d3f362b9b53edcdac0bd02cf7bd575",
+    "campaigns/snapshots/convergence_v2/fdtd_convergence_v2.py": "d5bf5ef89f4151e26fa78dfcff30063703e97eeca7075655aacd37f935df9078",
+    "results/convergence_registration_preflight_v2/receipt.json": "277135761ade409a4795b9868fd00341a3465a38b94ab750e7ef210642a48550",
+    "campaigns/convergence_native_preflight_v2.py": "ed129d95669185f91a21deea594dc4b8c5b831fae6b60bbf785d361567102146",
+    "results/convergence_registration_preflight_v2/r40_minus_super.json": "d7d51ab8891cccdef08320889b869963ed7a15afd4fb768530291aef565c7124",
+    "results/convergence_registration_preflight_v2/r40_minus_super.npz": "9828956f9aa9e4c00e83dad4bb363abe7187f820f2f178de46f8097ce52b36e1",
+    "campaigns/snapshots/diffraction_v3/fdtd_diffraction.py": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+    "campaigns/snapshots/diffraction_v3/diffraction.py": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0",
+    "results/convergence_registration_preflight_v2/r40_minus_primitive.json": "fba76424c79f22e51c41c4cd75487d17f8eae9bdd42966566615b79f7fb71f5c",
+    "results/convergence_registration_preflight_v2/r40_minus_primitive.npz": "1a37dc2519ae20a346095eb16467be283d1528c56b63f1c5eada72c2b43cdb33",
+    "results/convergence_registration_preflight_v2/r40_plus_super.json": "b4914256f4694487efc0846ecd7e41b39e89228e6169d1ed340345295fb65fca",
+    "results/convergence_registration_preflight_v2/r40_plus_super.npz": "5af0aa00d340d56d48c9bf6bc027ccfb0f532be4713d70aaa25a85ec1e358ebf",
+    "results/convergence_registration_preflight_v2/r40_plus_primitive.json": "0b7be76c72ddbdeb1e5605ddb2da1b138c3055e56611f38868793e2fc0ce1118",
+    "results/convergence_registration_preflight_v2/r40_plus_primitive.npz": "280ac88bc2aea9ab3acbef8909d5c29d25d816dca6ddd7e8d15c050faaaeeae8",
+    "results/convergence_registration_preflight_v2/r60_minus_super.json": "6298f1e4d945d8d10d9c3aa22ed51690c4255cbbd58f515759d3aef52e4c0d97",
+    "results/convergence_registration_preflight_v2/r60_minus_super.npz": "2afc76c078b42585b32357b0c74917e967a024c7d57ed5576653bd819479df25",
+    "results/convergence_registration_preflight_v2/r60_minus_primitive.json": "28a21c7961ad6d748661fbd0718cb50842a0129bf4a09f5f2d1327f1dd96109e",
+    "results/convergence_registration_preflight_v2/r60_minus_primitive.npz": "45ac3e26600b64d66f3e96334c6f7a2ded4c4be39335b00f2671b5f11d07d76f",
+    "results/convergence_registration_preflight_v2/r60_plus_super.json": "a4cd935d710c0aafcc7b69c9df21afc52ff49b2e693278ed32f67af5f0c5580e",
+    "results/convergence_registration_preflight_v2/r60_plus_super.npz": "8aa86b627c45a664d57518de9ec8901ca68ca9c2877b5063c5c5829b77e17fe0",
+    "results/convergence_registration_preflight_v2/r60_plus_primitive.json": "6919330d93598ec649cc3e0f1e0e809e0b505120a7aeb0a22eda9642342ac003",
+    "results/convergence_registration_preflight_v2/r60_plus_primitive.npz": "db467ace5d0c83e492b09b50d325a927559fc743360e8e54affd2d2ddcf3a2fb",
+    "results/convergence_registration_extension/receipt.json": "3a22f86f52013f18b7fb25b4109232216cb6f4ea89eec9bb8bcb18db2bab1835",
+    "campaigns/convergence_native_extension.py": "89d19b7117e9f0c167038ac710474d59733ab8e43733e95e39034c08a19148bc",
+    "results/convergence_registration_extension/r80_minus_super.json": "28a1f6b4ab4b2aae3c5874b2a560fb040485daeadc7b240db11d025f8d2fa435",
+    "results/convergence_registration_extension/r80_minus_super.npz": "ab11be72b6063dd3b07b9151e57fd07fc75e84b705a58ea48db5ef78f70cadd3",
+    "results/convergence_registration_extension/r80_minus_primitive.json": "447989d98eb427f25cf1974650c8bc22525f138b273148898ab26c1c7affacb9",
+    "results/convergence_registration_extension/r80_minus_primitive.npz": "ecf70867c2da61ab941fb3af01a49977a11dd29921946d1458e5323a51dac727",
+    "results/convergence_registration_extension/r80_plus_super.json": "607f18492cc4bce2c364e3f74a3df6694c585461d279194ded82602c37c6ec5f",
+    "results/convergence_registration_extension/r80_plus_super.npz": "b626bff025d17ad67d307d56acb5dc3054a8917db560a4ce962bb94d4cbe1818",
+    "results/convergence_registration_extension/r80_plus_primitive.json": "44deba53574674ed8a7aa6ef9ddcf7fb279fb3a28fcda75cf8a9135a66736e82",
+    "results/convergence_registration_extension/r80_plus_primitive.npz": "4bf90fa777297b72dec70b08f658f47675bb9234d4db651e5f27168ff03e40ef",
+    "results/convergence_registration_extension/r100_minus_super.json": "376e8a066bcbf8fdc602f03d796df8025a95bdda5d518d69253ac20d32796c59",
+    "results/convergence_registration_extension/r100_minus_super.npz": "5d4ffa59cf71002339fcc99c5b7a4b9f909895feeec1b86eeb5acec51e5ec9d8",
+    "results/convergence_registration_extension/r100_minus_primitive.json": "17b32f51066c89ab569aa83b0bf046ebd043102556c134a93545248c9d1d7ee6",
+    "results/convergence_registration_extension/r100_minus_primitive.npz": "bffa8370066b722bd7eaccaf1496a7bdd8d4ea922c60fa4abb81af646aba2a99",
+    "results/convergence_registration_extension/r100_plus_super.json": "6c0c3a2fa845b68759f96466024971c25478dca315f42de595ecda203df4a177",
+    "results/convergence_registration_extension/r100_plus_super.npz": "e8974226b40d7bf3b57934b7f59f38ec8b1b0b1ab43e06c720f29f16513c87eb",
+    "results/convergence_registration_extension/r100_plus_primitive.json": "2faf52e08340e18ce3f3c241334b94ee3fffe9428a8d9f81521ab4dd0537ad32",
+    "results/convergence_registration_extension/r100_plus_primitive.npz": "88c2a863cfb0cdfdbec32dae0e9a5de066085960ce87e0f7913a51a2e74d76e1",
+    "results/convergence_registration_extension/r120_minus_super.json": "1f4f310583a30649d7f4a250ceb6564e8c12597c5b99f0d508a5f98ae56fb826",
+    "results/convergence_registration_extension/r120_minus_super.npz": "43efa36872382b4c12fa45db7fe5f5b6a4d9132d97217d02f54570e46b0b7c0b",
+    "results/convergence_registration_extension/r120_minus_primitive.json": "3472ec1c9a7cb2782e62c4ab0788578cc3cbc552b8513c6b69cb7119a46246c1",
+    "results/convergence_registration_extension/r120_minus_primitive.npz": "ab2a45dce31dcc10dfd36808e85ebd0d7273158011cd353ac82cd5d43cd27d11",
+    "results/convergence_registration_extension/r120_plus_super.json": "66b2d4f65ae135cef2056707c34b619e6ad384b7d619df978715e0c34bfe1045",
+    "results/convergence_registration_extension/r120_plus_super.npz": "cefce8b23d982fed81c337b614b4ed7adc332f959696b2d8ddfcea3a1b33b562",
+    "results/convergence_registration_extension/r120_plus_primitive.json": "419284ad5228a3832d1bd9a5d18c013a511037ef1e0860ae135b758e2d13f7ef",
+    "results/convergence_registration_extension/r120_plus_primitive.npz": "a88f459e47ead8dbfa3007efc25d0ac01a3da7e4acfe1cc76b6e91d497c412a6",
+    "results/convergence_registration_extension/r140_minus_super.json": "c1e04f39f72310b688ba1b9217a3204337c49ddf07d6c882f38af4bda2ed9ada",
+    "results/convergence_registration_extension/r140_minus_super.npz": "0c87717f9b15db1cbeea3f3f366d13c622ac2732e4e09714b79c853e1253d19d",
+    "results/convergence_registration_extension/r140_minus_primitive.json": "adad363e068971d262e58feb8fe28556cd95d1db2aaa07f508f4a30b400f268c",
+    "results/convergence_registration_extension/r140_minus_primitive.npz": "a8f1d9ce1c8f08331a0cca2f5fe08644103fb4ff42ab035f805cb937964696ff",
+    "results/convergence_registration_extension/r140_plus_super.json": "400f7fe5d180b92db4419f10bd6a5cdc70a30c3af3ff1276ec8e45f5fbe9bb15",
+    "results/convergence_registration_extension/r140_plus_super.npz": "4f5331f95fab0367c268b38c5361e6a2e7239b37de3f9883d428574a0a08aa18",
+    "results/convergence_registration_extension/r140_plus_primitive.json": "8d6f61d50a04cd285bbc0a6046210785f6a4ccfe9b3b64af97de1bfb4d5bd133",
+    "results/convergence_registration_extension/r140_plus_primitive.npz": "af7b5104f36fb99c954330ca618021dae2aa35a83962d1689d67249cad13041e",
+    "results/convergence_registration_extension/r160_minus_super.json": "b92dbbc2d84b07ba1469920decd3b02e53a1c98a03c0381074aacabc84c6aed1",
+    "results/convergence_registration_extension/r160_minus_super.npz": "edaede08c4a14a0c7d42de842512ee7685de9aee8d4351069391653d8bb6f887",
+    "results/convergence_registration_extension/r160_minus_primitive.json": "e012d3caa93b96918c41215b0cc43b7da561ddfb3d1e3f2d90e1e5d1ad423963",
+    "results/convergence_registration_extension/r160_minus_primitive.npz": "877a2460834424c6d41f559f3711672a6b39062614488a920fbee955a2a1442e",
+    "results/convergence_registration_extension/r160_plus_super.json": "b8644142d108b146a95744a474230ab664f5f7e57165421280f6a61ec3e3432e",
+    "results/convergence_registration_extension/r160_plus_super.npz": "587bd3fa33be9686358f1efc8b28475467fe349d9a2475856b69e218b7a31b67",
+    "results/convergence_registration_extension/r160_plus_primitive.json": "f262a346dd5995454cef58c3fa458b774dbaa97c2d1af55e0cff5d69adb2293a",
+    "results/convergence_registration_extension/r160_plus_primitive.npz": "ea736b0a2e43c8876046296ae222205222befeeccab53875fe63d039ec0262d3",
+    "results/convergence_registration_extension/r200_minus_super.json": "7436703dd21926a6f827a4d17659540805c811b977f5fa756ab5051260e59e66",
+    "results/convergence_registration_extension/r200_minus_super.npz": "24ece55f1ae33a74b862d3c9879a3509865fd570d58bde3287395ce202297421",
+    "results/convergence_registration_extension/r200_minus_primitive.json": "acd5b836a749df74eddc11b01abc36ebfb08059b4b25d6c666306c7364441e2c",
+    "results/convergence_registration_extension/r200_minus_primitive.npz": "ddf0faef24e6c42b7562488e31b0dc3a62276f44309fdf4c61558875627f6f92",
+    "results/convergence_registration_extension/r200_plus_super.json": "70e11a12f310991d0edf97477be32c67086f75057b601580fade7a89deb1e71d",
+    "results/convergence_registration_extension/r200_plus_super.npz": "63a99713d18020a6d4a172baeed68d3c63bd75624996108535da032e0962bbfa",
+    "results/convergence_registration_extension/r200_plus_primitive.json": "3d52eda0c45d379e74393cbd18da1bb4892be7dfc378c4d34868a5d3edee9814",
+    "results/convergence_registration_extension/r200_plus_primitive.npz": "54706d0506193489d24aa59ab4540638f76654689d0bef68e99d20e73cbe844b",
+    "results/convergence_registration_extension/r240_minus_super.json": "4eebbf06c1e8ed351f6e67d3eedf87e8085ff678dbcdcd83adf0a3443d07a7e3",
+    "results/convergence_registration_extension/r240_minus_super.npz": "62084b1a4ce52fe4101a09e2ed4bc13ceb7868d04317c808bc423c6dfdb721c4",
+    "results/convergence_registration_extension/r240_minus_primitive.json": "44111f8f8626c5b2cd143c1d734164334bef2608c7b07217392e829f67e424b2",
+    "results/convergence_registration_extension/r240_minus_primitive.npz": "457f991d546dd54000b3bc9f4fb40d920d28b4dad4d5112656c2b3cc8853a14d",
+    "results/convergence_registration_extension/r240_plus_super.json": "d0a9ce64daffeb60a9870746e30e67597c57ab9dc91d422e1d6460479688abec",
+    "results/convergence_registration_extension/r240_plus_super.npz": "ed10b79c9c02cc834b13402672e5d8dec3b1a7c0a2384cd20f5a01117508c2b3",
+    "results/convergence_registration_extension/r240_plus_primitive.json": "83c6c627e4703977420389c5eba2a6980de21d5cdc7c830e6756d097203db218",
+    "results/convergence_registration_extension/r240_plus_primitive.npz": "db49d3ed53888931b1237d346a1074d873d656183231b06e01a3d53eb7a30504"
+  },
+  "checks": [
+    {
+      "name": "unchanged native construction device",
+      "passed": true
+    },
+    {
+      "name": "unchanged native construction layout",
+      "passed": true
+    },
+    {
+      "name": "unchanged native construction native_grid_metadata",
+      "passed": true
+    },
+    {
+      "name": "unchanged native construction initialize_material",
+      "passed": true
+    },
+    {
+      "name": "simulation constructor differs only in boundary_layers argument",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2 complete",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2 all native pairs",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2 case count",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2 sampler source",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2 executed driver",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2 declared native inventory",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r40_minus_super individual record",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r40_minus_super raw artifact",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r40_minus_super zero steps",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r40_minus_super fixed padding and PML thickness",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r40_minus_super source",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r40_minus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/convergence_v2/fdtd_convergence_v2.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r40_minus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r40_minus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r40_minus_primitive individual record",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r40_minus_primitive raw artifact",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r40_minus_primitive zero steps",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r40_minus_primitive fixed padding and PML thickness",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r40_minus_primitive source",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r40_minus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/convergence_v2/fdtd_convergence_v2.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r40_minus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r40_minus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r40_plus_super individual record",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r40_plus_super raw artifact",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r40_plus_super zero steps",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r40_plus_super fixed padding and PML thickness",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r40_plus_super source",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r40_plus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/convergence_v2/fdtd_convergence_v2.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r40_plus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r40_plus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r40_plus_primitive individual record",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r40_plus_primitive raw artifact",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r40_plus_primitive zero steps",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r40_plus_primitive fixed padding and PML thickness",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r40_plus_primitive source",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r40_plus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/convergence_v2/fdtd_convergence_v2.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r40_plus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r40_plus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r60_minus_super individual record",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r60_minus_super raw artifact",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r60_minus_super zero steps",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r60_minus_super fixed padding and PML thickness",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r60_minus_super source",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r60_minus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/convergence_v2/fdtd_convergence_v2.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r60_minus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r60_minus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r60_minus_primitive individual record",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r60_minus_primitive raw artifact",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r60_minus_primitive zero steps",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r60_minus_primitive fixed padding and PML thickness",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r60_minus_primitive source",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r60_minus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/convergence_v2/fdtd_convergence_v2.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r60_minus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r60_minus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r60_plus_super individual record",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r60_plus_super raw artifact",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r60_plus_super zero steps",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r60_plus_super fixed padding and PML thickness",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r60_plus_super source",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r60_plus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/convergence_v2/fdtd_convergence_v2.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r60_plus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r60_plus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r60_plus_primitive individual record",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r60_plus_primitive raw artifact",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r60_plus_primitive zero steps",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r60_plus_primitive fixed padding and PML thickness",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r60_plus_primitive source",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r60_plus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/convergence_v2/fdtd_convergence_v2.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r60_plus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2/r60_plus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2 independently reread comparisons",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_preflight_v2 all four fin pairs",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension complete",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension all native pairs",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension case count",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension sampler source",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension executed driver",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension declared native inventory",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r80_minus_super individual record",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r80_minus_super raw artifact",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r80_minus_super zero steps",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r80_minus_super fixed padding and PML thickness",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r80_minus_super source",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r80_minus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/convergence_v1/fdtd_convergence.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r80_minus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r80_minus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r80_minus_primitive individual record",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r80_minus_primitive raw artifact",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r80_minus_primitive zero steps",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r80_minus_primitive fixed padding and PML thickness",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r80_minus_primitive source",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r80_minus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/convergence_v1/fdtd_convergence.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r80_minus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r80_minus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r80_plus_super individual record",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r80_plus_super raw artifact",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r80_plus_super zero steps",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r80_plus_super fixed padding and PML thickness",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r80_plus_super source",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r80_plus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/convergence_v1/fdtd_convergence.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r80_plus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r80_plus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r80_plus_primitive individual record",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r80_plus_primitive raw artifact",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r80_plus_primitive zero steps",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r80_plus_primitive fixed padding and PML thickness",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r80_plus_primitive source",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r80_plus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/convergence_v1/fdtd_convergence.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r80_plus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r80_plus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r100_minus_super individual record",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r100_minus_super raw artifact",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r100_minus_super zero steps",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r100_minus_super fixed padding and PML thickness",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r100_minus_super source",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r100_minus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/convergence_v1/fdtd_convergence.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r100_minus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r100_minus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r100_minus_primitive individual record",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r100_minus_primitive raw artifact",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r100_minus_primitive zero steps",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r100_minus_primitive fixed padding and PML thickness",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r100_minus_primitive source",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r100_minus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/convergence_v1/fdtd_convergence.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r100_minus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r100_minus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r100_plus_super individual record",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r100_plus_super raw artifact",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r100_plus_super zero steps",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r100_plus_super fixed padding and PML thickness",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r100_plus_super source",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r100_plus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/convergence_v1/fdtd_convergence.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r100_plus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r100_plus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r100_plus_primitive individual record",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r100_plus_primitive raw artifact",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r100_plus_primitive zero steps",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r100_plus_primitive fixed padding and PML thickness",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r100_plus_primitive source",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r100_plus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/convergence_v1/fdtd_convergence.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r100_plus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r100_plus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r120_minus_super individual record",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r120_minus_super raw artifact",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r120_minus_super zero steps",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r120_minus_super fixed padding and PML thickness",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r120_minus_super source",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r120_minus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/convergence_v1/fdtd_convergence.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r120_minus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r120_minus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r120_minus_primitive individual record",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r120_minus_primitive raw artifact",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r120_minus_primitive zero steps",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r120_minus_primitive fixed padding and PML thickness",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r120_minus_primitive source",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r120_minus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/convergence_v1/fdtd_convergence.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r120_minus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r120_minus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r120_plus_super individual record",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r120_plus_super raw artifact",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r120_plus_super zero steps",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r120_plus_super fixed padding and PML thickness",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r120_plus_super source",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r120_plus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/convergence_v1/fdtd_convergence.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r120_plus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r120_plus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r120_plus_primitive individual record",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r120_plus_primitive raw artifact",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r120_plus_primitive zero steps",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r120_plus_primitive fixed padding and PML thickness",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r120_plus_primitive source",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r120_plus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/convergence_v1/fdtd_convergence.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r120_plus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r120_plus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r140_minus_super individual record",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r140_minus_super raw artifact",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r140_minus_super zero steps",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r140_minus_super fixed padding and PML thickness",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r140_minus_super source",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r140_minus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/convergence_v1/fdtd_convergence.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r140_minus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r140_minus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r140_minus_primitive individual record",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r140_minus_primitive raw artifact",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r140_minus_primitive zero steps",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r140_minus_primitive fixed padding and PML thickness",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r140_minus_primitive source",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r140_minus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/convergence_v1/fdtd_convergence.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r140_minus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r140_minus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r140_plus_super individual record",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r140_plus_super raw artifact",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r140_plus_super zero steps",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r140_plus_super fixed padding and PML thickness",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r140_plus_super source",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r140_plus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/convergence_v1/fdtd_convergence.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r140_plus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r140_plus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r140_plus_primitive individual record",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r140_plus_primitive raw artifact",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r140_plus_primitive zero steps",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r140_plus_primitive fixed padding and PML thickness",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r140_plus_primitive source",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r140_plus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/convergence_v1/fdtd_convergence.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r140_plus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r140_plus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r160_minus_super individual record",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r160_minus_super raw artifact",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r160_minus_super zero steps",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r160_minus_super fixed padding and PML thickness",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r160_minus_super source",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r160_minus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/convergence_v1/fdtd_convergence.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r160_minus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r160_minus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r160_minus_primitive individual record",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r160_minus_primitive raw artifact",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r160_minus_primitive zero steps",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r160_minus_primitive fixed padding and PML thickness",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r160_minus_primitive source",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r160_minus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/convergence_v1/fdtd_convergence.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r160_minus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r160_minus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r160_plus_super individual record",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r160_plus_super raw artifact",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r160_plus_super zero steps",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r160_plus_super fixed padding and PML thickness",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r160_plus_super source",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r160_plus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/convergence_v1/fdtd_convergence.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r160_plus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r160_plus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r160_plus_primitive individual record",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r160_plus_primitive raw artifact",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r160_plus_primitive zero steps",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r160_plus_primitive fixed padding and PML thickness",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r160_plus_primitive source",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r160_plus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/convergence_v1/fdtd_convergence.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r160_plus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r160_plus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r200_minus_super individual record",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r200_minus_super raw artifact",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r200_minus_super zero steps",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r200_minus_super fixed padding and PML thickness",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r200_minus_super source",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r200_minus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/convergence_v1/fdtd_convergence.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r200_minus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r200_minus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r200_minus_primitive individual record",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r200_minus_primitive raw artifact",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r200_minus_primitive zero steps",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r200_minus_primitive fixed padding and PML thickness",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r200_minus_primitive source",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r200_minus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/convergence_v1/fdtd_convergence.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r200_minus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r200_minus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r200_plus_super individual record",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r200_plus_super raw artifact",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r200_plus_super zero steps",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r200_plus_super fixed padding and PML thickness",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r200_plus_super source",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r200_plus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/convergence_v1/fdtd_convergence.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r200_plus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r200_plus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r200_plus_primitive individual record",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r200_plus_primitive raw artifact",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r200_plus_primitive zero steps",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r200_plus_primitive fixed padding and PML thickness",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r200_plus_primitive source",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r200_plus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/convergence_v1/fdtd_convergence.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r200_plus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r200_plus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r240_minus_super individual record",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r240_minus_super raw artifact",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r240_minus_super zero steps",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r240_minus_super fixed padding and PML thickness",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r240_minus_super source",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r240_minus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/convergence_v1/fdtd_convergence.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r240_minus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r240_minus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r240_minus_primitive individual record",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r240_minus_primitive raw artifact",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r240_minus_primitive zero steps",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r240_minus_primitive fixed padding and PML thickness",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r240_minus_primitive source",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r240_minus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/convergence_v1/fdtd_convergence.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r240_minus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r240_minus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r240_plus_super individual record",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r240_plus_super raw artifact",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r240_plus_super zero steps",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r240_plus_super fixed padding and PML thickness",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r240_plus_super source",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r240_plus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/convergence_v1/fdtd_convergence.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r240_plus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r240_plus_super dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r240_plus_primitive individual record",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r240_plus_primitive raw artifact",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r240_plus_primitive zero steps",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r240_plus_primitive fixed padding and PML thickness",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r240_plus_primitive source",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r240_plus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/convergence_v1/fdtd_convergence.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r240_plus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension/r240_plus_primitive dependency /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension independently reread comparisons",
+      "passed": true
+    },
+    {
+      "name": "convergence_registration_extension all four fin pairs",
+      "passed": true
+    }
+  ],
+  "all_checks_passed": true,
+  "approved_for_native_reuse": true,
+  "unchanged_function_asts": {
+    "device": true,
+    "layout": true,
+    "native_grid_metadata": true,
+    "initialize_material": true
+  },
+  "native_receipts": [
+    {
+      "path": "results/convergence_registration_preflight_v2/receipt.json",
+      "sha256": "277135761ade409a4795b9868fd00341a3465a38b94ab750e7ef210642a48550",
+      "case_count": 8,
+      "compared_fin_pairs": 16,
+      "maximum_material_difference": 6.439293542825908e-15
+    },
+    {
+      "path": "results/convergence_registration_extension/receipt.json",
+      "sha256": "3a22f86f52013f18b7fb25b4109232216cb6f4ea89eec9bb8bcb18db2bab1835",
+      "case_count": 28,
+      "compared_fin_pairs": 56,
+      "maximum_material_difference": 7.283063041541027e-14
+    }
+  ],
+  "permitted_settings_differences": {
+    "frequency_width": [
+      0.2,
+      0.05
+    ],
+    "pml_reflection": [
+      1e-15,
+      1e-30
+    ]
+  },
+  "source_inspection": "The v2 simulation constructor replaces the PML constructor with an explicit shared strength factory. Device geometry, fixed layout, native metadata, and native sampling function ASTs are identical. No source pulse is evolved during zero-step sampling.",
+  "analysis_implementation": "Raw NPZ arrays are decompressed once per comparison and cached in memory before the unchanged comparator runs; numerical values and matching logic are unchanged.",
+  "upstream_pml_inspection": {
+    "url": "https://github.com/NanoComp/meep/blob/master/src/structure.cpp",
+    "function": "structure_chunk::use_pml",
+    "finding": "PML strength changes the separate sig/kap/siginv arrays; sampled native chi1inv material entries are separate. This is upstream source inspection, not rebuilt-binary verification."
+  },
+  "production_requirements": [
+    "Bind the exact native extension receipt hash and selected case tag.",
+    "Require all four declared supercell/primitive fin comparisons for the selected resolution and translation family to pass.",
+    "Require actual production device, fixed layout, and each input's native grid metadata to match the selected sample.",
+    "All native settings other than the two listed source/PML strength settings must match; inspect any new difference before admission."
+  ],
+  "limitations": [
+    "Finer samples executed frozen v1 with PML thickness2; they did not execute v2.",
+    "Fine v1 settings omit pml_reflection; 1e-15 is its inspected Meep constructor default, not a value saved as an explicit v1 option.",
+    "The separate coarse v2 receipt used exact production PML2/R30/bandwidth.05 settings and both translation signs.",
+    "Only finite owned native planes and material entries are checked; no scattering, full-volume, or MPI equivalence is inferred.",
+    "This receipt is conditional native-evidence reuse, not approval of a long campaign or continuum convergence."
+  ],
+  "approved_for_long_campaign": false
+}

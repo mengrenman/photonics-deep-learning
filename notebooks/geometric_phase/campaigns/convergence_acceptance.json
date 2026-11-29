@@ -1,0 +1,31 @@
+{
+  "created_utc": "2026-11-29T16:49:27.273345+00:00",
+  "scope": "Admission to spatial refinement requires validated measurement and primitive-cell reduction. It does not certify fin continuum convergence.",
+  "targets": {
+    "complex_amplitude": 0.002,
+    "qualified_phase_rad": 0.01,
+    "phase_minimum_power": 0.001,
+    "plane_and_time_change": 0.0002,
+    "primitive_supercell_amplitude": 0.0002,
+    "forbidden_order_power": 1e-12,
+    "native_material_difference": 1e-12,
+    "native_coordinate_difference": 1e-12,
+    "monitor_list_invariance": 2e-12,
+    "vacuum_identity": 2e-12,
+    "slab_1d_3d_equivalence": 2e-12
+  },
+  "requirements": [
+    "Every selected record binds frozen numerical sources and completed partial artifacts.",
+    "The fixed source, cell, physical faces, PML, and actual grid stay unchanged when only the monitor list changes.",
+    "Vacuum identity and the reflected homogeneous-slab reduction pass independently.",
+    "Grating r60 meets amplitude/qualified-phase calibration at every accepted plane and improves over r40. All five open orders are included in the amplitude comparison.",
+    "Both tiny-translation signs at r40 and r60 match native primitive/supercell coordinates and all nine sampled material coefficients.",
+    "All declared matched primitive/supercell field pairs meet zero-order amplitude and forbidden-order leakage thresholds.",
+    "Selected multiple-plane and 40-to-80 recording-window differences pass their unchanged setting target."
+  ],
+  "historical_negative_controls": "Original unshifted r60 corner discrepancy and coarse calibration failures remain recorded; no best-FMM-offset selection is allowed.",
+  "native_review": {
+    "path": "results/convergence_registration_shifted/review.json",
+    "sha256": "788cf1239d7382f26e2a70d188ba6b266f606a0ddb9b21925eb5b80939f96a5a"
+  }
+}

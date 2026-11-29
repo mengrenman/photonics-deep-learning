@@ -1,0 +1,344 @@
+{
+  "phase": "convergence",
+  "driver": "campaigns/snapshots/convergence_v2/fdtd_convergence_v2.py",
+  "source_sha256": {
+    "campaigns/snapshots/convergence_v2/fdtd_convergence_v2.py": "d5bf5ef89f4151e26fa78dfcff30063703e97eeca7075655aacd37f935df9078",
+    "campaigns/snapshots/diffraction_v3/fdtd_diffraction.py": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+    "campaigns/snapshots/diffraction_v3/diffraction.py": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+  },
+  "memory_budget_gib": 48,
+  "minimum_available_gib": 64,
+  "prerequisites": [
+    {
+      "path": "results/convergence_production_preflight_v2/validation.json",
+      "sha256": null
+    }
+  ],
+  "status": "draft_not_admitted",
+  "purpose": "Compare identical short forward-fin simulations on 16, 32, 64, and 128 pinned MPI ranks before selecting the production allocation.",
+  "created_utc": "2026-11-29T18:18:56.714466+00:00",
+  "cpus": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28,
+    32,
+    36,
+    40,
+    44,
+    48,
+    52,
+    56,
+    60,
+    1,
+    5,
+    9,
+    13,
+    17,
+    21,
+    25,
+    29,
+    33,
+    37,
+    41,
+    45,
+    49,
+    53,
+    57,
+    61,
+    2,
+    6,
+    10,
+    14,
+    18,
+    22,
+    26,
+    30,
+    34,
+    38,
+    42,
+    46,
+    50,
+    54,
+    58,
+    62,
+    3,
+    7,
+    11,
+    15,
+    19,
+    23,
+    27,
+    31,
+    35,
+    39,
+    43,
+    47,
+    51,
+    55,
+    59,
+    63,
+    64,
+    68,
+    72,
+    76,
+    80,
+    84,
+    88,
+    92,
+    96,
+    100,
+    104,
+    108,
+    112,
+    116,
+    120,
+    124,
+    65,
+    69,
+    73,
+    77,
+    81,
+    85,
+    89,
+    93,
+    97,
+    101,
+    105,
+    109,
+    113,
+    117,
+    121,
+    125,
+    66,
+    70,
+    74,
+    78,
+    82,
+    86,
+    90,
+    94,
+    98,
+    102,
+    106,
+    110,
+    114,
+    118,
+    122,
+    126,
+    67,
+    71,
+    75,
+    79,
+    83,
+    87,
+    91,
+    95,
+    99,
+    103,
+    107,
+    111,
+    115,
+    119,
+    123,
+    127
+  ],
+  "runner_sha256": "3a0708b127e128d94e342d4cc80c8f46a51bad24ce4f09da3c9b2bc4ddb905d4",
+  "expected_device": {
+    "name": "forward",
+    "period": [
+      2.2,
+      0.55
+    ],
+    "height": 0.43,
+    "blocks": [
+      {
+        "size": [
+          0.28,
+          0.18,
+          0.43
+        ],
+        "center": [
+          -0.8250000000000001,
+          0.0,
+          0.0
+        ],
+        "angle_deg": 0.0,
+        "epsilon": 6.25
+      },
+      {
+        "size": [
+          0.28,
+          0.18,
+          0.43
+        ],
+        "center": [
+          -0.275,
+          0.0,
+          0.0
+        ],
+        "angle_deg": 45.0,
+        "epsilon": 6.25
+      },
+      {
+        "size": [
+          0.28,
+          0.18,
+          0.43
+        ],
+        "center": [
+          0.275,
+          0.0,
+          0.0
+        ],
+        "angle_deg": 90.0,
+        "epsilon": 6.25
+      },
+      {
+        "size": [
+          0.28,
+          0.18,
+          0.43
+        ],
+        "center": [
+          0.8250000000000001,
+          0.0,
+          0.0
+        ],
+        "angle_deg": 135.0,
+        "epsilon": 6.25
+      }
+    ]
+  },
+  "scaling_acceptance": {
+    "maximum_complex_amplitude_difference": 2e-12,
+    "maximum_native_flux_difference": 2e-12,
+    "maximum_derived_power_difference": 2e-12,
+    "maximum_fourier_coefficient_difference": 2e-11,
+    "maximum_scaled_raw_array_difference": 2e-11,
+    "maximum_coordinate_or_weight_difference": 2e-14
+  },
+  "jobs": [
+    {
+      "tag": "forward_r80_ranks16",
+      "ranks": 16,
+      "timeout_seconds": 3600,
+      "arguments": {
+        "geometry": "forward",
+        "resolution": 80,
+        "wavelength": 1.0,
+        "pml": 2.0,
+        "pml_reflection": 1e-30,
+        "padding": 0.6,
+        "courant": 0.5,
+        "frequency_width": 0.5,
+        "windows": [
+          10.0,
+          20.0
+        ],
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "capture": true,
+        "shift_x": 1e-09,
+        "shift_y": 0.0
+      }
+    },
+    {
+      "tag": "forward_r80_ranks32",
+      "ranks": 32,
+      "timeout_seconds": 3600,
+      "arguments": {
+        "geometry": "forward",
+        "resolution": 80,
+        "wavelength": 1.0,
+        "pml": 2.0,
+        "pml_reflection": 1e-30,
+        "padding": 0.6,
+        "courant": 0.5,
+        "frequency_width": 0.5,
+        "windows": [
+          10.0,
+          20.0
+        ],
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "capture": true,
+        "shift_x": 1e-09,
+        "shift_y": 0.0
+      }
+    },
+    {
+      "tag": "forward_r80_ranks64",
+      "ranks": 64,
+      "timeout_seconds": 3600,
+      "arguments": {
+        "geometry": "forward",
+        "resolution": 80,
+        "wavelength": 1.0,
+        "pml": 2.0,
+        "pml_reflection": 1e-30,
+        "padding": 0.6,
+        "courant": 0.5,
+        "frequency_width": 0.5,
+        "windows": [
+          10.0,
+          20.0
+        ],
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "capture": true,
+        "shift_x": 1e-09,
+        "shift_y": 0.0
+      }
+    },
+    {
+      "tag": "forward_r80_ranks128",
+      "ranks": 128,
+      "timeout_seconds": 3600,
+      "arguments": {
+        "geometry": "forward",
+        "resolution": 80,
+        "wavelength": 1.0,
+        "pml": 2.0,
+        "pml_reflection": 1e-30,
+        "padding": 0.6,
+        "courant": 0.5,
+        "frequency_width": 0.5,
+        "windows": [
+          10.0,
+          20.0
+        ],
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "capture": true,
+        "shift_x": 1e-09,
+        "shift_y": 0.0
+      }
+    }
+  ],
+  "limitations": [
+    "One wall-time sample per allocation, including initialization and saved-field I/O.",
+    "The short broadband pulse and early recording windows are for partition agreement and runtime only; these are not device-convergence data.",
+    "Production uses bandwidth 0.05 and windows 80 and 160. Finer grids and longer runs may scale differently."
+  ]
+}

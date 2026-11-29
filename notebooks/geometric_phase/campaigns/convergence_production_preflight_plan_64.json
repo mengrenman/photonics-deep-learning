@@ -1,0 +1,445 @@
+{
+  "phase": "prerequisite",
+  "purpose": "Repeat the full measurement and primitive-cell preflight using explicit production PML and pulse settings; targets remain unchanged.",
+  "created_utc": "2026-11-29T17:23:06.934422+00:00",
+  "cpus": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28,
+    32,
+    36,
+    40,
+    44,
+    48,
+    52,
+    56,
+    60,
+    1,
+    5,
+    9,
+    13,
+    17,
+    21,
+    25,
+    29,
+    33,
+    37,
+    41,
+    45,
+    49,
+    53,
+    57,
+    61,
+    2,
+    6,
+    10,
+    14,
+    18,
+    22,
+    26,
+    30,
+    34,
+    38,
+    42,
+    46,
+    50,
+    54,
+    58,
+    62,
+    3,
+    7,
+    11,
+    15,
+    19,
+    23,
+    27,
+    31,
+    35,
+    39,
+    43,
+    47,
+    51,
+    55,
+    59,
+    63
+  ],
+  "driver": "campaigns/snapshots/convergence_v2/fdtd_convergence_v2.py",
+  "source_sha256": {
+    "campaigns/snapshots/convergence_v2/fdtd_convergence_v2.py": "d5bf5ef89f4151e26fa78dfcff30063703e97eeca7075655aacd37f935df9078",
+    "campaigns/snapshots/diffraction_v3/fdtd_diffraction.py": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+    "campaigns/snapshots/diffraction_v3/diffraction.py": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+  },
+  "memory_budget_gib": 48,
+  "minimum_available_gib": 64,
+  "prerequisites": [],
+  "acceptance": {
+    "path": "campaigns/convergence_production_acceptance.json",
+    "sha256": "efdb38735fb1a90a29442268a369cb2cb6461b9eb541137864c23deb470a189b"
+  },
+  "native_registration": {
+    "path": "results/convergence_registration_preflight_v2/receipt.json",
+    "sha256": "277135761ade409a4795b9868fd00341a3465a38b94ab750e7ef210642a48550"
+  },
+  "jobs": [
+    {
+      "tag": "vacuum_r40",
+      "ranks": 64,
+      "timeout_seconds": 2400,
+      "arguments": {
+        "resolution": 40,
+        "frequency_width": 0.05,
+        "padding": 0.6,
+        "pml": 2.0,
+        "courant": 0.5,
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "windows": [
+          80.0,
+          160.0
+        ],
+        "capture": true,
+        "geometry": "vacuum",
+        "shift_x": 0.0,
+        "pml_reflection": 1e-30,
+        "wavelength": 1.0
+      }
+    },
+    {
+      "tag": "slab_r40",
+      "ranks": 64,
+      "timeout_seconds": 2400,
+      "arguments": {
+        "resolution": 40,
+        "frequency_width": 0.05,
+        "padding": 0.6,
+        "pml": 2.0,
+        "courant": 0.5,
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "windows": [
+          80.0,
+          160.0
+        ],
+        "capture": true,
+        "geometry": "slab",
+        "shift_x": 0.0,
+        "pml_reflection": 1e-30,
+        "wavelength": 1.0
+      }
+    },
+    {
+      "tag": "grating_r40",
+      "ranks": 64,
+      "timeout_seconds": 2400,
+      "arguments": {
+        "resolution": 40,
+        "frequency_width": 0.05,
+        "padding": 0.6,
+        "pml": 2.0,
+        "courant": 0.5,
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "windows": [
+          80.0,
+          160.0
+        ],
+        "capture": true,
+        "geometry": "grating",
+        "shift_x": 0.0,
+        "pml_reflection": 1e-30,
+        "wavelength": 1.0
+      }
+    },
+    {
+      "tag": "grating_r60",
+      "ranks": 64,
+      "timeout_seconds": 2400,
+      "arguments": {
+        "resolution": 60,
+        "frequency_width": 0.05,
+        "padding": 0.6,
+        "pml": 2.0,
+        "courant": 0.5,
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "windows": [
+          80.0,
+          160.0
+        ],
+        "capture": true,
+        "geometry": "grating",
+        "shift_x": 0.0,
+        "pml_reflection": 1e-30,
+        "wavelength": 1.0
+      }
+    },
+    {
+      "tag": "aligned_r40_plus",
+      "ranks": 64,
+      "timeout_seconds": 2400,
+      "arguments": {
+        "resolution": 40,
+        "frequency_width": 0.05,
+        "padding": 0.6,
+        "pml": 2.0,
+        "courant": 0.5,
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "windows": [
+          80.0,
+          160.0
+        ],
+        "capture": true,
+        "geometry": "aligned",
+        "shift_x": 1e-09,
+        "pml_reflection": 1e-30,
+        "wavelength": 1.0
+      }
+    },
+    {
+      "tag": "aligned_r40_single_plus",
+      "ranks": 64,
+      "timeout_seconds": 2400,
+      "arguments": {
+        "resolution": 40,
+        "frequency_width": 0.05,
+        "padding": 0.6,
+        "pml": 2.0,
+        "courant": 0.5,
+        "gaps": [
+          0.8
+        ],
+        "layout_gap": 1.0,
+        "windows": [
+          80.0,
+          160.0
+        ],
+        "capture": true,
+        "geometry": "aligned",
+        "shift_x": 1e-09,
+        "pml_reflection": 1e-30,
+        "wavelength": 1.0
+      }
+    },
+    {
+      "tag": "primitive_r40_plus",
+      "ranks": 64,
+      "timeout_seconds": 2400,
+      "arguments": {
+        "resolution": 40,
+        "frequency_width": 0.05,
+        "padding": 0.6,
+        "pml": 2.0,
+        "courant": 0.5,
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "windows": [
+          80.0,
+          160.0
+        ],
+        "capture": true,
+        "geometry": "primitive",
+        "shift_x": 1e-09,
+        "pml_reflection": 1e-30,
+        "wavelength": 1.0
+      }
+    },
+    {
+      "tag": "aligned_r40_minus",
+      "ranks": 64,
+      "timeout_seconds": 2400,
+      "arguments": {
+        "resolution": 40,
+        "frequency_width": 0.05,
+        "padding": 0.6,
+        "pml": 2.0,
+        "courant": 0.5,
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "windows": [
+          80.0,
+          160.0
+        ],
+        "capture": true,
+        "geometry": "aligned",
+        "shift_x": -1e-09,
+        "pml_reflection": 1e-30,
+        "wavelength": 1.0
+      }
+    },
+    {
+      "tag": "primitive_r40_minus",
+      "ranks": 64,
+      "timeout_seconds": 2400,
+      "arguments": {
+        "resolution": 40,
+        "frequency_width": 0.05,
+        "padding": 0.6,
+        "pml": 2.0,
+        "courant": 0.5,
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "windows": [
+          80.0,
+          160.0
+        ],
+        "capture": true,
+        "geometry": "primitive",
+        "shift_x": -1e-09,
+        "pml_reflection": 1e-30,
+        "wavelength": 1.0
+      }
+    },
+    {
+      "tag": "aligned_r60_plus",
+      "ranks": 64,
+      "timeout_seconds": 2400,
+      "arguments": {
+        "resolution": 60,
+        "frequency_width": 0.05,
+        "padding": 0.6,
+        "pml": 2.0,
+        "courant": 0.5,
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "windows": [
+          80.0,
+          160.0
+        ],
+        "capture": true,
+        "geometry": "aligned",
+        "shift_x": 1e-09,
+        "pml_reflection": 1e-30,
+        "wavelength": 1.0
+      }
+    },
+    {
+      "tag": "primitive_r60_plus",
+      "ranks": 64,
+      "timeout_seconds": 2400,
+      "arguments": {
+        "resolution": 60,
+        "frequency_width": 0.05,
+        "padding": 0.6,
+        "pml": 2.0,
+        "courant": 0.5,
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "windows": [
+          80.0,
+          160.0
+        ],
+        "capture": true,
+        "geometry": "primitive",
+        "shift_x": 0.008333334333333333,
+        "pml_reflection": 1e-30,
+        "wavelength": 1.0
+      }
+    },
+    {
+      "tag": "aligned_r60_minus",
+      "ranks": 64,
+      "timeout_seconds": 2400,
+      "arguments": {
+        "resolution": 60,
+        "frequency_width": 0.05,
+        "padding": 0.6,
+        "pml": 2.0,
+        "courant": 0.5,
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "windows": [
+          80.0,
+          160.0
+        ],
+        "capture": true,
+        "geometry": "aligned",
+        "shift_x": -1e-09,
+        "pml_reflection": 1e-30,
+        "wavelength": 1.0
+      }
+    },
+    {
+      "tag": "primitive_r60_minus",
+      "ranks": 64,
+      "timeout_seconds": 2400,
+      "arguments": {
+        "resolution": 60,
+        "frequency_width": 0.05,
+        "padding": 0.6,
+        "pml": 2.0,
+        "courant": 0.5,
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "windows": [
+          80.0,
+          160.0
+        ],
+        "capture": true,
+        "geometry": "primitive",
+        "shift_x": 0.008333332333333334,
+        "pml_reflection": 1e-30,
+        "wavelength": 1.0
+      }
+    }
+  ],
+  "runner_sha256": "3a0708b127e128d94e342d4cc80c8f46a51bad24ce4f09da3c9b2bc4ddb905d4",
+  "prepared_plan_history": {
+    "path": "campaigns/convergence_production_preflight_plan.json",
+    "sha256": "d97d2782dfc3ce0f73ce10e6abeda75c7c107d9448e9072a46d93ccbe1a15542",
+    "status": "Prepared16-rank plan was not executed. The same scientific cases will use64physical cores; timings are not an isolated scaling result."
+  }
+}

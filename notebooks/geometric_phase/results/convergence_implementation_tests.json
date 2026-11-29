@@ -1,0 +1,32 @@
+{
+  "recorded_utc": "2026-11-29T16:48:30.341756+00:00",
+  "command": [
+    "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+    "-B",
+    "-m",
+    "pytest",
+    "--noconftest",
+    "-q",
+    "tests/test_geometric_phase_fdtd_convergence.py",
+    "tests/test_geometric_phase_convergence_campaign.py"
+  ],
+  "wall_seconds": 1.118434689939022,
+  "returncode": 0,
+  "stdout": "......................................................                   [100%]\n54 passed in 0.77s\n\nElapsed run time = 0.1807 s\n",
+  "stderr": "",
+  "cpu_affinity": [
+    1
+  ],
+  "frozen_source_sha256": {
+    "campaigns/snapshots/convergence_v1/fdtd_convergence.py": "434f453ccd53a0f16692a4ff4812b470d2d3f362b9b53edcdac0bd02cf7bd575",
+    "campaigns/snapshots/diffraction_v3/fdtd_diffraction.py": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+    "campaigns/snapshots/diffraction_v3/diffraction.py": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+  },
+  "source_sha256": {
+    "notebooks/geometric_phase/fdtd_convergence.py": "434f453ccd53a0f16692a4ff4812b470d2d3f362b9b53edcdac0bd02cf7bd575",
+    "notebooks/geometric_phase/campaigns/run_convergence.py": "2dd1b647488c8b1c7f0e98b5a86f1b6a44f088f31310584b357f30795bc33db3",
+    "tests/test_geometric_phase_fdtd_convergence.py": "33b506173187c953c0f8de0973ad15c326b94f9b7e18ed770c84abbd3729f2ca",
+    "tests/test_geometric_phase_convergence_campaign.py": "1c03af3273773672b8595a6b04503790bb1f0d834d7499c8076d984d739fff8e"
+  },
+  "scope": "Driver geometry/publication, source binding, CLI parsing, and campaign prerequisite admission. No 3D field stepping."
+}

@@ -1,0 +1,32 @@
+{
+  "created_utc": "2026-11-29T16:56:14.693463+00:00",
+  "source_sha256": "65f54e13a5fcb2d2b19982d0632866bd01b85ed92cfc87ba8f7a8e862b211a56",
+  "status": "validation_incomplete",
+  "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/notebooks/geometric_phase/results/convergence_prerequisites_v1/manifest.json'",
+  "approved_for_long_campaign": false,
+  "device_continuum_convergence_verified": false,
+  "scope": "Measurement and primitive-reduction prerequisite admission only; existing fin continuum failures remain unresolved.",
+  "phase_transport": "Frozen continuum physical-face convention; no fitted or numerical-wave-number correction.",
+  "input_sha256": {
+    "campaigns/convergence_acceptance.json": "e831b871791d166136e89c3a93d76621e0e5562761f150b808eb311334ced824",
+    "campaigns/convergence_prerequisites_plan.json": "410aa416995db31a1f992166594b7f1e72d283915abc95d3952386312a8d7fec"
+  },
+  "checks": [],
+  "numerical_gates": [],
+  "check_summary": {
+    "total": 0,
+    "passed": 0
+  },
+  "gate_summary": {
+    "total": 0,
+    "passed": 0,
+    "failed": 0
+  },
+  "diagnostics": {},
+  "historical_negative_controls": "Unshifted r60 native corner discrepancy and coarse calibration misses are preserved; they are not approval gates for the declared matched families.",
+  "limitations": [
+    "No fin continuum convergence is implied by prerequisite approval.",
+    "The native comparison samples finite owned planes and is serial; field equivalence is measured separately.",
+    "Long-campaign admission remains false if any required artifact is missing, any identity fails, or any numerical gate fails."
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "tag": "r60_super",
+  "resolution": 60,
+  "kind": "super",
+  "primitive_center_x": 0.0,
+  "device": {
+    "name": "aligned",
+    "period": [
+      2.2,
+      0.55
+    ],
+    "height": 0.43,
+    "blocks": [
+      {
+        "size": [
+          0.28,
+          0.18,
+          0.43
+        ],
+        "center": [
+          -0.825000001,
+          0.0,
+          0.0
+        ],
+        "angle_deg": 0.0,
+        "epsilon": 6.25
+      },
+      {
+        "size": [
+          0.28,
+          0.18,
+          0.43
+        ],
+        "center": [
+          -0.27500000100000005,
+          0.0,
+          0.0
+        ],
+        "angle_deg": 0.0,
+        "epsilon": 6.25
+      },
+      {
+        "size": [
+          0.28,
+          0.18,
+          0.43
+        ],
+        "center": [
+          0.274999999,
+          0.0,
+          0.0
+        ],
+        "angle_deg": 0.0,
+        "epsilon": 6.25
+      },
+      {
+        "size": [
+          0.28,
+          0.18,
+          0.43
+        ],
+        "center": [
+          0.8249999990000001,
+          0.0,
+          0.0
+        ],
+        "angle_deg": 0.0,
+        "epsilon": 6.25
+      }
+    ]
+  },
+  "settings": {
+    "resolution": 60,
+    "wavelength": 1.0,
+    "pml": 1.0,
+    "gap": 1.0,
+    "padding": 0.6,
+    "courant": 0.5,
+    "frequency_width": 0.2
+  },
+  "layout_gap": 1.0,
+  "monitor_gaps": [
+    0.6,
+    0.8,
+    1.0
+  ],
+  "nominal_cell": [
+    2.2,
+    0.55,
+    5.633333333333334
+  ],
+  "source_z": -1.415,
+  "outer_monitor_z": [
+    -1.215,
+    1.215
+  ],
+  "grid_origin": [
+    -1.1,
+    -0.26666666666666666,
+    -2.8166666666666664
+  ],
+  "grid_origin_integer": [
+    -132,
+    -32,
+    -338
+  ],
+  "geometry_center": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rows": [
+    {
+      "component": "ex",
+      "integer_stagger": [
+        1,
+        0,
+        0
+      ],
+      "physical_stagger": [
+        0.008333333333333333,
+        0.0,
+        0.0
+      ],
+      "coordinate_mapping_max_error": 1.1102230246251565e-16,
+      "shape": [
+        132,
+        33,
+        7,
+        3
+      ],
+      "owned_points": 29568,
+      "excluded_points": 924
+    },
+    {
+      "component": "ey",
+      "integer_stagger": [
+        0,
+        1,
+        0
+      ],
+      "physical_stagger": [
+        0.0,
+        0.008333333333333333,
+        0.0
+      ],
+      "coordinate_mapping_max_error": 2.220446049250313e-16,
+      "shape": [
+        132,
+        33,
+        7,
+        3
+      ],
+      "owned_points": 30261,
+      "excluded_points": 231
+    },
+    {
+      "component": "ez",
+      "integer_stagger": [
+        0,
+        0,
+        1
+      ],
+      "physical_stagger": [
+        0.0,
+        0.0,
+        0.008333333333333333
+      ],
+      "coordinate_mapping_max_error": 2.220446049250313e-16,
+      "shape": [
+        132,
+        33,
+        7,
+        3
+      ],
+      "owned_points": 29344,
+      "excluded_points": 1148
+    }
+  ],
+  "time_steps": 0,
+  "simulation_time": 0.0,
+  "artifact": {
+    "path": "r60_super.npz",
+    "sha256": "9abcbe06e7c43bebe9d5cb0b017cbb4bd9c5d3d528aba8f4584a7980828d460d"
+  },
+  "dependency_sha256": {
+    "campaigns/snapshots/diffraction_v3/fdtd_diffraction.py": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+    "campaigns/snapshots/diffraction_v3/diffraction.py": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+  },
+  "api_sha256": {
+    "/home/mengren/anaconda3/envs/photonics-meep/lib/python3.12/site-packages/meep/__init__.py": "0d09825086fff57a7f3b824c04bf83f3376275c125b3b46a27a3586d7fdab7eb",
+    "/home/mengren/anaconda3/envs/photonics-meep/lib/python3.12/site-packages/meep/simulation.py": "740b379e6696c55274ecd59f81a4563b2d928510d285f9540e5068358f2ee534",
+    "/home/mengren/anaconda3/envs/photonics-meep/include/meep.hpp": "cab8adce61e9348d7e9b17a168c3dd653895e7a7cc0564ff32b65798d6ef15f1",
+    "/home/mengren/anaconda3/envs/photonics-meep/include/meep/vec.hpp": "8d600dbbd895cd324b5fc6da140686264d56f1eb71431dcc9757035ee429f8a9"
+  },
+  "environment": {
+    "meep": "1.35.1",
+    "numpy": "2.5.5",
+    "python": "3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]",
+    "executable": "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+    "cpu_affinity": [
+      63
+    ],
+    "address_space_limit_bytes": 2147483648,
+    "peak_rss_bytes": 264896512
+  },
+  "elapsed_seconds": 3.5811071390053257,
+  "sampling": "Full transverse finite grid, seven native planes near center and faces per electric row; native ownership retained.",
+  "untranslated_device": {
+    "name": "aligned",
+    "period": [
+      2.2,
+      0.55
+    ],
+    "height": 0.43,
+    "blocks": [
+      {
+        "size": [
+          0.28,
+          0.18,
+          0.43
+        ],
+        "center": [
+          -0.8250000000000001,
+          0.0,
+          0.0
+        ],
+        "angle_deg": 0.0,
+        "epsilon": 6.25
+      },
+      {
+        "size": [
+          0.28,
+          0.18,
+          0.43
+        ],
+        "center": [
+          -0.275,
+          0.0,
+          0.0
+        ],
+        "angle_deg": 0.0,
+        "epsilon": 6.25
+      },
+      {
+        "size": [
+          0.28,
+          0.18,
+          0.43
+        ],
+        "center": [
+          0.275,
+          0.0,
+          0.0
+        ],
+        "angle_deg": 0.0,
+        "epsilon": 6.25
+      },
+      {
+        "size": [
+          0.28,
+          0.18,
+          0.43
+        ],
+        "center": [
+          0.8250000000000001,
+          0.0,
+          0.0
+        ],
+        "angle_deg": 0.0,
+        "epsilon": 6.25
+      }
+    ]
+  },
+  "translation_x": -1e-09,
+  "sampler_source_sha256": "19d955f1c019313724e0bfe5207c79fbc1bf4eca8ef4c5c0c0f92692b68e7c4c",
+  "source_sha256": "c2ed80eca910b7b4705df6084506d8c87690b0582f6f4cc96e84ea2a18cfb342",
+  "input_sha256": {
+    "results/convergence_registration_probe/receipt.json": "4162d2c728f46e83d53c6f31198b2b5d5c376c1cb36e437a251ae751b6517da9"
+  }
+}

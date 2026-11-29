@@ -1,0 +1,49 @@
+{
+  "timestamp_utc": "2026-11-29T17:45:16.964690+00:00",
+  "command": [
+    "/home/mengren/anaconda3/envs/photonics-dl/bin/python",
+    "-B",
+    "-m",
+    "pytest",
+    "--noconftest",
+    "-q",
+    "tests/test_geometric_phase_convergence_case.py",
+    "tests/test_geometric_phase_convergence_scaling.py",
+    "tests/test_geometric_phase_convergence_stages.py"
+  ],
+  "cwd": "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase",
+  "returncode": 0,
+  "stdout": "........................................................................ [ 96%]\n...                                                                      [100%]\n75 passed in 0.26s\n",
+  "stderr": "",
+  "captured_tool_chunk": "7023f2",
+  "test_count": 75,
+  "affinity": [
+    1
+  ],
+  "python": "3.12.16",
+  "numpy": "2.5.4",
+  "pytest": "9.2.0",
+  "environment": {
+    "PYTHONPATH": "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/src",
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1"
+  },
+  "source_sha256": {
+    "notebooks/geometric_phase/campaigns/review_convergence_case.py": "ab314ea13bb212f3ac6a452a608b3a6a479eca8eabbaf7c20f1ef4e58f8d1faf",
+    "notebooks/geometric_phase/campaigns/review_convergence_scaling.py": "b8e4cd2c3855112bf300238aff1fb7c473eabe9452b886564860ed2db16ed722",
+    "notebooks/geometric_phase/campaigns/run_convergence_stages.py": "c310462e483186b71c7332ad18c22910f281923963f6d8c08c2c05cc84ebaa29",
+    "notebooks/geometric_phase/campaigns/run_convergence.py": "3a0708b127e128d94e342d4cc80c8f46a51bad24ce4f09da3c9b2bc4ddb905d4",
+    "notebooks/geometric_phase/yee_exterior.py": "ab84687b925cb4321c13f46dd54d539bcdb4a069e86dc06d2ed97b0cc848e7ba",
+    "notebooks/geometric_phase/campaigns/convergence_native_reuse_review.py": "abe61b60b6cc70c6d63523d87e36957b7961fd0be667ae8c2071f2aa380939e5",
+    "tests/test_geometric_phase_convergence_case.py": "ab50e9c7368999bf5bf82df05967323f086f1d1540220fca38b00c561adc743d",
+    "tests/test_geometric_phase_convergence_scaling.py": "f56b3f9fa2767a8029b5cce5140d6dec5e9b125ace14dbb4944bbd4e92a29acc",
+    "tests/test_geometric_phase_convergence_stages.py": "b0e6057c4b0ac2ea829a131a8412de79a0e0c1f9d0aa7aff61e5c6bba1c5cd86"
+  },
+  "scope": "No numerical simulations. Current source-bound native evidence admission, exact allowed-setting differences, plane/time gates, allocation/scaling checks and same-process stage supervisor tests. Prior test receipts are preserved with their historical source hashes.",
+  "review_findings_addressed": [
+    "Boolean-only reuse approval is insufficient; exact selected receipt/record/artifact and every actual production source must appear in the approved inventory.",
+    "Only explicitly approved frequency_width and pml_reflection differences are permitted; v1 omission of pml_reflection is normalized to1e-15."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "created_utc": "2026-11-29T17:05:58.042680+00:00",
+  "command": [
+    "/home/mengren/anaconda3/envs/photonics-dl/bin/python",
+    "-B",
+    "-m",
+    "pytest",
+    "-q",
+    "tests/test_geometric_phase_vacuum_orders.py",
+    "tests/test_geometric_phase_convergence_campaign.py",
+    "tests/test_geometric_phase_fdtd_convergence.py",
+    "tests/test_yee_exterior.py",
+    "tests/test_convergence_prerequisites.py"
+  ],
+  "exit_code": 0,
+  "stdout": "...............................................................          [100%]\n63 passed, 1 skipped in 0.23s\n",
+  "stderr": "",
+  "source_sha256": {
+    "notebooks/geometric_phase/campaigns/run_convergence.py": "3a0708b127e128d94e342d4cc80c8f46a51bad24ce4f09da3c9b2bc4ddb905d4",
+    "notebooks/geometric_phase/campaigns/convergence_vacuum_orders.py": "24f34fd7d45041b72d33fd2a63626b9cb6ade3e91ba40b814fb7089ffd7ce7e0",
+    "tests/test_geometric_phase_vacuum_orders.py": "5e82d99f077c79f3d71d427343835ac59b50009bc9785acc39ac94d42475b471",
+    "tests/test_geometric_phase_convergence_campaign.py": "b057b51f5f66e7696d7af8948a34f26bd63da0cb9169c35bbe122eb5b19b6457",
+    "tests/test_geometric_phase_fdtd_convergence.py": "d803c270682a8df9f551d43be30811bac2015357d2e57961ec1dd3fe1a6b13df",
+    "tests/test_yee_exterior.py": "d2107b31da655e12fe2e29e3cbe5f2e1adebd1df315523e3fbe295a4060b898b",
+    "tests/test_convergence_prerequisites.py": "7f237eaf064c0075fcf79cc7dacc0d275c208b96a60f7fe1dde3247e9ef38c50"
+  }
+}

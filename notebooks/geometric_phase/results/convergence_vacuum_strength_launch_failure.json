@@ -1,0 +1,7 @@
+{
+  "created_utc": "2026-11-29T17:16:48.324879+00:00",
+  "unit": "photonics-convergence-vacuum-strength-20261130-v1.service",
+  "reason": "The initial no-op launcher command used a duplicated working-directory prefix for its stdout destination; systemd could not open that path. No simulation or campaign runner started.",
+  "systemctl_show": "ActiveState=failed\nSubState=failed\nResult=exit-code\nExecMainStatus=209\nStandardOutput=append\n",
+  "returncode": 0
+}

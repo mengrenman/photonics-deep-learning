@@ -1,0 +1,13 @@
+{
+  "tag": "r100_minus_super",
+  "command": [
+    "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+    "-B",
+    "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/convergence_native_extension.py",
+    "--case=r100_minus_super",
+    "--output-dir=/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/convergence_registration_extension"
+  ],
+  "started_utc": "2026-11-29T17:20:47.193851+00:00",
+  "returncode": 0,
+  "wall_seconds": 20.849386137910187
+}

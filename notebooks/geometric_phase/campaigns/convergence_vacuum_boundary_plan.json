@@ -1,0 +1,92 @@
+{
+  "phase": "diagnostic",
+  "purpose": "Bounded grazing-order diagnostic: distinguish narrow-pulse convergence from PML reflection; does not authorize production.",
+  "created_utc": "2026-11-29T17:08:58.804556+00:00",
+  "cpus": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28,
+    32,
+    36,
+    40,
+    44,
+    48,
+    52,
+    56,
+    60
+  ],
+  "driver": "campaigns/snapshots/convergence_vacuum_v1/convergence_vacuum_orders.py",
+  "source_sha256": {
+    "campaigns/snapshots/convergence_vacuum_v1/convergence_vacuum_orders.py": "24f34fd7d45041b72d33fd2a63626b9cb6ade3e91ba40b814fb7089ffd7ce7e0",
+    "campaigns/snapshots/convergence_v1/fdtd_convergence.py": "434f453ccd53a0f16692a4ff4812b470d2d3f362b9b53edcdac0bd02cf7bd575",
+    "campaigns/snapshots/diffraction_v3/fdtd_diffraction.py": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+    "campaigns/snapshots/diffraction_v3/diffraction.py": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+  },
+  "memory_budget_gib": 48,
+  "minimum_available_gib": 64,
+  "prerequisites": [],
+  "acceptance": {
+    "path": "campaigns/convergence_vacuum_acceptance.json",
+    "sha256": "c576dce2c12266598b0731059c58f10ab894b040034ce6dfb827ba49ccec8dea"
+  },
+  "runner_sha256": "3a0708b127e128d94e342d4cc80c8f46a51bad24ce4f09da3c9b2bc4ddb905d4",
+  "jobs": [
+    {
+      "tag": "vacuum_r40_m2_narrow_pml1",
+      "ranks": 16,
+      "timeout_seconds": 2400,
+      "arguments": {
+        "convergence_driver": "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/convergence_v1/fdtd_convergence.py",
+        "order": 2,
+        "height": 0.43,
+        "resolution": 40,
+        "frequency_width": 0.05,
+        "padding": 0.6,
+        "pml": 1.0,
+        "courant": 0.5,
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "windows": [
+          80.0,
+          160.0,
+          320.0
+        ]
+      }
+    },
+    {
+      "tag": "vacuum_r40_m2_narrow_pml2",
+      "ranks": 16,
+      "timeout_seconds": 2400,
+      "arguments": {
+        "convergence_driver": "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/convergence_v1/fdtd_convergence.py",
+        "order": 2,
+        "height": 0.43,
+        "resolution": 40,
+        "frequency_width": 0.05,
+        "padding": 0.6,
+        "pml": 2.0,
+        "courant": 0.5,
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "windows": [
+          80.0,
+          160.0,
+          320.0
+        ]
+      }
+    }
+  ]
+}

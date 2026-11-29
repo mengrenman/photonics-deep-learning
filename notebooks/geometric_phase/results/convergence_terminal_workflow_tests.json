@@ -1,0 +1,44 @@
+{
+  "timestamp_utc": "2026-11-29T17:55:06.956781+00:00",
+  "command": [
+    "/home/mengren/anaconda3/envs/photonics-dl/bin/python",
+    "-B",
+    "-m",
+    "pytest",
+    "--noconftest",
+    "-q",
+    "tests/test_geometric_phase_convergence_case.py",
+    "tests/test_geometric_phase_convergence_scaling.py",
+    "tests/test_geometric_phase_convergence_stages.py"
+  ],
+  "cwd": "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase",
+  "returncode": 0,
+  "stdout": "........................................................................ [ 88%]\n.........                                                                [100%]\n81 passed in 1.57s\n",
+  "stderr": "",
+  "test_count": 81,
+  "affinity": [
+    1
+  ],
+  "python": "3.12.16",
+  "numpy": "2.5.4",
+  "pytest": "9.2.0",
+  "environment": {
+    "PYTHONPATH": "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/src",
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1"
+  },
+  "source_sha256": {
+    "notebooks/geometric_phase/campaigns/review_convergence_case.py": "4881ffbe703197753e10e13b220549afa20faaaddc80606d060bea0eb861bfe4",
+    "notebooks/geometric_phase/campaigns/review_convergence_scaling.py": "b8e4cd2c3855112bf300238aff1fb7c473eabe9452b886564860ed2db16ed722",
+    "notebooks/geometric_phase/campaigns/run_convergence_stages.py": "2829d41bb25e735a134b43b1bdf96d5abd7615bbbd6a88f008682fe501d4e07c",
+    "notebooks/geometric_phase/campaigns/run_convergence.py": "3a0708b127e128d94e342d4cc80c8f46a51bad24ce4f09da3c9b2bc4ddb905d4",
+    "notebooks/geometric_phase/yee_exterior.py": "ab84687b925cb4321c13f46dd54d539bcdb4a069e86dc06d2ed97b0cc848e7ba",
+    "notebooks/geometric_phase/campaigns/convergence_native_reuse_review.py": "abe61b60b6cc70c6d63523d87e36957b7961fd0be667ae8c2071f2aa380939e5",
+    "tests/test_geometric_phase_convergence_case.py": "107d9870a04db9170b92984e1fbfe6ff6c6215026c6e51bfad7f522aab737a23",
+    "tests/test_geometric_phase_convergence_scaling.py": "f56b3f9fa2767a8029b5cce5140d6dec5e9b125ace14dbb4944bbd4e92a29acc",
+    "tests/test_geometric_phase_convergence_stages.py": "a3ce8a20714e62a3d10d61339ef57044b7d9da7cedade5dfc17e28c80be0bb12"
+  },
+  "scope": "No numerical simulations. Native bindings for primitive and aligned cases; source and settings reuse; scaling and same-process stage tests; optional read-only terminal analysis uses a synthetic analysis module. Its scientific-failure reports, technical failures, and stopped-field status preservation are tested. The actual report/plot module is reviewed and tested separately."
+}

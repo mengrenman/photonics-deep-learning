@@ -1,0 +1,22 @@
+{
+  "recorded_utc": "2026-11-29T16:57:26.494760+00:00",
+  "unit": "photonics-convergence-checks-20261130-v1.service",
+  "invocation_id": "98a6dbdd4d5449e1bb17eacf6f795ad3",
+  "terminal_properties": "ActiveState=inactive\nSubState=dead\nExecMainCode=0\nExecMainStatus=0\n",
+  "manifest_sha256": "e867eb0c8f8a8bd272b1a883e9d833c2827dc5a77b38fd6c71be8ed773bcdd2d",
+  "declared_and_verified_during_run_limits": {
+    "memory_max_bytes": 51539607552,
+    "memory_swap_max_bytes": 0
+  },
+  "early_active_snapshot": {
+    "memory_current_bytes": 1967812608,
+    "memory_peak_at_snapshot_bytes": 1971060736
+  },
+  "resource_limitations": [
+    "MPICH ranks start separate sessions, so v1 process-group RSS samples count the launcher, not all MPI ranks. Do not use them as total job memory.",
+    "The transient service cgroup covered the launcher and all MPI descendants, with MemoryMax48GiB and no swap; that independent hard cap remained effective.",
+    "The service lifetime peak was not retained after the unit became inactive. The early active snapshot is not a lifetime peak.",
+    "The next runner version will read its dedicated service cgroup memory counters directly and retain them in manifests."
+  ],
+  "scope": "Process/resource accounting. Numerical fields and prerequisite accuracy checks are separate."
+}

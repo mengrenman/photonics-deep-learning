@@ -1,0 +1,28 @@
+{
+  "recorded_utc": "2026-11-29T16:58:13.657497+00:00",
+  "command": [
+    "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+    "-B",
+    "-m",
+    "pytest",
+    "--noconftest",
+    "-q",
+    "tests/test_geometric_phase_fdtd_convergence.py",
+    "tests/test_geometric_phase_convergence_campaign.py"
+  ],
+  "elapsed_seconds": 1.1148545800242573,
+  "returncode": 0,
+  "stdout": "............................................................             [100%]\n60 passed in 0.78s\n\nElapsed run time = 0.1888 s\n",
+  "stderr": "",
+  "cpu_affinity": [
+    1
+  ],
+  "source_sha256": {
+    "notebooks/geometric_phase/fdtd_convergence.py": "434f453ccd53a0f16692a4ff4812b470d2d3f362b9b53edcdac0bd02cf7bd575",
+    "notebooks/geometric_phase/campaigns/run_convergence.py": "3a0708b127e128d94e342d4cc80c8f46a51bad24ce4f09da3c9b2bc4ddb905d4",
+    "notebooks/geometric_phase/campaigns/convergence_slab_reference.py": "189eec2e70694ccf286ee35a27488b5167509d12c7a155a55e7fcf0af052113d",
+    "tests/test_geometric_phase_fdtd_convergence.py": "d803c270682a8df9f551d43be30811bac2015357d2e57961ec1dd3fe1a6b13df",
+    "tests/test_geometric_phase_convergence_campaign.py": "b057b51f5f66e7696d7af8948a34f26bd63da0cb9169c35bbe122eb5b19b6457"
+  },
+  "scope": "Updated service cgroup accounting, prerequisite admission, fixed-layout driver, and analytic slab helper. No field stepping. Earlier implementation receipt and launcher source are retained."
+}

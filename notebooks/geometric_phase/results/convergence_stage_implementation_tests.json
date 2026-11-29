@@ -1,0 +1,39 @@
+{
+  "timestamp_utc": "2026-11-29T17:33:30.543036+00:00",
+  "command": [
+    "/home/mengren/anaconda3/envs/photonics-dl/bin/python",
+    "-B",
+    "-m",
+    "pytest",
+    "--noconftest",
+    "-q",
+    "tests/test_geometric_phase_convergence_stages.py"
+  ],
+  "cwd": "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase",
+  "returncode": 0,
+  "stdout": ".......................                                                  [100%]\n23 passed in 0.18s\n",
+  "stderr": "",
+  "captured_tool_chunk": "68ee22",
+  "test_count": 23,
+  "affinity": [
+    1
+  ],
+  "python": "3.12.16",
+  "pytest": "9.2.0",
+  "environment": {
+    "PYTHONPATH": "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/src",
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1"
+  },
+  "source_sha256": {
+    "notebooks/geometric_phase/campaigns/run_convergence_stages.py": "c310462e483186b71c7332ad18c22910f281923963f6d8c08c2c05cc84ebaa29",
+    "tests/test_geometric_phase_convergence_stages.py": "b0e6057c4b0ac2ea829a131a8412de79a0e0c1f9d0aa7aff61e5c6bba1c5cd86",
+    "notebooks/geometric_phase/campaigns/run_convergence.py": "3a0708b127e128d94e342d4cc80c8f46a51bad24ce4f09da3c9b2bc4ddb905d4",
+    "notebooks/geometric_phase/campaigns/review_convergence_scaling.py": "b8e4cd2c3855112bf300238aff1fb7c473eabe9452b886564860ed2db16ed722",
+    "notebooks/geometric_phase/campaigns/review_convergence_case.py": "2e1462b2b29ed63dbcc8f5b045008ef81db8c5e81387e13a4d2d56fc677f160e",
+    "notebooks/geometric_phase/yee_exterior.py": "ab84687b925cb4321c13f46dd54d539bcdb4a069e86dc06d2ed97b0cc848e7ba"
+  },
+  "scope": "No numerical jobs. Synthetic dispatchers test same-PID execution, immutable recipes, approval/source rejection, allocation selection, source-bound per-case hooks, interruption-handler restoration, and evidence retention."
+}

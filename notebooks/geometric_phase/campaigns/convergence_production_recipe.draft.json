@@ -1,0 +1,3540 @@
+{
+  "phase": "convergence",
+  "status": "draft_not_admitted",
+  "purpose": "Refine all three four-fin configurations and matched primitive families; preserve coarse failures and require two terminal changes, controls, and independent reference evidence.",
+  "created_utc": "2026-11-29T17:43:55.282592+00:00",
+  "cpus": null,
+  "driver": "campaigns/snapshots/convergence_v2/fdtd_convergence_v2.py",
+  "source_sha256": {
+    "campaigns/snapshots/convergence_v2/fdtd_convergence_v2.py": "d5bf5ef89f4151e26fa78dfcff30063703e97eeca7075655aacd37f935df9078",
+    "campaigns/snapshots/diffraction_v3/fdtd_diffraction.py": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+    "campaigns/snapshots/diffraction_v3/diffraction.py": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+  },
+  "memory_budget_gib": 48,
+  "minimum_available_gib": 64,
+  "prerequisites": [
+    {
+      "path": "results/convergence_production_preflight_v2/validation.json",
+      "sha256": null
+    }
+  ],
+  "case_review": {
+    "module": {
+      "path": "campaigns/review_convergence_case.py",
+      "sha256": "ab314ea13bb212f3ac6a452a608b3a6a479eca8eabbaf7c20f1ef4e58f8d1faf"
+    },
+    "source_sha256": {
+      "yee_exterior.py": "ab84687b925cb4321c13f46dd54d539bcdb4a069e86dc06d2ed97b0cc848e7ba",
+      "campaigns/review_convergence_scaling.py": "b8e4cd2c3855112bf300238aff1fb7c473eabe9452b886564860ed2db16ed722"
+    },
+    "targets": {
+      "plane_and_time_change": 0.0002
+    }
+  },
+  "jobs": [
+    {
+      "tag": "primitive_r80_plus",
+      "ranks": null,
+      "timeout_seconds": 43200,
+      "arguments": {
+        "geometry": "primitive",
+        "resolution": 80,
+        "wavelength": 1.0,
+        "pml": 2.0,
+        "pml_reflection": 1e-30,
+        "padding": 0.6,
+        "courant": 0.5,
+        "frequency_width": 0.05,
+        "windows": [
+          80.0,
+          160.0
+        ],
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "capture": true,
+        "shift_x": 1e-09,
+        "shift_y": 0.0
+      },
+      "expected_device": {
+        "name": "primitive",
+        "period": [
+          0.55,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "analysis": {
+        "role": "baseline",
+        "family": "aligned_primitive",
+        "registration_family": "plus",
+        "resolution": 80,
+        "physical_translation": [
+          1e-09,
+          0.0
+        ],
+        "desired_order_sign": null,
+        "selected_window": 160.0,
+        "selected_gap": 0.8
+      },
+      "native_registration": {
+        "reuse_review": {
+          "path": "results/convergence_registration_extension/native_reuse_review.json",
+          "sha256": null
+        },
+        "receipt": {
+          "path": "results/convergence_registration_extension/receipt.json",
+          "sha256": null
+        },
+        "record": {
+          "path": "results/convergence_registration_extension/r80_plus_primitive.json",
+          "sha256": "44deba53574674ed8a7aa6ef9ddcf7fb279fb3a28fcda75cf8a9135a66736e82"
+        }
+      }
+    },
+    {
+      "tag": "primitive_r80_minus",
+      "ranks": null,
+      "timeout_seconds": 43200,
+      "arguments": {
+        "geometry": "primitive",
+        "resolution": 80,
+        "wavelength": 1.0,
+        "pml": 2.0,
+        "pml_reflection": 1e-30,
+        "padding": 0.6,
+        "courant": 0.5,
+        "frequency_width": 0.05,
+        "windows": [
+          80.0,
+          160.0
+        ],
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "capture": true,
+        "shift_x": -1e-09,
+        "shift_y": 0.0
+      },
+      "expected_device": {
+        "name": "primitive",
+        "period": [
+          0.55,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "analysis": {
+        "role": "registration",
+        "family": "aligned_primitive",
+        "registration_family": "minus",
+        "resolution": 80,
+        "physical_translation": [
+          -1e-09,
+          0.0
+        ],
+        "desired_order_sign": null,
+        "selected_window": 160.0,
+        "selected_gap": 0.8
+      },
+      "native_registration": {
+        "reuse_review": {
+          "path": "results/convergence_registration_extension/native_reuse_review.json",
+          "sha256": null
+        },
+        "receipt": {
+          "path": "results/convergence_registration_extension/receipt.json",
+          "sha256": null
+        },
+        "record": {
+          "path": "results/convergence_registration_extension/r80_minus_primitive.json",
+          "sha256": "447989d98eb427f25cf1974650c8bc22525f138b273148898ab26c1c7affacb9"
+        }
+      }
+    },
+    {
+      "tag": "forward_r80",
+      "ranks": null,
+      "timeout_seconds": 43200,
+      "arguments": {
+        "geometry": "forward",
+        "resolution": 80,
+        "wavelength": 1.0,
+        "pml": 2.0,
+        "pml_reflection": 1e-30,
+        "padding": 0.6,
+        "courant": 0.5,
+        "frequency_width": 0.05,
+        "windows": [
+          80.0,
+          160.0
+        ],
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "capture": true,
+        "shift_x": 1e-09,
+        "shift_y": 0.0
+      },
+      "expected_device": {
+        "name": "forward",
+        "period": [
+          2.2,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.8250000000000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.275,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 45.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.275,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 90.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.8250000000000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 135.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "analysis": {
+        "role": "baseline",
+        "family": "forward",
+        "registration_family": "plus",
+        "resolution": 80,
+        "physical_translation": [
+          1e-09,
+          0.0
+        ],
+        "desired_order_sign": 1,
+        "selected_window": 160.0,
+        "selected_gap": 0.8
+      }
+    },
+    {
+      "tag": "reverse_r80",
+      "ranks": null,
+      "timeout_seconds": 43200,
+      "arguments": {
+        "geometry": "reverse",
+        "resolution": 80,
+        "wavelength": 1.0,
+        "pml": 2.0,
+        "pml_reflection": 1e-30,
+        "padding": 0.6,
+        "courant": 0.5,
+        "frequency_width": 0.05,
+        "windows": [
+          80.0,
+          160.0
+        ],
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "capture": true,
+        "shift_x": 1e-09,
+        "shift_y": 0.0
+      },
+      "expected_device": {
+        "name": "reverse",
+        "period": [
+          2.2,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.8250000000000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.275,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 135.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.275,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 90.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.8250000000000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 45.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "analysis": {
+        "role": "baseline",
+        "family": "reverse",
+        "registration_family": "plus",
+        "resolution": 80,
+        "physical_translation": [
+          1e-09,
+          0.0
+        ],
+        "desired_order_sign": -1,
+        "selected_window": 160.0,
+        "selected_gap": 0.8
+      }
+    },
+    {
+      "tag": "aligned_r80_plus",
+      "ranks": null,
+      "timeout_seconds": 43200,
+      "arguments": {
+        "geometry": "aligned",
+        "resolution": 80,
+        "wavelength": 1.0,
+        "pml": 2.0,
+        "pml_reflection": 1e-30,
+        "padding": 0.6,
+        "courant": 0.5,
+        "frequency_width": 0.05,
+        "windows": [
+          80.0,
+          160.0
+        ],
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "capture": true,
+        "shift_x": 1e-09,
+        "shift_y": 0.0
+      },
+      "expected_device": {
+        "name": "aligned",
+        "period": [
+          2.2,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.8250000000000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.275,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.275,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.8250000000000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "analysis": {
+        "role": "baseline",
+        "family": "aligned_supercell",
+        "registration_family": "plus",
+        "resolution": 80,
+        "physical_translation": [
+          1e-09,
+          0.0
+        ],
+        "desired_order_sign": null,
+        "selected_window": 160.0,
+        "selected_gap": 0.8
+      },
+      "native_registration": {
+        "reuse_review": {
+          "path": "results/convergence_registration_extension/native_reuse_review.json",
+          "sha256": null
+        },
+        "receipt": {
+          "path": "results/convergence_registration_extension/receipt.json",
+          "sha256": null
+        },
+        "record": {
+          "path": "results/convergence_registration_extension/r80_plus_super.json",
+          "sha256": "607f18492cc4bce2c364e3f74a3df6694c585461d279194ded82602c37c6ec5f"
+        }
+      }
+    },
+    {
+      "tag": "primitive_r100_plus",
+      "ranks": null,
+      "timeout_seconds": 43200,
+      "arguments": {
+        "geometry": "primitive",
+        "resolution": 100,
+        "wavelength": 1.0,
+        "pml": 2.0,
+        "pml_reflection": 1e-30,
+        "padding": 0.6,
+        "courant": 0.5,
+        "frequency_width": 0.05,
+        "windows": [
+          80.0,
+          160.0
+        ],
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "capture": true,
+        "shift_x": 0.0050000010000000004,
+        "shift_y": 0.0
+      },
+      "expected_device": {
+        "name": "primitive",
+        "period": [
+          0.55,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "analysis": {
+        "role": "baseline",
+        "family": "aligned_primitive",
+        "registration_family": "plus",
+        "resolution": 100,
+        "physical_translation": [
+          0.0050000010000000004,
+          0.0
+        ],
+        "desired_order_sign": null,
+        "selected_window": 160.0,
+        "selected_gap": 0.8
+      },
+      "native_registration": {
+        "reuse_review": {
+          "path": "results/convergence_registration_extension/native_reuse_review.json",
+          "sha256": null
+        },
+        "receipt": {
+          "path": "results/convergence_registration_extension/receipt.json",
+          "sha256": null
+        },
+        "record": {
+          "path": "results/convergence_registration_extension/r100_plus_primitive.json",
+          "sha256": "2faf52e08340e18ce3f3c241334b94ee3fffe9428a8d9f81521ab4dd0537ad32"
+        }
+      }
+    },
+    {
+      "tag": "primitive_r100_minus",
+      "ranks": null,
+      "timeout_seconds": 43200,
+      "arguments": {
+        "geometry": "primitive",
+        "resolution": 100,
+        "wavelength": 1.0,
+        "pml": 2.0,
+        "pml_reflection": 1e-30,
+        "padding": 0.6,
+        "courant": 0.5,
+        "frequency_width": 0.05,
+        "windows": [
+          80.0,
+          160.0
+        ],
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "capture": true,
+        "shift_x": 0.004999999,
+        "shift_y": 0.0
+      },
+      "expected_device": {
+        "name": "primitive",
+        "period": [
+          0.55,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "analysis": {
+        "role": "registration",
+        "family": "aligned_primitive",
+        "registration_family": "minus",
+        "resolution": 100,
+        "physical_translation": [
+          0.004999999,
+          0.0
+        ],
+        "desired_order_sign": null,
+        "selected_window": 160.0,
+        "selected_gap": 0.8
+      },
+      "native_registration": {
+        "reuse_review": {
+          "path": "results/convergence_registration_extension/native_reuse_review.json",
+          "sha256": null
+        },
+        "receipt": {
+          "path": "results/convergence_registration_extension/receipt.json",
+          "sha256": null
+        },
+        "record": {
+          "path": "results/convergence_registration_extension/r100_minus_primitive.json",
+          "sha256": "17b32f51066c89ab569aa83b0bf046ebd043102556c134a93545248c9d1d7ee6"
+        }
+      }
+    },
+    {
+      "tag": "forward_r100",
+      "ranks": null,
+      "timeout_seconds": 43200,
+      "arguments": {
+        "geometry": "forward",
+        "resolution": 100,
+        "wavelength": 1.0,
+        "pml": 2.0,
+        "pml_reflection": 1e-30,
+        "padding": 0.6,
+        "courant": 0.5,
+        "frequency_width": 0.05,
+        "windows": [
+          80.0,
+          160.0
+        ],
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "capture": true,
+        "shift_x": 1e-09,
+        "shift_y": 0.0
+      },
+      "expected_device": {
+        "name": "forward",
+        "period": [
+          2.2,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.8250000000000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.275,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 45.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.275,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 90.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.8250000000000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 135.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "analysis": {
+        "role": "baseline",
+        "family": "forward",
+        "registration_family": "plus",
+        "resolution": 100,
+        "physical_translation": [
+          1e-09,
+          0.0
+        ],
+        "desired_order_sign": 1,
+        "selected_window": 160.0,
+        "selected_gap": 0.8
+      }
+    },
+    {
+      "tag": "reverse_r100",
+      "ranks": null,
+      "timeout_seconds": 43200,
+      "arguments": {
+        "geometry": "reverse",
+        "resolution": 100,
+        "wavelength": 1.0,
+        "pml": 2.0,
+        "pml_reflection": 1e-30,
+        "padding": 0.6,
+        "courant": 0.5,
+        "frequency_width": 0.05,
+        "windows": [
+          80.0,
+          160.0
+        ],
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "capture": true,
+        "shift_x": 1e-09,
+        "shift_y": 0.0
+      },
+      "expected_device": {
+        "name": "reverse",
+        "period": [
+          2.2,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.8250000000000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.275,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 135.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.275,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 90.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.8250000000000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 45.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "analysis": {
+        "role": "baseline",
+        "family": "reverse",
+        "registration_family": "plus",
+        "resolution": 100,
+        "physical_translation": [
+          1e-09,
+          0.0
+        ],
+        "desired_order_sign": -1,
+        "selected_window": 160.0,
+        "selected_gap": 0.8
+      }
+    },
+    {
+      "tag": "primitive_r120_plus",
+      "ranks": null,
+      "timeout_seconds": 43200,
+      "arguments": {
+        "geometry": "primitive",
+        "resolution": 120,
+        "wavelength": 1.0,
+        "pml": 2.0,
+        "pml_reflection": 1e-30,
+        "padding": 0.6,
+        "courant": 0.5,
+        "frequency_width": 0.05,
+        "windows": [
+          80.0,
+          160.0
+        ],
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "capture": true,
+        "shift_x": 1e-09,
+        "shift_y": 0.0
+      },
+      "expected_device": {
+        "name": "primitive",
+        "period": [
+          0.55,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "analysis": {
+        "role": "baseline",
+        "family": "aligned_primitive",
+        "registration_family": "plus",
+        "resolution": 120,
+        "physical_translation": [
+          1e-09,
+          0.0
+        ],
+        "desired_order_sign": null,
+        "selected_window": 160.0,
+        "selected_gap": 0.8
+      },
+      "native_registration": {
+        "reuse_review": {
+          "path": "results/convergence_registration_extension/native_reuse_review.json",
+          "sha256": null
+        },
+        "receipt": {
+          "path": "results/convergence_registration_extension/receipt.json",
+          "sha256": null
+        },
+        "record": {
+          "path": "results/convergence_registration_extension/r120_plus_primitive.json",
+          "sha256": "419284ad5228a3832d1bd9a5d18c013a511037ef1e0860ae135b758e2d13f7ef"
+        }
+      }
+    },
+    {
+      "tag": "primitive_r120_minus",
+      "ranks": null,
+      "timeout_seconds": 43200,
+      "arguments": {
+        "geometry": "primitive",
+        "resolution": 120,
+        "wavelength": 1.0,
+        "pml": 2.0,
+        "pml_reflection": 1e-30,
+        "padding": 0.6,
+        "courant": 0.5,
+        "frequency_width": 0.05,
+        "windows": [
+          80.0,
+          160.0
+        ],
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "capture": true,
+        "shift_x": -1e-09,
+        "shift_y": 0.0
+      },
+      "expected_device": {
+        "name": "primitive",
+        "period": [
+          0.55,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "analysis": {
+        "role": "registration",
+        "family": "aligned_primitive",
+        "registration_family": "minus",
+        "resolution": 120,
+        "physical_translation": [
+          -1e-09,
+          0.0
+        ],
+        "desired_order_sign": null,
+        "selected_window": 160.0,
+        "selected_gap": 0.8
+      },
+      "native_registration": {
+        "reuse_review": {
+          "path": "results/convergence_registration_extension/native_reuse_review.json",
+          "sha256": null
+        },
+        "receipt": {
+          "path": "results/convergence_registration_extension/receipt.json",
+          "sha256": null
+        },
+        "record": {
+          "path": "results/convergence_registration_extension/r120_minus_primitive.json",
+          "sha256": "3472ec1c9a7cb2782e62c4ab0788578cc3cbc552b8513c6b69cb7119a46246c1"
+        }
+      }
+    },
+    {
+      "tag": "forward_r120",
+      "ranks": null,
+      "timeout_seconds": 43200,
+      "arguments": {
+        "geometry": "forward",
+        "resolution": 120,
+        "wavelength": 1.0,
+        "pml": 2.0,
+        "pml_reflection": 1e-30,
+        "padding": 0.6,
+        "courant": 0.5,
+        "frequency_width": 0.05,
+        "windows": [
+          80.0,
+          160.0
+        ],
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "capture": true,
+        "shift_x": 1e-09,
+        "shift_y": 0.0
+      },
+      "expected_device": {
+        "name": "forward",
+        "period": [
+          2.2,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.8250000000000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.275,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 45.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.275,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 90.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.8250000000000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 135.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "analysis": {
+        "role": "baseline",
+        "family": "forward",
+        "registration_family": "plus",
+        "resolution": 120,
+        "physical_translation": [
+          1e-09,
+          0.0
+        ],
+        "desired_order_sign": 1,
+        "selected_window": 160.0,
+        "selected_gap": 0.8
+      }
+    },
+    {
+      "tag": "reverse_r120",
+      "ranks": null,
+      "timeout_seconds": 43200,
+      "arguments": {
+        "geometry": "reverse",
+        "resolution": 120,
+        "wavelength": 1.0,
+        "pml": 2.0,
+        "pml_reflection": 1e-30,
+        "padding": 0.6,
+        "courant": 0.5,
+        "frequency_width": 0.05,
+        "windows": [
+          80.0,
+          160.0
+        ],
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "capture": true,
+        "shift_x": 1e-09,
+        "shift_y": 0.0
+      },
+      "expected_device": {
+        "name": "reverse",
+        "period": [
+          2.2,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.8250000000000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.275,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 135.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.275,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 90.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.8250000000000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 45.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "analysis": {
+        "role": "baseline",
+        "family": "reverse",
+        "registration_family": "plus",
+        "resolution": 120,
+        "physical_translation": [
+          1e-09,
+          0.0
+        ],
+        "desired_order_sign": -1,
+        "selected_window": 160.0,
+        "selected_gap": 0.8
+      }
+    },
+    {
+      "tag": "aligned_r120_plus",
+      "ranks": null,
+      "timeout_seconds": 43200,
+      "arguments": {
+        "geometry": "aligned",
+        "resolution": 120,
+        "wavelength": 1.0,
+        "pml": 2.0,
+        "pml_reflection": 1e-30,
+        "padding": 0.6,
+        "courant": 0.5,
+        "frequency_width": 0.05,
+        "windows": [
+          80.0,
+          160.0
+        ],
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "capture": true,
+        "shift_x": 1e-09,
+        "shift_y": 0.0
+      },
+      "expected_device": {
+        "name": "aligned",
+        "period": [
+          2.2,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.8250000000000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.275,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.275,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.8250000000000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "analysis": {
+        "role": "baseline",
+        "family": "aligned_supercell",
+        "registration_family": "plus",
+        "resolution": 120,
+        "physical_translation": [
+          1e-09,
+          0.0
+        ],
+        "desired_order_sign": null,
+        "selected_window": 160.0,
+        "selected_gap": 0.8
+      },
+      "native_registration": {
+        "reuse_review": {
+          "path": "results/convergence_registration_extension/native_reuse_review.json",
+          "sha256": null
+        },
+        "receipt": {
+          "path": "results/convergence_registration_extension/receipt.json",
+          "sha256": null
+        },
+        "record": {
+          "path": "results/convergence_registration_extension/r120_plus_super.json",
+          "sha256": "66b2d4f65ae135cef2056707c34b619e6ad384b7d619df978715e0c34bfe1045"
+        }
+      }
+    },
+    {
+      "tag": "primitive_r140_plus",
+      "ranks": null,
+      "timeout_seconds": 43200,
+      "arguments": {
+        "geometry": "primitive",
+        "resolution": 140,
+        "wavelength": 1.0,
+        "pml": 2.0,
+        "pml_reflection": 1e-30,
+        "padding": 0.6,
+        "courant": 0.5,
+        "frequency_width": 0.05,
+        "windows": [
+          80.0,
+          160.0
+        ],
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "capture": true,
+        "shift_x": 0.0035714295714285712,
+        "shift_y": 0.0
+      },
+      "expected_device": {
+        "name": "primitive",
+        "period": [
+          0.55,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "analysis": {
+        "role": "baseline",
+        "family": "aligned_primitive",
+        "registration_family": "plus",
+        "resolution": 140,
+        "physical_translation": [
+          0.0035714295714285712,
+          0.0
+        ],
+        "desired_order_sign": null,
+        "selected_window": 160.0,
+        "selected_gap": 0.8
+      },
+      "native_registration": {
+        "reuse_review": {
+          "path": "results/convergence_registration_extension/native_reuse_review.json",
+          "sha256": null
+        },
+        "receipt": {
+          "path": "results/convergence_registration_extension/receipt.json",
+          "sha256": null
+        },
+        "record": {
+          "path": "results/convergence_registration_extension/r140_plus_primitive.json",
+          "sha256": "8d6f61d50a04cd285bbc0a6046210785f6a4ccfe9b3b64af97de1bfb4d5bd133"
+        }
+      }
+    },
+    {
+      "tag": "primitive_r140_minus",
+      "ranks": null,
+      "timeout_seconds": 43200,
+      "arguments": {
+        "geometry": "primitive",
+        "resolution": 140,
+        "wavelength": 1.0,
+        "pml": 2.0,
+        "pml_reflection": 1e-30,
+        "padding": 0.6,
+        "courant": 0.5,
+        "frequency_width": 0.05,
+        "windows": [
+          80.0,
+          160.0
+        ],
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "capture": true,
+        "shift_x": 0.0035714275714285714,
+        "shift_y": 0.0
+      },
+      "expected_device": {
+        "name": "primitive",
+        "period": [
+          0.55,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "analysis": {
+        "role": "registration",
+        "family": "aligned_primitive",
+        "registration_family": "minus",
+        "resolution": 140,
+        "physical_translation": [
+          0.0035714275714285714,
+          0.0
+        ],
+        "desired_order_sign": null,
+        "selected_window": 160.0,
+        "selected_gap": 0.8
+      },
+      "native_registration": {
+        "reuse_review": {
+          "path": "results/convergence_registration_extension/native_reuse_review.json",
+          "sha256": null
+        },
+        "receipt": {
+          "path": "results/convergence_registration_extension/receipt.json",
+          "sha256": null
+        },
+        "record": {
+          "path": "results/convergence_registration_extension/r140_minus_primitive.json",
+          "sha256": "adad363e068971d262e58feb8fe28556cd95d1db2aaa07f508f4a30b400f268c"
+        }
+      }
+    },
+    {
+      "tag": "primitive_r160_plus",
+      "ranks": null,
+      "timeout_seconds": 43200,
+      "arguments": {
+        "geometry": "primitive",
+        "resolution": 160,
+        "wavelength": 1.0,
+        "pml": 2.0,
+        "pml_reflection": 1e-30,
+        "padding": 0.6,
+        "courant": 0.5,
+        "frequency_width": 0.05,
+        "windows": [
+          80.0,
+          160.0
+        ],
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "capture": true,
+        "shift_x": 1e-09,
+        "shift_y": 0.0
+      },
+      "expected_device": {
+        "name": "primitive",
+        "period": [
+          0.55,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "analysis": {
+        "role": "baseline",
+        "family": "aligned_primitive",
+        "registration_family": "plus",
+        "resolution": 160,
+        "physical_translation": [
+          1e-09,
+          0.0
+        ],
+        "desired_order_sign": null,
+        "selected_window": 160.0,
+        "selected_gap": 0.8
+      },
+      "native_registration": {
+        "reuse_review": {
+          "path": "results/convergence_registration_extension/native_reuse_review.json",
+          "sha256": null
+        },
+        "receipt": {
+          "path": "results/convergence_registration_extension/receipt.json",
+          "sha256": null
+        },
+        "record": {
+          "path": "results/convergence_registration_extension/r160_plus_primitive.json",
+          "sha256": "f262a346dd5995454cef58c3fa458b774dbaa97c2d1af55e0cff5d69adb2293a"
+        }
+      }
+    },
+    {
+      "tag": "primitive_r160_minus",
+      "ranks": null,
+      "timeout_seconds": 43200,
+      "arguments": {
+        "geometry": "primitive",
+        "resolution": 160,
+        "wavelength": 1.0,
+        "pml": 2.0,
+        "pml_reflection": 1e-30,
+        "padding": 0.6,
+        "courant": 0.5,
+        "frequency_width": 0.05,
+        "windows": [
+          80.0,
+          160.0
+        ],
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "capture": true,
+        "shift_x": -1e-09,
+        "shift_y": 0.0
+      },
+      "expected_device": {
+        "name": "primitive",
+        "period": [
+          0.55,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "analysis": {
+        "role": "registration",
+        "family": "aligned_primitive",
+        "registration_family": "minus",
+        "resolution": 160,
+        "physical_translation": [
+          -1e-09,
+          0.0
+        ],
+        "desired_order_sign": null,
+        "selected_window": 160.0,
+        "selected_gap": 0.8
+      },
+      "native_registration": {
+        "reuse_review": {
+          "path": "results/convergence_registration_extension/native_reuse_review.json",
+          "sha256": null
+        },
+        "receipt": {
+          "path": "results/convergence_registration_extension/receipt.json",
+          "sha256": null
+        },
+        "record": {
+          "path": "results/convergence_registration_extension/r160_minus_primitive.json",
+          "sha256": "e012d3caa93b96918c41215b0cc43b7da561ddfb3d1e3f2d90e1e5d1ad423963"
+        }
+      }
+    },
+    {
+      "tag": "forward_r160",
+      "ranks": null,
+      "timeout_seconds": 43200,
+      "arguments": {
+        "geometry": "forward",
+        "resolution": 160,
+        "wavelength": 1.0,
+        "pml": 2.0,
+        "pml_reflection": 1e-30,
+        "padding": 0.6,
+        "courant": 0.5,
+        "frequency_width": 0.05,
+        "windows": [
+          80.0,
+          160.0
+        ],
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "capture": true,
+        "shift_x": 1e-09,
+        "shift_y": 0.0
+      },
+      "expected_device": {
+        "name": "forward",
+        "period": [
+          2.2,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.8250000000000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.275,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 45.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.275,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 90.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.8250000000000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 135.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "analysis": {
+        "role": "baseline",
+        "family": "forward",
+        "registration_family": "plus",
+        "resolution": 160,
+        "physical_translation": [
+          1e-09,
+          0.0
+        ],
+        "desired_order_sign": 1,
+        "selected_window": 160.0,
+        "selected_gap": 0.8
+      }
+    },
+    {
+      "tag": "reverse_r160",
+      "ranks": null,
+      "timeout_seconds": 43200,
+      "arguments": {
+        "geometry": "reverse",
+        "resolution": 160,
+        "wavelength": 1.0,
+        "pml": 2.0,
+        "pml_reflection": 1e-30,
+        "padding": 0.6,
+        "courant": 0.5,
+        "frequency_width": 0.05,
+        "windows": [
+          80.0,
+          160.0
+        ],
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "capture": true,
+        "shift_x": 1e-09,
+        "shift_y": 0.0
+      },
+      "expected_device": {
+        "name": "reverse",
+        "period": [
+          2.2,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.8250000000000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.275,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 135.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.275,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 90.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.8250000000000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 45.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "analysis": {
+        "role": "baseline",
+        "family": "reverse",
+        "registration_family": "plus",
+        "resolution": 160,
+        "physical_translation": [
+          1e-09,
+          0.0
+        ],
+        "desired_order_sign": -1,
+        "selected_window": 160.0,
+        "selected_gap": 0.8
+      }
+    },
+    {
+      "tag": "aligned_r160_plus",
+      "ranks": null,
+      "timeout_seconds": 43200,
+      "arguments": {
+        "geometry": "aligned",
+        "resolution": 160,
+        "wavelength": 1.0,
+        "pml": 2.0,
+        "pml_reflection": 1e-30,
+        "padding": 0.6,
+        "courant": 0.5,
+        "frequency_width": 0.05,
+        "windows": [
+          80.0,
+          160.0
+        ],
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "capture": true,
+        "shift_x": 1e-09,
+        "shift_y": 0.0
+      },
+      "expected_device": {
+        "name": "aligned",
+        "period": [
+          2.2,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.8250000000000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.275,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.275,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.8250000000000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "analysis": {
+        "role": "baseline",
+        "family": "aligned_supercell",
+        "registration_family": "plus",
+        "resolution": 160,
+        "physical_translation": [
+          1e-09,
+          0.0
+        ],
+        "desired_order_sign": null,
+        "selected_window": 160.0,
+        "selected_gap": 0.8
+      },
+      "native_registration": {
+        "reuse_review": {
+          "path": "results/convergence_registration_extension/native_reuse_review.json",
+          "sha256": null
+        },
+        "receipt": {
+          "path": "results/convergence_registration_extension/receipt.json",
+          "sha256": null
+        },
+        "record": {
+          "path": "results/convergence_registration_extension/r160_plus_super.json",
+          "sha256": "b8644142d108b146a95744a474230ab664f5f7e57165421280f6a61ec3e3432e"
+        }
+      }
+    },
+    {
+      "tag": "primitive_r200_plus",
+      "ranks": null,
+      "timeout_seconds": 43200,
+      "arguments": {
+        "geometry": "primitive",
+        "resolution": 200,
+        "wavelength": 1.0,
+        "pml": 2.0,
+        "pml_reflection": 1e-30,
+        "padding": 0.6,
+        "courant": 0.5,
+        "frequency_width": 0.05,
+        "windows": [
+          80.0,
+          160.0
+        ],
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "capture": true,
+        "shift_x": 1e-09,
+        "shift_y": 0.0
+      },
+      "expected_device": {
+        "name": "primitive",
+        "period": [
+          0.55,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "analysis": {
+        "role": "baseline",
+        "family": "aligned_primitive",
+        "registration_family": "plus",
+        "resolution": 200,
+        "physical_translation": [
+          1e-09,
+          0.0
+        ],
+        "desired_order_sign": null,
+        "selected_window": 160.0,
+        "selected_gap": 0.8
+      },
+      "native_registration": {
+        "reuse_review": {
+          "path": "results/convergence_registration_extension/native_reuse_review.json",
+          "sha256": null
+        },
+        "receipt": {
+          "path": "results/convergence_registration_extension/receipt.json",
+          "sha256": null
+        },
+        "record": {
+          "path": "results/convergence_registration_extension/r200_plus_primitive.json",
+          "sha256": "3d52eda0c45d379e74393cbd18da1bb4892be7dfc378c4d34868a5d3edee9814"
+        }
+      }
+    },
+    {
+      "tag": "primitive_r200_minus",
+      "ranks": null,
+      "timeout_seconds": 43200,
+      "arguments": {
+        "geometry": "primitive",
+        "resolution": 200,
+        "wavelength": 1.0,
+        "pml": 2.0,
+        "pml_reflection": 1e-30,
+        "padding": 0.6,
+        "courant": 0.5,
+        "frequency_width": 0.05,
+        "windows": [
+          80.0,
+          160.0
+        ],
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "capture": true,
+        "shift_x": -1e-09,
+        "shift_y": 0.0
+      },
+      "expected_device": {
+        "name": "primitive",
+        "period": [
+          0.55,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "analysis": {
+        "role": "registration",
+        "family": "aligned_primitive",
+        "registration_family": "minus",
+        "resolution": 200,
+        "physical_translation": [
+          -1e-09,
+          0.0
+        ],
+        "desired_order_sign": null,
+        "selected_window": 160.0,
+        "selected_gap": 0.8
+      },
+      "native_registration": {
+        "reuse_review": {
+          "path": "results/convergence_registration_extension/native_reuse_review.json",
+          "sha256": null
+        },
+        "receipt": {
+          "path": "results/convergence_registration_extension/receipt.json",
+          "sha256": null
+        },
+        "record": {
+          "path": "results/convergence_registration_extension/r200_minus_primitive.json",
+          "sha256": "acd5b836a749df74eddc11b01abc36ebfb08059b4b25d6c666306c7364441e2c"
+        }
+      }
+    },
+    {
+      "tag": "primitive_r240_plus",
+      "ranks": null,
+      "timeout_seconds": 43200,
+      "arguments": {
+        "geometry": "primitive",
+        "resolution": 240,
+        "wavelength": 1.0,
+        "pml": 2.0,
+        "pml_reflection": 1e-30,
+        "padding": 0.6,
+        "courant": 0.5,
+        "frequency_width": 0.05,
+        "windows": [
+          80.0,
+          160.0
+        ],
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "capture": true,
+        "shift_x": 1e-09,
+        "shift_y": 0.0
+      },
+      "expected_device": {
+        "name": "primitive",
+        "period": [
+          0.55,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "analysis": {
+        "role": "baseline",
+        "family": "aligned_primitive",
+        "registration_family": "plus",
+        "resolution": 240,
+        "physical_translation": [
+          1e-09,
+          0.0
+        ],
+        "desired_order_sign": null,
+        "selected_window": 160.0,
+        "selected_gap": 0.8
+      },
+      "native_registration": {
+        "reuse_review": {
+          "path": "results/convergence_registration_extension/native_reuse_review.json",
+          "sha256": null
+        },
+        "receipt": {
+          "path": "results/convergence_registration_extension/receipt.json",
+          "sha256": null
+        },
+        "record": {
+          "path": "results/convergence_registration_extension/r240_plus_primitive.json",
+          "sha256": null
+        }
+      }
+    },
+    {
+      "tag": "primitive_r240_minus",
+      "ranks": null,
+      "timeout_seconds": 43200,
+      "arguments": {
+        "geometry": "primitive",
+        "resolution": 240,
+        "wavelength": 1.0,
+        "pml": 2.0,
+        "pml_reflection": 1e-30,
+        "padding": 0.6,
+        "courant": 0.5,
+        "frequency_width": 0.05,
+        "windows": [
+          80.0,
+          160.0
+        ],
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "capture": true,
+        "shift_x": -1e-09,
+        "shift_y": 0.0
+      },
+      "expected_device": {
+        "name": "primitive",
+        "period": [
+          0.55,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "analysis": {
+        "role": "registration",
+        "family": "aligned_primitive",
+        "registration_family": "minus",
+        "resolution": 240,
+        "physical_translation": [
+          -1e-09,
+          0.0
+        ],
+        "desired_order_sign": null,
+        "selected_window": 160.0,
+        "selected_gap": 0.8
+      },
+      "native_registration": {
+        "reuse_review": {
+          "path": "results/convergence_registration_extension/native_reuse_review.json",
+          "sha256": null
+        },
+        "receipt": {
+          "path": "results/convergence_registration_extension/receipt.json",
+          "sha256": null
+        },
+        "record": {
+          "path": "results/convergence_registration_extension/r240_minus_primitive.json",
+          "sha256": "44111f8f8626c5b2cd143c1d734164334bef2608c7b07217392e829f67e424b2"
+        }
+      }
+    },
+    {
+      "tag": "aligned_r160_minus",
+      "ranks": null,
+      "timeout_seconds": 43200,
+      "arguments": {
+        "geometry": "aligned",
+        "resolution": 160,
+        "wavelength": 1.0,
+        "pml": 2.0,
+        "pml_reflection": 1e-30,
+        "padding": 0.6,
+        "courant": 0.5,
+        "frequency_width": 0.05,
+        "windows": [
+          80.0,
+          160.0
+        ],
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "capture": true,
+        "shift_x": -1e-09,
+        "shift_y": 0.0
+      },
+      "expected_device": {
+        "name": "aligned",
+        "period": [
+          2.2,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.8250000000000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.275,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.275,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.8250000000000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "analysis": {
+        "role": "registration",
+        "family": "aligned_supercell",
+        "registration_family": "minus",
+        "resolution": 160,
+        "physical_translation": [
+          -1e-09,
+          0.0
+        ],
+        "desired_order_sign": null,
+        "selected_window": 160.0,
+        "selected_gap": 0.8
+      },
+      "native_registration": {
+        "reuse_review": {
+          "path": "results/convergence_registration_extension/native_reuse_review.json",
+          "sha256": null
+        },
+        "receipt": {
+          "path": "results/convergence_registration_extension/receipt.json",
+          "sha256": null
+        },
+        "record": {
+          "path": "results/convergence_registration_extension/r160_minus_super.json",
+          "sha256": "b92dbbc2d84b07ba1469920decd3b02e53a1c98a03c0381074aacabc84c6aed1"
+        }
+      }
+    },
+    {
+      "tag": "forward_r160_courant04",
+      "ranks": null,
+      "timeout_seconds": 43200,
+      "arguments": {
+        "geometry": "forward",
+        "resolution": 160,
+        "wavelength": 1.0,
+        "pml": 2.0,
+        "pml_reflection": 1e-30,
+        "padding": 0.6,
+        "courant": 0.4,
+        "frequency_width": 0.05,
+        "windows": [
+          80.0,
+          160.0
+        ],
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "capture": true,
+        "shift_x": 1e-09,
+        "shift_y": 0.0
+      },
+      "expected_device": {
+        "name": "forward",
+        "period": [
+          2.2,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.8250000000000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.275,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 45.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.275,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 90.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.8250000000000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 135.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "analysis": {
+        "role": "control",
+        "family": "forward",
+        "registration_family": "plus",
+        "resolution": 160,
+        "physical_translation": [
+          1e-09,
+          0.0
+        ],
+        "desired_order_sign": 1,
+        "selected_window": 160.0,
+        "selected_gap": 0.8
+      }
+    },
+    {
+      "tag": "forward_r160_xy_half",
+      "ranks": null,
+      "timeout_seconds": 43200,
+      "arguments": {
+        "geometry": "forward",
+        "resolution": 160,
+        "wavelength": 1.0,
+        "pml": 2.0,
+        "pml_reflection": 1e-30,
+        "padding": 0.6,
+        "courant": 0.5,
+        "frequency_width": 0.05,
+        "windows": [
+          80.0,
+          160.0
+        ],
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "capture": true,
+        "shift_x": 0.003125001,
+        "shift_y": 0.003125
+      },
+      "expected_device": {
+        "name": "forward",
+        "period": [
+          2.2,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.8250000000000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.275,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 45.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.275,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 90.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.8250000000000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 135.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "analysis": {
+        "role": "control",
+        "family": "forward",
+        "registration_family": "plus",
+        "resolution": 160,
+        "physical_translation": [
+          0.003125001,
+          0.003125
+        ],
+        "desired_order_sign": 1,
+        "selected_window": 160.0,
+        "selected_gap": 0.8
+      }
+    },
+    {
+      "tag": "forward_r160_pml3",
+      "ranks": null,
+      "timeout_seconds": 43200,
+      "arguments": {
+        "geometry": "forward",
+        "resolution": 160,
+        "wavelength": 1.0,
+        "pml": 3.0,
+        "pml_reflection": 1e-30,
+        "padding": 0.6,
+        "courant": 0.5,
+        "frequency_width": 0.05,
+        "windows": [
+          80.0,
+          160.0
+        ],
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "capture": true,
+        "shift_x": 1e-09,
+        "shift_y": 0.0
+      },
+      "expected_device": {
+        "name": "forward",
+        "period": [
+          2.2,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.8250000000000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.275,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 45.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.275,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 90.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.8250000000000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 135.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "analysis": {
+        "role": "control",
+        "family": "forward",
+        "registration_family": "plus",
+        "resolution": 160,
+        "physical_translation": [
+          1e-09,
+          0.0
+        ],
+        "desired_order_sign": 1,
+        "selected_window": 160.0,
+        "selected_gap": 0.8
+      }
+    },
+    {
+      "tag": "forward_r160_reflection45",
+      "ranks": null,
+      "timeout_seconds": 43200,
+      "arguments": {
+        "geometry": "forward",
+        "resolution": 160,
+        "wavelength": 1.0,
+        "pml": 2.0,
+        "pml_reflection": 1e-45,
+        "padding": 0.6,
+        "courant": 0.5,
+        "frequency_width": 0.05,
+        "windows": [
+          80.0,
+          160.0
+        ],
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "capture": true,
+        "shift_x": 1e-09,
+        "shift_y": 0.0
+      },
+      "expected_device": {
+        "name": "forward",
+        "period": [
+          2.2,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.8250000000000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.275,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 45.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.275,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 90.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.8250000000000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 135.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "analysis": {
+        "role": "control",
+        "family": "forward",
+        "registration_family": "plus",
+        "resolution": 160,
+        "physical_translation": [
+          1e-09,
+          0.0
+        ],
+        "desired_order_sign": 1,
+        "selected_window": 160.0,
+        "selected_gap": 0.8
+      }
+    },
+    {
+      "tag": "forward_r160_bandwidth10",
+      "ranks": null,
+      "timeout_seconds": 43200,
+      "arguments": {
+        "geometry": "forward",
+        "resolution": 160,
+        "wavelength": 1.0,
+        "pml": 2.0,
+        "pml_reflection": 1e-30,
+        "padding": 0.6,
+        "courant": 0.5,
+        "frequency_width": 0.1,
+        "windows": [
+          80.0,
+          160.0
+        ],
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "capture": true,
+        "shift_x": 1e-09,
+        "shift_y": 0.0
+      },
+      "expected_device": {
+        "name": "forward",
+        "period": [
+          2.2,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.8250000000000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.275,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 45.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.275,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 90.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.8250000000000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 135.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "analysis": {
+        "role": "control",
+        "family": "forward",
+        "registration_family": "plus",
+        "resolution": 160,
+        "physical_translation": [
+          1e-09,
+          0.0
+        ],
+        "desired_order_sign": 1,
+        "selected_window": 160.0,
+        "selected_gap": 0.8
+      }
+    }
+  ],
+  "analysis": {
+    "expected_devices": {
+      "forward": {
+        "name": "forward",
+        "period": [
+          2.2,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.8250000000000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.275,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 45.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.275,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 90.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.8250000000000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 135.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "reverse": {
+        "name": "reverse",
+        "period": [
+          2.2,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.8250000000000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.275,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 135.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.275,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 90.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.8250000000000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 45.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "primitive": {
+        "name": "primitive",
+        "period": [
+          0.55,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "aligned": {
+        "name": "aligned",
+        "period": [
+          2.2,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.8250000000000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              -0.275,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.275,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          },
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.8250000000000001,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          }
+        ]
+      }
+    },
+    "yee_helper": {
+      "path": "yee_exterior.py",
+      "sha256": "ab84687b925cb4321c13f46dd54d539bcdb4a069e86dc06d2ed97b0cc848e7ba"
+    },
+    "diffraction_helper": {
+      "path": "campaigns/snapshots/diffraction_v3/diffraction.py",
+      "sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    "historical_evidence": {
+      "path": "results/polarization_beam_splitter_checks.json",
+      "sha256": "8a9b5514f452589307cdd36465be22dd50325067b8e2f33f1791ad8a7fc1fee5"
+    },
+    "measurement_reviews": [
+      {
+        "path": "results/convergence_production_preflight_v2/validation.json",
+        "sha256": null,
+        "approval_key": "approved_for_long_campaign"
+      }
+    ],
+    "targets": {
+      "complex_amplitude": 0.002,
+      "qualified_phase_rad": 0.01,
+      "phase_minimum_power": 0.001,
+      "control_change": 0.0002,
+      "primitive_supercell_amplitude": 0.0002,
+      "forbidden_order_power": 1e-12
+    },
+    "comparisons": [
+      {
+        "id": "forward_courant04",
+        "kind": "control",
+        "left": "forward_r160",
+        "right": "forward_r160_courant04",
+        "required_for_final_accuracy": true
+      },
+      {
+        "id": "forward_xy_half",
+        "kind": "registration",
+        "left": "forward_r160",
+        "right": "forward_r160_xy_half",
+        "required_for_final_accuracy": true
+      },
+      {
+        "id": "forward_pml3",
+        "kind": "control",
+        "left": "forward_r160",
+        "right": "forward_r160_pml3",
+        "required_for_final_accuracy": true
+      },
+      {
+        "id": "forward_reflection45",
+        "kind": "control",
+        "left": "forward_r160",
+        "right": "forward_r160_reflection45",
+        "required_for_final_accuracy": true
+      },
+      {
+        "id": "forward_bandwidth10",
+        "kind": "control",
+        "left": "forward_r160",
+        "right": "forward_r160_bandwidth10",
+        "required_for_final_accuracy": true
+      },
+      {
+        "id": "forward_r80_r100",
+        "kind": "grid",
+        "left": "forward_r80",
+        "right": "forward_r100",
+        "required_for_final_accuracy": false
+      },
+      {
+        "id": "forward_r100_r120",
+        "kind": "grid",
+        "left": "forward_r100",
+        "right": "forward_r120",
+        "required_for_final_accuracy": true
+      },
+      {
+        "id": "forward_r120_r160",
+        "kind": "grid",
+        "left": "forward_r120",
+        "right": "forward_r160",
+        "required_for_final_accuracy": true
+      },
+      {
+        "id": "reverse_r80_r100",
+        "kind": "grid",
+        "left": "reverse_r80",
+        "right": "reverse_r100",
+        "required_for_final_accuracy": false
+      },
+      {
+        "id": "reverse_r100_r120",
+        "kind": "grid",
+        "left": "reverse_r100",
+        "right": "reverse_r120",
+        "required_for_final_accuracy": true
+      },
+      {
+        "id": "reverse_r120_r160",
+        "kind": "grid",
+        "left": "reverse_r120",
+        "right": "reverse_r160",
+        "required_for_final_accuracy": true
+      },
+      {
+        "id": "primitive_plus_r80_r100",
+        "kind": "grid",
+        "left": "primitive_r80_plus",
+        "right": "primitive_r100_plus",
+        "required_for_final_accuracy": false
+      },
+      {
+        "id": "primitive_plus_r100_r120",
+        "kind": "grid",
+        "left": "primitive_r100_plus",
+        "right": "primitive_r120_plus",
+        "required_for_final_accuracy": false
+      },
+      {
+        "id": "primitive_plus_r120_r140",
+        "kind": "grid",
+        "left": "primitive_r120_plus",
+        "right": "primitive_r140_plus",
+        "required_for_final_accuracy": false
+      },
+      {
+        "id": "primitive_plus_r140_r160",
+        "kind": "grid",
+        "left": "primitive_r140_plus",
+        "right": "primitive_r160_plus",
+        "required_for_final_accuracy": false
+      },
+      {
+        "id": "primitive_plus_r160_r200",
+        "kind": "grid",
+        "left": "primitive_r160_plus",
+        "right": "primitive_r200_plus",
+        "required_for_final_accuracy": true
+      },
+      {
+        "id": "primitive_plus_r200_r240",
+        "kind": "grid",
+        "left": "primitive_r200_plus",
+        "right": "primitive_r240_plus",
+        "required_for_final_accuracy": true
+      },
+      {
+        "id": "primitive_minus_r80_r100",
+        "kind": "grid",
+        "left": "primitive_r80_minus",
+        "right": "primitive_r100_minus",
+        "required_for_final_accuracy": false
+      },
+      {
+        "id": "primitive_minus_r100_r120",
+        "kind": "grid",
+        "left": "primitive_r100_minus",
+        "right": "primitive_r120_minus",
+        "required_for_final_accuracy": false
+      },
+      {
+        "id": "primitive_minus_r120_r140",
+        "kind": "grid",
+        "left": "primitive_r120_minus",
+        "right": "primitive_r140_minus",
+        "required_for_final_accuracy": false
+      },
+      {
+        "id": "primitive_minus_r140_r160",
+        "kind": "grid",
+        "left": "primitive_r140_minus",
+        "right": "primitive_r160_minus",
+        "required_for_final_accuracy": false
+      },
+      {
+        "id": "primitive_minus_r160_r200",
+        "kind": "grid",
+        "left": "primitive_r160_minus",
+        "right": "primitive_r200_minus",
+        "required_for_final_accuracy": true
+      },
+      {
+        "id": "primitive_minus_r200_r240",
+        "kind": "grid",
+        "left": "primitive_r200_minus",
+        "right": "primitive_r240_minus",
+        "required_for_final_accuracy": true
+      },
+      {
+        "id": "primitive_r80_registrations",
+        "kind": "registration",
+        "left": "primitive_r80_plus",
+        "right": "primitive_r80_minus",
+        "required_for_final_accuracy": false
+      },
+      {
+        "id": "primitive_r100_registrations",
+        "kind": "registration",
+        "left": "primitive_r100_plus",
+        "right": "primitive_r100_minus",
+        "required_for_final_accuracy": false
+      },
+      {
+        "id": "primitive_r120_registrations",
+        "kind": "registration",
+        "left": "primitive_r120_plus",
+        "right": "primitive_r120_minus",
+        "required_for_final_accuracy": false
+      },
+      {
+        "id": "primitive_r140_registrations",
+        "kind": "registration",
+        "left": "primitive_r140_plus",
+        "right": "primitive_r140_minus",
+        "required_for_final_accuracy": false
+      },
+      {
+        "id": "primitive_r160_registrations",
+        "kind": "registration",
+        "left": "primitive_r160_plus",
+        "right": "primitive_r160_minus",
+        "required_for_final_accuracy": false
+      },
+      {
+        "id": "primitive_r200_registrations",
+        "kind": "registration",
+        "left": "primitive_r200_plus",
+        "right": "primitive_r200_minus",
+        "required_for_final_accuracy": false
+      },
+      {
+        "id": "primitive_r240_registrations",
+        "kind": "registration",
+        "left": "primitive_r240_plus",
+        "right": "primitive_r240_minus",
+        "required_for_final_accuracy": true
+      },
+      {
+        "id": "primitive_supercell_r80",
+        "kind": "primitive_supercell",
+        "left": "primitive_r80_plus",
+        "right": "aligned_r80_plus",
+        "required_for_final_accuracy": true,
+        "native_review": {
+          "path": "results/convergence_registration_extension/native_reuse_review.json",
+          "sha256": null,
+          "approval_key": "approved_for_native_reuse"
+        }
+      },
+      {
+        "id": "primitive_supercell_r120",
+        "kind": "primitive_supercell",
+        "left": "primitive_r120_plus",
+        "right": "aligned_r120_plus",
+        "required_for_final_accuracy": true,
+        "native_review": {
+          "path": "results/convergence_registration_extension/native_reuse_review.json",
+          "sha256": null,
+          "approval_key": "approved_for_native_reuse"
+        }
+      },
+      {
+        "id": "primitive_supercell_r160",
+        "kind": "primitive_supercell",
+        "left": "primitive_r160_plus",
+        "right": "aligned_r160_plus",
+        "required_for_final_accuracy": true,
+        "native_review": {
+          "path": "results/convergence_registration_extension/native_reuse_review.json",
+          "sha256": null,
+          "approval_key": "approved_for_native_reuse"
+        }
+      },
+      {
+        "id": "aligned_supercell_r160_registrations",
+        "kind": "registration",
+        "left": "aligned_r160_plus",
+        "right": "aligned_r160_minus",
+        "required_for_final_accuracy": true
+      },
+      {
+        "id": "aligned_supercell_r80_r120",
+        "kind": "grid",
+        "left": "aligned_r80_plus",
+        "right": "aligned_r120_plus",
+        "required_for_final_accuracy": false
+      },
+      {
+        "id": "aligned_supercell_r120_r160",
+        "kind": "grid",
+        "left": "aligned_r120_plus",
+        "right": "aligned_r160_plus",
+        "required_for_final_accuracy": false
+      }
+    ],
+    "independent_reference_status": "Strengthened aligned FMM protocol is frozen separately but has not run. No final independent-reference accuracy claim is admitted by this field recipe alone."
+  }
+}

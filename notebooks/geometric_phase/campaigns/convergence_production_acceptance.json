@@ -1,0 +1,52 @@
+{
+  "created_utc": "2026-11-29T17:25:28.191241+00:00",
+  "version": 2,
+  "scope": "Admission for the explicit production settings requires validated exterior measurement and primitive-cell reduction. Fin continuum convergence is not certified.",
+  "targets": {
+    "complex_amplitude": 0.002,
+    "qualified_phase_rad": 0.01,
+    "phase_minimum_power": 0.001,
+    "plane_and_time_change": 0.0002,
+    "primitive_supercell_amplitude": 0.0002,
+    "forbidden_order_power": 1e-12,
+    "native_material_difference": 1e-12,
+    "native_coordinate_difference": 1e-12,
+    "monitor_list_invariance": 2e-12,
+    "vacuum_identity": 2e-12,
+    "slab_1d_3d_equivalence": 2e-12
+  },
+  "required_windows": [
+    80.0,
+    160.0
+  ],
+  "production_settings": {
+    "wavelength": 1.0,
+    "pml": 2.0,
+    "pml_reflection": 1e-30,
+    "padding": 0.6,
+    "courant": 0.5,
+    "frequency_width": 0.05,
+    "layout_gap": 1.0
+  },
+  "requirements": [
+    "Every selected record binds frozen numerical sources and complete raw partial artifacts.",
+    "Source, cell, faces, PML, and actual native grid stay fixed when only the monitor list changes.",
+    "Independent vacuum-order calibration at r40/r60 and both nonzero orders must pass all three plane groups, final time window, and leakage targets under the same production settings.",
+    "Vacuum identity and the reflected homogeneous-slab reduction pass independently.",
+    "Grating r60 meets amplitude and qualified phase calibration at every plane and improves over r40, with all five open orders included.",
+    "Both tiny-translation signs at r40 and r60 match native primitive/supercell coordinates and all nine sampled material entries, with exact field/native settings and grid metadata binding.",
+    "All matched primitive/supercell field pairs pass zero-order amplitude and forbidden-order leakage targets.",
+    "Paired-plane and 80-to-160 post-source window changes pass unchanged targets after analytically derived Yee exterior phase correction.",
+    "Long-campaign prerequisites do not establish fin continuum convergence; finer primitive resolutions require their own native registration evidence."
+  ],
+  "historical_negative_controls": "Original unshifted r60 corner discrepancy and coarse calibration failures remain recorded; no best-FMM-offset selection is allowed.",
+  "native_receipt": {
+    "path": "results/convergence_registration_preflight_v2/receipt.json",
+    "sha256": "277135761ade409a4795b9868fd00341a3465a38b94ab750e7ef210642a48550"
+  },
+  "native_sampler_source": "campaigns/convergence_native_preflight_v2.py",
+  "previous_acceptance": {
+    "path": "campaigns/convergence_acceptance.json",
+    "sha256": "e831b871791d166136e89c3a93d76621e0e5562761f150b808eb311334ced824"
+  }
+}

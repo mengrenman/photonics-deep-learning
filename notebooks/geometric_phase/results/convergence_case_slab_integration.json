@@ -1,0 +1,56 @@
+{
+  "scope": "Read-only integration of the future per-case stop check on the completed v2 slab control; not campaign admission.",
+  "review": {
+    "approved_for_continued_campaign": true,
+    "tag": "slab_r40",
+    "resolution": 40,
+    "native_registration": null,
+    "gates": [
+      {
+        "name": "maximum_plane_change",
+        "value": 3.4865655839427574e-07,
+        "target": 0.0002,
+        "passed": true
+      },
+      {
+        "name": "final_window_change",
+        "value": 4.977985506636989e-14,
+        "target": 0.0002,
+        "passed": true
+      }
+    ],
+    "plane_comparisons_at_final_window": [
+      {
+        "left_gap": 0.6,
+        "right_gap": 0.8,
+        "maximum_complex_change": 2.804809438110238e-07
+      },
+      {
+        "left_gap": 0.6,
+        "right_gap": 1.0,
+        "maximum_complex_change": 6.817561458325822e-08
+      },
+      {
+        "left_gap": 0.8,
+        "right_gap": 1.0,
+        "maximum_complex_change": 3.4865655839427574e-07
+      }
+    ],
+    "recording_window_comparisons": [
+      {
+        "earlier_window": 80.0,
+        "later_window": 160.0,
+        "maximum_complex_change": 4.977985506636989e-14
+      }
+    ],
+    "maximum_plane_change": 3.4865655839427574e-07,
+    "final_window_change": 4.977985506636989e-14,
+    "analysis_sha256": {
+      "campaigns/review_convergence_case.py": "4881ffbe703197753e10e13b220549afa20faaaddc80606d060bea0eb861bfe4",
+      "yee_exterior.py": "ab84687b925cb4321c13f46dd54d539bcdb4a069e86dc06d2ed97b0cc848e7ba",
+      "campaigns/review_convergence_scaling.py": "b8e4cd2c3855112bf300238aff1fb7c473eabe9452b886564860ed2db16ed722"
+    },
+    "scope": "Per-case measurement stability only; this does not establish spatial convergence or agreement with an independent solver."
+  },
+  "record_sha256": "aba38722b634481f68b0985cd604a374ab5eba9ebd5a975d717afb4700940e68"
+}

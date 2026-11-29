@@ -1,0 +1,36 @@
+{
+  "timestamp_utc": "2026-11-29T17:17:58.868468+00:00",
+  "command": [
+    "/home/mengren/anaconda3/envs/photonics-dl/bin/python",
+    "-B",
+    "-m",
+    "pytest",
+    "--noconftest",
+    "-q",
+    "tests/test_geometric_phase_aligned_fmm.py"
+  ],
+  "cwd": "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase",
+  "returncode": 0,
+  "stdout": ".......................                                                  [100%]\n23 passed in 0.16s\n",
+  "stderr": "",
+  "affinity": [
+    1
+  ],
+  "python": "3.12.16",
+  "numpy": "2.5.4",
+  "pytest": "9.2.0",
+  "environment": {
+    "PYTHONPATH": "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/src",
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1"
+  },
+  "source_sha256": {
+    "notebooks/geometric_phase/campaigns/convergence_aligned_fmm.py": "cbebe1511c53b235ee231b68f94cd252120ff78b8c058bc782e850e82ca6c7cc",
+    "notebooks/geometric_phase/campaigns/validate_aligned_fmm.py": "54ce3f86aec404903357482bd000e13bfe286293c0df2d8252da0ef994bce454",
+    "notebooks/geometric_phase/campaigns/convergence_aligned_fmm_plan.json": "bda671e63072d96e69c4edf23fa7f3a7e5182197b73dfaa6485e7406412dfd68",
+    "tests/test_geometric_phase_aligned_fmm.py": "b5f16578f131c4e4199157a123c525a7eaaad8f206ce591a486b9fede9eabb0a"
+  },
+  "scope": "23 lightweight tests; synthetic artifact fixtures use analytic control and saved M13 matrices. No FMM eigensolves or field simulations were launched."
+}
