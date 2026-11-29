@@ -1,0 +1,278 @@
+{
+  "recorded_utc": "2026-11-29T14:08:50.711173+00:00",
+  "source": "/sys/devices/system/cpu/cpu*/cache and topology; saved rank affinities",
+  "l3_groups": [
+    {
+      "l3_id": 0,
+      "size_reported": "16384K",
+      "size_bytes": 16777216,
+      "shared_cpu_list": "0-3,64-67",
+      "numa_nodes": [
+        0
+      ]
+    },
+    {
+      "l3_id": 1,
+      "size_reported": "16384K",
+      "size_bytes": 16777216,
+      "shared_cpu_list": "4-7,68-71",
+      "numa_nodes": [
+        0
+      ]
+    },
+    {
+      "l3_id": 2,
+      "size_reported": "16384K",
+      "size_bytes": 16777216,
+      "shared_cpu_list": "8-11,72-75",
+      "numa_nodes": [
+        0
+      ]
+    },
+    {
+      "l3_id": 3,
+      "size_reported": "16384K",
+      "size_bytes": 16777216,
+      "shared_cpu_list": "12-15,76-79",
+      "numa_nodes": [
+        0
+      ]
+    },
+    {
+      "l3_id": 4,
+      "size_reported": "16384K",
+      "size_bytes": 16777216,
+      "shared_cpu_list": "16-19,80-83",
+      "numa_nodes": [
+        0
+      ]
+    },
+    {
+      "l3_id": 5,
+      "size_reported": "16384K",
+      "size_bytes": 16777216,
+      "shared_cpu_list": "20-23,84-87",
+      "numa_nodes": [
+        0
+      ]
+    },
+    {
+      "l3_id": 6,
+      "size_reported": "16384K",
+      "size_bytes": 16777216,
+      "shared_cpu_list": "24-27,88-91",
+      "numa_nodes": [
+        0
+      ]
+    },
+    {
+      "l3_id": 7,
+      "size_reported": "16384K",
+      "size_bytes": 16777216,
+      "shared_cpu_list": "28-31,92-95",
+      "numa_nodes": [
+        0
+      ]
+    },
+    {
+      "l3_id": 8,
+      "size_reported": "16384K",
+      "size_bytes": 16777216,
+      "shared_cpu_list": "32-35,96-99",
+      "numa_nodes": [
+        0
+      ]
+    },
+    {
+      "l3_id": 9,
+      "size_reported": "16384K",
+      "size_bytes": 16777216,
+      "shared_cpu_list": "36-39,100-103",
+      "numa_nodes": [
+        0
+      ]
+    },
+    {
+      "l3_id": 10,
+      "size_reported": "16384K",
+      "size_bytes": 16777216,
+      "shared_cpu_list": "40-43,104-107",
+      "numa_nodes": [
+        0
+      ]
+    },
+    {
+      "l3_id": 11,
+      "size_reported": "16384K",
+      "size_bytes": 16777216,
+      "shared_cpu_list": "44-47,108-111",
+      "numa_nodes": [
+        0
+      ]
+    },
+    {
+      "l3_id": 12,
+      "size_reported": "16384K",
+      "size_bytes": 16777216,
+      "shared_cpu_list": "48-51,112-115",
+      "numa_nodes": [
+        0
+      ]
+    },
+    {
+      "l3_id": 13,
+      "size_reported": "16384K",
+      "size_bytes": 16777216,
+      "shared_cpu_list": "52-55,116-119",
+      "numa_nodes": [
+        0
+      ]
+    },
+    {
+      "l3_id": 14,
+      "size_reported": "16384K",
+      "size_bytes": 16777216,
+      "shared_cpu_list": "56-59,120-123",
+      "numa_nodes": [
+        0
+      ]
+    },
+    {
+      "l3_id": 15,
+      "size_reported": "16384K",
+      "size_bytes": 16777216,
+      "shared_cpu_list": "60-63,124-127",
+      "numa_nodes": [
+        0
+      ]
+    }
+  ],
+  "allocations": {
+    "original_eight": {
+      "cpu_ids": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28
+      ],
+      "ranks_per_l3_group": {
+        "0": 1,
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1
+      },
+      "distinct_l3_groups": 8,
+      "sum_of_distinct_l3_capacity_bytes": 134217728,
+      "driver_elapsed_seconds": 176.61736859905068
+    },
+    "contiguous_thirty_two": {
+      "cpu_ids": [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63
+      ],
+      "ranks_per_l3_group": {
+        "8": 4,
+        "9": 4,
+        "10": 4,
+        "11": 4,
+        "12": 4,
+        "13": 4,
+        "14": 4,
+        "15": 4
+      },
+      "distinct_l3_groups": 8,
+      "sum_of_distinct_l3_capacity_bytes": 134217728,
+      "driver_elapsed_seconds": 393.98049767292105
+    },
+    "spread_sixteen": {
+      "cpu_ids": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32,
+        36,
+        40,
+        44,
+        48,
+        52,
+        56,
+        60
+      ],
+      "ranks_per_l3_group": {
+        "0": 1,
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1,
+        "10": 1,
+        "11": 1,
+        "12": 1,
+        "13": 1,
+        "14": 1,
+        "15": 1
+      },
+      "distinct_l3_groups": 16,
+      "sum_of_distinct_l3_capacity_bytes": 268435456,
+      "driver_elapsed_seconds": 37.670925469952635
+    }
+  },
+  "input_sha256": {
+    "results/diffraction_devices/grating_r60.json": "53620681fc8dd240b3eb398415a90db602d51715eb95de23a3976016f77256f6",
+    "results/diffraction_mpi_large/grating_r60_mpi32.json": "ba82c3ccd7e0d376eba2742b1064927acc19fb5960fc2ff0f277d45d88c4dd68",
+    "results/diffraction_mpi_cache/grating_r60_mpi16.json": "37313c0652b86bdf3327d97a5e99fe374805a724e4f9472e3eafcf126017b404"
+  },
+  "limits": [
+    "Nominal aggregate L3 capacity is topology, not measured application cache occupancy or effective bandwidth.",
+    "Changing rank count also changes MPI decomposition and communication; these observations do not isolate a cache cause.",
+    "The 32-rank case overlapped another MPI job. The 16-rank case ran without another numerical job.",
+    "A fresh isolated eight-rank confirmation is running separately; no final allocation change is recorded here."
+  ]
+}

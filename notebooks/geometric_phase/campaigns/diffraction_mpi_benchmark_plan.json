@@ -1,0 +1,10 @@
+{
+  "purpose": "Numerical equivalence and measured rank scaling on the same grating",
+  "driver": "campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+  "timeout_seconds": 1200,
+  "jobs": [
+    {"tag": "grating_r40_mpi1", "device": "grating", "resolution": 40, "windows": [40], "ranks": 1},
+    {"tag": "grating_r40_mpi4", "device": "grating", "resolution": 40, "windows": [40], "ranks": 4},
+    {"tag": "grating_r40_mpi8", "device": "grating", "resolution": 40, "windows": [40], "ranks": 8}
+  ]
+}

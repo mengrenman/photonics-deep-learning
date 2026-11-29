@@ -1,0 +1,13 @@
+{
+  "purpose": "Validate order extraction before interpreting four-fin devices",
+  "driver": "campaigns/snapshots/diffraction_v2/fdtd_diffraction.py",
+  "timeout_seconds": 2400,
+  "targets": {"max_complex_amplitude_error": 0.002, "phase_error_rad": 0.01, "phase_minimum_power": 0.001, "boundary_time_change": 0.0002},
+  "jobs": [
+    {"tag": "vacuum_r40", "device": "vacuum", "resolution": 40, "windows": [40]},
+    {"tag": "slab_r20", "device": "slab", "resolution": 20, "windows": [40]},
+    {"tag": "slab_r40", "device": "slab", "resolution": 40, "windows": [40]},
+    {"tag": "grating_r20", "device": "grating", "resolution": 20, "windows": [40]},
+    {"tag": "grating_r40", "device": "grating", "resolution": 40, "windows": [40, 80]}
+  ]
+}

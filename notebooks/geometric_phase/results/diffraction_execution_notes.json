@@ -1,0 +1,176 @@
+{
+  "recorded_utc": "2026-11-29T15:23:37.702853+00:00",
+  "main_continuation": {
+    "tool_session_id": 14593,
+    "observed_tool_parent_exit_status": 143,
+    "child_manifest": "results/diffraction_devices_continuation/manifest.json",
+    "child_cases": 15,
+    "child_returncodes_all_zero": true,
+    "manifest_status": "complete",
+    "interpretation": "The outer tool session returned 143 when polled after the finalized campaign. The cause was not established; this does not document a clean parent exit. All 15 per-job child return codes, source/binding checks, and saved output hashes are recorded in the complete manifest."
+  },
+  "original_dispatcher": {
+    "tool_session_id": 23914,
+    "documented_deliberate_retirement": "results/diffraction_devices/scheduler_retirement.json",
+    "interpretation": "Separate event: the owned original dispatcher was deliberately retired after its active MPI child exited 0. Its remaining 15 cases ran in the continuation."
+  },
+  "diagnostics": {
+    "partition_tool_session": 72740,
+    "partition_tool_exit_status": 0,
+    "original_tiny_shift_tool_session": 55207,
+    "original_tiny_shift_tool_exit_status": 1,
+    "original_tiny_shift_child_exit_status": 2,
+    "failure": "Argument parsing rejected a standalone negative scientific-notation scalar before simulation initialization.",
+    "retry_tool_session": 91162,
+    "retry_tool_exit_status": 0,
+    "retry_child_returncodes": [
+      0,
+      0
+    ],
+    "numerical_driver_unchanged": true
+  },
+  "manifest_records": [
+    {
+      "path": "results/diffraction_devices/manifest.json",
+      "sha256": "5bc5e67565abd82ae33626aefd340a3bc0acd9a8b8b9b69eb6302d2143c75d41",
+      "status": "continued_after_allocation_probe",
+      "jobs": [
+        {
+          "tag": "grating_r60",
+          "returncode": 0,
+          "error": null
+        },
+        {
+          "tag": "grating_r80",
+          "returncode": 0,
+          "error": null
+        }
+      ]
+    },
+    {
+      "path": "results/diffraction_devices_continuation/manifest.json",
+      "sha256": "cf05d69ace9f63bb25322a7c380fc10b5f9bb54e80f82633642cf534de6fde1a",
+      "status": "complete",
+      "jobs": [
+        {
+          "tag": "forward_r40",
+          "returncode": 0,
+          "error": null
+        },
+        {
+          "tag": "reverse_r40",
+          "returncode": 0,
+          "error": null
+        },
+        {
+          "tag": "aligned_r40",
+          "returncode": 0,
+          "error": null
+        },
+        {
+          "tag": "forward_r60",
+          "returncode": 0,
+          "error": null
+        },
+        {
+          "tag": "reverse_r60",
+          "returncode": 0,
+          "error": null
+        },
+        {
+          "tag": "aligned_r60",
+          "returncode": 0,
+          "error": null
+        },
+        {
+          "tag": "forward_r60_pml",
+          "returncode": 0,
+          "error": null
+        },
+        {
+          "tag": "forward_r60_padding",
+          "returncode": 0,
+          "error": null
+        },
+        {
+          "tag": "forward_r60_gap",
+          "returncode": 0,
+          "error": null
+        },
+        {
+          "tag": "forward_r60_courant",
+          "returncode": 0,
+          "error": null
+        },
+        {
+          "tag": "forward_r60_frequency_width",
+          "returncode": 0,
+          "error": null
+        },
+        {
+          "tag": "forward_r60_shift_x",
+          "returncode": 0,
+          "error": null
+        },
+        {
+          "tag": "forward_r80",
+          "returncode": 0,
+          "error": null
+        },
+        {
+          "tag": "reverse_r80",
+          "returncode": 0,
+          "error": null
+        },
+        {
+          "tag": "aligned_r80",
+          "returncode": 0,
+          "error": null
+        }
+      ]
+    },
+    {
+      "path": "results/diffraction_partition_check/manifest.json",
+      "sha256": "1a2e00487d40383420277540f8782cc72ff2fb633518aecdc7057f92f3b0c937",
+      "status": "complete",
+      "jobs": [
+        {
+          "tag": "aligned_r60_mpi8",
+          "returncode": 0,
+          "error": null
+        }
+      ]
+    },
+    {
+      "path": "results/diffraction_corner_fields/manifest.json",
+      "sha256": "14082ca0d07254879b754b0c13a570e3b28cc6c5ffabd8534c5996e08173d777",
+      "status": "failed_jobs_retained",
+      "jobs": [
+        {
+          "tag": "aligned_r60_tiny_minus",
+          "returncode": 2,
+          "error": null
+        }
+      ]
+    },
+    {
+      "path": "results/diffraction_corner_fields_retry/manifest.json",
+      "sha256": "94245d999ac054209bec80b39b5b82ccb071532a030316b60535f3b94630614c",
+      "status": "complete",
+      "jobs": [
+        {
+          "tag": "aligned_r60_tiny_minus",
+          "returncode": 0,
+          "error": null
+        },
+        {
+          "tag": "aligned_r60_tiny_plus",
+          "returncode": 0,
+          "error": null
+        }
+      ]
+    }
+  ],
+  "live_owned_simulation_processes": [],
+  "scope": "Execution provenance only. Successful process completion is separate from numerical accuracy and convergence."
+}

@@ -1,0 +1,176 @@
+{
+  "decision": "Retain the original sequential eight-rank device campaign; do not select the 32-rank allocation.",
+  "recorded_utc": "2026-11-29T13:48:28.034038+00:00",
+  "selected_ranks": 8,
+  "rejected_probe_ranks": 32,
+  "campaign_retired": false,
+  "campaign_plan_changed": false,
+  "reason": "The 32-rank allocation was slower in the observed shared-workstation workload and consumed more ranks. It provided no measured throughput benefit warranting a campaign change.",
+  "baseline": {
+    "path": "results/diffraction_devices/grating_r60.json",
+    "ranks": 8,
+    "driver_elapsed_seconds": 176.61736859905068,
+    "outer_wall_seconds": 178.55012114404235,
+    "cpu_ids": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      28
+    ],
+    "sum_rank_peak_rss_upper_bound_bytes": 1738457088,
+    "launch_utc": "2026-11-29T13:35:26.726045+00:00"
+  },
+  "probe": {
+    "path": "results/diffraction_mpi_large/grating_r60_mpi32.json",
+    "ranks": 32,
+    "driver_elapsed_seconds": 393.98049767292105,
+    "outer_wall_seconds": 398.33844954892993,
+    "cpu_ids": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63
+    ],
+    "sum_rank_peak_rss_upper_bound_bytes": 6780219392,
+    "launch_utc": "2026-11-29T13:39:49.132233+00:00"
+  },
+  "numerical_equivalence": {
+    "passed": true,
+    "maximum_absolute_errors": {
+      "complex_scattering": 0.0,
+      "fourier_coefficients": 0.0,
+      "raw_fields": 0.0,
+      "raw_coordinates_and_weights": 0.0,
+      "native_flux": 1.3766765505351941e-14
+    },
+    "absolute_tolerance": 2e-12
+  },
+  "comparison_schema_note": "The reusable equivalence receipt calls its first input serial, but this comparison is eight MPI ranks versus 32 MPI ranks. Both use the same frozen v3 driver.",
+  "workload": {
+    "device": {
+      "name": "grating",
+      "period": [
+        2.2,
+        0.55
+      ],
+      "height": 0.2,
+      "blocks": [
+        {
+          "size": [
+            0.7,
+            0.55,
+            0.2
+          ],
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "angle_deg": 0.0,
+          "epsilon": 2.25,
+          "infinite_y": true
+        }
+      ]
+    },
+    "settings": {
+      "resolution": 60,
+      "wavelength": 1.0,
+      "pml": 1.0,
+      "gap": 0.6,
+      "padding": 0.4,
+      "courant": 0.5,
+      "frequency_width": 0.2
+    },
+    "recording_windows": [
+      40.0,
+      80.0
+    ]
+  },
+  "concurrency": {
+    "probe_overlapped": "Original grating_r80 job in results/diffraction_devices on eight ranks, CPU IDs 0,4,8,12,16,20,24,28.",
+    "probe_cpu_ids": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63
+    ],
+    "cpu_sets_disjoint": true,
+    "evidence": "The saved probe plan explicitly declares concurrent grating_r80 execution; the coordinator observed both jobs active.",
+    "affected_timing": "The original grating_r80 elapsed time includes this probe contention and is not a standalone timing."
+  },
+  "limits": [
+    "This is a negative allocation probe under concurrent load, not an isolated 8-versus-32 strong-scaling experiment.",
+    "Equal numerical results do not imply that the patterned-device convergence targets pass.",
+    "The sum of per-rank RSS peaks is an upper bound, not a simultaneous memory measurement.",
+    "The active main manifest will evolve; this record hashes only immutable completed results, the finished probe manifest, and saved plans."
+  ],
+  "input_sha256": {
+    "results/diffraction_devices/grating_r60.json": "53620681fc8dd240b3eb398415a90db602d51715eb95de23a3976016f77256f6",
+    "results/diffraction_mpi_large/grating_r60_mpi32.json": "ba82c3ccd7e0d376eba2742b1064927acc19fb5960fc2ff0f277d45d88c4dd68",
+    "results/diffraction_mpi_large/equivalence.json": "9c8d7559b445d1a4e6c41638d030b0a119e62fa9092a139152d582bc5dc832cb",
+    "results/diffraction_mpi_large/manifest.json": "35a5a456816c00ee15a1ebbbf043acf3a222d16af35a846ca58265fd81439c30",
+    "campaigns/diffraction_mpi_large_plan.json": "66b627d4cc691a7496e1aea6761dbd1f28a9bf2f9c1eb8aa2355b8ce9e0490dd",
+    "campaigns/diffraction_devices_plan.json": "8c58f03423704f155fa2838cfcc0df66afa0bf0f7dd4db90c197682cd973a3b7"
+  },
+  "frozen_driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f"
+}

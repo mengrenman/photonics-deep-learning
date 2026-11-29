@@ -1,0 +1,117 @@
+{
+  "observed_utc": "2026-11-29T14:00:20.225406+00:00",
+  "proposed_cores": [
+    {
+      "cpu": 0,
+      "physical_core": 0,
+      "l3_id": 0,
+      "l3_size": "16384K",
+      "l3_shared_cpu_list": "0-3,64-67"
+    },
+    {
+      "cpu": 4,
+      "physical_core": 4,
+      "l3_id": 1,
+      "l3_size": "16384K",
+      "l3_shared_cpu_list": "4-7,68-71"
+    },
+    {
+      "cpu": 8,
+      "physical_core": 8,
+      "l3_id": 2,
+      "l3_size": "16384K",
+      "l3_shared_cpu_list": "8-11,72-75"
+    },
+    {
+      "cpu": 12,
+      "physical_core": 12,
+      "l3_id": 3,
+      "l3_size": "16384K",
+      "l3_shared_cpu_list": "12-15,76-79"
+    },
+    {
+      "cpu": 16,
+      "physical_core": 16,
+      "l3_id": 4,
+      "l3_size": "16384K",
+      "l3_shared_cpu_list": "16-19,80-83"
+    },
+    {
+      "cpu": 20,
+      "physical_core": 20,
+      "l3_id": 5,
+      "l3_size": "16384K",
+      "l3_shared_cpu_list": "20-23,84-87"
+    },
+    {
+      "cpu": 24,
+      "physical_core": 24,
+      "l3_id": 6,
+      "l3_size": "16384K",
+      "l3_shared_cpu_list": "24-27,88-91"
+    },
+    {
+      "cpu": 28,
+      "physical_core": 28,
+      "l3_id": 7,
+      "l3_size": "16384K",
+      "l3_shared_cpu_list": "28-31,92-95"
+    },
+    {
+      "cpu": 32,
+      "physical_core": 32,
+      "l3_id": 8,
+      "l3_size": "16384K",
+      "l3_shared_cpu_list": "32-35,96-99"
+    },
+    {
+      "cpu": 36,
+      "physical_core": 36,
+      "l3_id": 9,
+      "l3_size": "16384K",
+      "l3_shared_cpu_list": "36-39,100-103"
+    },
+    {
+      "cpu": 40,
+      "physical_core": 40,
+      "l3_id": 10,
+      "l3_size": "16384K",
+      "l3_shared_cpu_list": "40-43,104-107"
+    },
+    {
+      "cpu": 44,
+      "physical_core": 44,
+      "l3_id": 11,
+      "l3_size": "16384K",
+      "l3_shared_cpu_list": "44-47,108-111"
+    },
+    {
+      "cpu": 48,
+      "physical_core": 48,
+      "l3_id": 12,
+      "l3_size": "16384K",
+      "l3_shared_cpu_list": "48-51,112-115"
+    },
+    {
+      "cpu": 52,
+      "physical_core": 52,
+      "l3_id": 13,
+      "l3_size": "16384K",
+      "l3_shared_cpu_list": "52-55,116-119"
+    },
+    {
+      "cpu": 56,
+      "physical_core": 56,
+      "l3_id": 14,
+      "l3_size": "16384K",
+      "l3_shared_cpu_list": "56-59,120-123"
+    },
+    {
+      "cpu": 60,
+      "physical_core": 60,
+      "l3_id": 15,
+      "l3_size": "16384K",
+      "l3_shared_cpu_list": "60-63,124-127"
+    }
+  ]
+}

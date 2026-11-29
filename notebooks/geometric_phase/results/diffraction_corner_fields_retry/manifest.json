@@ -1,0 +1,182 @@
+{
+  "status": "complete",
+  "plan": {
+    "purpose": "Measure scattering sensitivity to the native material-grid corner discrepancy identified by initialization-only probes. Uniform x translations are \u00b11e-9; the physical order phase will be removed explicitly. These diagnostic cases do not replace the primary campaign.",
+    "driver": "campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+    "timeout_seconds": 600,
+    "baseline": "results/diffraction_devices_continuation/aligned_r60.json",
+    "initialization_receipt": "results/diffraction_material_translation/receipt.json",
+    "jobs": [
+      {
+        "tag": "aligned_r60_tiny_minus",
+        "device": "aligned",
+        "resolution": 60,
+        "frequency_width": 0.2,
+        "windows": [
+          40,
+          80
+        ],
+        "capture": true,
+        "shift_x": -1e-09,
+        "ranks": 16
+      },
+      {
+        "tag": "aligned_r60_tiny_plus",
+        "device": "aligned",
+        "resolution": 60,
+        "frequency_width": 0.2,
+        "windows": [
+          40,
+          80
+        ],
+        "capture": true,
+        "shift_x": 1e-09,
+        "ranks": 16
+      }
+    ]
+  },
+  "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+  "plan_sha256": "97d83dcd3098e2d03d59f22047f0434cfd7e773b3ec1a8ad386daa24a8df9dc8",
+  "runner_sha256": "d3417dfae41de5dcbd5100c931412469c735212be68565ff257c28bfc9e83f97",
+  "started_utc": "2026-11-29T15:21:27.355081+00:00",
+  "cpus": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28,
+    32,
+    36,
+    40,
+    44,
+    48,
+    52,
+    56,
+    60
+  ],
+  "environment": "/home/mengren/anaconda3/envs/photonics-meep-mpi",
+  "completed": [
+    {
+      "tag": "aligned_r60_tiny_minus",
+      "command": [
+        "taskset",
+        "-c",
+        "0,4,8,12,16,20,24,28,32,36,40,44,48,52,56,60",
+        "/home/mengren/anaconda3/envs/photonics-meep-mpi/bin/mpiexec",
+        "-launcher",
+        "fork",
+        "-n",
+        "16",
+        "-bind-to",
+        "user:0,4,8,12,16,20,24,28,32,36,40,44,48,52,56,60",
+        "/home/mengren/anaconda3/envs/photonics-meep-mpi/bin/python",
+        "-B",
+        "-m",
+        "mpi4py",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+        "--device=aligned",
+        "--resolution=60",
+        "--frequency-width=0.2",
+        "--windows",
+        "40",
+        "80",
+        "--capture",
+        "--shift-x=-1e-09",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/diffraction_corner_fields_retry/aligned_r60_tiny_minus.json"
+      ],
+      "cpus": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32,
+        36,
+        40,
+        44,
+        48,
+        52,
+        56,
+        60
+      ],
+      "started_utc": "2026-11-29T15:21:27.355424+00:00",
+      "load_average": [
+        1.22900390625,
+        4.77685546875,
+        9.857421875
+      ],
+      "owned_process_group": 2444793,
+      "returncode": 0,
+      "source_and_binding_verified": true,
+      "output_sha256": "7087acc3b504fa2882e2f18a6147176a42dd848433ce4e8a7e68504561a21d53",
+      "wall_seconds": 40.970882713096216
+    },
+    {
+      "tag": "aligned_r60_tiny_plus",
+      "command": [
+        "taskset",
+        "-c",
+        "0,4,8,12,16,20,24,28,32,36,40,44,48,52,56,60",
+        "/home/mengren/anaconda3/envs/photonics-meep-mpi/bin/mpiexec",
+        "-launcher",
+        "fork",
+        "-n",
+        "16",
+        "-bind-to",
+        "user:0,4,8,12,16,20,24,28,32,36,40,44,48,52,56,60",
+        "/home/mengren/anaconda3/envs/photonics-meep-mpi/bin/python",
+        "-B",
+        "-m",
+        "mpi4py",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+        "--device=aligned",
+        "--resolution=60",
+        "--frequency-width=0.2",
+        "--windows",
+        "40",
+        "80",
+        "--capture",
+        "--shift-x=1e-09",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/diffraction_corner_fields_retry/aligned_r60_tiny_plus.json"
+      ],
+      "cpus": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32,
+        36,
+        40,
+        44,
+        48,
+        52,
+        56,
+        60
+      ],
+      "started_utc": "2026-11-29T15:22:08.326870+00:00",
+      "load_average": [
+        8.81201171875,
+        6.23828125,
+        10.10888671875
+      ],
+      "owned_process_group": 2445461,
+      "returncode": 0,
+      "source_and_binding_verified": true,
+      "output_sha256": "b8efc761e35c10e8cf7578fa235c44271c9cd733dcfcb91896473927824ef59d",
+      "wall_seconds": 39.60443029308226
+    }
+  ],
+  "finished_utc": "2026-11-29T15:22:47.931774+00:00"
+}

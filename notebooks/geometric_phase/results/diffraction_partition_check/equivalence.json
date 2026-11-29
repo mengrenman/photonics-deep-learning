@@ -1,0 +1,726 @@
+{
+  "passed": true,
+  "absolute_tolerance": 2e-12,
+  "compared_utc": "2026-11-29T15:19:14.233674+00:00",
+  "serial": "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/diffraction_devices_continuation/aligned_r60.json",
+  "parallel": "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/diffraction_partition_check/aligned_r60_mpi8.json",
+  "settings_checks": {
+    "device": true,
+    "settings": true,
+    "recording_windows": true,
+    "orders": true,
+    "field_slices_captured": true
+  },
+  "checkpoints": [
+    {
+      "after_sources": 40.0,
+      "maximum_absolute_errors": {
+        "reflection": 0.0,
+        "transmission": 0.0,
+        "coefficients": 0.0,
+        "reference_fields": 0.0,
+        "reference_flux": 0.0,
+        "device_net_flux": 1.2878587085651816e-14,
+        "reflected_power_per_input": 0.0,
+        "transmitted_power_per_input": 0.0,
+        "flux_reflected_power_per_input": 0.0,
+        "flux_transmitted_power_per_input": 6.772360450213455e-15,
+        "max_flux_amplitude_difference": 0.0,
+        "lossless_matrix_defect": 0.0
+      },
+      "time_records_equal": true,
+      "passed": true
+    },
+    {
+      "after_sources": 80.0,
+      "maximum_absolute_errors": {
+        "reflection": 0.0,
+        "transmission": 0.0,
+        "coefficients": 0.0,
+        "reference_fields": 0.0,
+        "reference_flux": 0.0,
+        "device_net_flux": 5.10702591327572e-15,
+        "reflected_power_per_input": 0.0,
+        "transmitted_power_per_input": 0.0,
+        "flux_reflected_power_per_input": 0.0,
+        "flux_transmitted_power_per_input": 2.7755575615628914e-15,
+        "max_flux_amplitude_difference": 0.0,
+        "lossless_matrix_defect": 0.0
+      },
+      "time_records_equal": true,
+      "passed": true
+    }
+  ],
+  "raw_arrays": {
+    "input0_back_window40_fields": {
+      "shape": [
+        134,
+        34,
+        4
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_back_window40_w": {
+      "shape": [
+        134,
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_back_window40_x": {
+      "shape": [
+        134
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_back_window40_y": {
+      "shape": [
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_back_window40_z": {
+      "shape": [
+        1
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_back_window80_fields": {
+      "shape": [
+        134,
+        34,
+        4
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_back_window80_w": {
+      "shape": [
+        134,
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_back_window80_x": {
+      "shape": [
+        134
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_back_window80_y": {
+      "shape": [
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_back_window80_z": {
+      "shape": [
+        1
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_front_window40_fields": {
+      "shape": [
+        134,
+        34,
+        4
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_front_window40_w": {
+      "shape": [
+        134,
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_front_window40_x": {
+      "shape": [
+        134
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_front_window40_y": {
+      "shape": [
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_front_window40_z": {
+      "shape": [
+        1
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_front_window80_fields": {
+      "shape": [
+        134,
+        34,
+        4
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_front_window80_w": {
+      "shape": [
+        134,
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_front_window80_x": {
+      "shape": [
+        134
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_front_window80_y": {
+      "shape": [
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_front_window80_z": {
+      "shape": [
+        1
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_xy_E": {
+      "shape": [
+        134,
+        34,
+        3
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_xy_w": {
+      "shape": [
+        134,
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_xy_x": {
+      "shape": [
+        134
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_xy_y": {
+      "shape": [
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_xy_z": {
+      "shape": [
+        1
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_xz_E": {
+      "shape": [
+        134,
+        100,
+        3
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_xz_w": {
+      "shape": [
+        134,
+        100
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_xz_x": {
+      "shape": [
+        134
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_xz_y": {
+      "shape": [
+        1
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_xz_z": {
+      "shape": [
+        100
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_back_window40_fields": {
+      "shape": [
+        134,
+        34,
+        4
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_back_window40_w": {
+      "shape": [
+        134,
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_back_window40_x": {
+      "shape": [
+        134
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_back_window40_y": {
+      "shape": [
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_back_window40_z": {
+      "shape": [
+        1
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_back_window80_fields": {
+      "shape": [
+        134,
+        34,
+        4
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_back_window80_w": {
+      "shape": [
+        134,
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_back_window80_x": {
+      "shape": [
+        134
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_back_window80_y": {
+      "shape": [
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_back_window80_z": {
+      "shape": [
+        1
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_front_window40_fields": {
+      "shape": [
+        134,
+        34,
+        4
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_front_window40_w": {
+      "shape": [
+        134,
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_front_window40_x": {
+      "shape": [
+        134
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_front_window40_y": {
+      "shape": [
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_front_window40_z": {
+      "shape": [
+        1
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_front_window80_fields": {
+      "shape": [
+        134,
+        34,
+        4
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_front_window80_w": {
+      "shape": [
+        134,
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_front_window80_x": {
+      "shape": [
+        134
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_front_window80_y": {
+      "shape": [
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_front_window80_z": {
+      "shape": [
+        1
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_xy_E": {
+      "shape": [
+        134,
+        34,
+        3
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_xy_w": {
+      "shape": [
+        134,
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_xy_x": {
+      "shape": [
+        134
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_xy_y": {
+      "shape": [
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_xy_z": {
+      "shape": [
+        1
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_xz_E": {
+      "shape": [
+        134,
+        100,
+        3
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_xz_w": {
+      "shape": [
+        134,
+        100
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_xz_x": {
+      "shape": [
+        134
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_xz_y": {
+      "shape": [
+        1
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_xz_z": {
+      "shape": [
+        100
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    }
+  },
+  "maxima": {
+    "complex_scattering": 0.0,
+    "fourier_coefficients": 0.0,
+    "raw_fields": 0.0,
+    "raw_coordinates_and_weights": 0.0,
+    "native_flux": 1.2878587085651816e-14
+  },
+  "input_sha256": {
+    "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/diffraction_devices_continuation/aligned_r60.json": "1b910728d24f257dfa83ca53e4384ed06b0e70db5091af2d6772c598cf3aeded",
+    "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/diffraction_partition_check/aligned_r60_mpi8.json": "35d8b6273b4b56d3004c743d418d73b7afb5368160f05da99feec5b36e554fb9",
+    "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/diffraction_devices_continuation/aligned_r60.npz": "8c05281d4f3b7f012960a5a404b46aea35dc38cba22c5b8334cec981f2fe85bc",
+    "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/diffraction_partition_check/aligned_r60_mpi8.npz": "8c05281d4f3b7f012960a5a404b46aea35dc38cba22c5b8334cec981f2fe85bc"
+  },
+  "source_sha256": "26f55586c33db474a26a777b1805cf3b47fb41b6502e0f0384023ce58f4aa124",
+  "command": [
+    "campaigns/validate_diffraction_mpi.py",
+    "--serial",
+    "results/diffraction_devices_continuation/aligned_r60.json",
+    "--parallel",
+    "results/diffraction_partition_check/aligned_r60_mpi8.json",
+    "--output",
+    "results/diffraction_partition_check/equivalence.json"
+  ],
+  "serial_provenance": {
+    "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+    "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0",
+    "source_hash_capture": "module import before simulation",
+    "meep": "1.35.1",
+    "single_precision": false,
+    "python": "3.12.16",
+    "numpy": "2.5.5",
+    "cpu_affinity": [
+      0
+    ],
+    "engine": "Meep C++ FDTD",
+    "process_count": 16,
+    "time_convention": "exp(-i omega t)",
+    "exterior": "vacuum",
+    "output_basis": "right-handed p,s for each propagation direction",
+    "input_basis": "normal-incidence laboratory Ex,Ey",
+    "normalization": "sqrt(kz/k0) times outgoing unit-vector electric amplitude / incident electric amplitude",
+    "phase_reference": "physical bounding faces; transmission uses matched empty exit field",
+    "flux_diagnostic": "front net flux minus matched incident flux; no Fourier-flux-field subtraction",
+    "scope": "periodic x/y, PML z; all propagating normal-incidence vacuum orders; scalar lossless blocks"
+  },
+  "parallel_provenance": {
+    "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+    "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0",
+    "source_hash_capture": "module import before simulation",
+    "meep": "1.35.1",
+    "single_precision": false,
+    "python": "3.12.16",
+    "numpy": "2.5.5",
+    "cpu_affinity": [
+      0
+    ],
+    "engine": "Meep C++ FDTD",
+    "process_count": 8,
+    "time_convention": "exp(-i omega t)",
+    "exterior": "vacuum",
+    "output_basis": "right-handed p,s for each propagation direction",
+    "input_basis": "normal-incidence laboratory Ex,Ey",
+    "normalization": "sqrt(kz/k0) times outgoing unit-vector electric amplitude / incident electric amplitude",
+    "phase_reference": "physical bounding faces; transmission uses matched empty exit field",
+    "flux_diagnostic": "front net flux minus matched incident flux; no Fourier-flux-field subtraction",
+    "scope": "periodic x/y, PML z; all propagating normal-incidence vacuum orders; scalar lossless blocks"
+  },
+  "mpi_ranks": [
+    {
+      "rank": 0,
+      "pid": 2440512,
+      "cpu_affinity": [
+        0
+      ],
+      "peak_process_rss_bytes": 220790784,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 1,
+      "pid": 2440513,
+      "cpu_affinity": [
+        4
+      ],
+      "peak_process_rss_bytes": 220143616,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 2,
+      "pid": 2440514,
+      "cpu_affinity": [
+        8
+      ],
+      "peak_process_rss_bytes": 215744512,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 3,
+      "pid": 2440515,
+      "cpu_affinity": [
+        12
+      ],
+      "peak_process_rss_bytes": 217260032,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 4,
+      "pid": 2440516,
+      "cpu_affinity": [
+        16
+      ],
+      "peak_process_rss_bytes": 216903680,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 5,
+      "pid": 2440517,
+      "cpu_affinity": [
+        20
+      ],
+      "peak_process_rss_bytes": 234995712,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 6,
+      "pid": 2440518,
+      "cpu_affinity": [
+        24
+      ],
+      "peak_process_rss_bytes": 219983872,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 7,
+      "pid": 2440519,
+      "cpu_affinity": [
+        28
+      ],
+      "peak_process_rss_bytes": 220348416,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    }
+  ],
+  "artifact_hashes_verified": [
+    true,
+    true
+  ],
+  "scope": "Saved-result numerical comparison. No new simulation. Vacuum equivalence does not establish patterned-device convergence or parallel speedup."
+}

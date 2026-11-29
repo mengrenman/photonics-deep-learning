@@ -1,0 +1,870 @@
+{
+  "timestamp_utc": "2026-11-29T13:35:37.040283+00:00",
+  "scope": "Independent analysis of saved matrices only; no new FDTD simulations",
+  "input_sha256": {
+    "results/diffraction_extension/manifest.json": "424a1be84eddb045de1079e2e4143d7bc201c7a5a0f88bc5c5bd004a5338fcfe",
+    "results/diffraction_reference/reference.json": "45437197e18caf944b6abb1fda77f21ba8f5ed7dc5cd6a99a27e25fb69b55cb5",
+    "results/diffraction_reference/extension.json": "5adbccca60d6dea5cf24bbd3200414c026b77d9f764e16110e6042912c418acf",
+    "results/diffraction_controls/grating_r20.json": "ea33a60bdfc64645ec5f28745eb313350824d956f6770ba6f0e89042edc65f70",
+    "results/diffraction_controls/grating_r40.json": "9c7175b7b6665ae0345b6042f2357a237fd5eed83cec9790f7a2348248ea657f",
+    "results/diffraction_extension/grating_r40_long.json": "7b91ba416917a0ab814354eb2503d1185bd14e5c767620d6a9312f2941464d37",
+    "results/diffraction_extension/grating_r40_narrow.json": "40f2621515117fffc6374ac4b0e73f9881bf13b8a0e6d2643563086c23c00507"
+  },
+  "targets": {
+    "max_complex_amplitude_error": 0.002,
+    "phase_error_rad": 0.01,
+    "phase_minimum_power": 0.001,
+    "boundary_time_change": 0.0002
+  },
+  "fmm_reference_id": "none_II_M65_My0",
+  "conventions": {
+    "matrix_basis": "flux-normalized outgoing p,s; incident laboratory x,y",
+    "fmm_conversion": "For each my=0 order, a_p=Ex/sqrt(kz/k0), a_s=direction*sqrt(kz/k0)*Ey",
+    "amplitude_metric": "maximum absolute complex entry across both ports and five orders",
+    "phase_metric": "maximum abs(arg(A_left*conj(A_right))) after both input/output circular basis changes, only where both channel powers meet threshold"
+  },
+  "inputs": [
+    {
+      "tag": "grating_r20",
+      "driver_sha256": "c06cb02b2d8cea248db05f6e4bb9c27acf0327b3610174680741e5ddc47998bc",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0",
+      "settings": {
+        "resolution": 20,
+        "wavelength": 1.0,
+        "pml": 1.0,
+        "gap": 0.6,
+        "padding": 0.4,
+        "courant": 0.5,
+        "frequency_width": 0.5
+      },
+      "geometry": {
+        "name": "grating",
+        "period": [
+          2.2,
+          0.55
+        ],
+        "height": 0.2,
+        "blocks": [
+          {
+            "size": [
+              0.7,
+              0.55,
+              0.2
+            ],
+            "center": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 2.25,
+            "infinite_y": true
+          }
+        ]
+      }
+    },
+    {
+      "tag": "grating_r40",
+      "driver_sha256": "c06cb02b2d8cea248db05f6e4bb9c27acf0327b3610174680741e5ddc47998bc",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0",
+      "settings": {
+        "resolution": 40,
+        "wavelength": 1.0,
+        "pml": 1.0,
+        "gap": 0.6,
+        "padding": 0.4,
+        "courant": 0.5,
+        "frequency_width": 0.5
+      },
+      "geometry": {
+        "name": "grating",
+        "period": [
+          2.2,
+          0.55
+        ],
+        "height": 0.2,
+        "blocks": [
+          {
+            "size": [
+              0.7,
+              0.55,
+              0.2
+            ],
+            "center": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 2.25,
+            "infinite_y": true
+          }
+        ]
+      }
+    },
+    {
+      "tag": "grating_r40_long",
+      "driver_sha256": "c06cb02b2d8cea248db05f6e4bb9c27acf0327b3610174680741e5ddc47998bc",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0",
+      "settings": {
+        "resolution": 40,
+        "wavelength": 1.0,
+        "pml": 1.0,
+        "gap": 0.6,
+        "padding": 0.4,
+        "courant": 0.5,
+        "frequency_width": 0.5
+      },
+      "geometry": {
+        "name": "grating",
+        "period": [
+          2.2,
+          0.55
+        ],
+        "height": 0.2,
+        "blocks": [
+          {
+            "size": [
+              0.7,
+              0.55,
+              0.2
+            ],
+            "center": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 2.25,
+            "infinite_y": true
+          }
+        ]
+      }
+    },
+    {
+      "tag": "grating_r40_narrow",
+      "driver_sha256": "c06cb02b2d8cea248db05f6e4bb9c27acf0327b3610174680741e5ddc47998bc",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0",
+      "settings": {
+        "resolution": 40,
+        "wavelength": 1.0,
+        "pml": 1.0,
+        "gap": 0.6,
+        "padding": 0.4,
+        "courant": 0.5,
+        "frequency_width": 0.2
+      },
+      "geometry": {
+        "name": "grating",
+        "period": [
+          2.2,
+          0.55
+        ],
+        "height": 0.2,
+        "blocks": [
+          {
+            "size": [
+              0.7,
+              0.55,
+              0.2
+            ],
+            "center": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 2.25,
+            "infinite_y": true
+          }
+        ]
+      }
+    }
+  ],
+  "reference_comparisons": [
+    {
+      "case": "grating_r20/window40",
+      "against_fmm": {
+        "max_complex_amplitude_difference": 0.007786072876294185,
+        "port_maxima": [
+          {
+            "port": "reflection",
+            "max_complex_amplitude_difference": 0.007786072876294185,
+            "order_mx": 2,
+            "output_ps_index": 1,
+            "input_xy_index": 1
+          },
+          {
+            "port": "transmission",
+            "max_complex_amplitude_difference": 0.005668433768652331,
+            "order_mx": 0,
+            "output_ps_index": 1,
+            "input_xy_index": 1
+          }
+        ],
+        "max_qualified_helicity_phase_difference_rad": 0.045574109576742794,
+        "phase_maximum_location": {
+          "port": "reflection",
+          "order_mx": 2,
+          "output_helicity": 1,
+          "input_sigma": -1
+        },
+        "qualified_phase_channels": 20,
+        "amplitude_target_met": false,
+        "phase_target_met": false,
+        "boundary_time_target_met": false
+      },
+      "native_flux_discrepancy": 0.0009440647909723099,
+      "lossless_power_operator_defect": 0.00281831267613375,
+      "final_times": [
+        60.0,
+        60.0
+      ]
+    },
+    {
+      "case": "grating_r40/window40",
+      "against_fmm": {
+        "max_complex_amplitude_difference": 0.005094032893019703,
+        "port_maxima": [
+          {
+            "port": "reflection",
+            "max_complex_amplitude_difference": 0.005094032893019703,
+            "order_mx": 2,
+            "output_ps_index": 1,
+            "input_xy_index": 1
+          },
+          {
+            "port": "transmission",
+            "max_complex_amplitude_difference": 0.003961182014275593,
+            "order_mx": 2,
+            "output_ps_index": 1,
+            "input_xy_index": 1
+          }
+        ],
+        "max_qualified_helicity_phase_difference_rad": 0.03397847434845694,
+        "phase_maximum_location": {
+          "port": "reflection",
+          "order_mx": 2,
+          "output_helicity": 1,
+          "input_sigma": -1
+        },
+        "qualified_phase_channels": 20,
+        "amplitude_target_met": false,
+        "phase_target_met": false,
+        "boundary_time_target_met": false
+      },
+      "native_flux_discrepancy": 0.0002622745119242875,
+      "lossless_power_operator_defect": 0.0006399474861676915,
+      "final_times": [
+        60.0,
+        60.0
+      ]
+    },
+    {
+      "case": "grating_r40/window80",
+      "against_fmm": {
+        "max_complex_amplitude_difference": 0.0028111635277797563,
+        "port_maxima": [
+          {
+            "port": "reflection",
+            "max_complex_amplitude_difference": 0.0028111635277797563,
+            "order_mx": 2,
+            "output_ps_index": 1,
+            "input_xy_index": 1
+          },
+          {
+            "port": "transmission",
+            "max_complex_amplitude_difference": 0.0018502803136120859,
+            "order_mx": 1,
+            "output_ps_index": 1,
+            "input_xy_index": 1
+          }
+        ],
+        "max_qualified_helicity_phase_difference_rad": 0.02119731046647415,
+        "phase_maximum_location": {
+          "port": "reflection",
+          "order_mx": 2,
+          "output_helicity": 1,
+          "input_sigma": -1
+        },
+        "qualified_phase_channels": 20,
+        "amplitude_target_met": false,
+        "phase_target_met": false,
+        "boundary_time_target_met": false
+      },
+      "native_flux_discrepancy": 0.0002839846916409261,
+      "lossless_power_operator_defect": 0.0003212647928245715,
+      "final_times": [
+        100.0,
+        100.0
+      ]
+    },
+    {
+      "case": "grating_r40_long/window40",
+      "against_fmm": {
+        "max_complex_amplitude_difference": 0.005094032893019703,
+        "port_maxima": [
+          {
+            "port": "reflection",
+            "max_complex_amplitude_difference": 0.005094032893019703,
+            "order_mx": 2,
+            "output_ps_index": 1,
+            "input_xy_index": 1
+          },
+          {
+            "port": "transmission",
+            "max_complex_amplitude_difference": 0.003961182014275593,
+            "order_mx": 2,
+            "output_ps_index": 1,
+            "input_xy_index": 1
+          }
+        ],
+        "max_qualified_helicity_phase_difference_rad": 0.03397847434845694,
+        "phase_maximum_location": {
+          "port": "reflection",
+          "order_mx": 2,
+          "output_helicity": 1,
+          "input_sigma": -1
+        },
+        "qualified_phase_channels": 20,
+        "amplitude_target_met": false,
+        "phase_target_met": false,
+        "boundary_time_target_met": false
+      },
+      "native_flux_discrepancy": 0.0002622745119242875,
+      "lossless_power_operator_defect": 0.0006399474861676915,
+      "final_times": [
+        60.0,
+        60.0
+      ]
+    },
+    {
+      "case": "grating_r40_long/window80",
+      "against_fmm": {
+        "max_complex_amplitude_difference": 0.0028111635277797563,
+        "port_maxima": [
+          {
+            "port": "reflection",
+            "max_complex_amplitude_difference": 0.0028111635277797563,
+            "order_mx": 2,
+            "output_ps_index": 1,
+            "input_xy_index": 1
+          },
+          {
+            "port": "transmission",
+            "max_complex_amplitude_difference": 0.0018502803136120859,
+            "order_mx": 1,
+            "output_ps_index": 1,
+            "input_xy_index": 1
+          }
+        ],
+        "max_qualified_helicity_phase_difference_rad": 0.02119731046647415,
+        "phase_maximum_location": {
+          "port": "reflection",
+          "order_mx": 2,
+          "output_helicity": 1,
+          "input_sigma": -1
+        },
+        "qualified_phase_channels": 20,
+        "amplitude_target_met": false,
+        "phase_target_met": false,
+        "boundary_time_target_met": false
+      },
+      "native_flux_discrepancy": 0.0002839846916409261,
+      "lossless_power_operator_defect": 0.0003212647928245715,
+      "final_times": [
+        100.0,
+        100.0
+      ]
+    },
+    {
+      "case": "grating_r40_long/window160",
+      "against_fmm": {
+        "max_complex_amplitude_difference": 0.001627131196011696,
+        "port_maxima": [
+          {
+            "port": "reflection",
+            "max_complex_amplitude_difference": 0.001627131196011696,
+            "order_mx": 0,
+            "output_ps_index": 0,
+            "input_xy_index": 0
+          },
+          {
+            "port": "transmission",
+            "max_complex_amplitude_difference": 0.001285743087408189,
+            "order_mx": -1,
+            "output_ps_index": 0,
+            "input_xy_index": 0
+          }
+        ],
+        "max_qualified_helicity_phase_difference_rad": 0.014697365588296735,
+        "phase_maximum_location": {
+          "port": "reflection",
+          "order_mx": 2,
+          "output_helicity": 1,
+          "input_sigma": -1
+        },
+        "qualified_phase_channels": 20,
+        "amplitude_target_met": true,
+        "phase_target_met": false,
+        "boundary_time_target_met": false
+      },
+      "native_flux_discrepancy": 0.00033852625864394525,
+      "lossless_power_operator_defect": 0.0003069356901292952,
+      "final_times": [
+        180.0,
+        180.0
+      ]
+    },
+    {
+      "case": "grating_r40_narrow/window40",
+      "against_fmm": {
+        "max_complex_amplitude_difference": 0.0015961456098084617,
+        "port_maxima": [
+          {
+            "port": "reflection",
+            "max_complex_amplitude_difference": 0.0015961456098084617,
+            "order_mx": 0,
+            "output_ps_index": 0,
+            "input_xy_index": 0
+          },
+          {
+            "port": "transmission",
+            "max_complex_amplitude_difference": 0.001195290552272477,
+            "order_mx": 0,
+            "output_ps_index": 0,
+            "input_xy_index": 0
+          }
+        ],
+        "max_qualified_helicity_phase_difference_rad": 0.009782396846635528,
+        "phase_maximum_location": {
+          "port": "reflection",
+          "order_mx": 0,
+          "output_helicity": 1,
+          "input_sigma": -1
+        },
+        "qualified_phase_channels": 20,
+        "amplitude_target_met": true,
+        "phase_target_met": true,
+        "boundary_time_target_met": false
+      },
+      "native_flux_discrepancy": 0.00019691688795797635,
+      "lossless_power_operator_defect": 0.0002821338771887838,
+      "final_times": [
+        90.0,
+        90.0
+      ]
+    },
+    {
+      "case": "grating_r40_narrow/window80",
+      "against_fmm": {
+        "max_complex_amplitude_difference": 0.0015961403953096138,
+        "port_maxima": [
+          {
+            "port": "reflection",
+            "max_complex_amplitude_difference": 0.0015961403953096138,
+            "order_mx": 0,
+            "output_ps_index": 0,
+            "input_xy_index": 0
+          },
+          {
+            "port": "transmission",
+            "max_complex_amplitude_difference": 0.001195239287018434,
+            "order_mx": 0,
+            "output_ps_index": 0,
+            "input_xy_index": 0
+          }
+        ],
+        "max_qualified_helicity_phase_difference_rad": 0.009767248306869855,
+        "phase_maximum_location": {
+          "port": "reflection",
+          "order_mx": 0,
+          "output_helicity": 1,
+          "input_sigma": -1
+        },
+        "qualified_phase_channels": 20,
+        "amplitude_target_met": true,
+        "phase_target_met": true,
+        "boundary_time_target_met": false
+      },
+      "native_flux_discrepancy": 0.0001961336619398235,
+      "lossless_power_operator_defect": 0.00028211770466834984,
+      "final_times": [
+        130.0,
+        130.0
+      ]
+    }
+  ],
+  "pairwise_comparisons": [
+    {
+      "left": "grating_r40_long/window40",
+      "right": "grating_r40_long/window80",
+      "max_complex_amplitude_difference": 0.0022857538769492395,
+      "port_maxima": [
+        {
+          "port": "reflection",
+          "max_complex_amplitude_difference": 0.0022831405349750308,
+          "order_mx": -2,
+          "output_ps_index": 1,
+          "input_xy_index": 1
+        },
+        {
+          "port": "transmission",
+          "max_complex_amplitude_difference": 0.0022857538769492395,
+          "order_mx": 2,
+          "output_ps_index": 1,
+          "input_xy_index": 1
+        }
+      ],
+      "max_qualified_helicity_phase_difference_rad": 0.012781163881994649,
+      "phase_maximum_location": {
+        "port": "reflection",
+        "order_mx": -2,
+        "output_helicity": 1,
+        "input_sigma": -1
+      },
+      "qualified_phase_channels": 20,
+      "amplitude_target_met": false,
+      "phase_target_met": false,
+      "boundary_time_target_met": false
+    },
+    {
+      "left": "grating_r40_long/window80",
+      "right": "grating_r40_long/window160",
+      "max_complex_amplitude_difference": 0.0014347459756045623,
+      "port_maxima": [
+        {
+          "port": "reflection",
+          "max_complex_amplitude_difference": 0.0014347459756045623,
+          "order_mx": 2,
+          "output_ps_index": 1,
+          "input_xy_index": 1
+        },
+        {
+          "port": "transmission",
+          "max_complex_amplitude_difference": 0.0014347332866196717,
+          "order_mx": -2,
+          "output_ps_index": 1,
+          "input_xy_index": 1
+        }
+      ],
+      "max_qualified_helicity_phase_difference_rad": 0.006499944878177423,
+      "phase_maximum_location": {
+        "port": "reflection",
+        "order_mx": 2,
+        "output_helicity": 1,
+        "input_sigma": -1
+      },
+      "qualified_phase_channels": 20,
+      "amplitude_target_met": true,
+      "phase_target_met": true,
+      "boundary_time_target_met": false
+    },
+    {
+      "left": "grating_r40_long/window40",
+      "right": "grating_r40_long/window160",
+      "max_complex_amplitude_difference": 0.0037194445799192924,
+      "port_maxima": [
+        {
+          "port": "reflection",
+          "max_complex_amplitude_difference": 0.0037168463661300974,
+          "order_mx": -2,
+          "output_ps_index": 1,
+          "input_xy_index": 1
+        },
+        {
+          "port": "transmission",
+          "max_complex_amplitude_difference": 0.0037194445799192924,
+          "order_mx": -2,
+          "output_ps_index": 1,
+          "input_xy_index": 1
+        }
+      ],
+      "max_qualified_helicity_phase_difference_rad": 0.01928110876016572,
+      "phase_maximum_location": {
+        "port": "reflection",
+        "order_mx": -2,
+        "output_helicity": 1,
+        "input_sigma": -1
+      },
+      "qualified_phase_channels": 20,
+      "amplitude_target_met": false,
+      "phase_target_met": false,
+      "boundary_time_target_met": false
+    },
+    {
+      "left": "grating_r40_narrow/window40",
+      "right": "grating_r40_narrow/window80",
+      "max_complex_amplitude_difference": 2.82012160702153e-05,
+      "port_maxima": [
+        {
+          "port": "reflection",
+          "max_complex_amplitude_difference": 2.82012160702153e-05,
+          "order_mx": 2,
+          "output_ps_index": 1,
+          "input_xy_index": 1
+        },
+        {
+          "port": "transmission",
+          "max_complex_amplitude_difference": 2.8181013010718042e-05,
+          "order_mx": -2,
+          "output_ps_index": 1,
+          "input_xy_index": 1
+        }
+      ],
+      "max_qualified_helicity_phase_difference_rad": 0.00018769653240557647,
+      "phase_maximum_location": {
+        "port": "reflection",
+        "order_mx": 2,
+        "output_helicity": 1,
+        "input_sigma": -1
+      },
+      "qualified_phase_channels": 20,
+      "amplitude_target_met": true,
+      "phase_target_met": true,
+      "boundary_time_target_met": true
+    },
+    {
+      "left": "grating_r40_long/window40",
+      "right": "grating_r40_narrow/window40",
+      "max_complex_amplitude_difference": 0.004060214086226906,
+      "port_maxima": [
+        {
+          "port": "reflection",
+          "max_complex_amplitude_difference": 0.004057639854671215,
+          "order_mx": -2,
+          "output_ps_index": 1,
+          "input_xy_index": 1
+        },
+        {
+          "port": "transmission",
+          "max_complex_amplitude_difference": 0.004060214086226906,
+          "order_mx": -2,
+          "output_ps_index": 1,
+          "input_xy_index": 1
+        }
+      ],
+      "max_qualified_helicity_phase_difference_rad": 0.024785887518421854,
+      "phase_maximum_location": {
+        "port": "reflection",
+        "order_mx": -2,
+        "output_helicity": 1,
+        "input_sigma": -1
+      },
+      "qualified_phase_channels": 20,
+      "amplitude_target_met": false,
+      "phase_target_met": false,
+      "boundary_time_target_met": false
+    },
+    {
+      "left": "grating_r40_long/window80",
+      "right": "grating_r40_narrow/window80",
+      "max_complex_amplitude_difference": 0.0017498032773720167,
+      "port_maxima": [
+        {
+          "port": "reflection",
+          "max_complex_amplitude_difference": 0.0017498032773720167,
+          "order_mx": 2,
+          "output_ps_index": 1,
+          "input_xy_index": 1
+        },
+        {
+          "port": "transmission",
+          "max_complex_amplitude_difference": 0.0017497910989786622,
+          "order_mx": -2,
+          "output_ps_index": 1,
+          "input_xy_index": 1
+        }
+      ],
+      "max_qualified_helicity_phase_difference_rad": 0.011817027104032988,
+      "phase_maximum_location": {
+        "port": "reflection",
+        "order_mx": 2,
+        "output_helicity": 1,
+        "input_sigma": -1
+      },
+      "qualified_phase_channels": 20,
+      "amplitude_target_met": true,
+      "phase_target_met": false,
+      "boundary_time_target_met": false
+    },
+    {
+      "left": "grating_r40_long/window160",
+      "right": "grating_r40_narrow/window80",
+      "max_complex_amplitude_difference": 0.0005477556174258417,
+      "port_maxima": [
+        {
+          "port": "reflection",
+          "max_complex_amplitude_difference": 0.0005477556174258417,
+          "order_mx": -2,
+          "output_ps_index": 0,
+          "input_xy_index": 0
+        },
+        {
+          "port": "transmission",
+          "max_complex_amplitude_difference": 0.0005477549864508331,
+          "order_mx": -2,
+          "output_ps_index": 0,
+          "input_xy_index": 0
+        }
+      ],
+      "max_qualified_helicity_phase_difference_rad": 0.005317082225856832,
+      "phase_maximum_location": {
+        "port": "reflection",
+        "order_mx": -2,
+        "output_helicity": 1,
+        "input_sigma": -1
+      },
+      "qualified_phase_channels": 20,
+      "amplitude_target_met": true,
+      "phase_target_met": true,
+      "boundary_time_target_met": false
+    },
+    {
+      "left": "grating_r40/window40",
+      "right": "grating_r40_long/window40",
+      "max_complex_amplitude_difference": 0.0,
+      "port_maxima": [
+        {
+          "port": "reflection",
+          "max_complex_amplitude_difference": 0.0,
+          "order_mx": -2,
+          "output_ps_index": 0,
+          "input_xy_index": 0
+        },
+        {
+          "port": "transmission",
+          "max_complex_amplitude_difference": 0.0,
+          "order_mx": -2,
+          "output_ps_index": 0,
+          "input_xy_index": 0
+        }
+      ],
+      "max_qualified_helicity_phase_difference_rad": 0.0,
+      "phase_maximum_location": {
+        "port": "reflection",
+        "order_mx": -2,
+        "output_helicity": 1,
+        "input_sigma": -1
+      },
+      "qualified_phase_channels": 20,
+      "amplitude_target_met": true,
+      "phase_target_met": true,
+      "boundary_time_target_met": true
+    },
+    {
+      "left": "grating_r40/window80",
+      "right": "grating_r40_long/window80",
+      "max_complex_amplitude_difference": 0.0,
+      "port_maxima": [
+        {
+          "port": "reflection",
+          "max_complex_amplitude_difference": 0.0,
+          "order_mx": -2,
+          "output_ps_index": 0,
+          "input_xy_index": 0
+        },
+        {
+          "port": "transmission",
+          "max_complex_amplitude_difference": 0.0,
+          "order_mx": -2,
+          "output_ps_index": 0,
+          "input_xy_index": 0
+        }
+      ],
+      "max_qualified_helicity_phase_difference_rad": 0.0,
+      "phase_maximum_location": {
+        "port": "reflection",
+        "order_mx": -2,
+        "output_helicity": 1,
+        "input_sigma": -1
+      },
+      "qualified_phase_channels": 20,
+      "amplitude_target_met": true,
+      "phase_target_met": true,
+      "boundary_time_target_met": true
+    }
+  ],
+  "fmm_internal_comparisons": [
+    {
+      "other_id": "none_II_M64_My0",
+      "max_complex_amplitude_difference": 7.870602165251835e-07,
+      "port_maxima": [
+        {
+          "port": "reflection",
+          "max_complex_amplitude_difference": 1.949776879556887e-07,
+          "order_mx": 0,
+          "output_ps_index": 0,
+          "input_xy_index": 0
+        },
+        {
+          "port": "transmission",
+          "max_complex_amplitude_difference": 7.870602165251835e-07,
+          "order_mx": 0,
+          "output_ps_index": 0,
+          "input_xy_index": 0
+        }
+      ],
+      "max_qualified_helicity_phase_difference_rad": 7.217221459596518e-07,
+      "phase_maximum_location": {
+        "port": "reflection",
+        "order_mx": 0,
+        "output_helicity": 1,
+        "input_sigma": -1
+      },
+      "qualified_phase_channels": 20,
+      "amplitude_target_met": true,
+      "phase_target_met": true,
+      "boundary_time_target_met": true
+    },
+    {
+      "other_id": "none_LI_M256_My0",
+      "max_complex_amplitude_difference": 0.00017081576008338875,
+      "port_maxima": [
+        {
+          "port": "reflection",
+          "max_complex_amplitude_difference": 0.00010667509082154617,
+          "order_mx": 0,
+          "output_ps_index": 0,
+          "input_xy_index": 0
+        },
+        {
+          "port": "transmission",
+          "max_complex_amplitude_difference": 0.00017081576008338875,
+          "order_mx": 0,
+          "output_ps_index": 0,
+          "input_xy_index": 0
+        }
+      ],
+      "max_qualified_helicity_phase_difference_rad": 0.00023741407733462425,
+      "phase_maximum_location": {
+        "port": "transmission",
+        "order_mx": -2,
+        "output_helicity": 1,
+        "input_sigma": 1
+      },
+      "qualified_phase_channels": 20,
+      "amplitude_target_met": true,
+      "phase_target_met": true,
+      "boundary_time_target_met": true
+    }
+  ],
+  "recommendation": {
+    "frequency_width": 0.2,
+    "recording_windows": [
+      40,
+      80
+    ],
+    "retained_window": 80,
+    "reason": "Narrow-source 40-to-80 change meets the unchanged temporal target; both checkpoints meet FMM amplitude and qualified-phase targets. Broad-source temporal changes still fail at80-to160.",
+    "limits": [
+      "The narrow-source phase error is close to the .01-rad target; spatial and boundary refinements remain necessary.",
+      "This time/bandwidth evidence is for the lamellar calibration, not a guarantee for four-fin devices.",
+      "Broad-versus-narrow differences remain failures; broad data are not a settled reference.",
+      "A smaller source bandwidth reducing residual error does not alone identify a physical resonance or the cause of the broad-source tail.",
+      "Finite FMM families give numerical stability evidence, not a rigorous continuum bound."
+    ]
+  },
+  "status": "completed_saved_data_review",
+  "threshold_interpretation": "The *_target_met fields compare each metric against the named unchanged numerical threshold. They are arithmetic comparisons, not a declaration that every threshold is applicable to every row: reference amplitude/phase targets apply to FMM calibration rows, and the boundary/time target applies to temporal or source-bandwidth changes. FMM internal rows report stability metrics only."
+}

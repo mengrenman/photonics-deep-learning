@@ -1,0 +1,191 @@
+{
+  "status": "complete",
+  "plan": {
+    "purpose": "Numerical equivalence and measured rank scaling on the same grating",
+    "driver": "campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+    "timeout_seconds": 1200,
+    "jobs": [
+      {
+        "tag": "grating_r40_mpi1",
+        "device": "grating",
+        "resolution": 40,
+        "windows": [
+          40
+        ],
+        "ranks": 1
+      },
+      {
+        "tag": "grating_r40_mpi4",
+        "device": "grating",
+        "resolution": 40,
+        "windows": [
+          40
+        ],
+        "ranks": 4
+      },
+      {
+        "tag": "grating_r40_mpi8",
+        "device": "grating",
+        "resolution": 40,
+        "windows": [
+          40
+        ],
+        "ranks": 8
+      }
+    ]
+  },
+  "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+  "plan_sha256": "5c23c8d1303dda6ac1ca9745c53ccb9dca258b56566d450a0282afedb9727ba1",
+  "runner_sha256": "dd6977ee518ad2888ce17cadd681f386d5d2decffefd373fde365dff441dee8a",
+  "started_utc": "2026-11-29T13:33:29.222571+00:00",
+  "cpus": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28
+  ],
+  "environment": "/home/mengren/anaconda3/envs/photonics-meep-mpi",
+  "completed": [
+    {
+      "tag": "grating_r40_mpi1",
+      "command": [
+        "taskset",
+        "-c",
+        "0",
+        "/home/mengren/anaconda3/envs/photonics-meep-mpi/bin/mpiexec",
+        "-launcher",
+        "fork",
+        "-n",
+        "1",
+        "-bind-to",
+        "user:0",
+        "/home/mengren/anaconda3/envs/photonics-meep-mpi/bin/python",
+        "-B",
+        "-m",
+        "mpi4py",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+        "--device",
+        "grating",
+        "--resolution",
+        "40",
+        "--windows",
+        "40",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/diffraction_mpi_benchmark/grating_r40_mpi1.json"
+      ],
+      "cpus": [
+        0
+      ],
+      "started_utc": "2026-11-29T13:33:29.222942+00:00",
+      "load_average": [
+        0.693359375,
+        1.533203125,
+        1.732421875
+      ],
+      "owned_process_group": 2411421,
+      "returncode": 0,
+      "source_and_binding_verified": true,
+      "output_sha256": "3d633880a975e69fed4237c7f6ef22f76b194705a389e2cb7f8303e3556c12ea",
+      "wall_seconds": 60.6618288080208
+    },
+    {
+      "tag": "grating_r40_mpi4",
+      "command": [
+        "taskset",
+        "-c",
+        "0,4,8,12",
+        "/home/mengren/anaconda3/envs/photonics-meep-mpi/bin/mpiexec",
+        "-launcher",
+        "fork",
+        "-n",
+        "4",
+        "-bind-to",
+        "user:0,4,8,12",
+        "/home/mengren/anaconda3/envs/photonics-meep-mpi/bin/python",
+        "-B",
+        "-m",
+        "mpi4py",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+        "--device",
+        "grating",
+        "--resolution",
+        "40",
+        "--windows",
+        "40",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/diffraction_mpi_benchmark/grating_r40_mpi4.json"
+      ],
+      "cpus": [
+        0,
+        4,
+        8,
+        12
+      ],
+      "started_utc": "2026-11-29T13:34:29.885369+00:00",
+      "load_average": [
+        1.4912109375,
+        1.6171875,
+        1.74755859375
+      ],
+      "owned_process_group": 2412114,
+      "returncode": 0,
+      "source_and_binding_verified": true,
+      "output_sha256": "eba0b075433c9aae262b8a9e7f2b7cf38c8cf888a35090927153bad9a7bc7e7f",
+      "wall_seconds": 11.84065588505473
+    },
+    {
+      "tag": "grating_r40_mpi8",
+      "command": [
+        "taskset",
+        "-c",
+        "0,4,8,12,16,20,24,28",
+        "/home/mengren/anaconda3/envs/photonics-meep-mpi/bin/mpiexec",
+        "-launcher",
+        "fork",
+        "-n",
+        "8",
+        "-bind-to",
+        "user:0,4,8,12,16,20,24,28",
+        "/home/mengren/anaconda3/envs/photonics-meep-mpi/bin/python",
+        "-B",
+        "-m",
+        "mpi4py",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+        "--device",
+        "grating",
+        "--resolution",
+        "40",
+        "--windows",
+        "40",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/diffraction_mpi_benchmark/grating_r40_mpi8.json"
+      ],
+      "cpus": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28
+      ],
+      "started_utc": "2026-11-29T13:34:41.726564+00:00",
+      "load_average": [
+        2.26318359375,
+        1.78369140625,
+        1.80029296875
+      ],
+      "owned_process_group": 2412368,
+      "returncode": 0,
+      "source_and_binding_verified": true,
+      "output_sha256": "f5b23af93fdf945c72e988541c417afcb0f0ff94173c43f45d1390a30a07eaa6",
+      "wall_seconds": 8.33332378603518
+    }
+  ],
+  "finished_utc": "2026-11-29T13:34:50.060350+00:00"
+}

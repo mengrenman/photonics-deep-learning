@@ -12,6 +12,14 @@ remain unmet, so this is not a converged patterned-device claim. The proposed 90
 grid in `campaigns/patterned_cells_plan.json` remains unlaunched. Reproduction instructions and
 the actual bounded run records are linked from `FDTD_REPRODUCING.md`.
 
+Notebook 05 now covers a four-fin forward orientation ramp, its reverse, and an aligned control,
+with five open exterior orders. It implements complex diffraction measurements, validates them
+against a separate lamellar FMM calculation, and compares the full-wave devices with a local
+wave-plate model. Its mesh and boundary limits remain explicit. The aligned control also exposes
+a sampled material-grid periodicity issue that changes under tiny translations; removing that
+leakage does not resolve the larger cross-method discrepancy. See `DIFFRACTION_REPRODUCING.md`
+and `results/polarization_beam_splitter_checks.json` for the completed runs and their limits.
+
 ## What exists, and what needs implementation
 
 `../fourier_modal/crossed.py` supports a centered, axis-aligned rectangular inclusion with scalar

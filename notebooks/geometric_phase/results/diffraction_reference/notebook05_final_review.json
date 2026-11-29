@@ -1,0 +1,2247 @@
+{
+  "created_utc": "2026-11-29T15:29:52.628876+00:00",
+  "status": "Final executed notebook reviewed; no actionable scientific or source-logic issue identified",
+  "scope": "Independent read-only review of the executed notebook, equations, numerical interpretation, provenance bindings, and consistency with the previous raw-artifact review. No simulations or notebook reexecution.",
+  "source_sha256": "3954b5e1f91faf1df5d49a5b78b92484b4ad3ca3eb60d4cb6d1be514bbbc09a3",
+  "input_sha256": {
+    "results/polarization_beam_splitter_checks.json": "8a9b5514f452589307cdd36465be22dd50325067b8e2f33f1791ad8a7fc1fee5",
+    "05_polarization_beam_splitter.ipynb": "41ace7394aa3a8d5190ab04fdbf7dcfdbc2295b932f08dda992715a8f2435636",
+    "results/diffraction_reference/device_scattering_review.json": "d42dd4237cd4f720eeb5672e291e214e1d79a61eb864751af08a9fcda03499b9",
+    "_build/nb05.py": "3954b5e1f91faf1df5d49a5b78b92484b4ad3ca3eb60d4cb6d1be514bbbc09a3"
+  },
+  "checks": [
+    {
+      "name": "executed summary source equals reviewed final source",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook build source equals final source",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input campaigns/snapshots/diffraction_v2/fdtd_diffraction.py",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input campaigns/snapshots/diffraction_v2/diffraction.py",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input campaigns/diffraction_devices_plan.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input campaigns/snapshots/diffraction_mpi_runner_v1.py",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input campaigns/run_diffraction_mpi.py",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input campaigns/run_diffraction.py",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_controls/manifest.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input campaigns/diffraction_controls_plan.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_controls/slab_r20.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_controls/slab_r20.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_controls/vacuum_r40.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_controls/vacuum_r40.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_controls/grating_r20.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_controls/grating_r20.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_controls/slab_r40.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_controls/slab_r40.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_controls/grating_r40.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_controls/grating_r40.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_extension/manifest.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input campaigns/diffraction_extension_plan.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_extension/forward_r20.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_extension/forward_r20.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_extension/reverse_r20.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_extension/reverse_r20.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_extension/aligned_r20.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_extension/aligned_r20.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_extension/grating_r40_narrow.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_extension/grating_r40_narrow.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_extension/grating_r40_long.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_extension/grating_r40_long.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_devices/manifest.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input campaigns/snapshots/diffraction_v3/diffraction.py",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_devices/grating_r60.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_devices/grating_r60.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_devices/grating_r80.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_devices/grating_r80.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_devices_continuation/manifest.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input campaigns/diffraction_devices_continuation_plan.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_devices_continuation/forward_r40.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_devices_continuation/forward_r40.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_devices_continuation/reverse_r40.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_devices_continuation/reverse_r40.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_devices_continuation/aligned_r40.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_devices_continuation/aligned_r40.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_devices_continuation/forward_r60.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_devices_continuation/forward_r60.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_devices_continuation/reverse_r60.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_devices_continuation/reverse_r60.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_devices_continuation/aligned_r60.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_devices_continuation/aligned_r60.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_devices_continuation/forward_r60_pml.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_devices_continuation/forward_r60_pml.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_devices_continuation/forward_r60_padding.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_devices_continuation/forward_r60_padding.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_devices_continuation/forward_r60_gap.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_devices_continuation/forward_r60_gap.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_devices_continuation/forward_r60_courant.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_devices_continuation/forward_r60_courant.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_devices_continuation/forward_r60_frequency_width.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_devices_continuation/forward_r60_frequency_width.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_devices_continuation/forward_r60_shift_x.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_devices_continuation/forward_r60_shift_x.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_devices_continuation/forward_r80.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_devices_continuation/forward_r80.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_devices_continuation/reverse_r80.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_devices_continuation/reverse_r80.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_devices_continuation/aligned_r80.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_devices_continuation/aligned_r80.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_corner_fields/manifest.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input campaigns/diffraction_corner_fields_plan.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_corner_fields_retry/manifest.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_corner_fields_retry/aligned_r60_tiny_minus.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_corner_fields_retry/aligned_r60_tiny_minus.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_corner_fields_retry/aligned_r60_tiny_plus.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_corner_fields_retry/aligned_r60_tiny_plus.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_partition_check/manifest.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input campaigns/diffraction_partition_plan.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_partition_check/aligned_r60_mpi8.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_partition_check/aligned_r60_mpi8.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_devices/scheduler_retirement.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_devices/scheduler_hold.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_devices/manifest_before_retirement.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_reference/reference.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_reference/extension.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input campaigns/diffraction_fmm_reference.py",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input ../fourier_modal/fmm.py",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input ../fourier_modal/crossed.py",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_slab_control.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input campaigns/diffraction_slab_control.py",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/patterned_fmm_reference.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input campaigns/patterned_fmm_reference.py",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_reference/native_material_review.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_material_periodicity_owned/receipt.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_material_translation/receipt.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_material_periodicity_owned/r40.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_material_periodicity_owned/r60.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_material_periodicity_owned/r80.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input campaigns/diffraction_material_periodicity.py",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_material_translation/minus/r60.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_material_translation/plus/r60.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input campaigns/diffraction_material_translation.py",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_partition_check/equivalence.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/diffraction_devices_continuation/aligned_r60.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/diffraction_partition_check/aligned_r60_mpi8.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/diffraction_devices_continuation/aligned_r60.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/diffraction_partition_check/aligned_r60_mpi8.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input campaigns/validate_diffraction_mpi.py",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_fin_slab_control/receipt.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_fin_slab_extension/receipt.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input campaigns/diffraction_fin_slab_control.py",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input campaigns/diffraction_fin_slab_extension.py",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_fin_slab_control/r40.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_fin_slab_control/r60.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_fin_slab_control/r80.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_fin_slab_control/r160.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_fin_slab_control/r80_padding040625.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_fin_slab_control/r80_padding04125.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_fin_slab_extension/r240.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_fin_slab_extension/grid_padding04.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_fin_slab_extension/grid_padding040625.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "notebook input results/diffraction_fin_slab_extension/grid_padding04125.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/patterned_fmm_reference.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged campaigns/patterned_fmm_reference.py",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged ../fourier_modal/crossed.py",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged ../fourier_modal/fmm.py",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_devices_continuation/aligned_r40.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged campaigns/snapshots/diffraction_v3/diffraction.py",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_devices_continuation/aligned_r40.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_devices_continuation/forward_r40.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_devices_continuation/forward_r40.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_devices_continuation/aligned_r60.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_devices_continuation/aligned_r60.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_devices_continuation/forward_r60.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_devices_continuation/forward_r60.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_devices_continuation/aligned_r80.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_devices_continuation/aligned_r80.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_devices_continuation/forward_r80.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_devices_continuation/forward_r80.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_fin_slab_control/r40.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged campaigns/diffraction_fin_slab_control.py",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged campaigns/diffraction_slab_control.py",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_slab_control.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_fin_slab_control/r60.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_fin_slab_control/r80.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_fin_slab_control/r160.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_fin_slab_control/r80_padding040625.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_fin_slab_control/r80_padding04125.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_fin_slab_extension/r240.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_fin_slab_extension/grid_padding04.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged campaigns/diffraction_fin_slab_extension.py",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_fin_slab_extension/grid_padding040625.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_fin_slab_extension/grid_padding04125.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_partition_check/aligned_r60_mpi8.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_partition_check/aligned_r60_mpi8.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged campaigns/diffraction_devices_plan.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_devices/manifest.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_devices/grating_r60.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_devices/grating_r60.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_devices/grating_r80.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_devices/grating_r80.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_devices_continuation/manifest.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_devices_continuation/reverse_r40.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_devices_continuation/reverse_r40.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_devices_continuation/reverse_r60.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_devices_continuation/reverse_r60.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_devices_continuation/forward_r60_pml.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_devices_continuation/forward_r60_pml.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_devices_continuation/forward_r60_padding.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_devices_continuation/forward_r60_padding.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_devices_continuation/forward_r60_gap.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_devices_continuation/forward_r60_gap.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_devices_continuation/forward_r60_courant.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_devices_continuation/forward_r60_courant.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_devices_continuation/forward_r60_frequency_width.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_devices_continuation/forward_r60_frequency_width.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_devices_continuation/forward_r60_shift_x.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_devices_continuation/forward_r60_shift_x.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_devices_continuation/reverse_r80.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_devices_continuation/reverse_r80.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_corner_fields_retry/manifest.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_corner_fields_retry/aligned_r60_tiny_minus.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_corner_fields_retry/aligned_r60_tiny_minus.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_corner_fields_retry/aligned_r60_tiny_plus.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_corner_fields_retry/aligned_r60_tiny_plus.npz",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_partition_check/manifest.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged campaigns/diffraction_corner_fields_plan.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_corner_fields/manifest.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_reference/grating_refinement_review.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_reference/native_material_review.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_partition_check/equivalence.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_fin_slab_control/receipt.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_fin_slab_extension/receipt.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "independent numerical-review input unchanged results/diffraction_tests_mpi.json",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "all code cells executed",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "no notebook errors",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "no notebook stderr",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "all recorded analysis checks pass",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "scientific failures remain explicit",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "forward_r40 sigma1 routing",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "forward_r40 sigma1 selected_helicity",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "forward_r40 sigma1 zero_order",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "forward_r40 sigma1 total_transmitted",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "forward_r40 sigma1 total_reflected",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "forward_r40 sigma-1 routing",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "forward_r40 sigma-1 selected_helicity",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "forward_r40 sigma-1 zero_order",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "forward_r40 sigma-1 total_transmitted",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "forward_r40 sigma-1 total_reflected",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "reverse_r40 sigma1 routing",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "reverse_r40 sigma1 selected_helicity",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "reverse_r40 sigma1 zero_order",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "reverse_r40 sigma1 total_transmitted",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "reverse_r40 sigma1 total_reflected",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "reverse_r40 sigma-1 routing",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "reverse_r40 sigma-1 selected_helicity",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "reverse_r40 sigma-1 zero_order",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "reverse_r40 sigma-1 total_transmitted",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "reverse_r40 sigma-1 total_reflected",
+      "error": 6.938893903907228e-18,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "aligned_r40 sigma1 routing",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "aligned_r40 sigma1 selected_helicity",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "aligned_r40 sigma1 zero_order",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "aligned_r40 sigma1 total_transmitted",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "aligned_r40 sigma1 total_reflected",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "aligned_r40 sigma-1 routing",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "aligned_r40 sigma-1 selected_helicity",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "aligned_r40 sigma-1 zero_order",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "aligned_r40 sigma-1 total_transmitted",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "aligned_r40 sigma-1 total_reflected",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "forward_r60 sigma1 routing",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "forward_r60 sigma1 selected_helicity",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "forward_r60 sigma1 zero_order",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "forward_r60 sigma1 total_transmitted",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "forward_r60 sigma1 total_reflected",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "forward_r60 sigma-1 routing",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "forward_r60 sigma-1 selected_helicity",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "forward_r60 sigma-1 zero_order",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "forward_r60 sigma-1 total_transmitted",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "forward_r60 sigma-1 total_reflected",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "reverse_r60 sigma1 routing",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "reverse_r60 sigma1 selected_helicity",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "reverse_r60 sigma1 zero_order",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "reverse_r60 sigma1 total_transmitted",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "reverse_r60 sigma1 total_reflected",
+      "error": 6.938893903907228e-18,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "reverse_r60 sigma-1 routing",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "reverse_r60 sigma-1 selected_helicity",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "reverse_r60 sigma-1 zero_order",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "reverse_r60 sigma-1 total_transmitted",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "reverse_r60 sigma-1 total_reflected",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "aligned_r60 sigma1 routing",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "aligned_r60 sigma1 selected_helicity",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "aligned_r60 sigma1 zero_order",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "aligned_r60 sigma1 total_transmitted",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "aligned_r60 sigma1 total_reflected",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "aligned_r60 sigma-1 routing",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "aligned_r60 sigma-1 selected_helicity",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "aligned_r60 sigma-1 zero_order",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "aligned_r60 sigma-1 total_transmitted",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "aligned_r60 sigma-1 total_reflected",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "forward_r80 sigma1 routing",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "forward_r80 sigma1 selected_helicity",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "forward_r80 sigma1 zero_order",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "forward_r80 sigma1 total_transmitted",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "forward_r80 sigma1 total_reflected",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "forward_r80 sigma-1 routing",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "forward_r80 sigma-1 selected_helicity",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "forward_r80 sigma-1 zero_order",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "forward_r80 sigma-1 total_transmitted",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "forward_r80 sigma-1 total_reflected",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "reverse_r80 sigma1 routing",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "reverse_r80 sigma1 selected_helicity",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "reverse_r80 sigma1 zero_order",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "reverse_r80 sigma1 total_transmitted",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "reverse_r80 sigma1 total_reflected",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "reverse_r80 sigma-1 routing",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "reverse_r80 sigma-1 selected_helicity",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "reverse_r80 sigma-1 zero_order",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "reverse_r80 sigma-1 total_transmitted",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "reverse_r80 sigma-1 total_reflected",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "aligned_r80 sigma1 routing",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "aligned_r80 sigma1 selected_helicity",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "aligned_r80 sigma1 zero_order",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "aligned_r80 sigma1 total_transmitted",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "aligned_r80 sigma1 total_reflected",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "aligned_r80 sigma-1 routing",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "aligned_r80 sigma-1 selected_helicity",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "aligned_r80 sigma-1 zero_order",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "aligned_r80 sigma-1 total_transmitted",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "aligned_r80 sigma-1 total_reflected",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "forward_r40 grid amplitude",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "forward_r40 grid phase",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "forward_r60 grid amplitude",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "forward_r60 grid phase",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "reverse_r40 grid amplitude",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "reverse_r40 grid phase",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "reverse_r60 grid amplitude",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "reverse_r60 grid phase",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "aligned_r40 grid amplitude",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "aligned_r40 grid phase",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "aligned_r60 grid amplitude",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "aligned_r60 grid phase",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "PML thickness control amplitude",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "Outer air padding control amplitude",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "Monitor gap control amplitude",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "Courant time step control amplitude",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "Source bandwidth control amplitude",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "Transverse grid registration control amplitude",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "aligned_r40 FMM amplitude",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "aligned_r40 FMM converted phase",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "aligned_r60 FMM amplitude",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "aligned_r60 FMM converted phase",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "aligned_r80 FMM amplitude",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "aligned_r80 FMM converted phase",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "local routing r40",
+      "error": 3.469446951953614e-18,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "local outgoing r40",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "local matrix discrepancy r40",
+      "error": 2.42861286636753e-17,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "local routing r60",
+      "error": 1.0408340855860843e-17,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "local outgoing r60",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "local matrix discrepancy r60",
+      "error": 2.3245294578089215e-16,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "local routing r80",
+      "error": 1.734723475976807e-17,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "local outgoing r80",
+      "error": 1.1102230246251565e-16,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "local matrix discrepancy r80",
+      "error": 3.122502256758253e-17,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "high slab r40 amplitude_error",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "high slab r40 phase_error",
+      "error": 9.71445146547012e-17,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "high slab r40 window_change",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "high slab r60 amplitude_error",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "high slab r60 phase_error",
+      "error": 1.0061396160665481e-16,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "high slab r60 window_change",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "high slab r80 amplitude_error",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "high slab r80 phase_error",
+      "error": 1.0581813203458523e-16,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "high slab r80 window_change",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "high slab r160 amplitude_error",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "high slab r160 phase_error",
+      "error": 3.209238430557093e-17,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "high slab r160 window_change",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "high slab r80_padding040625 amplitude_error",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "high slab r80_padding040625 phase_error",
+      "error": 1.0581813203458523e-16,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "high slab r80_padding040625 window_change",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "high slab r80_padding04125 amplitude_error",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "high slab r80_padding04125 phase_error",
+      "error": 2.949029909160572e-17,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "high slab r80_padding04125 window_change",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "high slab r240 amplitude_error",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "high slab r240 phase_error",
+      "error": 3.165870343657673e-17,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "high slab r240 window_change",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "aligned_r60_tiny_minus dephased_max_complex_change",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "aligned_r60_tiny_minus forbidden_order_power_norm",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "aligned_r60_tiny_minus zero_order_fmm_error",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "aligned_r60_tiny_plus dephased_max_complex_change",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "aligned_r60_tiny_plus forbidden_order_power_norm",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "aligned_r60_tiny_plus zero_order_fmm_error",
+      "error": 0.0,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "main failed gate counts agree",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "failed parse attempt retained",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "two successful retry cases separate",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "partition rank identities",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "grid_padding04 native coordinate equality",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "grid_padding04 inverse epsilon equality",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "grid_padding040625 native coordinate equality",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "grid_padding040625 inverse epsilon equality",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "grid_padding04125 native coordinate equality",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "grid_padding04125 inverse epsilon equality",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "source change is exactly one removed trailing newline",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "final source ends with exactly one newline",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    }
+  ],
+  "check_summary": {
+    "total": 364,
+    "passed": 364,
+    "failed": 0
+  },
+  "executed_notebook": {
+    "code_cells": 19,
+    "error_outputs": 0,
+    "stderr_outputs": 0,
+    "reported_analysis_checks": 3321,
+    "reported_numerical_gates": 101,
+    "reported_failed_or_undefined_gates": 43,
+    "unresolved_main_gates": 15
+  },
+  "source_delta_review": [
+    "Final high-index homogeneous slab addition correctly distinguishes exact 1D physics reduction from a new full 3D validation. Failed lower-grid analytic gates remain explicit.",
+    "Final padding wording correctly rejects inference of interior registration from nominal grid-size parity; equality applies to sampled native Ex coordinates and inverse permittivity.",
+    "Partition receipt legacy serial/parallel keys are explicitly explained as16-rank baseline and8-rank repeat. Exact equality for this pair does not prove partition independence in general.",
+    "Failed command-line parsing attempt is retained separately from successful same-plan retry, with no attribution of the launch failure to electromagnetic numerics.",
+    "Equations for geometric phase, sinc strip coefficients, flux basis, local helicity, physical face phases, coherent source normalization, and translation dephasing remain consistent with the independently reconstructed matrices.",
+    "Final narrative reports3.4783% desired routing and93.2991% residual zero order at r80 while explicitly retaining15 unresolved main gates. The r80 result is not represented as converged or efficient.",
+    "Compared the rebuilt source against the prior reviewed SHA-256 by restoring one trailing newline; the difference is exactly that EOF whitespace change."
+  ],
+  "scientific_assessment": "Evidence supports the qualitative spin-dependent diffraction direction. High-index patterned complex amplitudes are not numerically certified. Material-sensitive forbidden-order leakage is isolated by tiny translations and unchanged across the tested MPI partitions, but the larger zero-order reference discrepancy persists.",
+  "limitations": [
+    "Identity/provenance checks are separate from101 scientific gates;43 failures or undefined values include retained historical and coarse-grid failures, with15 unresolved main gates.",
+    "The independent raw-artifact receipt uses a deliberately different69-gate subset; its26 failures must not be confused with this notebook full-history count.",
+    "Visual QA of all11 figures was reported by the notebook author; this followup independently reviews numerical content and source, not every rendered figure.",
+    "No additional simulations, optimization, or continuum-error certificate resulted from this review."
+  ],
+  "review_history": [
+    {
+      "source_sha256": "b9d1833f2cb58284128f307a4962a5efafdda62b08cdadc8febd96e319ff3930",
+      "prior_receipt_sha256": "acadc99e2fa121739715fd5fdbafaf7ab8c10841eac1c6eaab653de6a1b4b1ab",
+      "prior_created_utc": "2026-11-29T15:27:04.095575+00:00",
+      "prior_input_sha256": {
+        "results/polarization_beam_splitter_checks.json": "85104fc3f648eb25f7903d4b334f69d974211af22d4f253c8e5b087b5479416a",
+        "05_polarization_beam_splitter.ipynb": "a6e42dbd9b02d90e7dcf44576ba4447e177e7337cdbb7a0266c134d864464eb8",
+        "results/diffraction_reference/device_scattering_review.json": "d42dd4237cd4f720eeb5672e291e214e1d79a61eb864751af08a9fcda03499b9",
+        "_build/nb05.py": "b9d1833f2cb58284128f307a4962a5efafdda62b08cdadc8febd96e319ff3930"
+      },
+      "prior_check_summary": {
+        "total": 362,
+        "passed": 362,
+        "failed": 0
+      },
+      "superseded_reason": "Only one extra trailing newline was removed from the canonical notebook source; derived notebook and summary were rebuilt and independently rechecked."
+    }
+  ]
+}

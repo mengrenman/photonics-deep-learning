@@ -1,0 +1,51 @@
+{
+  "started_utc": "2026-11-29T13:35:08.390799+00:00",
+  "elapsed_seconds": 1.1663931549992412,
+  "command": [
+    "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+    "-m",
+    "pytest",
+    "--noconftest",
+    "-q",
+    "tests/test_geometric_phase_fdtd_diffraction.py",
+    "tests/test_geometric_phase_diffraction.py"
+  ],
+  "working_directory": "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase",
+  "exit_status": 0,
+  "stdout": "........................................................................ [ 81%]\n................                                                         [100%]\n88 passed in 0.84s\n\nElapsed run time = 0.2529 s\n",
+  "stderr": "",
+  "passed": 88,
+  "skipped": 0,
+  "source_sha256": {
+    "notebooks/geometric_phase/fdtd_diffraction.py": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+    "notebooks/geometric_phase/diffraction.py": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0",
+    "tests/test_geometric_phase_fdtd_diffraction.py": "b30fdea6e5ca1dddfcf750cc81b808c0faf43d251cc18577ce5511410e902fff",
+    "tests/test_geometric_phase_diffraction.py": "fbc59cf47f8f01da29b2f47771809d3bf116271d145a9c0824323d07de03497b"
+  },
+  "source_hashes_unchanged_after_tests": true,
+  "input_sha256": {
+    "results/diffraction_pilots/vacuum_r20.json": "359d408eb63b4079d8e5c6882589e0d9afda461a40d15d9a282a7768a6806090",
+    "results/diffraction_mpi_checks/vacuum_equivalence.json": "0322c809e1cdfd5bd486ffdaecfe99e078e7559c046a2b889e898aa4fe5a3e4e"
+  },
+  "environment": {
+    "python": "3.12.16",
+    "executable": "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+    "numpy": "2.5.5",
+    "meep": "1.35.1",
+    "pytest": "9.2.0",
+    "single_precision": false,
+    "meep_processors": 1,
+    "cpu_affinity": [
+      32
+    ],
+    "variables": {
+      "PYTHONPATH": "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/src",
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1"
+    }
+  },
+  "scope": "Focused v3 driver and pure diffraction tests in the serial Meep environment. New tests assert all ranks enter collective computation and only master writes output. Actual MPI2-vs-serial numeric equivalence is separately preserved in the input receipt. Only the existing tiny 1D reference test advances fields; no new 3D simulation.",
+  "previous_receipt": "results/diffraction_tests.json is preserved as the earlier v2 test record."
+}

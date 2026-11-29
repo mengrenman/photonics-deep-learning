@@ -1,0 +1,634 @@
+{
+  "passed": true,
+  "absolute_tolerance": 2e-12,
+  "compared_utc": "2026-11-29T14:07:51.343789+00:00",
+  "serial": "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/diffraction_devices/grating_r60.json",
+  "parallel": "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/diffraction_mpi_cache/grating_r60_mpi16.json",
+  "settings_checks": {
+    "device": true,
+    "settings": true,
+    "recording_windows": true,
+    "orders": true,
+    "field_slices_captured": true
+  },
+  "checkpoints": [
+    {
+      "after_sources": 40.0,
+      "maximum_absolute_errors": {
+        "reflection": 0.0,
+        "transmission": 0.0,
+        "coefficients": 0.0,
+        "reference_fields": 0.0,
+        "reference_flux": 0.0,
+        "device_net_flux": 1.3766765505351941e-14,
+        "reflected_power_per_input": 0.0,
+        "transmitted_power_per_input": 0.0,
+        "flux_reflected_power_per_input": 7.216449660063518e-15,
+        "flux_transmitted_power_per_input": 4.884981308350689e-15,
+        "max_flux_amplitude_difference": 4.884981308350689e-15,
+        "lossless_matrix_defect": 0.0
+      },
+      "time_records_equal": true,
+      "passed": true
+    },
+    {
+      "after_sources": 80.0,
+      "maximum_absolute_errors": {
+        "reflection": 0.0,
+        "transmission": 0.0,
+        "coefficients": 0.0,
+        "reference_fields": 0.0,
+        "reference_flux": 0.0,
+        "device_net_flux": 6.8833827526759706e-15,
+        "reflected_power_per_input": 0.0,
+        "transmitted_power_per_input": 0.0,
+        "flux_reflected_power_per_input": 3.6637359812630166e-15,
+        "flux_transmitted_power_per_input": 1.887379141862766e-15,
+        "max_flux_amplitude_difference": 1.887379141862766e-15,
+        "lossless_matrix_defect": 0.0
+      },
+      "time_records_equal": true,
+      "passed": true
+    }
+  ],
+  "raw_arrays": {
+    "input0_back_window40_fields": {
+      "shape": [
+        134,
+        34,
+        4
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_back_window40_w": {
+      "shape": [
+        134,
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_back_window40_x": {
+      "shape": [
+        134
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_back_window40_y": {
+      "shape": [
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_back_window40_z": {
+      "shape": [
+        1
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_back_window80_fields": {
+      "shape": [
+        134,
+        34,
+        4
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_back_window80_w": {
+      "shape": [
+        134,
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_back_window80_x": {
+      "shape": [
+        134
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_back_window80_y": {
+      "shape": [
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_back_window80_z": {
+      "shape": [
+        1
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_front_window40_fields": {
+      "shape": [
+        134,
+        34,
+        4
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_front_window40_w": {
+      "shape": [
+        134,
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_front_window40_x": {
+      "shape": [
+        134
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_front_window40_y": {
+      "shape": [
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_front_window40_z": {
+      "shape": [
+        1
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_front_window80_fields": {
+      "shape": [
+        134,
+        34,
+        4
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_front_window80_w": {
+      "shape": [
+        134,
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_front_window80_x": {
+      "shape": [
+        134
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_front_window80_y": {
+      "shape": [
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_front_window80_z": {
+      "shape": [
+        1
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_back_window40_fields": {
+      "shape": [
+        134,
+        34,
+        4
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_back_window40_w": {
+      "shape": [
+        134,
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_back_window40_x": {
+      "shape": [
+        134
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_back_window40_y": {
+      "shape": [
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_back_window40_z": {
+      "shape": [
+        1
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_back_window80_fields": {
+      "shape": [
+        134,
+        34,
+        4
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_back_window80_w": {
+      "shape": [
+        134,
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_back_window80_x": {
+      "shape": [
+        134
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_back_window80_y": {
+      "shape": [
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_back_window80_z": {
+      "shape": [
+        1
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_front_window40_fields": {
+      "shape": [
+        134,
+        34,
+        4
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_front_window40_w": {
+      "shape": [
+        134,
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_front_window40_x": {
+      "shape": [
+        134
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_front_window40_y": {
+      "shape": [
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_front_window40_z": {
+      "shape": [
+        1
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_front_window80_fields": {
+      "shape": [
+        134,
+        34,
+        4
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_front_window80_w": {
+      "shape": [
+        134,
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_front_window80_x": {
+      "shape": [
+        134
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_front_window80_y": {
+      "shape": [
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_front_window80_z": {
+      "shape": [
+        1
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    }
+  },
+  "maxima": {
+    "complex_scattering": 0.0,
+    "fourier_coefficients": 0.0,
+    "raw_fields": 0.0,
+    "raw_coordinates_and_weights": 0.0,
+    "native_flux": 1.3766765505351941e-14
+  },
+  "input_sha256": {
+    "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/diffraction_devices/grating_r60.json": "53620681fc8dd240b3eb398415a90db602d51715eb95de23a3976016f77256f6",
+    "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/diffraction_mpi_cache/grating_r60_mpi16.json": "37313c0652b86bdf3327d97a5e99fe374805a724e4f9472e3eafcf126017b404",
+    "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/diffraction_devices/grating_r60.npz": "414a1ec5b2ea266ee011bf0adcdcc4552821c49081de68fdd488e39deeb3dc9a",
+    "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/diffraction_mpi_cache/grating_r60_mpi16.npz": "414a1ec5b2ea266ee011bf0adcdcc4552821c49081de68fdd488e39deeb3dc9a"
+  },
+  "source_sha256": "26f55586c33db474a26a777b1805cf3b47fb41b6502e0f0384023ce58f4aa124",
+  "command": [
+    "notebooks/geometric_phase/campaigns/validate_diffraction_mpi.py",
+    "--serial",
+    "notebooks/geometric_phase/results/diffraction_devices/grating_r60.json",
+    "--parallel",
+    "notebooks/geometric_phase/results/diffraction_mpi_cache/grating_r60_mpi16.json",
+    "--output",
+    "notebooks/geometric_phase/results/diffraction_mpi_cache/equivalence.json"
+  ],
+  "serial_provenance": {
+    "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+    "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0",
+    "source_hash_capture": "module import before simulation",
+    "meep": "1.35.1",
+    "single_precision": false,
+    "python": "3.12.16",
+    "numpy": "2.5.5",
+    "cpu_affinity": [
+      0
+    ],
+    "engine": "Meep C++ FDTD",
+    "process_count": 8,
+    "time_convention": "exp(-i omega t)",
+    "exterior": "vacuum",
+    "output_basis": "right-handed p,s for each propagation direction",
+    "input_basis": "normal-incidence laboratory Ex,Ey",
+    "normalization": "sqrt(kz/k0) times outgoing unit-vector electric amplitude / incident electric amplitude",
+    "phase_reference": "physical bounding faces; transmission uses matched empty exit field",
+    "flux_diagnostic": "front net flux minus matched incident flux; no Fourier-flux-field subtraction",
+    "scope": "periodic x/y, PML z; all propagating normal-incidence vacuum orders; scalar lossless blocks"
+  },
+  "parallel_provenance": {
+    "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+    "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0",
+    "source_hash_capture": "module import before simulation",
+    "meep": "1.35.1",
+    "single_precision": false,
+    "python": "3.12.16",
+    "numpy": "2.5.5",
+    "cpu_affinity": [
+      0
+    ],
+    "engine": "Meep C++ FDTD",
+    "process_count": 16,
+    "time_convention": "exp(-i omega t)",
+    "exterior": "vacuum",
+    "output_basis": "right-handed p,s for each propagation direction",
+    "input_basis": "normal-incidence laboratory Ex,Ey",
+    "normalization": "sqrt(kz/k0) times outgoing unit-vector electric amplitude / incident electric amplitude",
+    "phase_reference": "physical bounding faces; transmission uses matched empty exit field",
+    "flux_diagnostic": "front net flux minus matched incident flux; no Fourier-flux-field subtraction",
+    "scope": "periodic x/y, PML z; all propagating normal-incidence vacuum orders; scalar lossless blocks"
+  },
+  "mpi_ranks": [
+    {
+      "rank": 0,
+      "pid": 2421623,
+      "cpu_affinity": [
+        0
+      ],
+      "peak_process_rss_bytes": 214667264,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 1,
+      "pid": 2421624,
+      "cpu_affinity": [
+        4
+      ],
+      "peak_process_rss_bytes": 214241280,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 2,
+      "pid": 2421625,
+      "cpu_affinity": [
+        8
+      ],
+      "peak_process_rss_bytes": 211349504,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 3,
+      "pid": 2421626,
+      "cpu_affinity": [
+        12
+      ],
+      "peak_process_rss_bytes": 230948864,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 4,
+      "pid": 2421627,
+      "cpu_affinity": [
+        16
+      ],
+      "peak_process_rss_bytes": 214151168,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 5,
+      "pid": 2421628,
+      "cpu_affinity": [
+        20
+      ],
+      "peak_process_rss_bytes": 214388736,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 6,
+      "pid": 2421629,
+      "cpu_affinity": [
+        24
+      ],
+      "peak_process_rss_bytes": 212590592,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 7,
+      "pid": 2421630,
+      "cpu_affinity": [
+        28
+      ],
+      "peak_process_rss_bytes": 210968576,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 8,
+      "pid": 2421631,
+      "cpu_affinity": [
+        32
+      ],
+      "peak_process_rss_bytes": 211320832,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 9,
+      "pid": 2421632,
+      "cpu_affinity": [
+        36
+      ],
+      "peak_process_rss_bytes": 212144128,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 10,
+      "pid": 2421633,
+      "cpu_affinity": [
+        40
+      ],
+      "peak_process_rss_bytes": 214011904,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 11,
+      "pid": 2421634,
+      "cpu_affinity": [
+        44
+      ],
+      "peak_process_rss_bytes": 213299200,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 12,
+      "pid": 2421635,
+      "cpu_affinity": [
+        48
+      ],
+      "peak_process_rss_bytes": 212283392,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 13,
+      "pid": 2421636,
+      "cpu_affinity": [
+        52
+      ],
+      "peak_process_rss_bytes": 210403328,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 14,
+      "pid": 2421637,
+      "cpu_affinity": [
+        56
+      ],
+      "peak_process_rss_bytes": 214224896,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 15,
+      "pid": 2421638,
+      "cpu_affinity": [
+        60
+      ],
+      "peak_process_rss_bytes": 214192128,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    }
+  ],
+  "artifact_hashes_verified": [
+    true,
+    true
+  ],
+  "scope": "Saved-result numerical comparison. No new simulation. Vacuum equivalence does not establish patterned-device convergence or parallel speedup."
+}

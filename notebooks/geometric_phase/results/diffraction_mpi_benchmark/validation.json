@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "absolute_tolerance": 1e-10,
+  "comparisons": [
+    {
+      "ranks": 1,
+      "seconds": 59.06716209696606,
+      "outer_wall_seconds": 60.6618288080208,
+      "sum_rank_peak_rss_upper_bound_bytes": 247054336,
+      "sha256": "3d633880a975e69fed4237c7f6ef22f76b194705a389e2cb7f8303e3556c12ea",
+      "maximum_complex_scattering_change": 0.0,
+      "maximum_fourier_coefficient_change": 0.0,
+      "maximum_native_flux_change": 0.0,
+      "pass": true
+    },
+    {
+      "ranks": 4,
+      "seconds": 10.043347978033125,
+      "outer_wall_seconds": 11.84065588505473,
+      "sum_rank_peak_rss_upper_bound_bytes": 835674112,
+      "sha256": "eba0b075433c9aae262b8a9e7f2b7cf38c8cf888a35090927153bad9a7bc7e7f",
+      "maximum_complex_scattering_change": 0.0,
+      "maximum_fourier_coefficient_change": 0.0,
+      "maximum_native_flux_change": 4.274358644806853e-15,
+      "pass": true
+    },
+    {
+      "ranks": 8,
+      "seconds": 6.399748377036303,
+      "outer_wall_seconds": 8.33332378603518,
+      "sum_rank_peak_rss_upper_bound_bytes": 1624174592,
+      "sha256": "f5b23af93fdf945c72e988541c417afcb0f0ff94173c43f45d1390a30a07eaa6",
+      "maximum_complex_scattering_change": 0.0,
+      "maximum_fourier_coefficient_change": 0.0,
+      "maximum_native_flux_change": 4.274358644806853e-15,
+      "pass": true
+    }
+  ],
+  "selected_ranks": 8,
+  "scope": "One r40 grating workload; no claim about other grids or concurrent throughput. Sum rank peak RSS is an upper bound, not a simultaneous measurement."
+}

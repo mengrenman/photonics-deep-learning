@@ -1,0 +1,49 @@
+{
+  "started_utc": "2026-11-29T13:20:23.947441+00:00",
+  "elapsed_seconds": 1.4288138820556924,
+  "command": [
+    "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+    "-m",
+    "pytest",
+    "--noconftest",
+    "-q",
+    "tests/test_geometric_phase_fdtd_diffraction.py",
+    "tests/test_geometric_phase_diffraction.py"
+  ],
+  "working_directory": "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase",
+  "exit_status": 0,
+  "stdout": "........................................................................ [ 83%]\n..............                                                           [100%]\n86 passed in 0.99s\n\nElapsed run time = 0.4159 s\n",
+  "stderr": "",
+  "passed": 86,
+  "skipped": 0,
+  "source_sha256": {
+    "notebooks/geometric_phase/fdtd_diffraction.py": "c06cb02b2d8cea248db05f6e4bb9c27acf0327b3610174680741e5ddc47998bc",
+    "notebooks/geometric_phase/diffraction.py": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0",
+    "tests/test_geometric_phase_fdtd_diffraction.py": "aeecc6605c7ce965b27f9ee908028a75579d08743def51f0f3bd61d1a13c7bdf",
+    "tests/test_geometric_phase_diffraction.py": "fbc59cf47f8f01da29b2f47771809d3bf116271d145a9c0824323d07de03497b"
+  },
+  "source_hashes_unchanged_after_tests": true,
+  "input_sha256": {
+    "notebooks/geometric_phase/results/diffraction_pilots/vacuum_r20.json": "359d408eb63b4079d8e5c6882589e0d9afda461a40d15d9a282a7768a6806090"
+  },
+  "environment": {
+    "python": "3.12.16",
+    "executable": "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+    "numpy": "2.5.5",
+    "meep": "1.35.1",
+    "pytest": "9.2.0",
+    "single_precision": false,
+    "cpu_affinity": [
+      32
+    ],
+    "variables": {
+      "PYTHONPATH": "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/src",
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1"
+    }
+  },
+  "scope": "Pure NumPy synthetic-wave tests plus optional Meep geometry, validation, output integrity, and one small 1D vacuum reference compared with saved absolute 3D fields. No new 3D simulations.",
+  "rationale_for_combined_run": "The new driver imports the frozen diffraction module; both suites were checked together in the optional Meep environment to verify this integration and its NumPy version.",
+  "test_development_note": "The first run correctly rejected single precision with ValueError. The test initially expected RuntimeError; its exception expectation was corrected before this final run. No driver source change was needed."
+}

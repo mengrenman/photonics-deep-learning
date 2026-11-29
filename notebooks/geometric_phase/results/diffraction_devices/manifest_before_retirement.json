@@ -1,0 +1,330 @@
+{
+  "status": "running",
+  "plan": {
+    "purpose": "Three four-fin configurations, all propagating orders, separate grid/time/boundary controls",
+    "driver": "campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+    "timeout_seconds": 1800,
+    "selection": "frequency_width=0.2 chosen from independent lamellar calibration: broad pulse retained as unresolved, narrow40/80 passes temporal and FMM targets. Eight ranks selected by saved rank benchmark.",
+    "targets": {
+      "max_complex_amplitude_error": 0.002,
+      "phase_error_rad": 0.01,
+      "phase_minimum_power": 0.001,
+      "boundary_time_change": 0.0002
+    },
+    "jobs": [
+      {
+        "tag": "grating_r60",
+        "device": "grating",
+        "resolution": 60,
+        "frequency_width": 0.2,
+        "windows": [
+          40,
+          80
+        ],
+        "ranks": 8
+      },
+      {
+        "tag": "grating_r80",
+        "device": "grating",
+        "resolution": 80,
+        "frequency_width": 0.2,
+        "windows": [
+          40,
+          80
+        ],
+        "ranks": 8
+      },
+      {
+        "tag": "forward_r40",
+        "device": "forward",
+        "resolution": 40,
+        "frequency_width": 0.2,
+        "windows": [
+          40,
+          80
+        ],
+        "capture": false,
+        "ranks": 8
+      },
+      {
+        "tag": "reverse_r40",
+        "device": "reverse",
+        "resolution": 40,
+        "frequency_width": 0.2,
+        "windows": [
+          40,
+          80
+        ],
+        "capture": false,
+        "ranks": 8
+      },
+      {
+        "tag": "aligned_r40",
+        "device": "aligned",
+        "resolution": 40,
+        "frequency_width": 0.2,
+        "windows": [
+          40,
+          80
+        ],
+        "capture": false,
+        "ranks": 8
+      },
+      {
+        "tag": "forward_r60",
+        "device": "forward",
+        "resolution": 60,
+        "frequency_width": 0.2,
+        "windows": [
+          40,
+          80
+        ],
+        "capture": true,
+        "ranks": 8
+      },
+      {
+        "tag": "reverse_r60",
+        "device": "reverse",
+        "resolution": 60,
+        "frequency_width": 0.2,
+        "windows": [
+          40,
+          80
+        ],
+        "capture": true,
+        "ranks": 8
+      },
+      {
+        "tag": "aligned_r60",
+        "device": "aligned",
+        "resolution": 60,
+        "frequency_width": 0.2,
+        "windows": [
+          40,
+          80
+        ],
+        "capture": true,
+        "ranks": 8
+      },
+      {
+        "tag": "forward_r80",
+        "device": "forward",
+        "resolution": 80,
+        "frequency_width": 0.2,
+        "windows": [
+          40,
+          80
+        ],
+        "capture": false,
+        "ranks": 8
+      },
+      {
+        "tag": "reverse_r80",
+        "device": "reverse",
+        "resolution": 80,
+        "frequency_width": 0.2,
+        "windows": [
+          40,
+          80
+        ],
+        "capture": false,
+        "ranks": 8
+      },
+      {
+        "tag": "aligned_r80",
+        "device": "aligned",
+        "resolution": 80,
+        "frequency_width": 0.2,
+        "windows": [
+          40,
+          80
+        ],
+        "capture": false,
+        "ranks": 8
+      },
+      {
+        "tag": "forward_r60_pml",
+        "device": "forward",
+        "resolution": 60,
+        "frequency_width": 0.2,
+        "windows": [
+          40,
+          80
+        ],
+        "ranks": 8,
+        "pml": 1.5
+      },
+      {
+        "tag": "forward_r60_padding",
+        "device": "forward",
+        "resolution": 60,
+        "frequency_width": 0.2,
+        "windows": [
+          40,
+          80
+        ],
+        "ranks": 8,
+        "padding": 0.8
+      },
+      {
+        "tag": "forward_r60_gap",
+        "device": "forward",
+        "resolution": 60,
+        "frequency_width": 0.2,
+        "windows": [
+          40,
+          80
+        ],
+        "ranks": 8,
+        "gap": 1.0
+      },
+      {
+        "tag": "forward_r60_courant",
+        "device": "forward",
+        "resolution": 60,
+        "frequency_width": 0.2,
+        "windows": [
+          40,
+          80
+        ],
+        "ranks": 8,
+        "courant": 0.25
+      },
+      {
+        "tag": "forward_r60_frequency_width",
+        "device": "forward",
+        "resolution": 60,
+        "frequency_width": 0.15,
+        "windows": [
+          40,
+          80
+        ],
+        "ranks": 8
+      },
+      {
+        "tag": "forward_r60_shift_x",
+        "device": "forward",
+        "resolution": 60,
+        "frequency_width": 0.2,
+        "windows": [
+          40,
+          80
+        ],
+        "ranks": 8,
+        "shift_x": 0.008333333333333333,
+        "shift_y": 0.008333333333333333
+      }
+    ],
+    "comparisons": [
+      {
+        "baseline": "forward_r60",
+        "changed": "forward_r60_pml",
+        "label": "PML thickness",
+        "window": 80
+      },
+      {
+        "baseline": "forward_r60",
+        "changed": "forward_r60_padding",
+        "label": "Outer air padding",
+        "window": 80
+      },
+      {
+        "baseline": "forward_r60",
+        "changed": "forward_r60_gap",
+        "label": "Monitor gap",
+        "window": 80
+      },
+      {
+        "baseline": "forward_r60",
+        "changed": "forward_r60_courant",
+        "label": "Courant time step",
+        "window": 80
+      },
+      {
+        "baseline": "forward_r60",
+        "changed": "forward_r60_frequency_width",
+        "label": "Source bandwidth",
+        "window": 80
+      },
+      {
+        "baseline": "forward_r60",
+        "changed": "forward_r60_shift_x",
+        "label": "Transverse grid registration",
+        "window": 80,
+        "shift_xy": [
+          0.008333333333333333,
+          0.008333333333333333
+        ]
+      }
+    ]
+  },
+  "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+  "plan_sha256": "8c58f03423704f155fa2838cfcc0df66afa0bf0f7dd4db90c197682cd973a3b7",
+  "runner_sha256": "dd6977ee518ad2888ce17cadd681f386d5d2decffefd373fde365dff441dee8a",
+  "started_utc": "2026-11-29T13:35:26.725554+00:00",
+  "cpus": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28
+  ],
+  "environment": "/home/mengren/anaconda3/envs/photonics-meep-mpi",
+  "completed": [
+    {
+      "tag": "grating_r60",
+      "command": [
+        "taskset",
+        "-c",
+        "0,4,8,12,16,20,24,28",
+        "/home/mengren/anaconda3/envs/photonics-meep-mpi/bin/mpiexec",
+        "-launcher",
+        "fork",
+        "-n",
+        "8",
+        "-bind-to",
+        "user:0,4,8,12,16,20,24,28",
+        "/home/mengren/anaconda3/envs/photonics-meep-mpi/bin/python",
+        "-B",
+        "-m",
+        "mpi4py",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+        "--device",
+        "grating",
+        "--resolution",
+        "60",
+        "--frequency-width",
+        "0.2",
+        "--windows",
+        "40",
+        "80",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/diffraction_devices/grating_r60.json"
+      ],
+      "cpus": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28
+      ],
+      "started_utc": "2026-11-29T13:35:26.726045+00:00",
+      "load_average": [
+        1.84619140625,
+        1.77197265625,
+        1.79638671875
+      ],
+      "owned_process_group": 2412775,
+      "returncode": 0,
+      "source_and_binding_verified": true,
+      "output_sha256": "53620681fc8dd240b3eb398415a90db602d51715eb95de23a3976016f77256f6",
+      "wall_seconds": 178.55012114404235
+    }
+  ]
+}

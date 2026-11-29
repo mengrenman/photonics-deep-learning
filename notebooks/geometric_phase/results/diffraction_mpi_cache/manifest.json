@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "plan": {
+    "purpose": "Isolated topology-aware MPI allocation probe;16 ranks use one physical core in each of the16 distinct L3 groups. The preceding eight-rank r80 case must have exited before launch.",
+    "driver": "campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+    "timeout_seconds": 600,
+    "jobs": [
+      {
+        "tag": "grating_r60_mpi16",
+        "device": "grating",
+        "resolution": 60,
+        "frequency_width": 0.2,
+        "windows": [
+          40,
+          80
+        ],
+        "ranks": 16
+      }
+    ]
+  },
+  "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+  "plan_sha256": "bc0989e63173e879321f8b51020aeab09bc45292ace19a8a11173b90ea8416b2",
+  "runner_sha256": "dd6977ee518ad2888ce17cadd681f386d5d2decffefd373fde365dff441dee8a",
+  "started_utc": "2026-11-29T14:06:41.268108+00:00",
+  "cpus": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28,
+    32,
+    36,
+    40,
+    44,
+    48,
+    52,
+    56,
+    60
+  ],
+  "environment": "/home/mengren/anaconda3/envs/photonics-meep-mpi",
+  "completed": [
+    {
+      "tag": "grating_r60_mpi16",
+      "command": [
+        "taskset",
+        "-c",
+        "0,4,8,12,16,20,24,28,32,36,40,44,48,52,56,60",
+        "/home/mengren/anaconda3/envs/photonics-meep-mpi/bin/mpiexec",
+        "-launcher",
+        "fork",
+        "-n",
+        "16",
+        "-bind-to",
+        "user:0,4,8,12,16,20,24,28,32,36,40,44,48,52,56,60",
+        "/home/mengren/anaconda3/envs/photonics-meep-mpi/bin/python",
+        "-B",
+        "-m",
+        "mpi4py",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+        "--device",
+        "grating",
+        "--resolution",
+        "60",
+        "--frequency-width",
+        "0.2",
+        "--windows",
+        "40",
+        "80",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/diffraction_mpi_cache/grating_r60_mpi16.json"
+      ],
+      "cpus": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32,
+        36,
+        40,
+        44,
+        48,
+        52,
+        56,
+        60
+      ],
+      "started_utc": "2026-11-29T14:06:41.268464+00:00",
+      "load_average": [
+        3.8515625,
+        7.9853515625,
+        10.61669921875
+      ],
+      "owned_process_group": 2421621,
+      "returncode": 0,
+      "source_and_binding_verified": true,
+      "output_sha256": "37313c0652b86bdf3327d97a5e99fe374805a724e4f9472e3eafcf126017b404",
+      "wall_seconds": 39.9647977569839
+    }
+  ],
+  "finished_utc": "2026-11-29T14:07:21.233703+00:00"
+}

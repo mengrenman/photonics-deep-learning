@@ -1,0 +1,11 @@
+{
+  "case": "grating_r80",
+  "observed_utc": "2026-11-29T13:53:00Z",
+  "time_precision": "approximate minute",
+  "owned_rank_pid": 2414357,
+  "action": "Brief GDB stack inspection of our rank0, then explicit detach; no debugger expressions or target-memory writes.",
+  "observation": "Main thread in meep::fields::step_boundaries called from meep::fields::step. Background UCX/CUDA-library threads do not indicate GPU FDTD execution.",
+  "timing_scope": "This case also overlaps the 32-rank allocation probe; elapsed time is not an isolated rank benchmark.",
+  "artifact": "grating_r80_rank0_stack.txt",
+  "sha256": "c5cd69635a92ba8189b372954e38de6b7e312f470bdb8b7d7a247d44a304384e"
+}

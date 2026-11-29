@@ -1,0 +1,35 @@
+{
+  "purpose": "Measure scattering sensitivity to the native material-grid corner discrepancy identified by initialization-only probes. Uniform x translations are \u00b11e-9; the physical order phase will be removed explicitly. These diagnostic cases do not replace the primary campaign.",
+  "driver": "campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+  "timeout_seconds": 600,
+  "baseline": "results/diffraction_devices_continuation/aligned_r60.json",
+  "initialization_receipt": "results/diffraction_material_translation/receipt.json",
+  "jobs": [
+    {
+      "tag": "aligned_r60_tiny_minus",
+      "device": "aligned",
+      "resolution": 60,
+      "frequency_width": 0.2,
+      "windows": [
+        40,
+        80
+      ],
+      "capture": true,
+      "shift_x": -1e-09,
+      "ranks": 16
+    },
+    {
+      "tag": "aligned_r60_tiny_plus",
+      "device": "aligned",
+      "resolution": 60,
+      "frequency_width": 0.2,
+      "windows": [
+        40,
+        80
+      ],
+      "capture": true,
+      "shift_x": 1e-09,
+      "ranks": 16
+    }
+  ]
+}

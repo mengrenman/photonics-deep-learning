@@ -1,0 +1,72 @@
+{
+  "started_utc": "2026-11-29T13:26:06.958026+00:00",
+  "command": [
+    "/home/mengren/anaconda3/bin/conda",
+    "create",
+    "--yes",
+    "--json",
+    "--override-channels",
+    "--strict-channel-priority",
+    "-c",
+    "conda-forge",
+    "-p",
+    "/home/mengren/anaconda3/envs/photonics-meep-mpi",
+    "python=3.12.16",
+    "numpy=2.5.5",
+    "pymeep=1.35.1=mpi_mpich_py312*",
+    "mpi4py",
+    "mpich",
+    "h5py=*=mpi_mpich_*"
+  ],
+  "cpu_affinity": [
+    32,
+    36,
+    40,
+    44
+  ],
+  "timeout_seconds": 600,
+  "official_sources": [
+    "https://meep.readthedocs.io/en/stable/Installation/",
+    "https://meep.readthedocs.io/en/stable/Parallel_Meep/",
+    "https://anaconda.org/channels/conda-forge/packages/pymeep/files"
+  ],
+  "selected_packages": [
+    {
+      "name": "python",
+      "version": "3.12.16",
+      "build_string": "h5f976f7_0_cpython"
+    },
+    {
+      "name": "mpich",
+      "version": "4.3.2",
+      "build_string": "h23078de_105"
+    },
+    {
+      "name": "numpy",
+      "version": "2.5.5",
+      "build_string": "py312he827f4e_1"
+    },
+    {
+      "name": "hdf5",
+      "version": "1.14.6",
+      "build_string": "mpi_mpich_hfe583f4_7"
+    },
+    {
+      "name": "mpi4py",
+      "version": "4.1.2",
+      "build_string": "py312h5ecf655_102"
+    },
+    {
+      "name": "h5py",
+      "version": "3.16.0",
+      "build_string": "mpi_mpich_py312h4cbca0b_1"
+    },
+    {
+      "name": "pymeep",
+      "version": "1.35.1",
+      "build_string": "mpi_mpich_py312hb754349_0"
+    }
+  ],
+  "download_bytes": 45868066,
+  "protected_environments_unchanged": true
+}

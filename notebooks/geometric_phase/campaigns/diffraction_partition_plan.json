@@ -1,0 +1,21 @@
+{
+  "purpose": "Isolate MPI partition dependence of the aligned r60 symmetry leakage by repeating the exact sixteen-rank case on eight ranks, including its field slices. This diagnostic does not change the primary campaign selection.",
+  "driver": "campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+  "timeout_seconds": 900,
+  "comparison_baseline": "results/diffraction_devices_continuation/aligned_r60.json",
+  "comparison_tolerance": 2e-12,
+  "jobs": [
+    {
+      "tag": "aligned_r60_mpi8",
+      "device": "aligned",
+      "resolution": 60,
+      "frequency_width": 0.2,
+      "windows": [
+        40,
+        80
+      ],
+      "capture": true,
+      "ranks": 8
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "purpose": "Preserved coarse device pilots and targeted grating temporal/source controls",
+  "driver": "campaigns/snapshots/diffraction_v2/fdtd_diffraction.py",
+  "timeout_seconds": 2400,
+  "targets": {"max_complex_amplitude_error": 0.002, "phase_error_rad": 0.01, "phase_minimum_power": 0.001, "boundary_time_change": 0.0002},
+  "jobs": [
+    {"tag": "forward_r20", "device": "forward", "resolution": 20, "windows": [40]},
+    {"tag": "reverse_r20", "device": "reverse", "resolution": 20, "windows": [40]},
+    {"tag": "aligned_r20", "device": "aligned", "resolution": 20, "windows": [40]},
+    {"tag": "grating_r40_long", "device": "grating", "resolution": 40, "windows": [40, 80, 160]},
+    {"tag": "grating_r40_narrow", "device": "grating", "resolution": 40, "frequency_width": 0.2, "windows": [40, 80]}
+  ]
+}

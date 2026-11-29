@@ -1,0 +1,91 @@
+{
+  "status": "complete",
+  "plan": {
+    "purpose": "Fresh isolated eight-rank confirmation for the topology-aware16-rank allocation comparison; identical r60 physics and recording windows.",
+    "driver": "campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+    "timeout_seconds": 600,
+    "jobs": [
+      {
+        "tag": "grating_r60_mpi8_repeat",
+        "device": "grating",
+        "resolution": 60,
+        "frequency_width": 0.2,
+        "windows": [
+          40,
+          80
+        ],
+        "ranks": 8
+      }
+    ]
+  },
+  "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+  "plan_sha256": "78e3e505f668b0012430c7e9e9255f415de477bf10f133fe041cd941fbf36e31",
+  "runner_sha256": "dd6977ee518ad2888ce17cadd681f386d5d2decffefd373fde365dff441dee8a",
+  "started_utc": "2026-11-29T14:08:01.498112+00:00",
+  "cpus": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28
+  ],
+  "environment": "/home/mengren/anaconda3/envs/photonics-meep-mpi",
+  "completed": [
+    {
+      "tag": "grating_r60_mpi8_repeat",
+      "command": [
+        "taskset",
+        "-c",
+        "0,4,8,12,16,20,24,28",
+        "/home/mengren/anaconda3/envs/photonics-meep-mpi/bin/mpiexec",
+        "-launcher",
+        "fork",
+        "-n",
+        "8",
+        "-bind-to",
+        "user:0,4,8,12,16,20,24,28",
+        "/home/mengren/anaconda3/envs/photonics-meep-mpi/bin/python",
+        "-B",
+        "-m",
+        "mpi4py",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+        "--device",
+        "grating",
+        "--resolution",
+        "60",
+        "--frequency-width",
+        "0.2",
+        "--windows",
+        "40",
+        "80",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/diffraction_mpi_confirm/grating_r60_mpi8_repeat.json"
+      ],
+      "cpus": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28
+      ],
+      "started_utc": "2026-11-29T14:08:01.498432+00:00",
+      "load_average": [
+        5.416015625,
+        7.8828125,
+        10.38525390625
+      ],
+      "owned_process_group": 2422319,
+      "returncode": 0,
+      "source_and_binding_verified": true,
+      "output_sha256": "eea349fe18de12c62dd433a188ae1c0ebe62213c7df3d345e4a98ffe2fb900c4",
+      "wall_seconds": 166.56562934594695
+    }
+  ],
+  "finished_utc": "2026-11-29T14:10:48.064479+00:00"
+}

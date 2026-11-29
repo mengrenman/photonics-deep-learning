@@ -1,0 +1,842 @@
+{
+  "timestamp_utc": "2026-11-29T14:47:50.178390+00:00",
+  "scope": "Independent read-only source and stored-array review; no initialization or field simulation launched by reviewer",
+  "input_sha256": {
+    "results/diffraction_material_periodicity_owned/receipt.json": "f791629a1065cef3562170dabf0bbb4b64988d3aff7abf770604bdd6f37a78cb",
+    "results/diffraction_material_translation/receipt.json": "4b7299894d537e600c5bc5bb4b328edc950c85a657aff9bc1fce986d67bad616",
+    "results/diffraction_material_periodicity_owned/r40.npz": "07aeac6b864e08d04a1689251505543b3c4dd89b0c1c42c9d6360ca04e8ab6c8",
+    "results/diffraction_material_periodicity_owned/r60.npz": "bfa7d7dd4c17a0204a4893c9b1bc03354e3a4ea2f2f2d2268f470b218b00e55a",
+    "results/diffraction_material_periodicity_owned/r80.npz": "9899bfd7569803cb8afb5292a9cb9c263fa4a421b2d60593edc53fe86b97fe78",
+    "campaigns/diffraction_material_periodicity.py": "ba3a291f7b3bf908958e3fd8c86c054f6d15333d4eb0d7a70051b551575f4987",
+    "results/diffraction_material_translation/minus/r60.npz": "66ec325b6d330a2439589e3e78f13a47fe53e5ea5fe0403c751dcde07b19acae",
+    "results/diffraction_material_translation/plus/r60.npz": "2e3dfda218aa5dce6e84daa9310da3511ab8508b4db69a0b42b2c905ffc05561",
+    "campaigns/diffraction_material_translation.py": "ba306477a1a103d896032d964d0b2f6dc8432da83a499d606dd5c1a35aacdb24",
+    "campaigns/snapshots/diffraction_v3/fdtd_diffraction.py": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+    "campaigns/snapshots/diffraction_v3/diffraction.py": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0",
+    "campaigns/diffraction_devices_continuation_plan.json": "bbf32e104b989ada6616da5d6bb91661bf88c62e45ed78a8ab16c1799a5aaf6c",
+    "results/diffraction_devices_continuation/aligned_r40.json": "c2a35a131fbca6065d28aebf9bfcaeb83288083b3198cc81e6304c625ce0b5f8",
+    "results/diffraction_devices_continuation/aligned_r60.json": "1b910728d24f257dfa83ca53e4384ed06b0e70db5091af2d6772c598cf3aeded"
+  },
+  "baseline_checks": [
+    {
+      "name": "NPZ hash r40",
+      "passed": true
+    },
+    {
+      "name": "zero field steps r40",
+      "passed": true
+    },
+    {
+      "name": "owned-pair mask r40/ex",
+      "passed": true
+    },
+    {
+      "name": "tensor maximum r40/ex/0",
+      "passed": true
+    },
+    {
+      "name": "discrepancy count r40/ex/0",
+      "passed": true
+    },
+    {
+      "name": "tensor maximum r40/ex/1",
+      "passed": true
+    },
+    {
+      "name": "discrepancy count r40/ex/1",
+      "passed": true
+    },
+    {
+      "name": "tensor maximum r40/ex/2",
+      "passed": true
+    },
+    {
+      "name": "discrepancy count r40/ex/2",
+      "passed": true
+    },
+    {
+      "name": "owned-pair mask r40/ey",
+      "passed": true
+    },
+    {
+      "name": "tensor maximum r40/ey/0",
+      "passed": true
+    },
+    {
+      "name": "discrepancy count r40/ey/0",
+      "passed": true
+    },
+    {
+      "name": "tensor maximum r40/ey/1",
+      "passed": true
+    },
+    {
+      "name": "discrepancy count r40/ey/1",
+      "passed": true
+    },
+    {
+      "name": "tensor maximum r40/ey/2",
+      "passed": true
+    },
+    {
+      "name": "discrepancy count r40/ey/2",
+      "passed": true
+    },
+    {
+      "name": "owned-pair mask r40/ez",
+      "passed": true
+    },
+    {
+      "name": "tensor maximum r40/ez/0",
+      "passed": true
+    },
+    {
+      "name": "discrepancy count r40/ez/0",
+      "passed": true
+    },
+    {
+      "name": "tensor maximum r40/ez/1",
+      "passed": true
+    },
+    {
+      "name": "discrepancy count r40/ez/1",
+      "passed": true
+    },
+    {
+      "name": "tensor maximum r40/ez/2",
+      "passed": true
+    },
+    {
+      "name": "discrepancy count r40/ez/2",
+      "passed": true
+    },
+    {
+      "name": "NPZ hash r60",
+      "passed": true
+    },
+    {
+      "name": "zero field steps r60",
+      "passed": true
+    },
+    {
+      "name": "owned-pair mask r60/ex",
+      "passed": true
+    },
+    {
+      "name": "tensor maximum r60/ex/0",
+      "passed": true
+    },
+    {
+      "name": "discrepancy count r60/ex/0",
+      "passed": true
+    },
+    {
+      "name": "tensor maximum r60/ex/1",
+      "passed": true
+    },
+    {
+      "name": "discrepancy count r60/ex/1",
+      "passed": true
+    },
+    {
+      "name": "tensor maximum r60/ex/2",
+      "passed": true
+    },
+    {
+      "name": "discrepancy count r60/ex/2",
+      "passed": true
+    },
+    {
+      "name": "owned-pair mask r60/ey",
+      "passed": true
+    },
+    {
+      "name": "tensor maximum r60/ey/0",
+      "passed": true
+    },
+    {
+      "name": "discrepancy count r60/ey/0",
+      "passed": true
+    },
+    {
+      "name": "tensor maximum r60/ey/1",
+      "passed": true
+    },
+    {
+      "name": "discrepancy count r60/ey/1",
+      "passed": true
+    },
+    {
+      "name": "tensor maximum r60/ey/2",
+      "passed": true
+    },
+    {
+      "name": "discrepancy count r60/ey/2",
+      "passed": true
+    },
+    {
+      "name": "owned-pair mask r60/ez",
+      "passed": true
+    },
+    {
+      "name": "tensor maximum r60/ez/0",
+      "passed": true
+    },
+    {
+      "name": "discrepancy count r60/ez/0",
+      "passed": true
+    },
+    {
+      "name": "tensor maximum r60/ez/1",
+      "passed": true
+    },
+    {
+      "name": "discrepancy count r60/ez/1",
+      "passed": true
+    },
+    {
+      "name": "tensor maximum r60/ez/2",
+      "passed": true
+    },
+    {
+      "name": "discrepancy count r60/ez/2",
+      "passed": true
+    },
+    {
+      "name": "NPZ hash r80",
+      "passed": true
+    },
+    {
+      "name": "zero field steps r80",
+      "passed": true
+    },
+    {
+      "name": "owned-pair mask r80/ex",
+      "passed": true
+    },
+    {
+      "name": "tensor maximum r80/ex/0",
+      "passed": true
+    },
+    {
+      "name": "discrepancy count r80/ex/0",
+      "passed": true
+    },
+    {
+      "name": "tensor maximum r80/ex/1",
+      "passed": true
+    },
+    {
+      "name": "discrepancy count r80/ex/1",
+      "passed": true
+    },
+    {
+      "name": "tensor maximum r80/ex/2",
+      "passed": true
+    },
+    {
+      "name": "discrepancy count r80/ex/2",
+      "passed": true
+    },
+    {
+      "name": "owned-pair mask r80/ey",
+      "passed": true
+    },
+    {
+      "name": "tensor maximum r80/ey/0",
+      "passed": true
+    },
+    {
+      "name": "discrepancy count r80/ey/0",
+      "passed": true
+    },
+    {
+      "name": "tensor maximum r80/ey/1",
+      "passed": true
+    },
+    {
+      "name": "discrepancy count r80/ey/1",
+      "passed": true
+    },
+    {
+      "name": "tensor maximum r80/ey/2",
+      "passed": true
+    },
+    {
+      "name": "discrepancy count r80/ey/2",
+      "passed": true
+    },
+    {
+      "name": "owned-pair mask r80/ez",
+      "passed": true
+    },
+    {
+      "name": "tensor maximum r80/ez/0",
+      "passed": true
+    },
+    {
+      "name": "discrepancy count r80/ez/0",
+      "passed": true
+    },
+    {
+      "name": "tensor maximum r80/ez/1",
+      "passed": true
+    },
+    {
+      "name": "discrepancy count r80/ez/1",
+      "passed": true
+    },
+    {
+      "name": "tensor maximum r80/ez/2",
+      "passed": true
+    },
+    {
+      "name": "discrepancy count r80/ez/2",
+      "passed": true
+    },
+    {
+      "name": "native sampler source hash",
+      "passed": true
+    }
+  ],
+  "baseline_checks_passed": 70,
+  "baseline_checks_total": 70,
+  "translation_checks": [
+    {
+      "name": "minus NPZ hash",
+      "passed": true
+    },
+    {
+      "name": "minus zero field steps",
+      "passed": true
+    },
+    {
+      "name": "minus actual translated center 0",
+      "passed": true
+    },
+    {
+      "name": "minus actual translated center 1",
+      "passed": true
+    },
+    {
+      "name": "minus actual translated center 2",
+      "passed": true
+    },
+    {
+      "name": "minus actual translated center 3",
+      "passed": true
+    },
+    {
+      "name": "minus/ex owned-pair mask",
+      "passed": true
+    },
+    {
+      "name": "minus/ex/0 tensor maximum",
+      "passed": true
+    },
+    {
+      "name": "minus/ex/1 tensor maximum",
+      "passed": true
+    },
+    {
+      "name": "minus/ex/2 tensor maximum",
+      "passed": true
+    },
+    {
+      "name": "minus/ey owned-pair mask",
+      "passed": true
+    },
+    {
+      "name": "minus/ey/0 tensor maximum",
+      "passed": true
+    },
+    {
+      "name": "minus/ey/1 tensor maximum",
+      "passed": true
+    },
+    {
+      "name": "minus/ey/2 tensor maximum",
+      "passed": true
+    },
+    {
+      "name": "minus/ez owned-pair mask",
+      "passed": true
+    },
+    {
+      "name": "minus/ez/0 tensor maximum",
+      "passed": true
+    },
+    {
+      "name": "minus/ez/1 tensor maximum",
+      "passed": true
+    },
+    {
+      "name": "minus/ez/2 tensor maximum",
+      "passed": true
+    },
+    {
+      "name": "plus NPZ hash",
+      "passed": true
+    },
+    {
+      "name": "plus zero field steps",
+      "passed": true
+    },
+    {
+      "name": "plus actual translated center 0",
+      "passed": true
+    },
+    {
+      "name": "plus actual translated center 1",
+      "passed": true
+    },
+    {
+      "name": "plus actual translated center 2",
+      "passed": true
+    },
+    {
+      "name": "plus actual translated center 3",
+      "passed": true
+    },
+    {
+      "name": "plus/ex owned-pair mask",
+      "passed": true
+    },
+    {
+      "name": "plus/ex/0 tensor maximum",
+      "passed": true
+    },
+    {
+      "name": "plus/ex/1 tensor maximum",
+      "passed": true
+    },
+    {
+      "name": "plus/ex/2 tensor maximum",
+      "passed": true
+    },
+    {
+      "name": "plus/ey owned-pair mask",
+      "passed": true
+    },
+    {
+      "name": "plus/ey/0 tensor maximum",
+      "passed": true
+    },
+    {
+      "name": "plus/ey/1 tensor maximum",
+      "passed": true
+    },
+    {
+      "name": "plus/ey/2 tensor maximum",
+      "passed": true
+    },
+    {
+      "name": "plus/ez owned-pair mask",
+      "passed": true
+    },
+    {
+      "name": "plus/ez/0 tensor maximum",
+      "passed": true
+    },
+    {
+      "name": "plus/ez/1 tensor maximum",
+      "passed": true
+    },
+    {
+      "name": "plus/ez/2 tensor maximum",
+      "passed": true
+    },
+    {
+      "name": "translation wrapper source hash",
+      "passed": true
+    },
+    {
+      "name": "translation sampler source hash",
+      "passed": true
+    }
+  ],
+  "translation_checks_passed": 38,
+  "translation_checks_total": 38,
+  "additional_source_checks": [
+    {
+      "name": "frozen source r40/fdtd_diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source r40/diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "input hash r40/campaigns/diffraction_devices_continuation_plan.json",
+      "passed": true
+    },
+    {
+      "name": "input hash r40/results/diffraction_devices_continuation/aligned_r40.json",
+      "passed": true
+    },
+    {
+      "name": "frozen source r60/fdtd_diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source r60/diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "input hash r60/campaigns/diffraction_devices_continuation_plan.json",
+      "passed": true
+    },
+    {
+      "name": "input hash r60/results/diffraction_devices_continuation/aligned_r60.json",
+      "passed": true
+    },
+    {
+      "name": "frozen source r80/fdtd_diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source r80/diffraction.py",
+      "passed": true
+    },
+    {
+      "name": "input hash r80/campaigns/diffraction_devices_continuation_plan.json",
+      "passed": true
+    },
+    {
+      "name": "translation binds baseline receipt",
+      "passed": true
+    }
+  ],
+  "additional_source_checks_passed": 12,
+  "additional_source_checks_total": 12,
+  "baseline_summaries": [
+    {
+      "resolution": 40,
+      "rows": [
+        {
+          "electric_row": "ex",
+          "maxima": [
+            3.7192471324942744e-15,
+            0.0,
+            0.0
+          ],
+          "counts_above_1e_minus_12": [
+            0,
+            0,
+            0
+          ],
+          "worst_discrepancies": []
+        },
+        {
+          "electric_row": "ey",
+          "maxima": [
+            0.0,
+            4.218847493575595e-15,
+            0.0
+          ],
+          "counts_above_1e_minus_12": [
+            0,
+            0,
+            0
+          ],
+          "worst_discrepancies": []
+        },
+        {
+          "electric_row": "ez",
+          "maxima": [
+            0.0,
+            0.0,
+            4.218847493575595e-15
+          ],
+          "counts_above_1e_minus_12": [
+            0,
+            0,
+            0
+          ],
+          "worst_discrepancies": []
+        }
+      ]
+    },
+    {
+      "resolution": 60,
+      "rows": [
+        {
+          "electric_row": "ex",
+          "maxima": [
+            0.12921446930033587,
+            0.0,
+            0.0
+          ],
+          "counts_above_1e_minus_12": [
+            24,
+            0,
+            0
+          ],
+          "worst_discrepancies": [
+            {
+              "direction": "x",
+              "integer_position": [
+                83,
+                -10,
+                -24
+              ],
+              "physical_position": [
+                0.6916666666666667,
+                -0.08333333333333333,
+                -0.2
+              ],
+              "translated_integer_position": [
+                -115,
+                -10,
+                -24
+              ],
+              "original_inverse_epsilon": [
+                0.319600000000002,
+                0.0
+              ],
+              "translated_inverse_epsilon": [
+                0.19038553069966613,
+                0.0
+              ],
+              "absolute_difference": 0.12921446930033587
+            }
+          ]
+        },
+        {
+          "electric_row": "ey",
+          "maxima": [
+            0.0,
+            0.32212173913043807,
+            0.0
+          ],
+          "counts_above_1e_minus_12": [
+            0,
+            40,
+            0
+          ],
+          "worst_discrepancies": [
+            {
+              "direction": "y",
+              "integer_position": [
+                82,
+                -11,
+                -24
+              ],
+              "physical_position": [
+                0.6833333333333333,
+                -0.09166666666666666,
+                -0.2
+              ],
+              "translated_integer_position": [
+                -116,
+                -11,
+                -24
+              ],
+              "original_inverse_epsilon": [
+                0.8656000000000008,
+                0.0
+              ],
+              "translated_inverse_epsilon": [
+                0.5434782608695627,
+                0.0
+              ],
+              "absolute_difference": 0.32212173913043807
+            }
+          ]
+        },
+        {
+          "electric_row": "ez",
+          "maxima": [
+            0.0,
+            0.0,
+            3.885780586188048e-15
+          ],
+          "counts_above_1e_minus_12": [
+            0,
+            0,
+            0
+          ],
+          "worst_discrepancies": []
+        }
+      ]
+    },
+    {
+      "resolution": 80,
+      "rows": [
+        {
+          "electric_row": "ex",
+          "maxima": [
+            1.099120794378905e-14,
+            0.0,
+            0.0
+          ],
+          "counts_above_1e_minus_12": [
+            0,
+            0,
+            0
+          ],
+          "worst_discrepancies": []
+        },
+        {
+          "electric_row": "ey",
+          "maxima": [
+            0.0,
+            3.1086244689504383e-15,
+            0.0
+          ],
+          "counts_above_1e_minus_12": [
+            0,
+            0,
+            0
+          ],
+          "worst_discrepancies": []
+        },
+        {
+          "electric_row": "ez",
+          "maxima": [
+            0.0,
+            0.0,
+            3.1086244689504383e-15
+          ],
+          "counts_above_1e_minus_12": [
+            0,
+            0,
+            0
+          ],
+          "worst_discrepancies": []
+        }
+      ]
+    }
+  ],
+  "translation_summaries": [
+    {
+      "translation_x": -1e-09,
+      "maximum_periodicity_difference": 5.6343818499726694e-15
+    },
+    {
+      "translation_x": 1e-09,
+      "maximum_periodicity_difference": 5.6343818499726694e-15
+    }
+  ],
+  "mixing_limit_observation": {
+    "samples": [
+      {
+        "electric_row": "ex",
+        "tensor_column": "x",
+        "integer_point": [
+          -49,
+          -10,
+          0
+        ],
+        "physical_point": [
+          -0.4083333333333333,
+          -0.08333333333333333,
+          0.0
+        ],
+        "translated_integer_point": [
+          17,
+          -10,
+          0
+        ],
+        "geometric_cubic_pixel_fill_fraction": 0.8100000000000037,
+        "inverse_of_arithmetic_epsilon": 0.19038553069966613,
+        "arithmetic_average_of_inverse_epsilon": 0.3195999999999969,
+        "baseline_distance_to_mixing_limits": [
+          4.440892098500626e-16,
+          3.552713678800501e-15
+        ],
+        "values": {
+          "zero": {
+            "inverse_epsilon_pair": [
+              0.19038553069966657,
+              0.31960000000000044
+            ],
+            "absolute_difference": 0.12921446930033387
+          },
+          "minus": {
+            "inverse_epsilon_pair": [
+              0.1903855204237415,
+              0.19038552042374182
+            ],
+            "absolute_difference": 3.3306690738754696e-16
+          },
+          "plus": {
+            "inverse_epsilon_pair": [
+              0.3196000453600001,
+              0.31960004536000164
+            ],
+            "absolute_difference": 1.5543122344752192e-15
+          }
+        }
+      },
+      {
+        "electric_row": "ey",
+        "tensor_column": "y",
+        "integer_point": [
+          -50,
+          -11,
+          0
+        ],
+        "physical_point": [
+          -0.4166666666666667,
+          -0.09166666666666666,
+          0.0
+        ],
+        "translated_integer_point": [
+          16,
+          -11,
+          0
+        ],
+        "geometric_cubic_pixel_fill_fraction": 0.16000000000000106,
+        "inverse_of_arithmetic_epsilon": 0.5434782608695635,
+        "arithmetic_average_of_inverse_epsilon": 0.8655999999999991,
+        "baseline_distance_to_mixing_limits": [
+          7.771561172376096e-16,
+          9.992007221626409e-16
+        ],
+        "values": {
+          "zero": {
+            "inverse_epsilon_pair": [
+              0.5434782608695643,
+              0.8656000000000001
+            ],
+            "absolute_difference": 0.32212173913043585
+          },
+          "minus": {
+            "inverse_epsilon_pair": [
+              0.5434782236531197,
+              0.5434782236531209
+            ],
+            "absolute_difference": 1.2212453270876722e-15
+          },
+          "plus": {
+            "inverse_epsilon_pair": [
+              0.8656000201599999,
+              0.8656000201600006
+            ],
+            "absolute_difference": 6.661338147750939e-16
+          }
+        }
+      }
+    ],
+    "interpretation": "The baseline values coincide with the two principal planar-interface mixing limits for the geometric pixel fraction. This suggests a corner-normal selection ambiguity but does not prove the internal Meep cause. The actual corner pixel is not a planar interface.",
+    "limits": "The tiny translations alter geometric fill fractions slightly; only the baseline mixing limits are evaluated here. No scattering effect is computed."
+  },
+  "reviewed_method": [
+    "All nine native electric inverse-permittivity entries are sampled at their own Ex/Ey/Ez Yee-grid row positions.",
+    "Integer coordinates represent half-grid units; gv.loc/iloc and physical-point comparisons verify this mapping.",
+    "Cyclic x shifts use exactly one physical pitch; wrapped pairs differ by the equivalent periodic displacement.",
+    "Both sample endpoints must pass gv.owns; unowned-boundary zeros are excluded from physical comparisons.",
+    "The translated geometry wrapper is process-local and separately hashed; saved records contain actual shifted devices and original baseline devices."
+  ],
+  "conclusions": [
+    "A serial initialized inverse-permittivity periodicity mismatch is present at resolution 60 on the sampled planes, before any field steps or Fourier extraction.",
+    "Resolutions 40 and 80 agree to rounding on the sampled planes; this does not certify every unsampled voxel.",
+    "Uniform fin translations of plus or minus 1e-9 restore the sampled resolution 60 periodicity to rounding while retaining all geometry dimensions and numerical settings.",
+    "The baseline corner values equal inverse of arithmetic epsilon versus arithmetic inverse epsilon at geometric fill fractions .81 and .16. These support a corner-normal/mixing-selection hypothesis but do not trace the internal Meep branch.",
+    "MPI is not necessary for the demonstrated serial material mismatch. Additional MPI-dependent effects remain possible.",
+    "No scattering effect or quantitative causal contribution is established by zero-step material data alone.",
+    "The older unmasked probe is preserved but its raw boundary maximum 1.0 is not a physical material discrepancy."
+  ],
+  "status": "review_complete"
+}

@@ -5,7 +5,8 @@ vectors, and tests rotated wave plates against Maxwell calculations. It separate
 amplitude, geometric phase, and the total phase of an optical apparatus. The first two notebooks
 use small NumPy arrays. The third compares analytic slab optics, the existing Berreman solver,
 and an independent C++ finite-element discretization. The fourth notebook follows actual 3D FDTD
-calculations of patterned cells, including their field maps and numerical limitations.
+calculations of patterned cells, including their field maps and numerical limitations. The fifth
+opens several diffraction orders and measures polarization-dependent beam routing from four-fin arrays.
 
 | # | Notebook | Question | Method | Run time |
 |---|---|---|---|---|
@@ -13,6 +14,7 @@ calculations of patterned cells, including their field maps and numerical limita
 | 02 | `02_rotated_waveplates` | How does a rotated wave plate control phase, and why is phase control different from efficient polarization conversion? | Jones matrices, circular channels, interference, SU(2)/SO(3), and two-plate holonomy | About 2 s on the workstation, one BLAS thread |
 | 03 | `03_fullwave_waveplates` | Which ideal wave-plate conclusions survive interfaces, loss, and Maxwell discretization? | Fresnel and Berreman references, independent C++ vector slab FEM, mesh refinement, and an oblique-incidence control | About 3 s with the compiled solver cached, one BLAS thread |
 | 04 | `04_patterned_devices_fdtd` | How do rotated fins, paired fins, and twisted layers behave in a three-dimensional Maxwell calculation, and which phase changes are numerically resolved? | Meep C++ FDTD engine, independent FMM reference, field maps, phase animation, and separate mesh/time/boundary controls | Analysis reads saved simulations; FDTD runs separately |
+| 05 | `05_polarization_beam_splitter` | How does a four-fin orientation ramp route polarization into diffraction orders, and how well does a local wave-plate model predict it? | Complex order measurements, independent FMM calibration, three full-wave configurations, polarization and field maps, and separate convergence controls | Analysis reads saved simulations; FDTD runs separately |
 
 ## Reading order and scope
 
@@ -51,9 +53,18 @@ linked separately. The paired-device field map is a finite-window illustration w
 convergence has not been established. A clean-looking image or small energy defect is not an
 accuracy certificate.
 
+Notebook 05 connects the twice-angle polarization phase to a spatial Fourier component and
+then to an outgoing beam angle. It compares forward and reversed four-fin orientation ramps
+with an aligned control. Five exterior orders propagate at the chosen wavelength. Each has
+its own transverse polarization basis and longitudinal flux factor; the notebook derives these
+factors before applying them to the saved complex fields. It keeps total beam power, selected
+helicity power, and conditional polarization purity separate. The local strip model uses the
+aligned control at a matching grid and recording window and remains an approximation to the
+coupled three-dimensional Maxwell problem.
+
 ## Rebuilding
 
-The canonical sources are `_build/nb01.py` through `_build/nb04.py`, in percent format. Do not edit a generated notebook
+The canonical sources are `_build/nb01.py` through `_build/nb05.py`, in percent format. Do not edit a generated notebook
 directly. The builder needs `numpy`, `matplotlib`, `nbformat`, `nbclient`, and `ipykernel`; HTML
 export also needs `nbconvert`. It executes with the invoking Python interpreter, regardless of
 the default kernelspec. Run from the repository root:
@@ -75,6 +86,9 @@ It records computed values, versions, conventions, and PASS/FAIL checks. Randomi
 seeds. [REPRODUCING.md](REPRODUCING.md) gives the complete Python/C++ setup and pinned commands.
 Notebook 04 reads the stored JSON/NPZ records and needs no Meep installation for analysis.
 [FDTD_REPRODUCING.md](FDTD_REPRODUCING.md) covers the separate simulation environment and commands.
+Notebook 05 also runs without Meep by reading saved fields and scattering records.
+[DIFFRACTION_REPRODUCING.md](DIFFRACTION_REPRODUCING.md) covers its independent calibration,
+serial and MPI environments, exact campaign plans, and recording-window checks.
 
 ## How the notebooks are checked
 
@@ -146,10 +160,54 @@ violates the ideal twice-angle phase law. The initial 90-degree geometry also ex
 cardinal-axis input issue in interface averaging; exact cardinal vectors fix that control. Its
 original records are retained, together with a separate corrected comparison.
 
+The diffraction measurement modules have 88 focused tests, including synthetic oblique waves,
+Fourier signs, phase reference planes, flux normalization, actual empty-cell checks, and MPI
+output ownership. The current-source receipt is `results/diffraction_tests_mpi.json`. A separate
+full-array comparison verifies the serial and two-rank vacuum calculations. Independent grating
+calibration uses both even and odd Fourier truncations and an alternative factorization family;
+the failed intermediate comparisons are retained. These controls validate the measurement
+procedure in their stated scope, while each patterned-device precision gate remains separate.
+
+Notebook 05 executed successfully with 3,321 analysis and provenance checks and 11 inspected
+figures, exported as PNG/SVG. Its 101 numerical acceptance gates are separate: 58 pass and
+43 remain unmet, including coarse and historical controls. Fifteen main-campaign
+gates remain unresolved. The complete values, input hashes, and retained attempts are in
+`results/polarization_beam_splitter_checks.json`. Four additional launcher parsing tests pass
+in `results/diffraction_launcher_tests.json`; the numerical driver is unchanged from its
+88-test receipt.
+
+At resolution 80 and recording window 80, the forward ramp sends about 3.4783% of incident
+circularly polarized power into its intended first order, while 93.2991% remains undeflected.
+Reversing the ramp or the input circular state reverses the favored direction. The local strip
+model predicts about 2.7170% in that order. These are stored finite-grid results: the final
+forward-grid complex-amplitude change is 0.0065393 against a 0.002 target, and the aligned-fin
+FMM comparison also misses its amplitude and phase targets. The simpler lamellar calibration
+passes its final amplitude, phase, and recording-window targets. A separate high-index
+homogeneous slab reaches its analytic targets at resolution 240; this does not establish
+convergence of the patterned fins.
+
+An initialization-only diagnostic also identifies a material-grid issue at resolution 60:
+sampled native inverse-permittivity entries near nominally repeated aligned-fin corners differ
+after a one-pitch translation, before any time stepping or Fourier projection. The corresponding
+resolution-40 and resolution-80 samples agree to roundoff. Uniform translations of only
+`±1e-9` restore sampled periodicity at resolution 60. The values support a corner-mixing ambiguity,
+but do not establish Meep's internal cause or the continuum error of the device.
+The owned-grid results are in `results/diffraction_material_periodicity_owned/` and
+`results/diffraction_material_translation/`; their independent review is
+`results/diffraction_reference/native_material_review.json`. The earlier unmasked probe is retained
+separately: zeros returned for unowned boundary queries are not physical material discrepancies.
+The full-field tiny-translation followups also remove forbidden-order leakage to roundoff,
+while leaving the larger zero-order FMM discrepancy almost unchanged. An eight-versus-sixteen
+MPI-rank comparison gives identical scattering matrices and raw field arrays for the unshifted
+aligned control. These diagnostics separate the sampled corner sensitivity from the broader
+unresolved discretization error. Independent reconstruction and scientific review are recorded
+in `results/diffraction_reference/device_scattering_review.json`.
+
 ## Following this notebook
 
-The series now reaches full-wave slabs and an initial 3D patterned-cell study. Further quantitative
-phase conclusions require the unresolved accuracy gates to pass, especially mesh registration and
-the pair's recording window. The resource strategy is in `COMPUTE_PLAN.md`, with concrete
+The series now reaches full-wave slabs, 3D patterned cells, and polarization-dependent diffraction.
+Further quantitative phase conclusions require the relevant accuracy gates to pass; the earlier
+single-fin registration and paired-device recording-window questions remain open. The resource
+strategy is in `COMPUTE_PLAN.md`, with concrete
 geometry stages and workload measurements in `COMPLEX_GEOMETRY_PLAN.md`. Planned geometries are
 distinguished from supported solvers and from completed convergence studies.

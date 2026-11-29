@@ -1,0 +1,62 @@
+{
+  "recorded_utc": "2026-11-29T15:30:26.491463+00:00",
+  "notebook": "05_polarization_beam_splitter.ipynb",
+  "build_record": {
+    "execution_seconds": 12.330916386912577,
+    "python": "/home/mengren/anaconda3/envs/photonics-dl/bin/python",
+    "source_sha256": "3954b5e1f91faf1df5d49a5b78b92484b4ad3ca3eb60d4cb6d1be514bbbc09a3"
+  },
+  "source_build_summary_hashes_match": true,
+  "notebook_input_hashes_verified": 122,
+  "cell_errors": 0,
+  "executed_code_cells": 19,
+  "analysis_checks": {
+    "total": 3321,
+    "passed": 3321
+  },
+  "scientific_gates": {
+    "total": 101,
+    "passed": 58,
+    "failed": 43,
+    "main_failed": 15
+  },
+  "figures": {
+    "count": 11,
+    "formats": [
+      "png",
+      "svg"
+    ],
+    "all_visually_reviewed_by_author": true,
+    "root_visual_review": [
+      "order_power_spectra",
+      "high_index_slab_control",
+      "transverse_fields"
+    ]
+  },
+  "focused_tests": {
+    "measurement": 88,
+    "launcher": 4,
+    "navigation": 2,
+    "receipt_sha256": {
+      "results/diffraction_tests_mpi.json": "41e407d731cf77712ebf35e6ba01a769434a19ea174782f6e5f29bc928dc12e5",
+      "results/diffraction_launcher_tests.json": "843fc16f32020b587d19bfdb46feeaf00999f2c58566994b03c098fa1066d3e7",
+      "results/diffraction_navigation_tests.json": "e87583acfecfb5d719044ace83a1a524fe5445ac435846884536ccee1e282d1d"
+    }
+  },
+  "review_sha256": {
+    "results/diffraction_reference/device_scattering_review.json": "d42dd4237cd4f720eeb5672e291e214e1d79a61eb864751af08a9fcda03499b9",
+    "results/diffraction_reference/notebook05_final_review.json": "94479cc2997a13799445f0af4303f395b09e757657ff36123aed7a163ff5b222",
+    "results/diffraction_artifact_audit.json": "d13c4dcd104a989c2102c4804c079a2ede86603fa3175d16391039a02fdd2631",
+    "results/diffraction_execution_notes.json": "38a84f333cf324aed9c1aaf139845c17a5ed545effd27c76304d469b8367ffcb"
+  },
+  "no_new_simulations_during_integration": true,
+  "scope": "Final notebook/artifact integration verification. Unmet scientific accuracy gates are retained. The full unrelated testbed suite was not rerun for this isolated notebook change.",
+  "formatting_only_rebuild": {
+    "previous_build_record": {
+      "execution_seconds": 12.325119883054867,
+      "python": "/home/mengren/anaconda3/envs/photonics-dl/bin/python",
+      "source_sha256": "b9d1833f2cb58284128f307a4962a5efafdda62b08cdadc8febd96e319ff3930"
+    },
+    "reason": "Removed one extra blank line at source EOF; final scientific values and counts are unchanged."
+  }
+}

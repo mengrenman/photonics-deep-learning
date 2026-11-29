@@ -1,0 +1,95 @@
+{
+  "status": "complete",
+  "plan": {
+    "purpose": "Isolate MPI partition dependence of the aligned r60 symmetry leakage by repeating the exact sixteen-rank case on eight ranks, including its field slices. This diagnostic does not change the primary campaign selection.",
+    "driver": "campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+    "timeout_seconds": 900,
+    "comparison_baseline": "results/diffraction_devices_continuation/aligned_r60.json",
+    "comparison_tolerance": 2e-12,
+    "jobs": [
+      {
+        "tag": "aligned_r60_mpi8",
+        "device": "aligned",
+        "resolution": 60,
+        "frequency_width": 0.2,
+        "windows": [
+          40,
+          80
+        ],
+        "capture": true,
+        "ranks": 8
+      }
+    ]
+  },
+  "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+  "plan_sha256": "dc9044cad1eaedb88cf675f5a2a7d04c14756cb87e14470c2ac7acb82c479596",
+  "runner_sha256": "dd6977ee518ad2888ce17cadd681f386d5d2decffefd373fde365dff441dee8a",
+  "started_utc": "2026-11-29T15:15:06.453352+00:00",
+  "cpus": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28
+  ],
+  "environment": "/home/mengren/anaconda3/envs/photonics-meep-mpi",
+  "completed": [
+    {
+      "tag": "aligned_r60_mpi8",
+      "command": [
+        "taskset",
+        "-c",
+        "0,4,8,12,16,20,24,28",
+        "/home/mengren/anaconda3/envs/photonics-meep-mpi/bin/mpiexec",
+        "-launcher",
+        "fork",
+        "-n",
+        "8",
+        "-bind-to",
+        "user:0,4,8,12,16,20,24,28",
+        "/home/mengren/anaconda3/envs/photonics-meep-mpi/bin/python",
+        "-B",
+        "-m",
+        "mpi4py",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+        "--device",
+        "aligned",
+        "--resolution",
+        "60",
+        "--frequency-width",
+        "0.2",
+        "--windows",
+        "40",
+        "80",
+        "--capture",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/diffraction_partition_check/aligned_r60_mpi8.json"
+      ],
+      "cpus": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28
+      ],
+      "started_utc": "2026-11-29T15:15:06.453689+00:00",
+      "load_average": [
+        0.86279296875,
+        6.51806640625,
+        12.3525390625
+      ],
+      "owned_process_group": 2440510,
+      "returncode": 0,
+      "source_and_binding_verified": true,
+      "output_sha256": "35d8b6273b4b56d3004c743d418d73b7afb5368160f05da99feec5b36e554fb9",
+      "wall_seconds": 204.88147964596283
+    }
+  ],
+  "finished_utc": "2026-11-29T15:18:31.335591+00:00"
+}

@@ -1,0 +1,116 @@
+{
+  "decision": "Select sixteen MPI ranks on one physical core in each L3 group for the fifteen unstarted device/control cases.",
+  "recorded_utc": "2026-11-29T14:14:20.740565+00:00",
+  "selected_ranks": 16,
+  "selected_cpu_ids": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28,
+    32,
+    36,
+    40,
+    44,
+    48,
+    52,
+    56,
+    60
+  ],
+  "reason": "The isolated sixteen-rank probe completed substantially sooner than a fresh isolated eight-rank confirmation, while reproducing all saved complex scattering matrices, Fourier coefficients, and raw fields exactly.",
+  "eight_rank_confirmation": {
+    "driver_elapsed_seconds": 164.6029192589922,
+    "outer_wall_seconds": 166.56562934594695,
+    "column_seconds": [
+      81.84449277096428,
+      82.46750055102166
+    ],
+    "sum_rank_peak_rss_upper_bound_bytes": 1739014144
+  },
+  "sixteen_rank_probe": {
+    "driver_elapsed_seconds": 37.670925469952635,
+    "outer_wall_seconds": 39.9647977569839,
+    "column_seconds": [
+      18.61727157398127,
+      18.683387452038005
+    ],
+    "sum_rank_peak_rss_upper_bound_bytes": 3425185792
+  },
+  "observed_driver_time_ratio_eight_over_sixteen": 4.369494967419476,
+  "equivalence": {
+    "passed": true,
+    "absolute_tolerance": 2e-12,
+    "maximum_absolute_errors": {
+      "complex_scattering": 0.0,
+      "fourier_coefficients": 0.0,
+      "raw_fields": 0.0,
+      "raw_coordinates_and_weights": 0.0,
+      "native_flux": 1.3766765505351941e-14
+    }
+  },
+  "history": {
+    "prior_decision": "results/diffraction_mpi_large/resource_decision.json",
+    "prior_decision_remains_historical": true,
+    "original_manifest_status": "continued_after_allocation_probe",
+    "completed_original_tags": [
+      "grating_r60",
+      "grating_r80"
+    ],
+    "remaining_tags": [
+      "forward_r40",
+      "reverse_r40",
+      "aligned_r40",
+      "forward_r60",
+      "reverse_r60",
+      "aligned_r60",
+      "forward_r60_pml",
+      "forward_r60_padding",
+      "forward_r60_gap",
+      "forward_r60_courant",
+      "forward_r60_frequency_width",
+      "forward_r60_shift_x",
+      "forward_r80",
+      "reverse_r80",
+      "aligned_r80"
+    ],
+    "physical_case_count": 17,
+    "remaining_physical_settings_unchanged": true,
+    "case_order_may_change": true,
+    "original_dispatcher_retired_after_its_child_exit_status": 0,
+    "continuation_manifest": "results/diffraction_devices_continuation/manifest.json"
+  },
+  "original_r80_timing": {
+    "driver_elapsed_seconds": 1631.4980759149184,
+    "column_seconds": [
+      958.0510841140058,
+      673.0794888969976
+    ],
+    "outer_wall_seconds": null,
+    "limitation": "The driver time includes overlap with the 32-rank allocation probe. The held dispatch runner did not record its wrapper duration; no outer wall time is reconstructed."
+  },
+  "limits": [
+    "This is a measured allocation choice for the tested r60 grating and the bounded continuation, not a speedup guarantee for every device or grid.",
+    "The sixteen-rank layout changes rank count, chunk decomposition, and cache-group coverage together; cache causality is not isolated.",
+    "The scalar label serial in the comparison receipt denotes the eight-rank MPI baseline.",
+    "Per-rank peak RSS sums are upper bounds, not simultaneous total-memory measurements.",
+    "Scientific accuracy gates remain independent of runtime and MPI numerical equivalence."
+  ],
+  "input_sha256": {
+    "results/diffraction_mpi_confirm/grating_r60_mpi8_repeat.json": "eea349fe18de12c62dd433a188ae1c0ebe62213c7df3d345e4a98ffe2fb900c4",
+    "results/diffraction_mpi_cache/grating_r60_mpi16.json": "37313c0652b86bdf3327d97a5e99fe374805a724e4f9472e3eafcf126017b404",
+    "results/diffraction_mpi_confirm/equivalence.json": "d2090428f02b2cd06c60410e23c74f442fbc1282e2a79179d06c2d7589b5e096",
+    "results/diffraction_mpi_confirm/manifest.json": "0fe4905cc22587f7fb3e0bf365a40f223ab0709c01b3918c49e5dfb32f9cfeef",
+    "results/diffraction_mpi_cache/manifest.json": "f48349dbd26732f2640304fcbbd3363b9214e2df1b9c5375e61aaf31412a469f",
+    "results/diffraction_mpi_cache/topology.json": "fcdb86db5f3dd88147c5e9671035a899de9dc635c92a1082033cfc0fe2c33813",
+    "results/diffraction_mpi_large/resource_decision.json": "599a91024f79821e701ad90660585a674985f1a7e414612567e1ad7da7fb23d7",
+    "campaigns/diffraction_devices_plan.json": "8c58f03423704f155fa2838cfcc0df66afa0bf0f7dd4db90c197682cd973a3b7",
+    "campaigns/diffraction_devices_continuation_plan.json": "bbf32e104b989ada6616da5d6bb91661bf88c62e45ed78a8ab16c1799a5aaf6c",
+    "results/diffraction_devices/manifest.json": "5bc5e67565abd82ae33626aefd340a3bc0acd9a8b8b9b69eb6302d2143c75d41",
+    "results/diffraction_devices/scheduler_retirement.json": "0b3d8db14a3da8e8e4be2b402bc126a461a4e0c607e05fa84dfbaa61e0ec6b72",
+    "results/diffraction_devices/grating_r80.json": "dc5d8189e12afaf8458ac346a49869c73d74c8d249d948d2ed2c832320d36ca6"
+  },
+  "frozen_driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f"
+}

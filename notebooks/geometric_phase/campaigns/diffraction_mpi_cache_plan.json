@@ -1,0 +1,18 @@
+{
+  "purpose": "Isolated topology-aware MPI allocation probe;16 ranks use one physical core in each of the16 distinct L3 groups. The preceding eight-rank r80 case must have exited before launch.",
+  "driver": "campaigns/snapshots/diffraction_v3/fdtd_diffraction.py",
+  "timeout_seconds": 600,
+  "jobs": [
+    {
+      "tag": "grating_r60_mpi16",
+      "device": "grating",
+      "resolution": 60,
+      "frequency_width": 0.2,
+      "windows": [
+        40,
+        80
+      ],
+      "ranks": 16
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "started_utc": "2026-11-29T13:26:06.958026+00:00",
+  "command": [
+    "/home/mengren/anaconda3/bin/conda",
+    "create",
+    "--yes",
+    "--json",
+    "--override-channels",
+    "--strict-channel-priority",
+    "-c",
+    "conda-forge",
+    "-p",
+    "/home/mengren/anaconda3/envs/photonics-meep-mpi",
+    "python=3.12.16",
+    "numpy=2.5.5",
+    "pymeep=1.35.1=mpi_mpich_py312*",
+    "mpi4py",
+    "mpich",
+    "h5py=*=mpi_mpich_*"
+  ],
+  "cpu_affinity": [
+    32,
+    36,
+    40,
+    44
+  ],
+  "timeout_seconds": 600,
+  "official_sources": [
+    "https://meep.readthedocs.io/en/stable/Installation/",
+    "https://meep.readthedocs.io/en/stable/Parallel_Meep/",
+    "https://anaconda.org/channels/conda-forge/packages/pymeep/files"
+  ]
+}

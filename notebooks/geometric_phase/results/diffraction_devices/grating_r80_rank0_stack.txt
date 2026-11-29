@@ -1,0 +1,36 @@
+[New LWP 2414381]
+[New LWP 2414369]
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/usr/lib/x86_64-linux-gnu/libthread_db.so.1".
+0x00007e3130d4dc44 in meep::fields::step_boundaries(meep::field_type) () from /home/mengren/anaconda3/envs/photonics-meep-mpi/lib/python3.12/site-packages/meep/../../../libmeep.so.39
+
+Thread 3 (Thread 0x7e31151ff6c0 (LWP 2414369) "cuda00003c00011"):
+#0  __syscall_cancel_arch () at ../sysdeps/unix/sysv/linux/x86_64/syscall_cancel.S:56
+#1  0x00007e31324a035c in __internal_syscall_cancel (a1=<optimized out>, a2=<optimized out>, a3=<optimized out>, a4=0, a5=0, a6=0, nr=7) at ./nptl/cancellation.c:49
+#2  __syscall_cancel (a1=<optimized out>, a2=<optimized out>, a3=<optimized out>, a4=a4@entry=0, a5=a5@entry=0, a6=a6@entry=0, nr=7) at ./nptl/cancellation.c:75
+#3  0x00007e3132527bce in __GI___poll (fds=<optimized out>, nfds=<optimized out>, timeout=<optimized out>) at ../sysdeps/unix/sysv/linux/poll.c:29
+#4  0x00007e3116703957 in ?? () from /usr/lib/x86_64-linux-gnu/libcuda.so.1
+#5  0x00007e31167df265 in ?? () from /usr/lib/x86_64-linux-gnu/libcuda.so.1
+#6  0x00007e31166ee3f3 in ?? () from /usr/lib/x86_64-linux-gnu/libcuda.so.1
+#7  0x00007e31324a3dba in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:454
+
+Thread 2 (Thread 0x7e3108dde6c0 (LWP 2414381) "async"):
+#0  __syscall_cancel_arch () at ../sysdeps/unix/sysv/linux/x86_64/syscall_cancel.S:56
+#1  0x00007e31324a035c in __internal_syscall_cancel (a1=<optimized out>, a2=138749067254928, a3=<optimized out>, a4=<optimized out>, a5=0, a6=0, nr=232) at ./nptl/cancellation.c:49
+#2  __syscall_cancel (a1=<optimized out>, a2=a2@entry=138749067254928, a3=<optimized out>, a4=<optimized out>, a5=a5@entry=0, a6=a6@entry=0, nr=232) at ./nptl/cancellation.c:75
+#3  0x00007e3132537875 in epoll_wait (epfd=<optimized out>, events=events@entry=0x7e3108dddc90, maxevents=<optimized out>, timeout=<optimized out>) at ../sysdeps/unix/sysv/linux/epoll_wait.c:30
+#4  0x00007e313112754e in ucs_event_set_wait (event_set=<optimized out>, num_events=num_events@entry=0x7e3108ddddec, timeout_ms=<optimized out>, event_set_handler=event_set_handler@entry=0x7e313110acc0 <ucs_async_thread_ev_handler>, arg=arg@entry=0x7e3108ddddf0) at sys/event_set.c:198
+#5  0x00007e313110b3f0 in ucs_async_thread_func (arg=0x640aa0a59ee0) at async/thread.c:131
+#6  0x00007e31324a3dba in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:454
+#7  0x00007e313253758c in __GI___clone3 () at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:78
+
+Thread 1 (Thread 0x7e31326b3780 (LWP 2414357) "python"):
+#0  0x00007e3130d4dc44 in meep::fields::step_boundaries(meep::field_type) () from /home/mengren/anaconda3/envs/photonics-meep-mpi/lib/python3.12/site-packages/meep/../../../libmeep.so.39
+#1  0x00007e3130d4e142 in meep::fields::step() () from /home/mengren/anaconda3/envs/photonics-meep-mpi/lib/python3.12/site-packages/meep/../../../libmeep.so.39
+#2  0x00007e3130eb2f64 in _wrap_fields_step () from /home/mengren/anaconda3/envs/photonics-meep-mpi/lib/python3.12/site-packages/meep/_meep.so
+#3  0x0000640a8190d739 in cfunction_call (func=0x7e31318d5e90, args=<optimized out>, kwargs=<optimized out>) at /usr/local/src/conda/python-split-3.12.16/Objects/methodobject.c:548
+#4  0x0000640a818e3c4b in _PyObject_MakeTpCall (tstate=0x640a81d835f0 <_PyRuntime+458992>, callable=0x7e31318d5e90, args=<optimized out>, nargs=<optimized out>, keywords=<optimized out>) at /usr/local/src/conda/python-split-3.12.16/Objects/call.c:240
+#5  0x0000640a818ee281 in _PyEval_EvalFrameDefault (tstate=<optimized out>, frame=<optimized out>, throwflag=<optimized out>) at Python/bytecodes.c:2715
+#6  0x0000640a819a8cc9 in PyEval_EvalCode (co=co@entry=0x640a9f17d430, globals=globals@entry=0x7e3131c871c0, locals=locals@entry=0x7e3131c871c0) at /usr/local/src/conda/python-split-3.12.16/Python/ceval.c:580
+#7  0x0000640a819c85c9 in builtin_exec_impl (module=<optimized out>, source=0x640a9f17d430, globals=0x7e3131c871c0, locals=0x7e3131c871c0, closure=<optimized out>) at /usr/local/src/conda/python-split-3.12.16/Python/bltinmodule.c:1093
+[Inferior 1 (process 2414357) detached]

@@ -1,0 +1,210 @@
+{
+  "status": "complete",
+  "plan": {
+    "purpose": "Preserved coarse device pilots and targeted grating temporal/source controls",
+    "driver": "campaigns/snapshots/diffraction_v2/fdtd_diffraction.py",
+    "timeout_seconds": 2400,
+    "targets": {
+      "max_complex_amplitude_error": 0.002,
+      "phase_error_rad": 0.01,
+      "phase_minimum_power": 0.001,
+      "boundary_time_change": 0.0002
+    },
+    "jobs": [
+      {
+        "tag": "forward_r20",
+        "device": "forward",
+        "resolution": 20,
+        "windows": [
+          40
+        ]
+      },
+      {
+        "tag": "reverse_r20",
+        "device": "reverse",
+        "resolution": 20,
+        "windows": [
+          40
+        ]
+      },
+      {
+        "tag": "aligned_r20",
+        "device": "aligned",
+        "resolution": 20,
+        "windows": [
+          40
+        ]
+      },
+      {
+        "tag": "grating_r40_long",
+        "device": "grating",
+        "resolution": 40,
+        "windows": [
+          40,
+          80,
+          160
+        ]
+      },
+      {
+        "tag": "grating_r40_narrow",
+        "device": "grating",
+        "resolution": 40,
+        "frequency_width": 0.2,
+        "windows": [
+          40,
+          80
+        ]
+      }
+    ]
+  },
+  "source_sha256": "c06cb02b2d8cea248db05f6e4bb9c27acf0327b3610174680741e5ddc47998bc",
+  "plan_sha256": "256984de6de0e7ea5fed2e562a9626ce717c15380b8b5c836c39dcfb3cd2d7e5",
+  "runner_sha256": "0da16fda924d2e43e676a47856aff34a8a6222957139779bddbaa9b866608cfd",
+  "started_utc": "2026-11-29T13:25:47.889940+00:00",
+  "cpus": [
+    8,
+    12
+  ],
+  "environment": {
+    "python": "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+    "blas_threads": 1,
+    "load_average": [
+      1.76953125,
+      1.9736328125,
+      1.7060546875
+    ]
+  },
+  "completed": [
+    {
+      "tag": "forward_r20",
+      "command": [
+        "taskset",
+        "-c",
+        "8",
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v2/fdtd_diffraction.py",
+        "--device",
+        "forward",
+        "--resolution",
+        "20",
+        "--windows",
+        "40",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/diffraction_extension/forward_r20.json"
+      ],
+      "cpu": 8,
+      "started_utc": "2026-11-29T13:25:47.890981+00:00",
+      "returncode": 0,
+      "output_sha256": "d43d226cd0dd94f987360c9b07d7ca321fee736e56869e0334a27edf6e1a7c04",
+      "source_verified": true,
+      "wall_seconds": 3.7215895219706
+    },
+    {
+      "tag": "reverse_r20",
+      "command": [
+        "taskset",
+        "-c",
+        "12",
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v2/fdtd_diffraction.py",
+        "--device",
+        "reverse",
+        "--resolution",
+        "20",
+        "--windows",
+        "40",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/diffraction_extension/reverse_r20.json"
+      ],
+      "cpu": 12,
+      "started_utc": "2026-11-29T13:25:47.891374+00:00",
+      "returncode": 0,
+      "output_sha256": "6ba1c8ce34df5e57783fdf3cd111157cb0261e05e63e9fc67cb0ae398c07cefc",
+      "source_verified": true,
+      "wall_seconds": 3.820704602985643
+    },
+    {
+      "tag": "aligned_r20",
+      "command": [
+        "taskset",
+        "-c",
+        "8",
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v2/fdtd_diffraction.py",
+        "--device",
+        "aligned",
+        "--resolution",
+        "20",
+        "--windows",
+        "40",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/diffraction_extension/aligned_r20.json"
+      ],
+      "cpu": 8,
+      "started_utc": "2026-11-29T13:25:51.613262+00:00",
+      "returncode": 0,
+      "output_sha256": "86b8788d3d39721a4a8682efff8063ae5a2b73bcfcf11476214f2e1420e10bcb",
+      "source_verified": true,
+      "wall_seconds": 3.520523553015664
+    },
+    {
+      "tag": "grating_r40_narrow",
+      "command": [
+        "taskset",
+        "-c",
+        "8",
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v2/fdtd_diffraction.py",
+        "--device",
+        "grating",
+        "--resolution",
+        "40",
+        "--frequency-width",
+        "0.2",
+        "--windows",
+        "40",
+        "80",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/diffraction_extension/grating_r40_narrow.json"
+      ],
+      "cpu": 8,
+      "started_utc": "2026-11-29T13:25:55.134502+00:00",
+      "returncode": 0,
+      "output_sha256": "40f2621515117fffc6374ac4b0e73f9881bf13b8a0e6d2643563086c23c00507",
+      "source_verified": true,
+      "wall_seconds": 175.35775483504403
+    },
+    {
+      "tag": "grating_r40_long",
+      "command": [
+        "taskset",
+        "-c",
+        "12",
+        "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v2/fdtd_diffraction.py",
+        "--device",
+        "grating",
+        "--resolution",
+        "40",
+        "--windows",
+        "40",
+        "80",
+        "160",
+        "--output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/diffraction_extension/grating_r40_long.json"
+      ],
+      "cpu": 12,
+      "started_utc": "2026-11-29T13:25:51.712352+00:00",
+      "returncode": 0,
+      "output_sha256": "7b91ba416917a0ab814354eb2503d1185bd14e5c767620d6a9312f2941464d37",
+      "source_verified": true,
+      "wall_seconds": 224.33612185006496
+    }
+  ],
+  "finished_utc": "2026-11-29T13:29:36.049355+00:00"
+}

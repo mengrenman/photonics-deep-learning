@@ -1,0 +1,11 @@
+{
+  "held_utc": "2026-11-29T13:59:51.086294+00:00",
+  "owned_runner_pid": 2412774,
+  "active_owned_mpi_pid": 2414355,
+  "action": "SIGSTOP only the owned dispatch runner; current MPI job continues. No other process signaled.",
+  "reason": "Hold the next dispatch for an isolated topology-aware16-rank allocation probe after this case finishes.",
+  "runner_command": "/home/mengren/anaconda3/envs/photonics-dl/bin/python -B campaigns/run_diffraction_mpi.py --plan campaigns/diffraction_devices_plan.json --output-dir results/diffraction_devices --environment /home/mengren/anaconda3/envs/photonics-meep-mpi ",
+  "active_command": "/home/mengren/anaconda3/envs/photonics-meep-mpi/bin/mpiexec -launcher fork -n 8 -bind-to user:0,4,8,12,16,20,24,28 /home/mengren/anaconda3/envs/photonics-meep-mpi/bin/python -B -m mpi4py /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/snapshots/diffraction_v3/fdtd_diffraction.py --device grating --resolution 80 --frequency-width 0.2 --windows 40 80 --output /home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/diffraction_devices/grating_r80.json ",
+  "active_job_deadline_utc": "2026-11-29T14:08:25Z",
+  "deadline_action": "Resume original runner by its30-minute deadline if job has not finished, so its existing owned-group timeout remains effective."
+}

@@ -1,0 +1,27 @@
+{
+  "started_utc": "2026-11-29T15:26:49.322153+00:00",
+  "command": [
+    "/home/mengren/anaconda3/envs/photonics-dl/bin/python",
+    "-B",
+    "-m",
+    "pytest",
+    "--noconftest",
+    "-q",
+    "tests/test_notebook_toc.py"
+  ],
+  "elapsed_seconds": 0.253572704968974,
+  "returncode": 0,
+  "stdout": "..                                                                       [100%]\n2 passed in 0.08s\n",
+  "stderr": "",
+  "cpu_affinity": [
+    63
+  ],
+  "input_sha256": {
+    "scripts/notebook_toc.py": "5c5bbf1c398411fa36ffc540ab10b3515c6df4fff5cbcebcf6903a6565ed7b6b",
+    "tests/test_notebook_toc.py": "08cd9dfe8c62cb66a11e20c01d6a5ce3ae21eebdf504692cb4684843c96d14e3",
+    "README.md": "606785deec7903b43d1cfbec190dfefe756b0a8c2f6f8d4c3408ad96295a3df8",
+    "notebooks/README.md": "7f6ccad073be4a80f12a270fcd9d5d0755e0cb2b1275210aea1657bb1c974f71",
+    "notebooks/geometric_phase/README.md": "a3fdccca11e61c54631255c6f35053fcd0dd56a6229eb1a71fd6ceea162d5257"
+  },
+  "scope": "Notebook navigation generation and local README link resolution. No simulations or testbed changes."
+}

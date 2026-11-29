@@ -1,0 +1,794 @@
+{
+  "passed": true,
+  "absolute_tolerance": 2e-12,
+  "compared_utc": "2026-11-29T13:47:16.481911+00:00",
+  "serial": "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/diffraction_devices/grating_r60.json",
+  "parallel": "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/diffraction_mpi_large/grating_r60_mpi32.json",
+  "settings_checks": {
+    "device": true,
+    "settings": true,
+    "recording_windows": true,
+    "orders": true,
+    "field_slices_captured": true
+  },
+  "checkpoints": [
+    {
+      "after_sources": 40.0,
+      "maximum_absolute_errors": {
+        "reflection": 0.0,
+        "transmission": 0.0,
+        "coefficients": 0.0,
+        "reference_fields": 0.0,
+        "reference_flux": 0.0,
+        "device_net_flux": 1.3766765505351941e-14,
+        "reflected_power_per_input": 0.0,
+        "transmitted_power_per_input": 0.0,
+        "flux_reflected_power_per_input": 7.216449660063518e-15,
+        "flux_transmitted_power_per_input": 4.884981308350689e-15,
+        "max_flux_amplitude_difference": 4.884981308350689e-15,
+        "lossless_matrix_defect": 0.0
+      },
+      "time_records_equal": true,
+      "passed": true
+    },
+    {
+      "after_sources": 80.0,
+      "maximum_absolute_errors": {
+        "reflection": 0.0,
+        "transmission": 0.0,
+        "coefficients": 0.0,
+        "reference_fields": 0.0,
+        "reference_flux": 0.0,
+        "device_net_flux": 6.8833827526759706e-15,
+        "reflected_power_per_input": 0.0,
+        "transmitted_power_per_input": 0.0,
+        "flux_reflected_power_per_input": 3.6637359812630166e-15,
+        "flux_transmitted_power_per_input": 1.887379141862766e-15,
+        "max_flux_amplitude_difference": 1.887379141862766e-15,
+        "lossless_matrix_defect": 0.0
+      },
+      "time_records_equal": true,
+      "passed": true
+    }
+  ],
+  "raw_arrays": {
+    "input0_back_window40_fields": {
+      "shape": [
+        134,
+        34,
+        4
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_back_window40_w": {
+      "shape": [
+        134,
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_back_window40_x": {
+      "shape": [
+        134
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_back_window40_y": {
+      "shape": [
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_back_window40_z": {
+      "shape": [
+        1
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_back_window80_fields": {
+      "shape": [
+        134,
+        34,
+        4
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_back_window80_w": {
+      "shape": [
+        134,
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_back_window80_x": {
+      "shape": [
+        134
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_back_window80_y": {
+      "shape": [
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_back_window80_z": {
+      "shape": [
+        1
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_front_window40_fields": {
+      "shape": [
+        134,
+        34,
+        4
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_front_window40_w": {
+      "shape": [
+        134,
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_front_window40_x": {
+      "shape": [
+        134
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_front_window40_y": {
+      "shape": [
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_front_window40_z": {
+      "shape": [
+        1
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_front_window80_fields": {
+      "shape": [
+        134,
+        34,
+        4
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_front_window80_w": {
+      "shape": [
+        134,
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_front_window80_x": {
+      "shape": [
+        134
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_front_window80_y": {
+      "shape": [
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input0_front_window80_z": {
+      "shape": [
+        1
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_back_window40_fields": {
+      "shape": [
+        134,
+        34,
+        4
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_back_window40_w": {
+      "shape": [
+        134,
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_back_window40_x": {
+      "shape": [
+        134
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_back_window40_y": {
+      "shape": [
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_back_window40_z": {
+      "shape": [
+        1
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_back_window80_fields": {
+      "shape": [
+        134,
+        34,
+        4
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_back_window80_w": {
+      "shape": [
+        134,
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_back_window80_x": {
+      "shape": [
+        134
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_back_window80_y": {
+      "shape": [
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_back_window80_z": {
+      "shape": [
+        1
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_front_window40_fields": {
+      "shape": [
+        134,
+        34,
+        4
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_front_window40_w": {
+      "shape": [
+        134,
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_front_window40_x": {
+      "shape": [
+        134
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_front_window40_y": {
+      "shape": [
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_front_window40_z": {
+      "shape": [
+        1
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_front_window80_fields": {
+      "shape": [
+        134,
+        34,
+        4
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_front_window80_w": {
+      "shape": [
+        134,
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_front_window80_x": {
+      "shape": [
+        134
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_front_window80_y": {
+      "shape": [
+        34
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    "input1_front_window80_z": {
+      "shape": [
+        1
+      ],
+      "dtype_equal": true,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    }
+  },
+  "maxima": {
+    "complex_scattering": 0.0,
+    "fourier_coefficients": 0.0,
+    "raw_fields": 0.0,
+    "raw_coordinates_and_weights": 0.0,
+    "native_flux": 1.3766765505351941e-14
+  },
+  "input_sha256": {
+    "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/diffraction_devices/grating_r60.json": "53620681fc8dd240b3eb398415a90db602d51715eb95de23a3976016f77256f6",
+    "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/diffraction_mpi_large/grating_r60_mpi32.json": "ba82c3ccd7e0d376eba2742b1064927acc19fb5960fc2ff0f277d45d88c4dd68",
+    "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/diffraction_devices/grating_r60.npz": "414a1ec5b2ea266ee011bf0adcdcc4552821c49081de68fdd488e39deeb3dc9a",
+    "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/diffraction_mpi_large/grating_r60_mpi32.npz": "414a1ec5b2ea266ee011bf0adcdcc4552821c49081de68fdd488e39deeb3dc9a"
+  },
+  "source_sha256": "26f55586c33db474a26a777b1805cf3b47fb41b6502e0f0384023ce58f4aa124",
+  "command": [
+    "campaigns/validate_diffraction_mpi.py",
+    "--serial",
+    "results/diffraction_devices/grating_r60.json",
+    "--parallel",
+    "results/diffraction_mpi_large/grating_r60_mpi32.json",
+    "--output",
+    "results/diffraction_mpi_large/equivalence.json"
+  ],
+  "serial_provenance": {
+    "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+    "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0",
+    "source_hash_capture": "module import before simulation",
+    "meep": "1.35.1",
+    "single_precision": false,
+    "python": "3.12.16",
+    "numpy": "2.5.5",
+    "cpu_affinity": [
+      0
+    ],
+    "engine": "Meep C++ FDTD",
+    "process_count": 8,
+    "time_convention": "exp(-i omega t)",
+    "exterior": "vacuum",
+    "output_basis": "right-handed p,s for each propagation direction",
+    "input_basis": "normal-incidence laboratory Ex,Ey",
+    "normalization": "sqrt(kz/k0) times outgoing unit-vector electric amplitude / incident electric amplitude",
+    "phase_reference": "physical bounding faces; transmission uses matched empty exit field",
+    "flux_diagnostic": "front net flux minus matched incident flux; no Fourier-flux-field subtraction",
+    "scope": "periodic x/y, PML z; all propagating normal-incidence vacuum orders; scalar lossless blocks"
+  },
+  "parallel_provenance": {
+    "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+    "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0",
+    "source_hash_capture": "module import before simulation",
+    "meep": "1.35.1",
+    "single_precision": false,
+    "python": "3.12.16",
+    "numpy": "2.5.5",
+    "cpu_affinity": [
+      32
+    ],
+    "engine": "Meep C++ FDTD",
+    "process_count": 32,
+    "time_convention": "exp(-i omega t)",
+    "exterior": "vacuum",
+    "output_basis": "right-handed p,s for each propagation direction",
+    "input_basis": "normal-incidence laboratory Ex,Ey",
+    "normalization": "sqrt(kz/k0) times outgoing unit-vector electric amplitude / incident electric amplitude",
+    "phase_reference": "physical bounding faces; transmission uses matched empty exit field",
+    "flux_diagnostic": "front net flux minus matched incident flux; no Fourier-flux-field subtraction",
+    "scope": "periodic x/y, PML z; all propagating normal-incidence vacuum orders; scalar lossless blocks"
+  },
+  "mpi_ranks": [
+    {
+      "rank": 0,
+      "pid": 2414918,
+      "cpu_affinity": [
+        32
+      ],
+      "peak_process_rss_bytes": 212381696,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 1,
+      "pid": 2414919,
+      "cpu_affinity": [
+        33
+      ],
+      "peak_process_rss_bytes": 212029440,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 2,
+      "pid": 2414920,
+      "cpu_affinity": [
+        34
+      ],
+      "peak_process_rss_bytes": 213135360,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 3,
+      "pid": 2414921,
+      "cpu_affinity": [
+        35
+      ],
+      "peak_process_rss_bytes": 212516864,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 4,
+      "pid": 2414922,
+      "cpu_affinity": [
+        36
+      ],
+      "peak_process_rss_bytes": 210038784,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 5,
+      "pid": 2414923,
+      "cpu_affinity": [
+        37
+      ],
+      "peak_process_rss_bytes": 210186240,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 6,
+      "pid": 2414924,
+      "cpu_affinity": [
+        38
+      ],
+      "peak_process_rss_bytes": 210247680,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 7,
+      "pid": 2414925,
+      "cpu_affinity": [
+        39
+      ],
+      "peak_process_rss_bytes": 212013056,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 8,
+      "pid": 2414926,
+      "cpu_affinity": [
+        40
+      ],
+      "peak_process_rss_bytes": 212561920,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 9,
+      "pid": 2414927,
+      "cpu_affinity": [
+        41
+      ],
+      "peak_process_rss_bytes": 212533248,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 10,
+      "pid": 2414928,
+      "cpu_affinity": [
+        42
+      ],
+      "peak_process_rss_bytes": 211709952,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 11,
+      "pid": 2414929,
+      "cpu_affinity": [
+        43
+      ],
+      "peak_process_rss_bytes": 212398080,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 12,
+      "pid": 2414930,
+      "cpu_affinity": [
+        44
+      ],
+      "peak_process_rss_bytes": 210640896,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 13,
+      "pid": 2414931,
+      "cpu_affinity": [
+        45
+      ],
+      "peak_process_rss_bytes": 211361792,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 14,
+      "pid": 2414932,
+      "cpu_affinity": [
+        46
+      ],
+      "peak_process_rss_bytes": 210337792,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 15,
+      "pid": 2414933,
+      "cpu_affinity": [
+        47
+      ],
+      "peak_process_rss_bytes": 210354176,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 16,
+      "pid": 2414934,
+      "cpu_affinity": [
+        48
+      ],
+      "peak_process_rss_bytes": 210407424,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 17,
+      "pid": 2414935,
+      "cpu_affinity": [
+        49
+      ],
+      "peak_process_rss_bytes": 210833408,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 18,
+      "pid": 2414936,
+      "cpu_affinity": [
+        50
+      ],
+      "peak_process_rss_bytes": 211730432,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 19,
+      "pid": 2414937,
+      "cpu_affinity": [
+        51
+      ],
+      "peak_process_rss_bytes": 210939904,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 20,
+      "pid": 2414938,
+      "cpu_affinity": [
+        52
+      ],
+      "peak_process_rss_bytes": 212758528,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 21,
+      "pid": 2414939,
+      "cpu_affinity": [
+        53
+      ],
+      "peak_process_rss_bytes": 212246528,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 22,
+      "pid": 2414940,
+      "cpu_affinity": [
+        54
+      ],
+      "peak_process_rss_bytes": 212791296,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 23,
+      "pid": 2414941,
+      "cpu_affinity": [
+        55
+      ],
+      "peak_process_rss_bytes": 213020672,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 24,
+      "pid": 2414942,
+      "cpu_affinity": [
+        56
+      ],
+      "peak_process_rss_bytes": 212262912,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 25,
+      "pid": 2414943,
+      "cpu_affinity": [
+        57
+      ],
+      "peak_process_rss_bytes": 210812928,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 26,
+      "pid": 2414944,
+      "cpu_affinity": [
+        58
+      ],
+      "peak_process_rss_bytes": 210591744,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 27,
+      "pid": 2414945,
+      "cpu_affinity": [
+        59
+      ],
+      "peak_process_rss_bytes": 217989120,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 28,
+      "pid": 2414946,
+      "cpu_affinity": [
+        60
+      ],
+      "peak_process_rss_bytes": 213360640,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 29,
+      "pid": 2414947,
+      "cpu_affinity": [
+        61
+      ],
+      "peak_process_rss_bytes": 211775488,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 30,
+      "pid": 2414948,
+      "cpu_affinity": [
+        62
+      ],
+      "peak_process_rss_bytes": 212557824,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    },
+    {
+      "rank": 31,
+      "pid": 2414949,
+      "cpu_affinity": [
+        63
+      ],
+      "peak_process_rss_bytes": 211693568,
+      "driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0"
+    }
+  ],
+  "artifact_hashes_verified": [
+    true,
+    true
+  ],
+  "scope": "Saved-result numerical comparison. No new simulation. Vacuum equivalence does not establish patterned-device convergence or parallel speedup."
+}

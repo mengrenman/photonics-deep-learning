@@ -1,0 +1,439 @@
+{
+  "resolution": 80,
+  "device": {
+    "name": "aligned",
+    "period": [
+      2.2,
+      0.55
+    ],
+    "height": 0.43,
+    "blocks": [
+      {
+        "size": [
+          0.28,
+          0.18,
+          0.43
+        ],
+        "center": [
+          -0.8250000000000001,
+          0.0,
+          0.0
+        ],
+        "angle_deg": 0.0,
+        "epsilon": 6.25
+      },
+      {
+        "size": [
+          0.28,
+          0.18,
+          0.43
+        ],
+        "center": [
+          -0.275,
+          0.0,
+          0.0
+        ],
+        "angle_deg": 0.0,
+        "epsilon": 6.25
+      },
+      {
+        "size": [
+          0.28,
+          0.18,
+          0.43
+        ],
+        "center": [
+          0.275,
+          0.0,
+          0.0
+        ],
+        "angle_deg": 0.0,
+        "epsilon": 6.25
+      },
+      {
+        "size": [
+          0.28,
+          0.18,
+          0.43
+        ],
+        "center": [
+          0.8250000000000001,
+          0.0,
+          0.0
+        ],
+        "angle_deg": 0.0,
+        "epsilon": 6.25
+      }
+    ]
+  },
+  "settings": {
+    "resolution": 80,
+    "wavelength": 1.0,
+    "pml": 1.0,
+    "gap": 0.6,
+    "padding": 0.4,
+    "courant": 0.5,
+    "frequency_width": 0.2
+  },
+  "input_kind": "Frozen driver and saved continuation plan supply this not-yet-completed case",
+  "input_sha256": {
+    "campaigns/diffraction_devices_continuation_plan.json": "bbf32e104b989ada6616da5d6bb91661bf88c62e45ed78a8ab16c1799a5aaf6c"
+  },
+  "nominal_cell": [
+    2.2,
+    0.55,
+    4.4375
+  ],
+  "source_z": -1.015,
+  "planned_monitor_z": [
+    -0.815,
+    0.815
+  ],
+  "grid_origin_integer": [
+    -176,
+    -44,
+    -354
+  ],
+  "grid_origin_physical": [
+    -1.1,
+    -0.275,
+    -2.2125
+  ],
+  "pitch": 0.55,
+  "pitch_cells": 44,
+  "physical_coordinate_formula": "integer_coordinate/(2*resolution)",
+  "sampled_tensor": "All nine native electric inverse-permittivity entries: Ex/Ey/Ez rows and x/y/z columns; each row at its own Yee locations.",
+  "sampled_planes": "Full xy period without duplicated endpoints; nearest central z plane and three native planes around each slab face, separately for each E row.",
+  "periodic_comparison": "Cyclic shift by exactly one pitch along x, at fixed integer y/z and unchanged row staggering.",
+  "rows": [
+    {
+      "electric_row": "ex",
+      "sample_shape": [
+        176,
+        44,
+        7,
+        3
+      ],
+      "integer_yee_shift": [
+        1,
+        0,
+        0
+      ],
+      "physical_yee_shift": [
+        0.00625,
+        0.0,
+        0.0
+      ],
+      "physical_z_planes": [
+        -0.225,
+        -0.2125,
+        -0.2,
+        0.0,
+        0.2,
+        0.2125,
+        0.225
+      ],
+      "mapping": {
+        "integer_first": [
+          -175,
+          -44,
+          -36
+        ],
+        "physical_first_from_grid_volume": [
+          -1.09375,
+          -0.275,
+          -0.225
+        ],
+        "integer_period_shift": 88,
+        "physical_period_shift_from_grid_volume": [
+          0.5499999999999999,
+          0.0,
+          0.0
+        ],
+        "max_coordinate_mapping_error": 0.0,
+        "max_translation_mapping_error": 1.1102230246251565e-16,
+        "integer_vs_physical_point_api_errors": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "tensor_columns": [
+        {
+          "direction": "x",
+          "max_absolute_difference": 1.099120794378905e-14,
+          "rms_difference": 5.768805286402674e-16,
+          "entries_above_1e_minus_12": 0,
+          "exactly_unequal_entries": 1040,
+          "maximum_imaginary_part": 0.0
+        },
+        {
+          "direction": "y",
+          "max_absolute_difference": 0.0,
+          "rms_difference": 0.0,
+          "entries_above_1e_minus_12": 0,
+          "exactly_unequal_entries": 0,
+          "maximum_imaginary_part": 0.0
+        },
+        {
+          "direction": "z",
+          "max_absolute_difference": 0.0,
+          "rms_difference": 0.0,
+          "entries_above_1e_minus_12": 0,
+          "exactly_unequal_entries": 0,
+          "maximum_imaginary_part": 0.0
+        }
+      ],
+      "worst_discrepancies": []
+    },
+    {
+      "electric_row": "ey",
+      "sample_shape": [
+        176,
+        44,
+        7,
+        3
+      ],
+      "integer_yee_shift": [
+        0,
+        1,
+        0
+      ],
+      "physical_yee_shift": [
+        0.0,
+        0.00625,
+        0.0
+      ],
+      "physical_z_planes": [
+        -0.225,
+        -0.2125,
+        -0.2,
+        0.0,
+        0.2,
+        0.2125,
+        0.225
+      ],
+      "mapping": {
+        "integer_first": [
+          -176,
+          -43,
+          -36
+        ],
+        "physical_first_from_grid_volume": [
+          -1.1,
+          -0.26875,
+          -0.225
+        ],
+        "integer_period_shift": 88,
+        "physical_period_shift_from_grid_volume": [
+          0.55,
+          0.0,
+          0.0
+        ],
+        "max_coordinate_mapping_error": 0.0,
+        "max_translation_mapping_error": 0.0,
+        "integer_vs_physical_point_api_errors": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "tensor_columns": [
+        {
+          "direction": "x",
+          "max_absolute_difference": 0.0,
+          "rms_difference": 0.0,
+          "entries_above_1e_minus_12": 0,
+          "exactly_unequal_entries": 0,
+          "maximum_imaginary_part": 0.0
+        },
+        {
+          "direction": "y",
+          "max_absolute_difference": 1.0,
+          "rms_difference": 0.10660035817780522,
+          "entries_above_1e_minus_12": 616,
+          "exactly_unequal_entries": 1816,
+          "maximum_imaginary_part": 0.0
+        },
+        {
+          "direction": "z",
+          "max_absolute_difference": 0.0,
+          "rms_difference": 0.0,
+          "entries_above_1e_minus_12": 0,
+          "exactly_unequal_entries": 0,
+          "maximum_imaginary_part": 0.0
+        }
+      ],
+      "worst_discrepancies": [
+        {
+          "direction": "y",
+          "integer_position": [
+            -176,
+            -43,
+            -36
+          ],
+          "physical_position": [
+            -1.1,
+            -0.26875,
+            -0.225
+          ],
+          "translated_integer_position": [
+            -88,
+            -43,
+            -36
+          ],
+          "original_inverse_epsilon": [
+            0.0,
+            0.0
+          ],
+          "translated_inverse_epsilon": [
+            1.0,
+            0.0
+          ],
+          "absolute_difference": 1.0
+        }
+      ]
+    },
+    {
+      "electric_row": "ez",
+      "sample_shape": [
+        176,
+        44,
+        7,
+        3
+      ],
+      "integer_yee_shift": [
+        0,
+        0,
+        1
+      ],
+      "physical_yee_shift": [
+        0.0,
+        0.0,
+        0.00625
+      ],
+      "physical_z_planes": [
+        -0.23125,
+        -0.21875,
+        -0.20625,
+        -0.00625,
+        0.20625,
+        0.21875,
+        0.23125
+      ],
+      "mapping": {
+        "integer_first": [
+          -176,
+          -44,
+          -37
+        ],
+        "physical_first_from_grid_volume": [
+          -1.1,
+          -0.275,
+          -0.23125
+        ],
+        "integer_period_shift": 88,
+        "physical_period_shift_from_grid_volume": [
+          0.55,
+          0.0,
+          0.0
+        ],
+        "max_coordinate_mapping_error": 0.0,
+        "max_translation_mapping_error": 0.0,
+        "integer_vs_physical_point_api_errors": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "tensor_columns": [
+        {
+          "direction": "x",
+          "max_absolute_difference": 0.0,
+          "rms_difference": 0.0,
+          "entries_above_1e_minus_12": 0,
+          "exactly_unequal_entries": 0,
+          "maximum_imaginary_part": 0.0
+        },
+        {
+          "direction": "y",
+          "max_absolute_difference": 0.0,
+          "rms_difference": 0.0,
+          "entries_above_1e_minus_12": 0,
+          "exactly_unequal_entries": 0,
+          "maximum_imaginary_part": 0.0
+        },
+        {
+          "direction": "z",
+          "max_absolute_difference": 1.0,
+          "rms_difference": 0.10538202835790572,
+          "entries_above_1e_minus_12": 602,
+          "exactly_unequal_entries": 1530,
+          "maximum_imaginary_part": 0.0
+        }
+      ],
+      "worst_discrepancies": [
+        {
+          "direction": "z",
+          "integer_position": [
+            -176,
+            -42,
+            -37
+          ],
+          "physical_position": [
+            -1.1,
+            -0.2625,
+            -0.23125
+          ],
+          "translated_integer_position": [
+            -88,
+            -42,
+            -37
+          ],
+          "original_inverse_epsilon": [
+            0.0,
+            0.0
+          ],
+          "translated_inverse_epsilon": [
+            1.0,
+            0.0
+          ],
+          "absolute_difference": 1.0
+        }
+      ]
+    }
+  ],
+  "max_absolute_difference": 1.0,
+  "diagonal_max_difference": 1.0,
+  "off_diagonal_max_difference": 0.0,
+  "max_coordinate_mapping_error": 1.1102230246251565e-16,
+  "time_steps": 0,
+  "simulation_time": 0.0,
+  "initialized_seconds": 5.406213195994496,
+  "elapsed_seconds": 6.669752149027772,
+  "artifact": {
+    "path": "r80.npz",
+    "sha256": "4c462b260a6d7e441cf7bda35484c99e437cbdbd4cb0178e86d1b66b0a992870"
+  },
+  "source_sha256": "ece9bcec69cc3a681e3e5fe99e2eb20ba1f9a722a1746d6dc3f94b813c78d842",
+  "frozen_driver_sha256": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+  "diffraction_sha256": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0",
+  "environment": {
+    "meep": "1.35.1",
+    "single_precision": false,
+    "numpy": "2.5.5",
+    "python": "3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]",
+    "executable": "/home/mengren/anaconda3/envs/photonics-meep/bin/python",
+    "cpu_affinity": [
+      63
+    ],
+    "address_space_limit_bytes": 2147483648,
+    "peak_process_rss_bytes": 380915712
+  },
+  "api_sources": {
+    "/home/mengren/anaconda3/envs/photonics-meep/lib/python3.12/site-packages/meep/__init__.py": "0d09825086fff57a7f3b824c04bf83f3376275c125b3b46a27a3586d7fdab7eb",
+    "/home/mengren/anaconda3/envs/photonics-meep/lib/python3.12/site-packages/meep/simulation.py": "740b379e6696c55274ecd59f81a4563b2d928510d285f9540e5068358f2ee534",
+    "/home/mengren/anaconda3/envs/photonics-meep/include/meep.hpp": "cab8adce61e9348d7e9b17a168c3dd653895e7a7cc0564ff32b65798d6ef15f1",
+    "/home/mengren/anaconda3/envs/photonics-meep/include/meep/vec.hpp": "8d600dbbd895cd324b5fc6da140686264d56f1eb71431dcc9757035ee429f8a9"
+  }
+}

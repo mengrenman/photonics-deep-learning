@@ -1,0 +1,3 @@
+# Preserve raw environment transcripts byte-for-byte, including trailing spaces.
+notebooks/geometric_phase/results/diffraction_mpi_environment/install.stderr.log -whitespace
+notebooks/geometric_phase/results/diffraction_mpi_environment/launcher_version.txt -whitespace

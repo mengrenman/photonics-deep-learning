@@ -1,0 +1,35 @@
+{
+  "exit_status": 0,
+  "stdout": "Using MPI version 4.1, 2 processes\n{\"passed\": true, \"ranks\": [{\"rank\": 0, \"world_size\": 2, \"meep_rank\": 0, \"meep_processors\": 2, \"master\": 1, \"cpu_affinity\": [32], \"meep\": \"1.35.1\", \"single_precision\": false, \"python\": \"3.12.16\", \"numpy\": \"2.5.5\", \"mpi4py\": \"4.1.2\", \"h5py\": \"3.16.0\", \"h5py_mpi\": true}, {\"rank\": 1, \"world_size\": 2, \"meep_rank\": 1, \"meep_processors\": 2, \"master\": 0, \"cpu_affinity\": [36], \"meep\": \"1.35.1\", \"single_precision\": false, \"python\": \"3.12.16\", \"numpy\": \"2.5.5\", \"mpi4py\": \"4.1.2\", \"h5py\": \"3.16.0\", \"h5py_mpi\": true}], \"mpi_library\": \"MPICH Version:      4.3.2\\nMPICH Release date: Mon Oct  6 11:14:20 AM CDT 2025\\nMPICH ABI:          17:2:5\\nMPICH Device:       ch4:ucx ofi\\nMPICH configure:    --prefix=/home/mengren/anaconda3/envs/photonics-meep-mpi --disable-doc --disable-dependency-tracking --enable-cxx --enable-fortran --enable-f08 --with-wrapper-dl-type=none --disable-static --with-device=ch4:ucx,ofi --with-ucx=/home/mengren/anaconda3/envs/photonics-meep-mpi --with-libfabric=/home/mengren/anaconda3/envs/photonics-meep-mpi --with-hwloc=/home/mengren/anaconda3/envs/photonics-meep-mpi --with-yaksa=embedded --with-pm=hydra:gforker\\nMPICH CC:           x86_64-conda-linux-gnu-cc -I/home/mengren/anaconda3/envs/photonics-meep-mpi/include -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /home/mengren/anaconda3/envs/photonics-meep-mpi/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/bld/rattler-build_mpich_1768958286/work=/usr/local/src/conda/mpich-4.3.2 -fdebug-prefix-map=/home/mengren/anaconda3/envs/photonics-meep-mpi=/usr/local/src/conda-prefix   -O2\\nMPICH CXX:          x86_64-conda-linux-gnu-c++ -I/home/mengren/anaconda3/envs/photonics-meep-mpi/include -fvisibility-inlines-hidden -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /home/mengren/anaconda3/envs/photonics-meep-mpi/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/bld/rattler-build_mpich_1768958286/work=/usr/local/src/conda/mpich-4.3.2 -fdebug-prefix-map=/home/mengren/anaconda3/envs/photonics-meep-mpi=/usr/local/src/conda-prefix -O2\\nMPICH F77:          x86_64-conda-linux-gnu-gfortran -I/home/mengren/anaconda3/envs/photonics-meep-mpi/include -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /home/mengren/anaconda3/envs/photonics-meep-mpi/include -I/home/conda/feedstock_root/build_artifacts/bld/rattler-build_mpich_1768958286/build_env/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/bld/rattler-build_mpich_1768958286/work=/usr/local/src/conda/mpich-4.3.2 -fdebug-prefix-map=/home/mengren/anaconda3/envs/photonics-meep-mpi=/usr/local/src/conda-prefix -O2\\nMPICH FC:           x86_64-conda-linux-gnu-gfortran -I/home/mengren/anaconda3/envs/photonics-meep-mpi/include -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /home/mengren/anaconda3/envs/photonics-meep-mpi/include -I/home/conda/feedstock_root/build_artifacts/bld/rattler-build_mpich_1768958286/build_env/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/bld/rattler-build_mpich_1768958286/work=/usr/local/src/conda/mpich-4.3.2 -fdebug-prefix-map=/home/mengren/anaconda3/envs/photonics-meep-mpi=/usr/local/src/conda-prefix -O2\\nMPICH features:     threadcomm\\n\", \"source_sha256\": \"ff838892fcd31760c9fa87661c06c71bd52b12ec2de712b8d7ee73ff7917223d\", \"scope\": \"Import and rank/binding check only; no grids or time stepping.\"}\n\nElapsed run time = 0.0278 s\n",
+  "stderr": "",
+  "command": [
+    "/home/mengren/anaconda3/envs/photonics-meep-mpi/bin/mpiexec",
+    "-launcher",
+    "fork",
+    "-n",
+    "2",
+    "-bind-to",
+    "user:32,36",
+    "/home/mengren/anaconda3/envs/photonics-meep-mpi/bin/python",
+    "-m",
+    "mpi4py",
+    "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/diffraction_mpi_environment/mpi_import_check.py",
+    "--output",
+    "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/diffraction_mpi_environment/two_rank_check.json"
+  ],
+  "elapsed_seconds": 2.011836968944408,
+  "cpu_affinity": [
+    32,
+    36,
+    40,
+    44
+  ],
+  "started_utc": "2026-11-29T13:28:10.721067+00:00",
+  "environment": {
+    "PYTHONPATH": "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/src",
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1"
+  }
+}

@@ -34,12 +34,13 @@ The Landau-Lifshitz single-tensor description, the nonlocal permittivity of a la
 
 #### [Geometric phase in polarization optics](geometric_phase/README.md)
 
-Polarization loops, parallel transport, and curvature; rotated wave plates and conversion efficiency; ideal Jones models against full-wave anisotropic layers and an independent C++ finite-element solver; three-dimensional FDTD of patterned devices, field maps, and numerical convergence limits.
+Polarization loops, parallel transport, and curvature; rotated wave plates and conversion efficiency; ideal Jones models against full-wave anisotropic layers and an independent C++ finite-element solver; three-dimensional FDTD of patterned devices, polarization-dependent diffraction, field maps, and numerical convergence limits.
 
 - [`01_polarization_loop`](geometric_phase/01_polarization_loop.ipynb): How can a closed polarization loop shift interference fringes, and why is that shift a holonomy?
 - [`02_rotated_waveplates`](geometric_phase/02_rotated_waveplates.ipynb): How does a rotated wave plate control phase, and why is phase control different from efficient polarization conversion?
 - [`03_fullwave_waveplates`](geometric_phase/03_fullwave_waveplates.ipynb): Which ideal wave-plate conclusions survive interfaces, loss, and Maxwell discretization?
 - [`04_patterned_devices_fdtd`](geometric_phase/04_patterned_devices_fdtd.ipynb): How do rotated fins, paired fins, and twisted layers behave in a three-dimensional Maxwell calculation, and which phase changes are numerically resolved?
+- [`05_polarization_beam_splitter`](geometric_phase/05_polarization_beam_splitter.ipynb): How does a four-fin orientation ramp route polarization into diffraction orders, and how well does a local wave-plate model predict it?
 
 ### Numerical methods for layered and periodic structures
 

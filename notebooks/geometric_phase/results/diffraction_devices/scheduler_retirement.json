@@ -1,0 +1,15 @@
+{
+  "recorded_utc": "2026-11-29T14:11:46.871499+00:00",
+  "owned_runner_pid": 2412774,
+  "owned_mpi_child_pid": 2414355,
+  "exited_child_proc_stat": "2414355 (mpiexec) Z 2412774 2414355 2414355 0 -1 4227084 384 471229 0 402 0 0 1304680 400 20 0 1 0 61368684 0 0 18446744073709551615 0 0 0 0 0 0 0 1048576 90630 1 0 0 17 28 0 0 0 0 0 0 0 0 0 0 0 0 0",
+  "raw_wait_status": 0,
+  "decoded_exit_status": 0,
+  "manifest_before_sha256": "23b3fbb02ddbe4fb8ebc339b34cf63adf9501c89b3d163f7a5fec857766ff699",
+  "result_sha256": "dc5d8189e12afaf8458ac346a49869c73d74c8d249d948d2ed2c832320d36ca6",
+  "npz_sha256": "4a8348117ced6f596de439ab7aa774428e147a2d4c79882252f69a0e11f17f94",
+  "reason": "Both grating cases completed; isolated16-rank allocation reproduced the8-rank fields and reduced measured r60 runtime. Preserve original17-case plan and dispatch its15 unstarted cases separately with unchanged physics.",
+  "continuation_plan": "campaigns/diffraction_devices_continuation_plan.json",
+  "continuation_plan_sha256": "bbf32e104b989ada6616da5d6bb91661bf88c62e45ed78a8ab16c1799a5aaf6c",
+  "signal_scope": "Only the owned, held dispatch runner receives SIGTERM then SIGCONT. Its MPI child already exited with status0. No running simulation is interrupted."
+}
