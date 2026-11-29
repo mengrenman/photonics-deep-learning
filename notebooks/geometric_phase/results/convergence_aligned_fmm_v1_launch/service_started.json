@@ -1,0 +1,32 @@
+{
+  "timestamp_utc": "2026-11-29T20:13:39.243648+00:00",
+  "pid": 2544551,
+  "invocation_id": "25c98bc9a895480dbded476826a15798",
+  "cgroup": "/user.slice/user-1000.slice/user@1000.service/app.slice/photonics-convergence-aligned-fmm-20261130-v1.service",
+  "affinity": [
+    127
+  ],
+  "memory_max_bytes": 25769803776,
+  "memory_swap_max_bytes": 0,
+  "python": "3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]",
+  "executable": "/home/mengren/anaconda3/envs/photonics-dl/bin/python",
+  "input_sha256": {
+    "campaigns/convergence_aligned_fmm.py": "cbebe1511c53b235ee231b68f94cd252120ff78b8c058bc782e850e82ca6c7cc",
+    "campaigns/validate_aligned_fmm.py": "54ce3f86aec404903357482bd000e13bfe286293c0df2d8252da0ef994bce454",
+    "../fourier_modal/crossed.py": "1532203b70694f0fa38453b59c758beaeb89db5a20aaca8f710d1812bbcdc0e5",
+    "../fourier_modal/fmm.py": "f5d14d95cbe5873a48b0c306e4f7cbf64487c2c3dba247c31ec27d89671f5373",
+    "campaigns/convergence_aligned_fmm_plan.json": "bda671e63072d96e69c4edf23fa7f3a7e5182197b73dfaa6485e7406412dfd68",
+    "results/patterned_fmm_reference.json": "6e2d980e85516afe1ff6a55c485a76b977e54ff7d6bca9397dc9ab683e52def3",
+    "results/convergence_campaign_v1/allocation_review.json": "be05b43160b37aac26aa9b85372eb89cbf04122667c969f62761123b20e5008c"
+  },
+  "wrapper_sha256": "96f3e703b7d553291051feb076f6aaac61a3377124562f3c235ad54c8b890d82",
+  "environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONPATH": "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/src"
+  }
+}

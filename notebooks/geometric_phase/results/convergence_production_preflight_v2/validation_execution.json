@@ -1,0 +1,82 @@
+{
+  "created_utc": "2026-11-29T18:54:13.481879+00:00",
+  "stages": [
+    {
+      "command": [
+        "/home/mengren/anaconda3/envs/photonics-dl/bin/python",
+        "-B",
+        "campaigns/validate_convergence_preflight_v2.py",
+        "--acceptance",
+        "campaigns/convergence_production_acceptance.json",
+        "--plan",
+        "campaigns/convergence_production_preflight_plan_64.json",
+        "--manifest",
+        "results/convergence_production_preflight_v2/manifest.json",
+        "--slab-reference",
+        "results/convergence_slab_reference_v2/receipt.json",
+        "--output",
+        "results/convergence_production_preflight_v2/continuum_validation.json"
+      ],
+      "returncode": 1,
+      "wall_seconds": 2.3694425839930773,
+      "output_sha256": "d611570501bcfe5d99d6d2e8b12b95954b6031bb1b932aafa37d0627c50cef49",
+      "summary": {
+        "status": "complete",
+        "error": null,
+        "approved_for_long_campaign": false,
+        "check_summary": {
+          "total": 9444,
+          "passed": 9444
+        },
+        "gate_summary": {
+          "total": 203,
+          "passed": 176,
+          "failed": 27
+        }
+      }
+    },
+    {
+      "command": [
+        "/home/mengren/anaconda3/envs/photonics-dl/bin/python",
+        "-B",
+        "campaigns/validate_convergence_production.py",
+        "--acceptance",
+        "campaigns/convergence_production_acceptance.json",
+        "--plan",
+        "campaigns/convergence_production_preflight_plan_64.json",
+        "--manifest",
+        "results/convergence_production_preflight_v2/manifest.json",
+        "--slab-reference",
+        "results/convergence_slab_reference_v2/receipt.json",
+        "--continuum-validation",
+        "results/convergence_production_preflight_v2/continuum_validation.json",
+        "--vacuum-plan",
+        "campaigns/convergence_vacuum_plan_v2.json",
+        "--vacuum-acceptance",
+        "campaigns/convergence_vacuum_acceptance_v2.json",
+        "--vacuum-manifest",
+        "results/convergence_vacuum_v2/manifest.json",
+        "--output",
+        "results/convergence_production_preflight_v2/validation.json"
+      ],
+      "returncode": 0,
+      "wall_seconds": 2.8443593500414863,
+      "output_sha256": "c9adf49d39bf94005e94a11ca60fbe92dbc13e09a35e5ecd843463aee1fb3a01",
+      "summary": {
+        "status": "complete",
+        "error": null,
+        "approved_for_long_campaign": true,
+        "check_summary": {
+          "total": 13299,
+          "passed": 13299
+        },
+        "gate_summary": {
+          "total": 275,
+          "passed": 275,
+          "failed": 0
+        }
+      }
+    }
+  ],
+  "approved_for_long_campaign": true
+}

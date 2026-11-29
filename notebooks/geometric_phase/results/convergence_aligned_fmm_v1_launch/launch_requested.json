@@ -1,0 +1,115 @@
+{
+  "timestamp_utc": "2026-11-29T20:13:39.168033+00:00",
+  "unit": "photonics-convergence-aligned-fmm-20261130-v1.service",
+  "wrapper_sha256": "96f3e703b7d553291051feb076f6aaac61a3377124562f3c235ad54c8b890d82",
+  "input_sha256": {
+    "campaigns/convergence_aligned_fmm.py": "cbebe1511c53b235ee231b68f94cd252120ff78b8c058bc782e850e82ca6c7cc",
+    "campaigns/validate_aligned_fmm.py": "54ce3f86aec404903357482bd000e13bfe286293c0df2d8252da0ef994bce454",
+    "../fourier_modal/crossed.py": "1532203b70694f0fa38453b59c758beaeb89db5a20aaca8f710d1812bbcdc0e5",
+    "../fourier_modal/fmm.py": "f5d14d95cbe5873a48b0c306e4f7cbf64487c2c3dba247c31ec27d89671f5373",
+    "campaigns/convergence_aligned_fmm_plan.json": "bda671e63072d96e69c4edf23fa7f3a7e5182197b73dfaa6485e7406412dfd68",
+    "results/patterned_fmm_reference.json": "6e2d980e85516afe1ff6a55c485a76b977e54ff7d6bca9397dc9ab683e52def3",
+    "results/convergence_campaign_v1/allocation_review.json": "be05b43160b37aac26aa9b85372eb89cbf04122667c969f62761123b20e5008c"
+  },
+  "environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONPATH": "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/src"
+  },
+  "launch_command": [
+    "systemd-run",
+    "--user",
+    "--unit=photonics-convergence-aligned-fmm-20261130-v1.service",
+    "--description=Photonics frozen aligned-fin FMM truncation and independent validation",
+    "--property=MemoryMax=24G",
+    "--property=MemorySwapMax=0",
+    "--property=MemoryAccounting=yes",
+    "--property=CPUAffinity=127",
+    "--property=TasksMax=16",
+    "--property=KillMode=control-group",
+    "--property=TimeoutStopSec=30",
+    "--property=SuccessExitStatus=2",
+    "--property=RemainAfterExit=yes",
+    "--working-directory=/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase",
+    "--property=StandardOutput=append:/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/convergence_aligned_fmm_v1_launch/service.log",
+    "--property=StandardError=append:/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/convergence_aligned_fmm_v1_launch/service.log",
+    "--setenv=OPENBLAS_NUM_THREADS=1",
+    "--setenv=OMP_NUM_THREADS=1",
+    "--setenv=MKL_NUM_THREADS=1",
+    "--setenv=NUMEXPR_NUM_THREADS=1",
+    "--setenv=VECLIB_MAXIMUM_THREADS=1",
+    "--setenv=PYTHONDONTWRITEBYTECODE=1",
+    "--setenv=PYTHONPATH=/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/src",
+    "/home/mengren/anaconda3/envs/photonics-dl/bin/python",
+    "-B",
+    "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/convergence_aligned_fmm_v1_launch/run.py"
+  ],
+  "producer_command": [
+    "/home/mengren/anaconda3/envs/photonics-dl/bin/python",
+    "-B",
+    "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/convergence_aligned_fmm.py",
+    "--plan",
+    "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/convergence_aligned_fmm_plan.json",
+    "--output-dir",
+    "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/convergence_aligned_fmm_v1",
+    "--cpus",
+    "127"
+  ],
+  "validator_command": [
+    "/home/mengren/anaconda3/envs/photonics-dl/bin/python",
+    "-B",
+    "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/validate_aligned_fmm.py",
+    "--directory",
+    "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/convergence_aligned_fmm_v1",
+    "--output",
+    "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/convergence_aligned_fmm_v1/validation.json"
+  ],
+  "admission": {
+    "running_md_path": "/home/mengren/work/RUNNING.md",
+    "running_md_observed_sha256": "3b84812ecb0b25f1fbae554d7411d16af065894bc0585fd8e15cae94d612e138",
+    "sibling_cpus": [
+      63,
+      127
+    ],
+    "production_assigned_cpus": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      28,
+      32,
+      36,
+      40,
+      44,
+      48,
+      52,
+      56,
+      60
+    ],
+    "cpu63_sample_ticks": {
+      "user": 0,
+      "nice": 0,
+      "system": 0,
+      "idle": 100,
+      "iowait": 0,
+      "irq": 0,
+      "softirq": 0,
+      "steal": 0,
+      "guest": 0,
+      "guest_nice": 0
+    },
+    "sampling_scope": "One-second prelaunch sample; no production rank or launcher affinity includes63 or127. This does not reserve the sibling against unrelated future work."
+  },
+  "exit_conventions": {
+    "producer": "Nonzero stops the frozen study; raw outputs and manifest remain.",
+    "validator": "0: all targets pass;2: completed artifacts but scientific gates unresolved;1: artifact or technical failure.",
+    "service": "SuccessExitStatus=2 treats a recorded scientific nonpass as a completed service, not a technical execution failure. See terminal.json for exact separate outcomes."
+  }
+}

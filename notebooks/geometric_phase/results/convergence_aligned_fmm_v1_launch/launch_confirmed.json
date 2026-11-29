@@ -1,0 +1,69 @@
+{
+  "timestamp_utc": "2026-11-29T20:14:01.755518+00:00",
+  "unit_properties": {
+    "ActiveState": "active",
+    "SubState": "running",
+    "InvocationID": "25c98bc9a895480dbded476826a15798",
+    "MainPID": "2544551",
+    "Result": "success",
+    "ExecMainStatus": "0",
+    "ControlGroup": "/user.slice/user-1000.slice/user@1000.service/app.slice/photonics-convergence-aligned-fmm-20261130-v1.service",
+    "MemoryCurrent": "758009856",
+    "TasksCurrent": "3",
+    "MemoryMax": "25769803776",
+    "MemorySwapMax": "0",
+    "CPUAffinity": "127"
+  },
+  "owned_members": [
+    {
+      "pid": 2544551,
+      "affinity": [
+        127
+      ],
+      "command": [
+        "/home/mengren/anaconda3/envs/photonics-dl/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/convergence_aligned_fmm_v1_launch/run.py"
+      ]
+    },
+    {
+      "pid": 2544553,
+      "affinity": [
+        127
+      ],
+      "command": [
+        "/home/mengren/anaconda3/envs/photonics-dl/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/convergence_aligned_fmm.py",
+        "--plan",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/convergence_aligned_fmm_plan.json",
+        "--output-dir",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/convergence_aligned_fmm_v1",
+        "--cpus",
+        "127"
+      ]
+    },
+    {
+      "pid": 2544557,
+      "affinity": [
+        127
+      ],
+      "command": [
+        "/home/mengren/anaconda3/envs/photonics-dl/bin/python",
+        "-B",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/convergence_aligned_fmm.py",
+        "--plan",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/campaigns/convergence_aligned_fmm_plan.json",
+        "--case-id",
+        "fin_Mx13_My13",
+        "--case-output",
+        "/home/mengren/research/photonics-deep-learning/.claude/worktrees/polarization-geometric-phase/notebooks/geometric_phase/results/convergence_aligned_fmm_v1/fin_Mx13_My13.json"
+      ]
+    }
+  ],
+  "service_started_sha256": "9f15f7a2cb5b226b2027f7828b687b154768d24a7b7979c416a958c3e107dc58",
+  "completed_case_files": [
+    "slab_Mx3_My3.json",
+    "vacuum_Mx3_My3.json"
+  ]
+}

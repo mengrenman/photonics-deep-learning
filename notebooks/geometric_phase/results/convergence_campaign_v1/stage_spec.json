@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "supervisor_sha256": "2829d41bb25e735a134b43b1bdf96d5abd7615bbbd6a88f008682fe501d4e07c",
+  "runner": {
+    "path": "campaigns/run_convergence.py",
+    "sha256": "3a0708b127e128d94e342d4cc80c8f46a51bad24ce4f09da3c9b2bc4ddb905d4"
+  },
+  "reviewer": {
+    "path": "campaigns/review_convergence_scaling.py",
+    "sha256": "b8e4cd2c3855112bf300238aff1fb7c473eabe9452b886564860ed2db16ed722"
+  },
+  "benchmark_plan": {
+    "path": "campaigns/convergence_scaling_plan_v1.json",
+    "sha256": "52fb4a127b4fb772a59d61d81bbcbd2d6ee610a437de8be252e82dd4aa0fcc14"
+  },
+  "production_recipe": {
+    "path": "campaigns/convergence_production_recipe_v1.json",
+    "sha256": "21d7ba84e96bc673a11b34448084ee3498dfaa5f779cd2ddf3f687cd0ac514f8"
+  },
+  "analysis": {
+    "module": {
+      "path": "campaigns/analyze_convergence_campaign.py",
+      "sha256": "ffd33e0b66039819330d5641773185609acaecc24ca0f9be8827fcea23e9a106"
+    },
+    "source_sha256": {
+      "campaigns/snapshots/convergence_v2/fdtd_convergence_v2.py": "d5bf5ef89f4151e26fa78dfcff30063703e97eeca7075655aacd37f935df9078",
+      "campaigns/snapshots/diffraction_v3/fdtd_diffraction.py": "ff3b04c5670a649439b431c6701411cf1499ef67689ba3862a6fcfc8eb722d5f",
+      "campaigns/snapshots/diffraction_v3/diffraction.py": "8f93c6d39b4ac6cf78c518f5d01edfef57c8813e97a9f28cdc0f3fd6589783c0",
+      "yee_exterior.py": "ab84687b925cb4321c13f46dd54d539bcdb4a069e86dc06d2ed97b0cc848e7ba",
+      "campaigns/review_convergence_scaling.py": "b8e4cd2c3855112bf300238aff1fb7c473eabe9452b886564860ed2db16ed722",
+      "campaigns/review_convergence_case.py": "4881ffbe703197753e10e13b220549afa20faaaddc80606d060bea0eb861bfe4",
+      "campaigns/run_convergence.py": "3a0708b127e128d94e342d4cc80c8f46a51bad24ce4f09da3c9b2bc4ddb905d4"
+    }
+  }
+}

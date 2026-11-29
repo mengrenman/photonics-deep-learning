@@ -41,6 +41,7 @@ Polarization loops, parallel transport, and curvature; rotated wave plates and c
 - [`03_fullwave_waveplates`](geometric_phase/03_fullwave_waveplates.ipynb): Which ideal wave-plate conclusions survive interfaces, loss, and Maxwell discretization?
 - [`04_patterned_devices_fdtd`](geometric_phase/04_patterned_devices_fdtd.ipynb): How do rotated fins, paired fins, and twisted layers behave in a three-dimensional Maxwell calculation, and which phase changes are numerically resolved?
 - [`05_polarization_beam_splitter`](geometric_phase/05_polarization_beam_splitter.ipynb): How does a four-fin orientation ramp route polarization into diffraction orders, and how well does a local wave-plate model predict it?
+- [`06_diffraction_convergence`](geometric_phase/06_diffraction_convergence.ipynb): Which measurement errors can be isolated before judging whether the patterned devices have converged?
 
 ### Numerical methods for layered and periodic structures
 

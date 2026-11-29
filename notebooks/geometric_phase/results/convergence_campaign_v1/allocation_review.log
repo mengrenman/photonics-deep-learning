@@ -1,0 +1,79 @@
+{
+  "approved_for_production_allocation": true,
+  "acceptance": {
+    "maximum_complex_amplitude_difference": 2e-12,
+    "maximum_native_flux_difference": 2e-12,
+    "maximum_derived_power_difference": 2e-12,
+    "maximum_fourier_coefficient_difference": 2e-11,
+    "maximum_scaled_raw_array_difference": 2e-11,
+    "maximum_coordinate_or_weight_difference": 2e-14
+  },
+  "recommended_ranks": 16,
+  "comparisons": [
+    {
+      "tag": "forward_r80_ranks16",
+      "ranks": 16,
+      "wall_seconds": 622.7927135410719,
+      "service_peak_bytes": 2660716544,
+      "partition_passed": true,
+      "maximum_complex_amplitude_difference": 0.0,
+      "maximum_native_flux_difference": 0.0,
+      "maximum_derived_power_difference": 0.0,
+      "maximum_fourier_coefficient_difference": 0.0,
+      "maximum_scaled_raw_array_difference": 0.0,
+      "maximum_coordinate_or_weight_difference": 0.0,
+      "compared_arrays": 180
+    },
+    {
+      "tag": "forward_r80_ranks32",
+      "ranks": 32,
+      "wall_seconds": 779.0966911840951,
+      "service_peak_bytes": 4790460416,
+      "partition_passed": true,
+      "maximum_complex_amplitude_difference": 0.0,
+      "maximum_native_flux_difference": 3.774758283725532e-15,
+      "maximum_derived_power_difference": 1.2434497875801753e-14,
+      "maximum_fourier_coefficient_difference": 0.0,
+      "maximum_scaled_raw_array_difference": 0.0,
+      "maximum_coordinate_or_weight_difference": 0.0,
+      "compared_arrays": 180
+    },
+    {
+      "tag": "forward_r80_ranks64",
+      "ranks": 64,
+      "wall_seconds": 1132.5185679770075,
+      "service_peak_bytes": 9071251456,
+      "partition_passed": true,
+      "maximum_complex_amplitude_difference": 0.0,
+      "maximum_native_flux_difference": 3.774758283725532e-15,
+      "maximum_derived_power_difference": 1.2434497875801753e-14,
+      "maximum_fourier_coefficient_difference": 0.0,
+      "maximum_scaled_raw_array_difference": 0.0,
+      "maximum_coordinate_or_weight_difference": 0.0,
+      "compared_arrays": 180
+    },
+    {
+      "tag": "forward_r80_ranks128",
+      "ranks": 128,
+      "wall_seconds": 1933.3523765379796,
+      "service_peak_bytes": 18408497152,
+      "partition_passed": true,
+      "maximum_complex_amplitude_difference": 0.0,
+      "maximum_native_flux_difference": 2.6645352591003757e-15,
+      "maximum_derived_power_difference": 8.770761894538737e-15,
+      "maximum_fourier_coefficient_difference": 0.0,
+      "maximum_scaled_raw_array_difference": 0.0,
+      "maximum_coordinate_or_weight_difference": 0.0,
+      "compared_arrays": 180
+    }
+  ],
+  "input_sha256": {
+    "results/convergence_campaign_v1/benchmark/forward_r80_ranks16.json": "5d3d1c29814bf5e8fc10f62e093f6e842c568148bc89e04ddbc9b2b467030d6f",
+    "results/convergence_campaign_v1/benchmark/forward_r80_ranks32.json": "7a06c349e17e9b7faf786f723d3432f3b694db326aeab805a5e6ed556ee90619",
+    "results/convergence_campaign_v1/benchmark/forward_r80_ranks64.json": "1369d86a2bd051d30c278d524d28f0bc8fd7116720d0bc3fcd6cc1df511fd108",
+    "results/convergence_campaign_v1/benchmark/forward_r80_ranks128.json": "e74f4568eec14b97e5e5bb59263a153f4ea0abd621bfcb5ca3232eda2b818e3a"
+  },
+  "manifest_sha256": "7eefd11d845d273c5f2541a6553e9a11d4bd9352f495054c61ea53bfb5667993",
+  "reviewer_sha256": "b8e4cd2c3855112bf300238aff1fb7c473eabe9452b886564860ed2db16ed722",
+  "limitation": "A single timing sample per allocation on this geometry and grid; finer-grid scaling may differ."
+}

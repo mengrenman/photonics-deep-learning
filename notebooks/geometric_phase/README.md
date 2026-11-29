@@ -7,6 +7,8 @@ use small NumPy arrays. The third compares analytic slab optics, the existing Be
 and an independent C++ finite-element discretization. The fourth notebook follows actual 3D FDTD
 calculations of patterned cells, including their field maps and numerical limitations. The fifth
 opens several diffraction orders and measures polarization-dependent beam routing from four-fin arrays.
+The sixth asks whether those measured complex amplitudes are stable under changes in measurement
+plane, recording duration, cell representation, and spatial resolution.
 
 | # | Notebook | Question | Method | Run time |
 |---|---|---|---|---|
@@ -15,6 +17,7 @@ opens several diffraction orders and measures polarization-dependent beam routin
 | 03 | `03_fullwave_waveplates` | Which ideal wave-plate conclusions survive interfaces, loss, and Maxwell discretization? | Fresnel and Berreman references, independent C++ vector slab FEM, mesh refinement, and an oblique-incidence control | About 3 s with the compiled solver cached, one BLAS thread |
 | 04 | `04_patterned_devices_fdtd` | How do rotated fins, paired fins, and twisted layers behave in a three-dimensional Maxwell calculation, and which phase changes are numerically resolved? | Meep C++ FDTD engine, independent FMM reference, field maps, phase animation, and separate mesh/time/boundary controls | Analysis reads saved simulations; FDTD runs separately |
 | 05 | `05_polarization_beam_splitter` | How does a four-fin orientation ramp route polarization into diffraction orders, and how well does a local wave-plate model predict it? | Complex order measurements, independent FMM calibration, three full-wave configurations, polarization and field maps, and separate convergence controls | Analysis reads saved simulations; FDTD runs separately |
+| 06 | `06_diffraction_convergence` | Which measurement errors can be isolated before judging whether the patterned devices have converged? | Fixed-layout multiple-plane measurements, analytic Yee phase transport, independent vacuum-order calibration, matched primitive cells, and explicitly pending refinement gates | Analysis reads saved simulations; long FDTD runs separately |
 
 ## Reading order and scope
 
@@ -62,9 +65,24 @@ helicity power, and conditional polarization purity separate. The local strip mo
 aligned control at a matching grid and recording window and remains an approximation to the
 coupled three-dimensional Maxwell problem.
 
+Notebook 06 keeps Notebook 05's fifteen failed device-accuracy gates intact. It first compares
+several monitor planes inside one unchanged simulation cell, then derives the discrete exterior
+phase correction from the Yee dispersion relation. Independent vacuum waves test that correction
+at every nonzero open order. The failed boundary controls remain visible: increasing PML thickness
+alone did not meet the grazing-order transfer criterion; stronger specified attenuation reduced
+the residual enough to pass that criterion.
+No device phase is fitted and no amplitude correction is introduced.
+
+The aligned four-fin array can also be described by one repeating fin. Notebook 06 checks the
+native material coefficients and coordinates before comparing those two descriptions; the required
+primitive-cell grid offset depends on resolution. Matching cells validates this reduction, while
+agreement across recording planes validates the measurement. Neither establishes continuum device
+accuracy. The subsequent refinement campaign tests separate grid families and numerical settings,
+retains partial measurements, and distinguishes pending results from passing gates.
+
 ## Rebuilding
 
-The canonical sources are `_build/nb01.py` through `_build/nb05.py`, in percent format. Do not edit a generated notebook
+The canonical sources are `_build/nb01.py` through `_build/nb06.py`, in percent format. Do not edit a generated notebook
 directly. The builder needs `numpy`, `matplotlib`, `nbformat`, `nbclient`, and `ipykernel`; HTML
 export also needs `nbconvert`. It executes with the invoking Python interpreter, regardless of
 the default kernelspec. Run from the repository root:
@@ -89,6 +107,13 @@ Notebook 04 reads the stored JSON/NPZ records and needs no Meep installation for
 Notebook 05 also runs without Meep by reading saved fields and scattering records.
 [DIFFRACTION_REPRODUCING.md](DIFFRACTION_REPRODUCING.md) covers its independent calibration,
 serial and MPI environments, exact campaign plans, and recording-window checks.
+Notebook 06 reads saved measurements without Meep. Its source and evidence requirements, failed
+calibration attempts, discrete-phase derivation, and separate simulation workflow are documented in
+[CONVERGENCE_REPRODUCING.md](CONVERGENCE_REPRODUCING.md). Rebuilding an analysis notebook does not
+launch the FDTD campaign.
+Re-execute Notebook 06 from the original topic worktree specified in that guide: its historical
+provenance includes absolute producer paths. The merged notebook's embedded outputs remain readable;
+rebuilding it from main or a relocated checkout has not been verified.
 
 ## How the notebooks are checked
 
@@ -202,6 +227,32 @@ MPI-rank comparison gives identical scattering matrices and raw field arrays for
 aligned control. These diagnostics separate the sampled corner sensitivity from the broader
 unresolved discretization error. Independent reconstruction and scientific review are recorded
 in `results/diffraction_reference/device_scattering_review.json`.
+
+Notebook 06's production-settings preflight completed all 13 simulations and passed all
+13,299 identity/provenance checks and 275 numerical gates. The separate continuum-phase view
+retains its 27 failed plane-consistency gates. Independent vacuum-order calibration supports the
+analytic exterior Yee phase correction and the revised PML settings; no acceptance threshold was
+relaxed. All 56 finer-grid native fin-pair comparisons pass under the explicitly reviewed reuse
+conditions. The new measurement, dispatch, and analysis code passes 276 focused tests.
+The executed notebook passes all 54,715 artifact-reconstruction and analysis checks across 22
+code cells and includes eleven inspected figure pairs. These checks verify its saved evidence;
+they are distinct from device-accuracy gates.
+
+The persistent convergence workflow is recorded under `results/convergence_campaign_v1/` and
+bound by `campaigns/convergence_stages_v1.json`. All 16/32/64/128-rank partition comparisons passed;
+the measured fastest allocation, 16 ranks on CPUs `0,4,...,60`, started the 31 refinement cases
+at 2026-11-29 20:10:23 UTC (November 30 Singapore time). The initial analysis snapshot has no
+completed device case and all 168 analysis gates remain unfinished. The campaign may take several
+days, potentially a week or longer; the
+48-hour per-case ceiling is a technical stop, not an estimated runtime. Measurement admission and
+workflow launch do not resolve the original 15 device-accuracy failures. The saved notebook is a
+dated observation; the workflow produces separate terminal convergence figures from the actual
+completed or stopped campaign.
+
+The separate 15-case aligned-fin FMM truncation study is also running on CPU 127, outside the
+FDTD allocation, with automatic independent validation. Its launch receipt and resource limits
+are linked in [CONVERGENCE_REPRODUCING.md](CONVERGENCE_REPRODUCING.md); its unfinished outputs do
+not yet establish a reference-accuracy result.
 
 ## Following this notebook
 

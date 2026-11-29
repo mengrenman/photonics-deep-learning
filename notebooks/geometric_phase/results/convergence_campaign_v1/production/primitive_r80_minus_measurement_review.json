@@ -1,0 +1,178 @@
+{
+  "approved_for_continued_campaign": true,
+  "tag": "primitive_r80_minus",
+  "resolution": 80,
+  "native_registration": {
+    "case_tag": "r80_minus_primitive",
+    "compared_fins": 4,
+    "actual_native_field_grids_matched": true,
+    "evidence": {
+      "reuse_review": {
+        "path": "results/convergence_registration_extension/native_reuse_review.json",
+        "sha256": "b1e4497c80158facd7e637cc25a236bfdf578cdeda78a94849d6711c76425fd7"
+      },
+      "receipt": {
+        "path": "results/convergence_registration_extension/receipt.json",
+        "sha256": "3a22f86f52013f18b7fb25b4109232216cb6f4ea89eec9bb8bcb18db2bab1835"
+      },
+      "record": {
+        "path": "results/convergence_registration_extension/r80_minus_primitive.json",
+        "sha256": "447989d98eb427f25cf1974650c8bc22525f138b273148898ab26c1c7affacb9"
+      }
+    },
+    "approved_settings_differences": {
+      "frequency_width": {
+        "native": 0.2,
+        "field": 0.05
+      },
+      "pml_reflection": {
+        "native": 1e-15,
+        "field": 1e-30
+      }
+    },
+    "native_initializer_driver_sha256": "434f453ccd53a0f16692a4ff4812b470d2d3f362b9b53edcdac0bd02cf7bd575",
+    "field_driver_sha256": "d5bf5ef89f4151e26fa78dfcff30063703e97eeca7075655aacd37f935df9078",
+    "limitation": "Native samples retain their recorded initializer provenance. The separate reuse review binds unchanged geometry/material construction, permitted setting differences, and explicit coarse checks. These samples do not establish scattering or full-volume equivalence."
+  },
+  "gates": [
+    {
+      "name": "maximum_plane_change",
+      "value": 7.94410318885344e-09,
+      "target": 0.0002,
+      "passed": true
+    },
+    {
+      "name": "final_window_change",
+      "value": 7.252687810955241e-11,
+      "target": 0.0002,
+      "passed": true
+    }
+  ],
+  "plane_comparisons_at_final_window": [
+    {
+      "left_gap": 0.6,
+      "right_gap": 0.8,
+      "maximum_complex_change": 7.3418653325885005e-09
+    },
+    {
+      "left_gap": 0.6,
+      "right_gap": 1.0,
+      "maximum_complex_change": 7.94410318885344e-09
+    },
+    {
+      "left_gap": 0.8,
+      "right_gap": 1.0,
+      "maximum_complex_change": 6.022650437999131e-10
+    }
+  ],
+  "recording_window_comparisons": [
+    {
+      "earlier_window": 80.0,
+      "later_window": 160.0,
+      "maximum_complex_change": 7.252687810955241e-11
+    }
+  ],
+  "maximum_plane_change": 7.94410318885344e-09,
+  "final_window_change": 7.252687810955241e-11,
+  "analysis_sha256": {
+    "campaigns/review_convergence_case.py": "4881ffbe703197753e10e13b220549afa20faaaddc80606d060bea0eb861bfe4",
+    "yee_exterior.py": "ab84687b925cb4321c13f46dd54d539bcdb4a069e86dc06d2ed97b0cc848e7ba",
+    "campaigns/review_convergence_scaling.py": "b8e4cd2c3855112bf300238aff1fb7c473eabe9452b886564860ed2db16ed722"
+  },
+  "scope": "Per-case measurement stability only; this does not establish spatial convergence or agreement with an independent solver.",
+  "stage_binding": {
+    "output_sha256": "24a1109d64692fb03cd40c73a138d552d29f680b2acf3b3180aa3d4329d92a89",
+    "case_review": {
+      "module": {
+        "path": "campaigns/review_convergence_case.py",
+        "sha256": "4881ffbe703197753e10e13b220549afa20faaaddc80606d060bea0eb861bfe4"
+      },
+      "source_sha256": {
+        "yee_exterior.py": "ab84687b925cb4321c13f46dd54d539bcdb4a069e86dc06d2ed97b0cc848e7ba",
+        "campaigns/review_convergence_scaling.py": "b8e4cd2c3855112bf300238aff1fb7c473eabe9452b886564860ed2db16ed722"
+      },
+      "targets": {
+        "plane_and_time_change": 0.0002
+      }
+    },
+    "frozen_job": {
+      "tag": "primitive_r80_minus",
+      "ranks": null,
+      "timeout_seconds": 172800,
+      "arguments": {
+        "geometry": "primitive",
+        "resolution": 80,
+        "wavelength": 1.0,
+        "pml": 2.0,
+        "pml_reflection": 1e-30,
+        "padding": 0.6,
+        "courant": 0.5,
+        "frequency_width": 0.05,
+        "windows": [
+          80.0,
+          160.0
+        ],
+        "gaps": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "layout_gap": 1.0,
+        "capture": true,
+        "shift_x": -1e-09,
+        "shift_y": 0.0
+      },
+      "expected_device": {
+        "name": "primitive",
+        "period": [
+          0.55,
+          0.55
+        ],
+        "height": 0.43,
+        "blocks": [
+          {
+            "size": [
+              0.28,
+              0.18,
+              0.43
+            ],
+            "center": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "angle_deg": 0.0,
+            "epsilon": 6.25
+          }
+        ]
+      },
+      "analysis": {
+        "role": "registration",
+        "family": "aligned_primitive",
+        "registration_family": "minus",
+        "resolution": 80,
+        "physical_translation": [
+          -1e-09,
+          0.0
+        ],
+        "desired_order_sign": null,
+        "selected_window": 160.0,
+        "selected_gap": 0.8
+      },
+      "native_registration": {
+        "reuse_review": {
+          "path": "results/convergence_registration_extension/native_reuse_review.json",
+          "sha256": "b1e4497c80158facd7e637cc25a236bfdf578cdeda78a94849d6711c76425fd7"
+        },
+        "receipt": {
+          "path": "results/convergence_registration_extension/receipt.json",
+          "sha256": "3a22f86f52013f18b7fb25b4109232216cb6f4ea89eec9bb8bcb18db2bab1835"
+        },
+        "record": {
+          "path": "results/convergence_registration_extension/r80_minus_primitive.json",
+          "sha256": "447989d98eb427f25cf1974650c8bc22525f138b273148898ab26c1c7affacb9"
+        }
+      }
+    }
+  }
+}
