@@ -54,7 +54,8 @@ TOPICS = {
     "spatial_dispersion": (
         "Spatial dispersion and optical magnetism",
         "The Landau-Lifshitz single-tensor description, the nonlocal permittivity of a lattice of high-index "
-        "rods, how much of it is a permeability, and what a slab retrieval returns instead.",
+        "rods, how much of it is a permeability, and what a slab retrieval returns instead; then the same "
+        "questions for layered media, metal rods, the wire medium, rings of plasmonic rods and dimers.",
     ),
     "homogenization": (
         "Homogenization",

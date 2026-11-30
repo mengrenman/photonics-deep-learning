@@ -25,12 +25,17 @@ Rays and invisible lenses, transformation optics, full-wave cloaks and gauge fre
 
 #### [Spatial dispersion and optical magnetism](spatial_dispersion/README.md)
 
-The Landau-Lifshitz single-tensor description, the nonlocal permittivity of a lattice of high-index rods, how much of it is a permeability, and what a slab retrieval returns instead.
+The Landau-Lifshitz single-tensor description, the nonlocal permittivity of a lattice of high-index rods, how much of it is a permeability, and what a slab retrieval returns instead; then the same questions for layered media, metal rods, the wire medium, rings of plasmonic rods and dimers.
 
 - [`01_one_tensor_or_two`](spatial_dispersion/01_one_tensor_or_two.ipynb): What part of second-order spatial dispersion is a permeability, and what does the bulk tensor not contain?
 - [`02_rod_lattice_multipoles_and_bands`](spatial_dispersion/02_rod_lattice_multipoles_and_bands.ipynb): Where do the magnetic resonances of the rods fall in the band structure?
 - [`03_nonlocal_permittivity_of_the_lattice`](spatial_dispersion/03_nonlocal_permittivity_of_the_lattice.ipynb): What is eps(omega, k) of the lattice, and how much of its k^2 term is a permeability?
 - [`04_interfaces_and_retrieval`](spatial_dispersion/04_interfaces_and_retrieval.ipynb): Does the bulk permeability give the reflection of a slab? What does a retrieval return?
+- [`05_layered_media`](spatial_dispersion/05_layered_media.ipynb): What are eps(omega, k) and its permeability for a periodic stack, where all of it is exact? What happens near epsilon-near-zero?
+- [`06_metal_rods_and_the_landau_lifshitz_limit`](spatial_dispersion/06_metal_rods_and_the_landau_lifshitz_limit.ipynb): How large is the magnetism of metal rods, how does it scale with size, and is it a permeability in the Landau-Lifshitz sense?
+- [`07_wire_medium`](spatial_dispersion/07_wire_medium.ipynb): What does spatial dispersion look like when it is strong and not magnetic (k along the wires)?
+- [`08_rings_of_plasmonic_rods`](spatial_dispersion/08_rings_of_plasmonic_rods.ipynb): Does a ring of plasmonic rods give an optical permeability, and how strong is it with loss and size?
+- [`09_dimers_quadrupoles_and_bianisotropy`](spatial_dispersion/09_dimers_quadrupoles_and_bianisotropy.ipynb): Is the magnetism of a dimer separable from its quadrupole? What first-order (bianisotropic) term does an unequal dimer have?
 
 ### Numerical methods for layered and periodic structures
 
