@@ -37,6 +37,17 @@ The Landau-Lifshitz single-tensor description, the nonlocal permittivity of a la
 - [`08_rings_of_plasmonic_rods`](spatial_dispersion/08_rings_of_plasmonic_rods.ipynb): Does a ring of plasmonic rods give an optical permeability, and how strong is it with loss and size?
 - [`09_dimers_quadrupoles_and_bianisotropy`](spatial_dispersion/09_dimers_quadrupoles_and_bianisotropy.ipynb): Is the magnetism of a dimer separable from its quadrupole? What first-order (bianisotropic) term does an unequal dimer have?
 
+#### [Homogenization](homogenization/README.md)
+
+The cell problem as a pair of dual convex programs with certified brackets; the effective permittivity as a Stieltjes function; the G-closure and optimal periodic cells; two-scale errors and boundary layers; band edges and little groups; what a TM scattering experiment sees of a microstructure.
+
+- [`01_cell_problem_duality`](homogenization/01_cell_problem_duality.ipynb): What do conforming discretizations of the two minimum principles certify, which duality identities hold exactly on the grid, and what limits the convergence?
+- [`02_spectral_measure`](homogenization/02_spectral_measure.ipynb): What does the spectral measure of the effective permittivity look like for smooth inclusions, corners and plasmonic constituents, and how many numbers does a spectrum determine?
+- [`03_g_closure_and_optimal_cells`](homogenization/03_g_closure_and_optimal_cells.ipynb): Which effective tensors can two phases make, and how close does a single periodic inclusion come to the bounds?
+- [`04_two_scale_and_boundary_layers`](homogenization/04_two_scale_and_boundary_layers.ipynb): On a finite domain, how fast does the two-scale expansion converge, and where is it wrong?
+- [`05_band_edges_and_symmetry`](homogenization/05_band_edges_and_symmetry.ipynb): At a band edge, what fixes the form of the effective (envelope) equation, and what is its boundary condition?
+- [`06_what_scattering_sees`](homogenization/06_what_scattering_sees.ipynb): What does a TM scattering experiment see of a sub-wavelength microstructure, and when does the microstructure bias an estimate rather than flag the model?
+
 ### Numerical methods for layered and periodic structures
 
 #### [The Ωd problem](omega_d/README.md)
