@@ -44,7 +44,8 @@ TOPICS = {
         "Evanescent fields, curvature, and hyperlens imaging",
         "Exact exterior fields, a matched vector fiber mode, and the controlled flat-surface limit; "
         "rotations, angular momentum, Maxwell stress, angular information channels, and independently "
-        "validated vacuum propagation: the foundation for a layered hyperlens comparison.",
+        "validated vacuum propagation; finite anisotropic shells, source backaction, "
+        "complex channel transfer, and passive power budgets before explicit layered devices.",
     ),
     "geometric_phase": (
         "Geometric phase in polarization optics",

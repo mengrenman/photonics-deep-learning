@@ -1,0 +1,1491 @@
+{
+  "schema": "hyperlens-nb03-v1",
+  "conventions": {
+    "time": "exp(-i omega t)",
+    "lambda0": 1.0,
+    "k0": 6.283185307179586,
+    "polarization": "Hz, no axial dependence, mu_r=1",
+    "state": "h=Hz/H_star, q=r h_prime/eps_phi",
+    "power_per_axial_length_unit": "Z0 H_star^2 lambda0",
+    "source": "two equal coherent scalar H0 line sources; magnetic-source interpretation for Hz"
+  },
+  "geometry": {
+    "a": 1.0,
+    "b": 3.0,
+    "source_radius": 0.85,
+    "source_half_angle": 0.13,
+    "source_chord_separation": 0.22037804245348125,
+    "same_angle_outer_chord_separation": 0.7778048557181692,
+    "boundary_magnification": 3.0,
+    "source_radius_magnification": 3.5294117647058822,
+    "detector_radius": 3.15
+  },
+  "materials": {
+    "vacuum": {
+      "eps_r": [
+        1.0,
+        0.0
+      ],
+      "eps_phi": [
+        1.0,
+        0.0
+      ]
+    },
+    "elliptic": {
+      "eps_r": [
+        1.0,
+        0.0
+      ],
+      "eps_phi": [
+        2.0,
+        0.0
+      ]
+    },
+    "hyperbolic": {
+      "eps_r": [
+        -1.0,
+        0.0
+      ],
+      "eps_phi": [
+        2.0,
+        0.0
+      ]
+    },
+    "lossy": {
+      "eps_r": [
+        -1.0,
+        0.03
+      ],
+      "eps_phi": [
+        2.0,
+        0.03
+      ]
+    },
+    "near_radial": {
+      "eps_r": [
+        -20.0,
+        0.0
+      ],
+      "eps_phi": [
+        1.0,
+        0.0
+      ]
+    }
+  },
+  "radial_solver": {
+    "method": "DOP853",
+    "rtol": 1e-10,
+    "atol": 1e-12,
+    "max_log_step": 0.05
+  },
+  "angular_reference_cutoff": 120,
+  "checks": [
+    {
+      "name": "integrated vacuum Dirichlet transfer",
+      "error": 4.151867740694917e-11,
+      "tolerance": 2e-08,
+      "passed": true
+    },
+    {
+      "name": "fixed-source vacuum transfer",
+      "error": 4.4066603082216888e-16,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "vacuum reflected source coefficient",
+      "error": 0.0,
+      "tolerance": 1e-14,
+      "passed": true
+    },
+    {
+      "name": "vacuum: loss quadrature refinement / source power",
+      "error": 0.0,
+      "tolerance": 2e-07,
+      "passed": true
+    },
+    {
+      "name": "vacuum: independent total source-work budget",
+      "error": 4.428649798562094e-16,
+      "tolerance": 2e-07,
+      "passed": true
+    },
+    {
+      "name": "vacuum: exterior Poynting quadrature",
+      "error": 6.661338147750939e-16,
+      "tolerance": 2e-10,
+      "passed": true
+    },
+    {
+      "name": "elliptic: loss quadrature refinement / source power",
+      "error": 0.0,
+      "tolerance": 2e-07,
+      "passed": true
+    },
+    {
+      "name": "elliptic: independent total source-work budget",
+      "error": 4.9481544459772375e-11,
+      "tolerance": 2e-07,
+      "passed": true
+    },
+    {
+      "name": "elliptic: exterior Poynting quadrature",
+      "error": 8.881784197001252e-16,
+      "tolerance": 2e-10,
+      "passed": true
+    },
+    {
+      "name": "hyperbolic: loss quadrature refinement / source power",
+      "error": 0.0,
+      "tolerance": 2e-07,
+      "passed": true
+    },
+    {
+      "name": "hyperbolic: independent total source-work budget",
+      "error": 4.832395556935002e-11,
+      "tolerance": 2e-07,
+      "passed": true
+    },
+    {
+      "name": "hyperbolic: exterior Poynting quadrature",
+      "error": 6.661338147750939e-16,
+      "tolerance": 2e-10,
+      "passed": true
+    },
+    {
+      "name": "lossy: loss quadrature refinement / source power",
+      "error": 2.2161778878960275e-10,
+      "tolerance": 2e-07,
+      "passed": true
+    },
+    {
+      "name": "lossy: independent total source-work budget",
+      "error": 4.765651630965944e-11,
+      "tolerance": 2e-07,
+      "passed": true
+    },
+    {
+      "name": "lossy: exterior Poynting quadrature",
+      "error": 6.661338147750939e-16,
+      "tolerance": 2e-10,
+      "passed": true
+    },
+    {
+      "name": "near_radial: loss quadrature refinement / source power",
+      "error": 0.0,
+      "tolerance": 2e-07,
+      "passed": true
+    },
+    {
+      "name": "near_radial: independent total source-work budget",
+      "error": 4.035794131427422e-11,
+      "tolerance": 2e-07,
+      "passed": true
+    },
+    {
+      "name": "near_radial: exterior Poynting quadrature",
+      "error": 4.440892098500626e-16,
+      "tolerance": 2e-10,
+      "passed": true
+    },
+    {
+      "name": "vacuum: final three-component angular cutoff",
+      "error": 1.0464489954522302e-08,
+      "tolerance": 5e-07,
+      "passed": true
+    },
+    {
+      "name": "vacuum: final angular sampling",
+      "error": 8.682882776806469e-16,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "elliptic: final three-component angular cutoff",
+      "error": 1.002893661511134e-08,
+      "tolerance": 5e-07,
+      "passed": true
+    },
+    {
+      "name": "elliptic: final angular sampling",
+      "error": 6.545792913615315e-16,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "hyperbolic: final three-component angular cutoff",
+      "error": 3.654215734772601e-08,
+      "tolerance": 5e-07,
+      "passed": true
+    },
+    {
+      "name": "hyperbolic: final angular sampling",
+      "error": 6.405030908024616e-16,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "lossy: final three-component angular cutoff",
+      "error": 1.562354134372543e-08,
+      "tolerance": 5e-07,
+      "passed": true
+    },
+    {
+      "name": "lossy: final angular sampling",
+      "error": 8.328397893390864e-16,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "near_radial: final three-component angular cutoff",
+      "error": 4.4611636937043247e-08,
+      "tolerance": 5e-07,
+      "passed": true
+    },
+    {
+      "name": "near_radial: final angular sampling",
+      "error": 9.107514338403532e-16,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "direct two-source vacuum Green function",
+      "error": 1.2955498023528396e-10,
+      "tolerance": 2e-09,
+      "passed": true
+    },
+    {
+      "name": "vacuum: radial method and tolerance controls",
+      "error": 1.1866738939257547e-09,
+      "tolerance": 2e-07,
+      "passed": true
+    },
+    {
+      "name": "elliptic: radial method and tolerance controls",
+      "error": 1.1097673412875523e-10,
+      "tolerance": 2e-07,
+      "passed": true
+    },
+    {
+      "name": "hyperbolic: radial method and tolerance controls",
+      "error": 2.12537128742348e-08,
+      "tolerance": 2e-07,
+      "passed": true
+    },
+    {
+      "name": "lossy: radial method and tolerance controls",
+      "error": 2.818670290003283e-10,
+      "tolerance": 2e-07,
+      "passed": true
+    },
+    {
+      "name": "near_radial: radial method and tolerance controls",
+      "error": 2.3939615780942183e-08,
+      "tolerance": 2e-07,
+      "passed": true
+    },
+    {
+      "name": "hyperbolic, m=0: 120-digit Bessel basis",
+      "error": 7.112930911137198e-11,
+      "tolerance": 2e-08,
+      "passed": true
+    },
+    {
+      "name": "hyperbolic, m=12: 120-digit Bessel basis",
+      "error": 1.468934097367003e-10,
+      "tolerance": 2e-08,
+      "passed": true
+    },
+    {
+      "name": "hyperbolic, m=24: 120-digit Bessel basis",
+      "error": 2.9483343264972754e-10,
+      "tolerance": 2e-08,
+      "passed": true
+    },
+    {
+      "name": "lossy, m=24: 120-digit Bessel basis",
+      "error": 3.588494288306405e-10,
+      "tolerance": 2e-08,
+      "passed": true
+    }
+  ],
+  "power_budget": [
+    {
+      "case": "vacuum",
+      "source_power_stable": 1.002764341389673,
+      "source_power_core": 1.0027643413896734,
+      "output_power": 1.002764341389673,
+      "absorbed_power": 0.0,
+      "radiative_fraction": 1.0,
+      "source_budget_relative_error": 4.428649798562094e-16
+    },
+    {
+      "case": "elliptic",
+      "source_power_stable": 0.9658414460098911,
+      "source_power_core": 0.9658414460576824,
+      "output_power": 0.9658414460098911,
+      "absorbed_power": 0.0,
+      "radiative_fraction": 1.0,
+      "source_budget_relative_error": 4.9481544459772375e-11
+    },
+    {
+      "case": "hyperbolic",
+      "source_power_stable": 0.8163399935519611,
+      "source_power_core": 0.8163399935914099,
+      "output_power": 0.8163399935519611,
+      "absorbed_power": 0.0,
+      "radiative_fraction": 1.0,
+      "source_budget_relative_error": 4.832395556935002e-11
+    },
+    {
+      "case": "lossy",
+      "source_power_stable": 0.8385219394089627,
+      "source_power_core": 0.8385219394489237,
+      "output_power": 0.5926162825544634,
+      "absorbed_power": 0.24590565685449933,
+      "radiative_fraction": 0.7067391498094524,
+      "source_budget_relative_error": 4.765651630965944e-11
+    },
+    {
+      "case": "near_radial",
+      "source_power_stable": 0.9560206593005602,
+      "source_power_core": 0.9560206593391433,
+      "output_power": 0.9560206593005602,
+      "absorbed_power": 0.0,
+      "radiative_fraction": 1.0,
+      "source_budget_relative_error": 4.035794131427422e-11
+    }
+  ],
+  "loss_refinement": [
+    {
+      "case": "vacuum",
+      "samples": [
+        257,
+        513,
+        1025
+      ],
+      "absorbed_power": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "last_error_over_source_power": 0.0
+    },
+    {
+      "case": "elliptic",
+      "samples": [
+        257,
+        513,
+        1025
+      ],
+      "absorbed_power": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "last_error_over_source_power": 0.0
+    },
+    {
+      "case": "hyperbolic",
+      "samples": [
+        257,
+        513,
+        1025
+      ],
+      "absorbed_power": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "last_error_over_source_power": 0.0
+    },
+    {
+      "case": "lossy",
+      "samples": [
+        257,
+        513,
+        1025
+      ],
+      "absorbed_power": [
+        0.24590565366338296,
+        0.24590565666866795,
+        0.24590565685449933
+      ],
+      "last_error_over_source_power": 2.2161778878960275e-10
+    },
+    {
+      "case": "near_radial",
+      "samples": [
+        257,
+        513,
+        1025
+      ],
+      "absorbed_power": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "last_error_over_source_power": 0.0
+    }
+  ],
+  "exterior_flux": [
+    {
+      "case": "vacuum",
+      "radii": [
+        3.01,
+        3.5,
+        4.2,
+        6.0
+      ],
+      "power_direct": [
+        1.0027643413896734,
+        1.0027643413896736,
+        1.0027643413896734,
+        1.0027643413896734
+      ],
+      "power_spectral": 1.002764341389673
+    },
+    {
+      "case": "elliptic",
+      "radii": [
+        3.01,
+        3.5,
+        4.2,
+        6.0
+      ],
+      "power_direct": [
+        0.9658414460098914,
+        0.9658414460098919,
+        0.9658414460098914,
+        0.9658414460098915
+      ],
+      "power_spectral": 0.9658414460098911
+    },
+    {
+      "case": "hyperbolic",
+      "radii": [
+        3.01,
+        3.5,
+        4.2,
+        6.0
+      ],
+      "power_direct": [
+        0.8163399935519613,
+        0.8163399935519616,
+        0.8163399935519612,
+        0.8163399935519612
+      ],
+      "power_spectral": 0.8163399935519611
+    },
+    {
+      "case": "lossy",
+      "radii": [
+        3.01,
+        3.5,
+        4.2,
+        6.0
+      ],
+      "power_direct": [
+        0.5926162825544634,
+        0.5926162825544637,
+        0.5926162825544635,
+        0.5926162825544636
+      ],
+      "power_spectral": 0.5926162825544634
+    },
+    {
+      "case": "near_radial",
+      "radii": [
+        3.01,
+        3.5,
+        4.2,
+        6.0
+      ],
+      "power_direct": [
+        0.9560206593005603,
+        0.9560206593005607,
+        0.9560206593005602,
+        0.9560206593005603
+      ],
+      "power_spectral": 0.9560206593005602
+    }
+  ],
+  "angular_cutoff": [
+    {
+      "case": "vacuum",
+      "cutoff": 24,
+      "reference_cutoff": 120,
+      "component_errors_by_grid_offset": [
+        [
+          0.002769772752569405,
+          0.022635600809496562,
+          0.012842078595055834
+        ],
+        [
+          0.002767161747844449,
+          0.022621516754309883,
+          0.012848044957065732
+        ]
+      ],
+      "worst_relative_field_error": 0.022635600809496562
+    },
+    {
+      "case": "vacuum",
+      "cutoff": 40,
+      "reference_cutoff": 120,
+      "component_errors_by_grid_offset": [
+        [
+          0.0001338504495920116,
+          0.0017746432442290528,
+          0.001028422008247402
+        ],
+        [
+          0.00013316694553382817,
+          0.0017841568142413324,
+          0.001023056763672981
+        ]
+      ],
+      "worst_relative_field_error": 0.0017841568142413324
+    },
+    {
+      "case": "vacuum",
+      "cutoff": 64,
+      "reference_cutoff": 120,
+      "component_errors_by_grid_offset": [
+        [
+          1.7058792103920507e-06,
+          3.4615336437363754e-05,
+          2.0225362507313434e-05
+        ],
+        [
+          1.6947645423619077e-06,
+          3.492302109240713e-05,
+          2.0136922831316014e-05
+        ]
+      ],
+      "worst_relative_field_error": 3.492302109240713e-05
+    },
+    {
+      "case": "vacuum",
+      "cutoff": 80,
+      "reference_cutoff": 120,
+      "component_errors_by_grid_offset": [
+        [
+          3.47756991785126e-08,
+          9.008804733643486e-07,
+          5.179418789777053e-07
+        ],
+        [
+          3.552086016574451e-08,
+          9.208833252840941e-07,
+          5.353407281277379e-07
+        ]
+      ],
+      "worst_relative_field_error": 9.208833252840941e-07
+    },
+    {
+      "case": "vacuum",
+      "cutoff": 96,
+      "reference_cutoff": 120,
+      "component_errors_by_grid_offset": [
+        [
+          5.823428096518816e-09,
+          1.735031280836365e-07,
+          1.000246540802509e-07
+        ],
+        [
+          5.909046102361935e-09,
+          1.741649051130912e-07,
+          1.012636337714097e-07
+        ]
+      ],
+      "worst_relative_field_error": 1.741649051130912e-07
+    },
+    {
+      "case": "vacuum",
+      "cutoff": 112,
+      "reference_cutoff": 120,
+      "component_errors_by_grid_offset": [
+        [
+          3.0612793715072745e-10,
+          1.0392772251116027e-08,
+          6.095534189306959e-09
+        ],
+        [
+          3.054480060814904e-10,
+          1.0464489954522302e-08,
+          6.0816428317118495e-09
+        ]
+      ],
+      "worst_relative_field_error": 1.0464489954522302e-08
+    },
+    {
+      "case": "elliptic",
+      "cutoff": 24,
+      "reference_cutoff": 120,
+      "component_errors_by_grid_offset": [
+        [
+          0.00284993116896972,
+          0.021688145708945877,
+          0.014505366887237492
+        ],
+        [
+          0.0028472484253008116,
+          0.021673399942643407,
+          0.014512308648842969
+        ]
+      ],
+      "worst_relative_field_error": 0.021688145708945877
+    },
+    {
+      "case": "elliptic",
+      "cutoff": 40,
+      "reference_cutoff": 120,
+      "component_errors_by_grid_offset": [
+        [
+          0.00013775970253909381,
+          0.0017007732839205147,
+          0.0011616081045130431
+        ],
+        [
+          0.00013705642645997222,
+          0.0017097895946436136,
+          0.0011555641868318646
+        ]
+      ],
+      "worst_relative_field_error": 0.0017097895946436136
+    },
+    {
+      "case": "elliptic",
+      "cutoff": 64,
+      "reference_cutoff": 120,
+      "component_errors_by_grid_offset": [
+        [
+          1.7557882035683664e-06,
+          3.31760761692264e-05,
+          2.2844624393155262e-05
+        ],
+        [
+          1.7443508965169736e-06,
+          3.3468982402023384e-05,
+          2.2745049371317676e-05
+        ]
+      ],
+      "worst_relative_field_error": 3.3468982402023384e-05
+    },
+    {
+      "case": "elliptic",
+      "cutoff": 80,
+      "reference_cutoff": 120,
+      "component_errors_by_grid_offset": [
+        [
+          3.57934469096888e-08,
+          8.634310978390335e-07,
+          5.850172371881569e-07
+        ],
+        [
+          3.6560477185297637e-08,
+          8.825497022162478e-07,
+          6.04677757825564e-07
+        ]
+      ],
+      "worst_relative_field_error": 8.825497022162478e-07
+    },
+    {
+      "case": "elliptic",
+      "cutoff": 96,
+      "reference_cutoff": 120,
+      "component_errors_by_grid_offset": [
+        [
+          5.993876766582049e-09,
+          1.6629108933241437e-07,
+          1.1297820667751292e-07
+        ],
+        [
+          6.082009124939876e-09,
+          1.6691545349747048e-07,
+          1.143792377024179e-07
+        ]
+      ],
+      "worst_relative_field_error": 1.6691545349747048e-07
+    },
+    {
+      "case": "elliptic",
+      "cutoff": 112,
+      "reference_cutoff": 120,
+      "component_errors_by_grid_offset": [
+        [
+          3.150888136111955e-10,
+          9.960794949998373e-09,
+          6.884927615787161e-09
+        ],
+        [
+          3.1438941958207024e-10,
+          1.002893661511134e-08,
+          6.869333307565303e-09
+        ]
+      ],
+      "worst_relative_field_error": 1.002893661511134e-08
+    },
+    {
+      "case": "hyperbolic",
+      "cutoff": 24,
+      "reference_cutoff": 120,
+      "component_errors_by_grid_offset": [
+        [
+          0.007223954786888557,
+          0.05804999293611344,
+          0.02361081280426532
+        ],
+        [
+          0.007209402199209052,
+          0.05794223869464942,
+          0.023585490418410245
+        ]
+      ],
+      "worst_relative_field_error": 0.05804999293611344
+    },
+    {
+      "case": "hyperbolic",
+      "cutoff": 40,
+      "reference_cutoff": 120,
+      "component_errors_by_grid_offset": [
+        [
+          0.0004866316538191621,
+          0.0065226769841623695,
+          0.0025520970536398978
+        ],
+        [
+          0.0004844375141476905,
+          0.00650860745663179,
+          0.002542695843419327
+        ]
+      ],
+      "worst_relative_field_error": 0.0065226769841623695
+    },
+    {
+      "case": "hyperbolic",
+      "cutoff": 64,
+      "reference_cutoff": 120,
+      "component_errors_by_grid_offset": [
+        [
+          6.600354611285887e-06,
+          0.00012735649025789276,
+          5.7472430920659325e-05
+        ],
+        [
+          6.610475659896121e-06,
+          0.00012689530510542825,
+          5.753190464874917e-05
+        ]
+      ],
+      "worst_relative_field_error": 0.00012735649025789276
+    },
+    {
+      "case": "hyperbolic",
+      "cutoff": 80,
+      "reference_cutoff": 120,
+      "component_errors_by_grid_offset": [
+        [
+          6.995808525702053e-08,
+          1.91965588410305e-06,
+          7.021588303187685e-07
+        ],
+        [
+          7.053619221129688e-08,
+          1.9368645337465562e-06,
+          6.95016332070663e-07
+        ]
+      ],
+      "worst_relative_field_error": 1.9368645337465562e-06
+    },
+    {
+      "case": "hyperbolic",
+      "cutoff": 96,
+      "reference_cutoff": 120,
+      "component_errors_by_grid_offset": [
+        [
+          8.779634431629318e-09,
+          2.561394851720837e-07,
+          1.1033430781977326e-07
+        ],
+        [
+          8.553889003214235e-09,
+          2.677599565646464e-07,
+          1.0746411488322831e-07
+        ]
+      ],
+      "worst_relative_field_error": 2.677599565646464e-07
+    },
+    {
+      "case": "hyperbolic",
+      "cutoff": 112,
+      "reference_cutoff": 120,
+      "component_errors_by_grid_offset": [
+        [
+          1.0021350953687606e-09,
+          3.640347026520477e-08,
+          1.649238044706892e-08
+        ],
+        [
+          1.0003219910021896e-09,
+          3.654215734772601e-08,
+          1.6463490653059875e-08
+        ]
+      ],
+      "worst_relative_field_error": 3.654215734772601e-08
+    },
+    {
+      "case": "lossy",
+      "cutoff": 24,
+      "reference_cutoff": 120,
+      "component_errors_by_grid_offset": [
+        [
+          0.0036864205260922203,
+          0.0323138172438274,
+          0.015161487668014381
+        ],
+        [
+          0.00368056558363266,
+          0.032326998377179623,
+          0.01517507641630005
+        ]
+      ],
+      "worst_relative_field_error": 0.032326998377179623
+    },
+    {
+      "case": "lossy",
+      "cutoff": 40,
+      "reference_cutoff": 120,
+      "component_errors_by_grid_offset": [
+        [
+          0.00018178780527038324,
+          0.002634917595929799,
+          0.001141166471001518
+        ],
+        [
+          0.0001808615663738174,
+          0.002649191862299148,
+          0.0011353371186701568
+        ]
+      ],
+      "worst_relative_field_error": 0.002649191862299148
+    },
+    {
+      "case": "lossy",
+      "cutoff": 64,
+      "reference_cutoff": 120,
+      "component_errors_by_grid_offset": [
+        [
+          2.3259939346390453e-06,
+          5.158977009932441e-05,
+          2.2397572884672158e-05
+        ],
+        [
+          2.3108826763415517e-06,
+          5.2050177098104334e-05,
+          2.2301188508995308e-05
+        ]
+      ],
+      "worst_relative_field_error": 5.2050177098104334e-05
+    },
+    {
+      "case": "lossy",
+      "cutoff": 80,
+      "reference_cutoff": 120,
+      "component_errors_by_grid_offset": [
+        [
+          4.74959128665727e-08,
+          1.3446960681988363e-06,
+          5.71740481234496e-07
+        ],
+        [
+          4.851381246384362e-08,
+          1.3747013771248969e-06,
+          5.911072701213331e-07
+        ]
+      ],
+      "worst_relative_field_error": 1.3747013771248969e-06
+    },
+    {
+      "case": "lossy",
+      "cutoff": 96,
+      "reference_cutoff": 120,
+      "component_errors_by_grid_offset": [
+        [
+          7.952320435637136e-09,
+          2.589697196715019e-07,
+          1.103058077921115e-07
+        ],
+        [
+          8.069284228133093e-09,
+          2.599687675473349e-07,
+          1.1168635921196736e-07
+        ]
+      ],
+      "worst_relative_field_error": 2.599687675473349e-07
+    },
+    {
+      "case": "lossy",
+      "cutoff": 112,
+      "reference_cutoff": 120,
+      "component_errors_by_grid_offset": [
+        [
+          4.181360726490917e-10,
+          1.5515935985288084e-08,
+          6.718418680211801e-09
+        ],
+        [
+          4.17212828752491e-10,
+          1.562354134372543e-08,
+          6.703864138052484e-09
+        ]
+      ],
+      "worst_relative_field_error": 1.562354134372543e-08
+    },
+    {
+      "case": "near_radial",
+      "cutoff": 24,
+      "reference_cutoff": 120,
+      "component_errors_by_grid_offset": [
+        [
+          0.02333831116439959,
+          0.11052767928719785,
+          0.03102725915625229
+        ],
+        [
+          0.023407497774656682,
+          0.11066610173731575,
+          0.031099780068340906
+        ]
+      ],
+      "worst_relative_field_error": 0.11066610173731575
+    },
+    {
+      "case": "near_radial",
+      "cutoff": 40,
+      "reference_cutoff": 120,
+      "component_errors_by_grid_offset": [
+        [
+          0.0003694609608623649,
+          0.0015678789846633903,
+          0.0006255527812357362
+        ],
+        [
+          0.0003673785354483527,
+          0.001577637293724695,
+          0.0006220603140328927
+        ]
+      ],
+      "worst_relative_field_error": 0.001577637293724695
+    },
+    {
+      "case": "near_radial",
+      "cutoff": 64,
+      "reference_cutoff": 120,
+      "component_errors_by_grid_offset": [
+        [
+          5.686385101223274e-06,
+          2.6863454255990208e-05,
+          1.437325102449145e-05
+        ],
+        [
+          5.690799523699579e-06,
+          2.694047361058013e-05,
+          1.432934751264818e-05
+        ]
+      ],
+      "worst_relative_field_error": 2.694047361058013e-05
+    },
+    {
+      "case": "near_radial",
+      "cutoff": 80,
+      "reference_cutoff": 120,
+      "component_errors_by_grid_offset": [
+        [
+          2.7738918261570287e-07,
+          1.5832134309935651e-06,
+          8.430092272163096e-07
+        ],
+        [
+          2.7225442524260805e-07,
+          1.5620557481886792e-06,
+          8.270095581459769e-07
+        ]
+      ],
+      "worst_relative_field_error": 1.5832134309935651e-06
+    },
+    {
+      "case": "near_radial",
+      "cutoff": 96,
+      "reference_cutoff": 120,
+      "component_errors_by_grid_offset": [
+        [
+          3.723479706216796e-08,
+          2.621060700689559e-07,
+          1.3720312201770927e-07
+        ],
+        [
+          3.788907494735312e-08,
+          2.6067039261384833e-07,
+          1.3933997426748116e-07
+        ]
+      ],
+      "worst_relative_field_error": 2.621060700689559e-07
+    },
+    {
+      "case": "near_radial",
+      "cutoff": 112,
+      "reference_cutoff": 120,
+      "component_errors_by_grid_offset": [
+        [
+          6.029829481747898e-09,
+          4.455551414920323e-08,
+          2.4486908908713344e-08
+        ],
+        [
+          6.048238197641656e-09,
+          4.4611636937043247e-08,
+          2.4586997722244668e-08
+        ]
+      ],
+      "worst_relative_field_error": 4.4611636937043247e-08
+    }
+  ],
+  "angular_sampling": [
+    {
+      "case": "vacuum",
+      "samples": 49,
+      "retained_cutoff": 24,
+      "coefficient_relative_error": 0.002017454544095108
+    },
+    {
+      "case": "vacuum",
+      "samples": 65,
+      "retained_cutoff": 24,
+      "coefficient_relative_error": 5.000892286539687e-05
+    },
+    {
+      "case": "vacuum",
+      "samples": 97,
+      "retained_cutoff": 24,
+      "coefficient_relative_error": 2.571952708326922e-07
+    },
+    {
+      "case": "vacuum",
+      "samples": 129,
+      "retained_cutoff": 24,
+      "coefficient_relative_error": 4.5643992744427875e-10
+    },
+    {
+      "case": "vacuum",
+      "samples": 257,
+      "retained_cutoff": 24,
+      "coefficient_relative_error": 8.682882776806469e-16
+    },
+    {
+      "case": "elliptic",
+      "samples": 49,
+      "retained_cutoff": 24,
+      "coefficient_relative_error": 0.0015456869089191787
+    },
+    {
+      "case": "elliptic",
+      "samples": 65,
+      "retained_cutoff": 24,
+      "coefficient_relative_error": 3.832747430361344e-05
+    },
+    {
+      "case": "elliptic",
+      "samples": 97,
+      "retained_cutoff": 24,
+      "coefficient_relative_error": 1.971321918071971e-07
+    },
+    {
+      "case": "elliptic",
+      "samples": 129,
+      "retained_cutoff": 24,
+      "coefficient_relative_error": 3.498504246942751e-10
+    },
+    {
+      "case": "elliptic",
+      "samples": 257,
+      "retained_cutoff": 24,
+      "coefficient_relative_error": 6.545792913615315e-16
+    },
+    {
+      "case": "hyperbolic",
+      "samples": 49,
+      "retained_cutoff": 24,
+      "coefficient_relative_error": 0.01157005451968578
+    },
+    {
+      "case": "hyperbolic",
+      "samples": 65,
+      "retained_cutoff": 24,
+      "coefficient_relative_error": 0.000666101936020332
+    },
+    {
+      "case": "hyperbolic",
+      "samples": 97,
+      "retained_cutoff": 24,
+      "coefficient_relative_error": 7.444321129857378e-06
+    },
+    {
+      "case": "hyperbolic",
+      "samples": 129,
+      "retained_cutoff": 24,
+      "coefficient_relative_error": 9.51545294657413e-10
+    },
+    {
+      "case": "hyperbolic",
+      "samples": 257,
+      "retained_cutoff": 24,
+      "coefficient_relative_error": 6.405030908024616e-16
+    },
+    {
+      "case": "lossy",
+      "samples": 49,
+      "retained_cutoff": 24,
+      "coefficient_relative_error": 0.0030527262072394356
+    },
+    {
+      "case": "lossy",
+      "samples": 65,
+      "retained_cutoff": 24,
+      "coefficient_relative_error": 9.025459143565638e-05
+    },
+    {
+      "case": "lossy",
+      "samples": 97,
+      "retained_cutoff": 24,
+      "coefficient_relative_error": 4.6575931123455046e-07
+    },
+    {
+      "case": "lossy",
+      "samples": 129,
+      "retained_cutoff": 24,
+      "coefficient_relative_error": 8.236034137450312e-10
+    },
+    {
+      "case": "lossy",
+      "samples": 257,
+      "retained_cutoff": 24,
+      "coefficient_relative_error": 8.328397893390864e-16
+    },
+    {
+      "case": "near_radial",
+      "samples": 49,
+      "retained_cutoff": 24,
+      "coefficient_relative_error": 0.01568365262233987
+    },
+    {
+      "case": "near_radial",
+      "samples": 65,
+      "retained_cutoff": 24,
+      "coefficient_relative_error": 0.0001591060548961934
+    },
+    {
+      "case": "near_radial",
+      "samples": 97,
+      "retained_cutoff": 24,
+      "coefficient_relative_error": 3.982791603163726e-07
+    },
+    {
+      "case": "near_radial",
+      "samples": 129,
+      "retained_cutoff": 24,
+      "coefficient_relative_error": 4.756084119633795e-09
+    },
+    {
+      "case": "near_radial",
+      "samples": 257,
+      "retained_cutoff": 24,
+      "coefficient_relative_error": 9.107514338403532e-16
+    }
+  ],
+  "radial_controls": [
+    {
+      "case": "vacuum",
+      "m": 4,
+      "method": "production DOP853",
+      "relative_matched_state_error": 7.672314544377483e-11
+    },
+    {
+      "case": "vacuum",
+      "m": 4,
+      "method": "independent RK45",
+      "relative_matched_state_error": 4.534446645335183e-11
+    },
+    {
+      "case": "vacuum",
+      "m": 24,
+      "method": "production DOP853",
+      "relative_matched_state_error": 2.0658999793294563e-10
+    },
+    {
+      "case": "vacuum",
+      "m": 24,
+      "method": "independent RK45",
+      "relative_matched_state_error": 9.359591171440456e-11
+    },
+    {
+      "case": "vacuum",
+      "m": 120,
+      "method": "production DOP853",
+      "relative_matched_state_error": 1.1866738939257547e-09
+    },
+    {
+      "case": "vacuum",
+      "m": 120,
+      "method": "independent RK45",
+      "relative_matched_state_error": 5.484681865013595e-10
+    },
+    {
+      "case": "elliptic",
+      "m": 4,
+      "method": "production DOP853",
+      "relative_matched_state_error": 1.1097673412875523e-10
+    },
+    {
+      "case": "elliptic",
+      "m": 4,
+      "method": "independent RK45",
+      "relative_matched_state_error": 6.26582288811283e-11
+    },
+    {
+      "case": "elliptic",
+      "m": 24,
+      "method": "production DOP853",
+      "relative_matched_state_error": 1.7251244723695884e-11
+    },
+    {
+      "case": "elliptic",
+      "m": 24,
+      "method": "independent RK45",
+      "relative_matched_state_error": 1.3663320462841814e-12
+    },
+    {
+      "case": "elliptic",
+      "m": 120,
+      "method": "production DOP853",
+      "relative_matched_state_error": 1.9608738266579944e-12
+    },
+    {
+      "case": "elliptic",
+      "m": 120,
+      "method": "independent RK45",
+      "relative_matched_state_error": 4.8791813868596e-13
+    },
+    {
+      "case": "hyperbolic",
+      "m": 4,
+      "method": "production DOP853",
+      "relative_matched_state_error": 1.175910511046427e-10
+    },
+    {
+      "case": "hyperbolic",
+      "m": 4,
+      "method": "independent RK45",
+      "relative_matched_state_error": 7.48683943295746e-11
+    },
+    {
+      "case": "hyperbolic",
+      "m": 24,
+      "method": "production DOP853",
+      "relative_matched_state_error": 4.787634960764917e-10
+    },
+    {
+      "case": "hyperbolic",
+      "m": 24,
+      "method": "independent RK45",
+      "relative_matched_state_error": 1.0424741305238729e-10
+    },
+    {
+      "case": "hyperbolic",
+      "m": 73,
+      "method": "production DOP853",
+      "relative_matched_state_error": 2.12537128742348e-08
+    },
+    {
+      "case": "hyperbolic",
+      "m": 73,
+      "method": "independent RK45",
+      "relative_matched_state_error": 9.654351831059651e-10
+    },
+    {
+      "case": "hyperbolic",
+      "m": 120,
+      "method": "production DOP853",
+      "relative_matched_state_error": 1.1598153819830537e-08
+    },
+    {
+      "case": "hyperbolic",
+      "m": 120,
+      "method": "independent RK45",
+      "relative_matched_state_error": 3.8511810458658484e-10
+    },
+    {
+      "case": "lossy",
+      "m": 4,
+      "method": "production DOP853",
+      "relative_matched_state_error": 1.1249491546885745e-10
+    },
+    {
+      "case": "lossy",
+      "m": 4,
+      "method": "independent RK45",
+      "relative_matched_state_error": 7.524246523452694e-11
+    },
+    {
+      "case": "lossy",
+      "m": 24,
+      "method": "production DOP853",
+      "relative_matched_state_error": 2.818670290003283e-10
+    },
+    {
+      "case": "lossy",
+      "m": 24,
+      "method": "independent RK45",
+      "relative_matched_state_error": 1.052436605595127e-10
+    },
+    {
+      "case": "lossy",
+      "m": 120,
+      "method": "production DOP853",
+      "relative_matched_state_error": 1.1707776567192532e-10
+    },
+    {
+      "case": "lossy",
+      "m": 120,
+      "method": "independent RK45",
+      "relative_matched_state_error": 6.70040057935604e-11
+    },
+    {
+      "case": "near_radial",
+      "m": 4,
+      "method": "production DOP853",
+      "relative_matched_state_error": 8.306983157348489e-11
+    },
+    {
+      "case": "near_radial",
+      "m": 4,
+      "method": "independent RK45",
+      "relative_matched_state_error": 4.991616289513022e-11
+    },
+    {
+      "case": "near_radial",
+      "m": 24,
+      "method": "production DOP853",
+      "relative_matched_state_error": 1.9748939374493912e-10
+    },
+    {
+      "case": "near_radial",
+      "m": 24,
+      "method": "independent RK45",
+      "relative_matched_state_error": 3.264459087994371e-11
+    },
+    {
+      "case": "near_radial",
+      "m": 85,
+      "method": "production DOP853",
+      "relative_matched_state_error": 2.3939615780942183e-08
+    },
+    {
+      "case": "near_radial",
+      "m": 85,
+      "method": "independent RK45",
+      "relative_matched_state_error": 8.139527685142091e-10
+    },
+    {
+      "case": "near_radial",
+      "m": 120,
+      "method": "production DOP853",
+      "relative_matched_state_error": 2.6425430625145446e-10
+    },
+    {
+      "case": "near_radial",
+      "m": 120,
+      "method": "independent RK45",
+      "relative_matched_state_error": 7.35899306400374e-11
+    }
+  ],
+  "bessel_reference": [
+    {
+      "case": "hyperbolic",
+      "m": 0,
+      "digits": 120,
+      "relative_state_error": 7.112930911137198e-11
+    },
+    {
+      "case": "hyperbolic",
+      "m": 12,
+      "digits": 120,
+      "relative_state_error": 1.468934097367003e-10
+    },
+    {
+      "case": "hyperbolic",
+      "m": 24,
+      "digits": 120,
+      "relative_state_error": 2.9483343264972754e-10
+    },
+    {
+      "case": "lossy",
+      "m": 24,
+      "digits": 120,
+      "relative_state_error": 3.588494288306405e-10
+    }
+  ],
+  "vacuum_green_relative_error": 1.2955498023528396e-10,
+  "source_matching_condition_max": {
+    "vacuum": 1.499675189652806,
+    "elliptic": 1.8746994217202197,
+    "hyperbolic": 24.777171723740075,
+    "lossy": 1.7544491828313311,
+    "near_radial": 60.607206431563924
+  },
+  "channel_build_seconds": {
+    "vacuum": 21.088967719115317,
+    "elliptic": 26.331166981952265,
+    "hyperbolic": 30.616213836008683,
+    "lossy": 25.569569030078128,
+    "near_radial": 1.647006985032931
+  },
+  "map_amplitude_color_limits": [
+    0.00017601550315782475,
+    1.7601550315782475
+  ],
+  "figures": [
+    "figures/03_geometry_dispersion.png",
+    "figures/03_geometry_dispersion.svg",
+    "figures/03_radial_channels.png",
+    "figures/03_radial_channels.svg",
+    "figures/03_complex_transfer.png",
+    "figures/03_complex_transfer.svg",
+    "figures/03_extraction.png",
+    "figures/03_extraction.svg",
+    "figures/03_source_fields.png",
+    "figures/03_source_fields.svg",
+    "figures/03_observation_circle.png",
+    "figures/03_observation_circle.svg",
+    "figures/03_power_budget.png",
+    "figures/03_power_budget.svg",
+    "figures/03_angular_convergence.png",
+    "figures/03_angular_convergence.svg",
+    "figures/03_radial_validation.png",
+    "figures/03_radial_validation.svg"
+  ],
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "mpmath": "1.4.1"
+  },
+  "source_sha256": {
+    "hyperlens.py": "6a1c46ad448c599ee30b446af0ff8062792699bd20a325a264fdd02a9e212d60",
+    "angular.py": "f1c9da35d1a0c01beaf4601757b937d0e59762b74d848518ab8d0f98cafb01da",
+    "evanescent.py": "1f0cfae06db7faafa445c0c0100ed528ed22cb61ac4ca0b3c8054a59ab123188",
+    "_build/nb03.py": "3dc20577a739f765c4df275d9d9c67b0398ee9748fdb13dd6c129aa526b78966"
+  }
+}
