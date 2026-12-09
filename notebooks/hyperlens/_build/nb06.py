@@ -87,7 +87,7 @@ record.figure(fig,'collection','The declared collection geometry and its three s
 half_angles=[.13,.25,.45]; placements=[0.,.12]
 phase_names=['in phase','quadrature','opposite phase','incoherent']
 phases=[0.,np.pi/2,np.pi,None]
-template_angles=np.linspace(-.8,.8,161)
+template_angles=np.linspace(-np.pi,np.pi,721,endpoint=False)
 templates={}; rows=[]; image_arrays={}; calibrations={}
 for key,model in models.items():
     cols=[]
@@ -114,7 +114,7 @@ for key,model in models.items():
                     work=source_work(s,s*model['signed_B'],K0)
                 scale=fixed_work_scale(work)
                 fit=refine_single_source(pixels,templates[key],template_angles,
-                    lambda angle:operator.measure(source_spectrum(orders,K0,RHO,[angle])*model['signed_C'])['pixels'])
+                    lambda angle:operator.measure(source_spectrum(orders,K0,RHO,[angle])*model['signed_C'])['pixels'],periodic=True)
                 visual=visual_resolution(pixels,centers,expected)
                 row=dict(model=key,placement=placement,half_angle=half_angle,coherence=name,
                          source_work=work,pupil_power=pupil,detector_power=float(np.sum(pixels)),
@@ -149,8 +149,10 @@ record.figure(fig,'coherence','Nine comparisons with coherent phase and incohere
 # below one-quarter of the calibrated separation.
 #
 # Separately fit the best single-source image, allowing its angle and nonnegative
-# brightness to vary. A grid locates all angular minima and each bracket is then
-# minimized continuously; endpoint candidates remain included. A residual larger than numerical error establishes a
+# brightness to vary. The alternative source can lie anywhere on the same full
+# circle, including its back side. A periodic grid locates angular minima and
+# each bracket is minimized continuously, including the branch crossing ±pi.
+# A residual larger than numerical error establishes a
 # noise-free difference between models; it does not give a detection probability.
 # Calibration, pixel sampling, and angular truncation are checked independently.
 

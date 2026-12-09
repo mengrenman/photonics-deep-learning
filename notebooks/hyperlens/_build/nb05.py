@@ -41,7 +41,8 @@ print(provenance())
 #
 # These are radial thickness fractions, not annular area fractions. The two
 # terminations exchange the order of A/B while preserving radii, constituent
-# volumes along each radial period, and fill f=1/2. Their difference is a real
+# radial thicknesses, and fill f=1/2. Their annular volumes differ because the
+# area measure contains r dr. Their difference is a real
 # finite-device effect. It is not evidence that an interface condition failed.
 #
 # Four useful dimensionless scales are d/lambda0, d/r, |m|d/r, and |k_r|d.

@@ -349,7 +349,8 @@ save_figure(fig,"power_variation","First variations of source work, outgoing rad
 # We include relative phases $0,\pi/2,\pi$ and an incoherent sum of the two separately
 # calculated images and source works. A fixed-work comparison rescales the entire coherent
 # source vector together; an incoherent mixture is normalized after summing its works.
-# The single-source alternative has free nonnegative brightness and a refined source angle.
+# The single-source alternative has free nonnegative brightness and a continuously refined
+# angle over the entire source circle, including the back side and the periodic angular seam.
 # Expected peak positions come from separate single-source responses through the same device.
 # An interference null or a better least-squares residual alone is not a resolution claim.
 
@@ -361,7 +362,7 @@ for harmonic in (2,4):
     for delta in [.005,.01,.02,-.01]:
         device_cases.append(dict(name=f"N{harmonic}_d{delta:+.3f}",N=harmonic,delta=float(delta)))
 image_rows, images, primary_images = [], {}, {}
-fit_angles=np.linspace(-np.pi,np.pi,129)
+fit_angles=np.linspace(-np.pi,np.pi,721,endpoint=False)
 for case in device_cases:
     model,delta=models[case["N"]],case["delta"]
     transfer=np.diag(model.circular_outer)+delta*model.outer_derivative
@@ -386,7 +387,7 @@ for case in device_cases:
                     work=source_work(s,core_transfer@s,K0)
                 if work <= 0:
                     raise AssertionError("The first-order source work is not positive in this case.")
-                fit=refine_single_source(signal["pixels"],templates,fit_angles,single_image)
+                fit=refine_single_source(signal["pixels"],templates,fit_angles,single_image,periodic=True)
                 gate=visual_resolution(signal["pixels"],pixel_centers,expected)
                 row={**case,"center":center,"half_angle":half_angle,"coherence":coherence,
                      "source_work_linear":work,"collected_power":signal["pupil_power"],

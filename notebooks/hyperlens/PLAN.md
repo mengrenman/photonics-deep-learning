@@ -270,7 +270,7 @@ Wall-clock estimates will come from pilots on the actual dispersive geometry; no
 
 Before a heavy batch, reread the shared-workstation running log, measure peak memory and
 parallel scaling, select explicit CPU affinity, and preserve headroom for the other project.
-Use up to the authorized 128 threads where the shared allocation and measured scaling support
+Use up to the currently authorized 64 threads across all our jobs, where shared allocation and measured scaling support
 it. Compare concurrent independent cases with more ranks per case. Never stop another
 project's processes.
 

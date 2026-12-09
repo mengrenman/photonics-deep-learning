@@ -38,6 +38,23 @@ conservative distinguishability uncertainty, rechecks classifications on finer
 pixels, and refines the observed separation-transition interval. The two-peak
 criterion and single-source discrepancy remain distinct measurements.
 
+A second independent review found that the alternative-source fit must search the
+entire source circle, rather than only the interval occupied by the proposed pair.
+NB06 now searches 721 endpoint-excluded angles and continuously refines every
+periodic bracket, including the seam. A separate 1,024-angle review of all 72 cases
+found no better fit. The four primary operational passes remain. NB07 was rebuilt
+with the same periodic fitting API; its fit residuals changed only at roundoff.
+The seven imaging tests include a regression for a minimum crossing the seam.
+NB05's prose also now distinguishes radial thickness fractions from annular volumes.
+
+## Current resource limit
+
+The user's latest instruction reduces the combined ceiling for our jobs to 64
+threads. It supersedes the initial 128-thread resource allowance recorded in the
+frozen comparison contract; the physical and measurement definitions are unchanged.
+The current 3D FEM pilots use eight threads plus a separate two-thread extrusion
+control, with explicit memory ceilings. Other projects' processes remain untouched.
+
 ## Full-wave work in progress
 
 The independent C++ 2D FEM uses conforming curved elements and exact circular

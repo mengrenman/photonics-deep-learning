@@ -74,3 +74,14 @@ def test_continuous_single_source_fit_recovers_off_grid_source():
     assert fit['angle'] == pytest.approx(.1379,abs=1e-8)
     assert fit['brightness'] == pytest.approx(2.3,rel=1e-9)
     assert fit['relative_residual'] < 1e-7
+
+
+def test_periodic_single_source_fit_crosses_angular_seam():
+    u=np.linspace(-np.pi,np.pi,101,endpoint=False)
+    angles=np.linspace(-np.pi,np.pi,17,endpoint=False)
+    template=lambda angle:2+np.cos(u-angle)+.3*np.cos(2*u+2*angle)
+    library=np.array([template(angle) for angle in angles]).T
+    angle=np.pi-.0023
+    fit=refine_single_source(1.7*template(angle),library,angles,template,periodic=True)
+    assert abs(np.angle(np.exp(1j*(fit['angle']-angle)))) < 1e-7
+    assert fit['relative_residual'] < 1e-7

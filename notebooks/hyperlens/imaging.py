@@ -111,7 +111,7 @@ def best_single_source(pixels, templates, angles):
             "image": t[:,index]*brightness[index]}
 
 
-def refine_single_source(pixels, templates, angles, template_at):
+def refine_single_source(pixels, templates, angles, template_at, *, periodic=False):
     """Refine every bracketed angular minimum of the declared single-source fit.
 
     A coarse grid locates basins; bounded scalar minimization removes the nearest-
@@ -125,13 +125,21 @@ def refine_single_source(pixels, templates, angles, template_at):
         error=float(np.linalg.norm(y-brightness*t)/max(np.linalg.norm(y),1e-300))
         return error,brightness,t
     grid=[evaluate(angle)[0] for angle in angles]
-    minima=[i for i in range(1,len(angles)-1) if grid[i]<=grid[i-1] and grid[i]<=grid[i+1]]
+    if periodic:
+        if len(angles)<3 or np.any(np.diff(angles)<=0) or angles[-1]-angles[0]>=2*np.pi:
+            raise ValueError('periodic angles must increase without a duplicate endpoint')
+        minima=[i for i in range(len(angles)) if grid[i]<=grid[(i-1)%len(angles)] and grid[i]<=grid[(i+1)%len(angles)]]
+    else:minima=[i for i in range(1,len(angles)-1) if grid[i]<=grid[i-1] and grid[i]<=grid[i+1]]
     candidates=[float(angles[0]),float(angles[-1]),float(angles[np.argmin(grid)])]
     for index in minima:
+        lower=angles[index-1] if index>0 else angles[-1]-2*np.pi
+        upper=angles[index+1] if index<len(angles)-1 else angles[0]+2*np.pi
         fit=minimize_scalar(lambda angle:evaluate(angle)[0],method='bounded',
-                            bounds=(angles[index-1],angles[index+1]),options={'xatol':1e-10})
+                            bounds=(lower,upper),options={'xatol':1e-10})
         if fit.success:candidates.append(float(fit.x))
-    angle=min(candidates,key=lambda a:evaluate(a)[0]);error,brightness,t=evaluate(angle)
+    angle=min(candidates,key=lambda a:evaluate(a)[0])
+    if periodic:angle=float((angle-angles[0])%(2*np.pi)+angles[0])
+    error,brightness,t=evaluate(angle)
     return dict(angle=angle,brightness=brightness,relative_residual=error,image=brightness*t,
                 grid_to_refined_change=float(min(grid)-error),angular_minima_refined=len(minima))
 
