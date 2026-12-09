@@ -1,0 +1,3370 @@
+{
+  "notebook": 6,
+  "checks": [
+    {
+      "name": "detector refinement vacuum placement 0.0",
+      "error": 2.6787122222672966e-12,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "angular cutoff 32 vacuum placement 0.0",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "angular cutoff 48 vacuum placement 0.0",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "detector refinement vacuum placement 0.12",
+      "error": 2.6873611177255566e-12,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "angular cutoff 32 vacuum placement 0.12",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "angular cutoff 48 vacuum placement 0.12",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection vacuum 0.0 0.13 in phase",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection vacuum 0.0 0.13 quadrature",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection vacuum 0.0 0.13 opposite phase",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection vacuum 0.0 0.13 incoherent",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection vacuum 0.0 0.25 in phase",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection vacuum 0.0 0.25 quadrature",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection vacuum 0.0 0.25 opposite phase",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection vacuum 0.0 0.25 incoherent",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection vacuum 0.0 0.45 in phase",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection vacuum 0.0 0.45 quadrature",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection vacuum 0.0 0.45 opposite phase",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection vacuum 0.0 0.45 incoherent",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection vacuum 0.12 0.13 in phase",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection vacuum 0.12 0.13 quadrature",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection vacuum 0.12 0.13 opposite phase",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection vacuum 0.12 0.13 incoherent",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection vacuum 0.12 0.25 in phase",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection vacuum 0.12 0.25 quadrature",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection vacuum 0.12 0.25 opposite phase",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection vacuum 0.12 0.25 incoherent",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection vacuum 0.12 0.45 in phase",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection vacuum 0.12 0.45 quadrature",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection vacuum 0.12 0.45 opposite phase",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection vacuum 0.12 0.45 incoherent",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "detector refinement effective placement 0.0",
+      "error": 1.5435129721005309e-12,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "angular cutoff 32 effective placement 0.0",
+      "error": 1.4154639627388946e-11,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "angular cutoff 48 effective placement 0.0",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "detector refinement effective placement 0.12",
+      "error": 1.5306345886866473e-12,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "angular cutoff 32 effective placement 0.12",
+      "error": 1.8433514434099882e-11,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "angular cutoff 48 effective placement 0.12",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection effective 0.0 0.13 in phase",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection effective 0.0 0.13 quadrature",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection effective 0.0 0.13 opposite phase",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection effective 0.0 0.13 incoherent",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection effective 0.0 0.25 in phase",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection effective 0.0 0.25 quadrature",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection effective 0.0 0.25 opposite phase",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection effective 0.0 0.25 incoherent",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection effective 0.0 0.45 in phase",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection effective 0.0 0.45 quadrature",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection effective 0.0 0.45 opposite phase",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection effective 0.0 0.45 incoherent",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection effective 0.12 0.13 in phase",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection effective 0.12 0.13 quadrature",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection effective 0.12 0.13 opposite phase",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection effective 0.12 0.13 incoherent",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection effective 0.12 0.25 in phase",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection effective 0.12 0.25 quadrature",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection effective 0.12 0.25 opposite phase",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection effective 0.12 0.25 incoherent",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection effective 0.12 0.45 in phase",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection effective 0.12 0.45 quadrature",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection effective 0.12 0.45 opposite phase",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection effective 0.12 0.45 incoherent",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "detector refinement layered placement 0.0",
+      "error": 1.7025018268736854e-12,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "angular cutoff 32 layered placement 0.0",
+      "error": 1.1843495169408938e-11,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "angular cutoff 48 layered placement 0.0",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "detector refinement layered placement 0.12",
+      "error": 1.6303865915049782e-12,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "angular cutoff 32 layered placement 0.12",
+      "error": 1.5896853880242262e-11,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "angular cutoff 48 layered placement 0.12",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection layered 0.0 0.13 in phase",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection layered 0.0 0.13 quadrature",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection layered 0.0 0.13 opposite phase",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection layered 0.0 0.13 incoherent",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection layered 0.0 0.25 in phase",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection layered 0.0 0.25 quadrature",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection layered 0.0 0.25 opposite phase",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection layered 0.0 0.25 incoherent",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection layered 0.0 0.45 in phase",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection layered 0.0 0.45 quadrature",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection layered 0.0 0.45 opposite phase",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection layered 0.0 0.45 incoherent",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection layered 0.12 0.13 in phase",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection layered 0.12 0.13 quadrature",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection layered 0.12 0.13 opposite phase",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection layered 0.12 0.13 incoherent",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection layered 0.12 0.25 in phase",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection layered 0.12 0.25 quadrature",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection layered 0.12 0.25 opposite phase",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection layered 0.12 0.25 incoherent",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection layered 0.12 0.45 in phase",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection layered 0.12 0.45 quadrature",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection layered 0.12 0.45 opposite phase",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "passive collection layered 0.12 0.45 incoherent",
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    }
+  ],
+  "figures": [
+    "figures/06_collection.png",
+    "figures/06_collection.svg",
+    "figures/06_coherence.png",
+    "figures/06_coherence.svg",
+    "figures/06_discrimination.png",
+    "figures/06_discrimination.svg",
+    "figures/06_power_budgets.png",
+    "figures/06_power_budgets.svg",
+    "figures/06_transition.png",
+    "figures/06_transition.svg",
+    "figures/06_aperture.png",
+    "figures/06_aperture.svg"
+  ],
+  "metrics": {
+    "comparisons": [
+      {
+        "model": "vacuum",
+        "placement": 0.0,
+        "half_angle": 0.13,
+        "coherence": "in phase",
+        "source_work": 1.0027643413896734,
+        "pupil_power": 0.369221836324584,
+        "detector_power": 0.3645417973852283,
+        "collection_efficiency": 0.36820399478196514,
+        "single_source_residual": 0.02928117838597297,
+        "single_fit_grid_to_refined_change": 2.7755575615628914e-17,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.2396006655574041,
+        "peak_positions": [],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": false,
+          "contrast": 0.0,
+          "calibrated_separation": 0.22961730449251228,
+          "peak_positions": []
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": false
+      },
+      {
+        "model": "vacuum",
+        "placement": 0.0,
+        "half_angle": 0.13,
+        "coherence": "quadrature",
+        "source_work": 0.6366197723675813,
+        "pupil_power": 0.21220659078919377,
+        "detector_power": 0.20879296222590443,
+        "collection_efficiency": 0.33333333333333337,
+        "single_source_residual": 0.10999558253271174,
+        "single_fit_grid_to_refined_change": 5.4123285835747104e-05,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.2396006655574041,
+        "peak_positions": [],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": false,
+          "contrast": 0.0,
+          "calibrated_separation": 0.22961730449251228,
+          "peak_positions": []
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": false
+      },
+      {
+        "model": "vacuum",
+        "placement": 0.0,
+        "half_angle": 0.13,
+        "coherence": "opposite phase",
+        "source_work": 0.27047520334548925,
+        "pupil_power": 0.05519134525380354,
+        "detector_power": 0.05304412706658054,
+        "collection_efficiency": 0.2040532535742485,
+        "single_source_residual": 0.6895239662881004,
+        "single_fit_grid_to_refined_change": 2.109155095131321e-05,
+        "resolved_visual": false,
+        "contrast": 0.9994050958015156,
+        "calibrated_separation": 0.2396006655574041,
+        "peak_positions": [
+          -0.3793677204658903,
+          0.37936772046588985
+        ],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": false,
+          "contrast": 0.9994054642293488,
+          "calibrated_separation": 0.22961730449251228,
+          "peak_positions": [
+            -0.37437603993344437,
+            0.3743760399334439
+          ]
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": false
+      },
+      {
+        "model": "vacuum",
+        "placement": 0.0,
+        "half_angle": 0.13,
+        "coherence": "incoherent",
+        "source_work": 0.6366197723675813,
+        "pupil_power": 0.21220659078919374,
+        "detector_power": 0.20879296222590438,
+        "collection_efficiency": 0.3333333333333333,
+        "single_source_residual": 0.1099802255384795,
+        "single_fit_grid_to_refined_change": 1.3877787807814457e-17,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.2396006655574041,
+        "peak_positions": [],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": false,
+          "contrast": 0.0,
+          "calibrated_separation": 0.22961730449251228,
+          "peak_positions": []
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": false
+      },
+      {
+        "model": "vacuum",
+        "placement": 0.0,
+        "half_angle": 0.25,
+        "coherence": "in phase",
+        "source_work": 0.5623790318106004,
+        "pupil_power": 0.2610836955220826,
+        "detector_power": 0.25990178627714355,
+        "collection_efficiency": 0.4642486308237948,
+        "single_source_residual": 0.11352909257709476,
+        "single_fit_grid_to_refined_change": 4.163336342344337e-17,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.4392678868552409,
+        "peak_positions": [],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": false,
+          "contrast": 0.0,
+          "calibrated_separation": 0.42928452579034904,
+          "peak_positions": []
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": false
+      },
+      {
+        "model": "vacuum",
+        "placement": 0.0,
+        "half_angle": 0.25,
+        "coherence": "quadrature",
+        "source_work": 0.6366197723675813,
+        "pupil_power": 0.21220659078919382,
+        "detector_power": 0.2088197520267989,
+        "collection_efficiency": 0.3333333333333334,
+        "single_source_residual": 0.38767911568494473,
+        "single_fit_grid_to_refined_change": 1.7762884516270283e-05,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.4392678868552409,
+        "peak_positions": [],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": false,
+          "contrast": 0.0,
+          "calibrated_separation": 0.42928452579034904,
+          "peak_positions": []
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": false
+      },
+      {
+        "model": "vacuum",
+        "placement": 0.0,
+        "half_angle": 0.25,
+        "coherence": "opposite phase",
+        "source_work": 0.7108605129245621,
+        "pupil_power": 0.16332948605630493,
+        "detector_power": 0.1577377177764543,
+        "collection_efficiency": 0.22976305911879757,
+        "single_source_residual": 0.686164924976449,
+        "single_fit_grid_to_refined_change": 3.3254750386957355e-05,
+        "resolved_visual": false,
+        "contrast": 0.999417151305476,
+        "calibrated_separation": 0.4392678868552409,
+        "peak_positions": [
+          -0.3793677204658903,
+          0.37936772046588985
+        ],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": false,
+          "contrast": 0.9994171840278545,
+          "calibrated_separation": 0.42928452579034904,
+          "peak_positions": [
+            -0.38435940099833665,
+            0.38435940099833577
+          ]
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": false
+      },
+      {
+        "model": "vacuum",
+        "placement": 0.0,
+        "half_angle": 0.25,
+        "coherence": "incoherent",
+        "source_work": 0.6366197723675813,
+        "pupil_power": 0.21220659078919374,
+        "detector_power": 0.20881975202679892,
+        "collection_efficiency": 0.3333333333333333,
+        "single_source_residual": 0.38838049432515803,
+        "single_fit_grid_to_refined_change": 5.551115123125783e-17,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.4392678868552409,
+        "peak_positions": [],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": false,
+          "contrast": 0.0,
+          "calibrated_separation": 0.42928452579034904,
+          "peak_positions": []
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": false
+      },
+      {
+        "model": "vacuum",
+        "placement": 0.0,
+        "half_angle": 0.45,
+        "coherence": "in phase",
+        "source_work": 0.45577248534302206,
+        "pupil_power": 0.1501049354233281,
+        "detector_power": 0.14885283309469982,
+        "collection_efficiency": 0.3293418103340674,
+        "single_source_residual": 0.5608140407458408,
+        "single_fit_grid_to_refined_change": 1.1102230246251565e-16,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.7587354409317801,
+        "peak_positions": [],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": false,
+          "contrast": 0.0,
+          "calibrated_separation": 0.7487520798668883,
+          "peak_positions": []
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": false
+      },
+      {
+        "model": "vacuum",
+        "placement": 0.0,
+        "half_angle": 0.45,
+        "coherence": "quadrature",
+        "source_work": 0.6366197723675814,
+        "pupil_power": 0.21220659078919374,
+        "detector_power": 0.20881523347520214,
+        "collection_efficiency": 0.33333333333333326,
+        "single_source_residual": 0.6060890598919442,
+        "single_fit_grid_to_refined_change": 3.331892553348759e-05,
+        "resolved_visual": true,
+        "contrast": 0.6594452653196905,
+        "calibrated_separation": 0.7587354409317801,
+        "peak_positions": [
+          -0.3793677204658903,
+          0.37936772046588985
+        ],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": true,
+          "contrast": 0.6601360830048315,
+          "calibrated_separation": 0.7487520798668883,
+          "peak_positions": [
+            -0.38435940099833665,
+            0.3743760399334439
+          ]
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": true
+      },
+      {
+        "model": "vacuum",
+        "placement": 0.0,
+        "half_angle": 0.45,
+        "coherence": "opposite phase",
+        "source_work": 0.8174670593921406,
+        "pupil_power": 0.27430824615505944,
+        "detector_power": 0.2687776338557044,
+        "collection_efficiency": 0.3355587763487767,
+        "single_source_residual": 0.6784447608235344,
+        "single_fit_grid_to_refined_change": 7.695857686829122e-05,
+        "resolved_visual": true,
+        "contrast": 0.999458896382195,
+        "calibrated_separation": 0.7587354409317801,
+        "peak_positions": [
+          -0.3993344425956744,
+          0.3993344425956735
+        ],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": true,
+          "contrast": 0.9994592271242473,
+          "calibrated_separation": 0.7487520798668883,
+          "peak_positions": [
+            -0.3943427620632285,
+            0.3943427620632276
+          ]
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": true
+      },
+      {
+        "model": "vacuum",
+        "placement": 0.0,
+        "half_angle": 0.45,
+        "coherence": "incoherent",
+        "source_work": 0.6366197723675813,
+        "pupil_power": 0.21220659078919374,
+        "detector_power": 0.20881523347520214,
+        "collection_efficiency": 0.3333333333333333,
+        "single_source_residual": 0.6677728885969916,
+        "single_fit_grid_to_refined_change": 8.666509346944018e-06,
+        "resolved_visual": true,
+        "contrast": 0.6811959627698416,
+        "calibrated_separation": 0.7587354409317801,
+        "peak_positions": [
+          -0.3793677204658903,
+          0.37936772046588985
+        ],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": true,
+          "contrast": 0.6812235464742105,
+          "calibrated_separation": 0.7487520798668883,
+          "peak_positions": [
+            -0.37437603993344437,
+            0.3743760399334439
+          ]
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": true
+      },
+      {
+        "model": "vacuum",
+        "placement": 0.12,
+        "half_angle": 0.13,
+        "coherence": "in phase",
+        "source_work": 1.0027643413896734,
+        "pupil_power": 0.36828391152036777,
+        "detector_power": 0.36360090547627505,
+        "collection_efficiency": 0.3672686555746331,
+        "single_source_residual": 0.028685816059792462,
+        "single_fit_grid_to_refined_change": 0.00012902224451740926,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.21963394342762044,
+        "peak_positions": [],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": false,
+          "contrast": 0.0,
+          "calibrated_separation": 0.21963394342762044,
+          "peak_positions": []
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": false
+      },
+      {
+        "model": "vacuum",
+        "placement": 0.12,
+        "half_angle": 0.13,
+        "coherence": "quadrature",
+        "source_work": 0.6366197723675813,
+        "pupil_power": 0.18960097850839613,
+        "detector_power": 0.1862985298946209,
+        "collection_efficiency": 0.2978245205977068,
+        "single_source_residual": 0.12904710869348604,
+        "single_fit_grid_to_refined_change": 7.321973073240451e-05,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.21963394342762044,
+        "peak_positions": [],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": false,
+          "contrast": 0.0,
+          "calibrated_separation": 0.21963394342762044,
+          "peak_positions": []
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": false
+      },
+      {
+        "model": "vacuum",
+        "placement": 0.12,
+        "half_angle": 0.13,
+        "coherence": "opposite phase",
+        "source_work": 0.2704752033454892,
+        "pupil_power": 0.05612927005801977,
+        "detector_power": 0.05399539334415709,
+        "collection_efficiency": 0.20752094596384693,
+        "single_source_residual": 0.6824897483797256,
+        "single_fit_grid_to_refined_change": 4.639058491895387e-05,
+        "resolved_visual": false,
+        "contrast": 0.9384361063141542,
+        "calibrated_separation": 0.21963394342762044,
+        "peak_positions": [
+          -0.27953410981697147,
+          0.4792013311148082
+        ],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": false,
+          "contrast": 0.9388169296746955,
+          "calibrated_separation": 0.21963394342762044,
+          "peak_positions": [
+            -0.27454242928452555,
+            0.4742096505823623
+          ]
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": false
+      },
+      {
+        "model": "vacuum",
+        "placement": 0.12,
+        "half_angle": 0.13,
+        "coherence": "incoherent",
+        "source_work": 0.6366197723675812,
+        "pupil_power": 0.21220659078919374,
+        "detector_power": 0.20879814941021604,
+        "collection_efficiency": 0.33333333333333337,
+        "single_source_residual": 0.108479413085959,
+        "single_fit_grid_to_refined_change": 4.1458116971773706e-05,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.21963394342762044,
+        "peak_positions": [],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": false,
+          "contrast": 0.0,
+          "calibrated_separation": 0.21963394342762044,
+          "peak_positions": []
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": false
+      },
+      {
+        "model": "vacuum",
+        "placement": 0.12,
+        "half_angle": 0.25,
+        "coherence": "in phase",
+        "source_work": 0.5623790318106006,
+        "pupil_power": 0.2596259696337842,
+        "detector_power": 0.2583794918106651,
+        "collection_efficiency": 0.4616565606969886,
+        "single_source_residual": 0.11465821229433344,
+        "single_fit_grid_to_refined_change": 0.00020421142172073747,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.4193011647254572,
+        "peak_positions": [],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": false,
+          "contrast": 0.0,
+          "calibrated_separation": 0.4193011647254572,
+          "peak_positions": []
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": false
+      },
+      {
+        "model": "vacuum",
+        "placement": 0.12,
+        "half_angle": 0.25,
+        "coherence": "quadrature",
+        "source_work": 0.6366197723675814,
+        "pupil_power": 0.19387917530200677,
+        "detector_power": 0.19013727362714677,
+        "collection_efficiency": 0.30454469640641607,
+        "single_source_residual": 0.5015701247924298,
+        "single_fit_grid_to_refined_change": 1.178577796778768e-05,
+        "resolved_visual": false,
+        "contrast": 0.002680751353458688,
+        "calibrated_separation": 0.4193011647254572,
+        "peak_positions": [
+          -0.03993344425956735,
+          0.29950083194675514
+        ],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": false,
+          "contrast": 0.002829679516740957,
+          "calibrated_separation": 0.4193011647254572,
+          "peak_positions": [
+            -0.04492512479201327,
+            0.2945091514143092
+          ]
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": false
+      },
+      {
+        "model": "vacuum",
+        "placement": 0.12,
+        "half_angle": 0.25,
+        "coherence": "opposite phase",
+        "source_work": 0.7108605129245621,
+        "pupil_power": 0.16478721194460333,
+        "detector_power": 0.15924079104463157,
+        "collection_efficiency": 0.23181370880575394,
+        "single_source_residual": 0.6743980364929012,
+        "single_fit_grid_to_refined_change": 8.637232697639163e-05,
+        "resolved_visual": false,
+        "contrast": 0.9450240025618121,
+        "calibrated_separation": 0.4193011647254572,
+        "peak_positions": [
+          -0.27953410981697147,
+          0.4792013311148082
+        ],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": false,
+          "contrast": 0.9451850141531928,
+          "calibrated_separation": 0.4193011647254572,
+          "peak_positions": [
+            -0.27454242928452555,
+            0.4742096505823623
+          ]
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": false
+      },
+      {
+        "model": "vacuum",
+        "placement": 0.12,
+        "half_angle": 0.25,
+        "coherence": "incoherent",
+        "source_work": 0.6366197723675813,
+        "pupil_power": 0.21220659078919374,
+        "detector_power": 0.20881014142764837,
+        "collection_efficiency": 0.3333333333333333,
+        "single_source_residual": 0.3835164473780529,
+        "single_fit_grid_to_refined_change": 0.00010322981423482869,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.4193011647254572,
+        "peak_positions": [],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": false,
+          "contrast": 0.0,
+          "calibrated_separation": 0.4193011647254572,
+          "peak_positions": []
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": false
+      },
+      {
+        "model": "vacuum",
+        "placement": 0.12,
+        "half_angle": 0.45,
+        "coherence": "in phase",
+        "source_work": 0.4557724853430221,
+        "pupil_power": 0.15267037764777944,
+        "detector_power": 0.15141025911063077,
+        "collection_efficiency": 0.3349705885226422,
+        "single_source_residual": 0.5787386762396206,
+        "single_fit_grid_to_refined_change": 1.4472141764088065e-05,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.738768718801996,
+        "peak_positions": [],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": false,
+          "contrast": 0.0,
+          "calibrated_separation": 0.7287853577371042,
+          "peak_positions": []
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": false
+      },
+      {
+        "model": "vacuum",
+        "placement": 0.12,
+        "half_angle": 0.45,
+        "coherence": "quadrature",
+        "source_work": 0.6366197723675813,
+        "pupil_power": 0.23059097822580835,
+        "detector_power": 0.22657768107070114,
+        "collection_efficiency": 0.3622114615891418,
+        "single_source_residual": 0.6237484629609934,
+        "single_fit_grid_to_refined_change": 6.08057444059229e-05,
+        "resolved_visual": true,
+        "contrast": 0.8608821698541307,
+        "calibrated_separation": 0.738768718801996,
+        "peak_positions": [
+          -0.29950083194675514,
+          0.4792013311148082
+        ],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": true,
+          "contrast": 0.8613689724331737,
+          "calibrated_separation": 0.7287853577371042,
+          "peak_positions": [
+            -0.30449251247920106,
+            0.4742096505823623
+          ]
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": true
+      },
+      {
+        "model": "vacuum",
+        "placement": 0.12,
+        "half_angle": 0.45,
+        "coherence": "opposite phase",
+        "source_work": 0.8174670593921405,
+        "pupil_power": 0.27174280393060807,
+        "detector_power": 0.2661979928549282,
+        "collection_efficiency": 0.33242049426758924,
+        "single_source_residual": 0.6530314966807576,
+        "single_fit_grid_to_refined_change": 9.623754607657187e-05,
+        "resolved_visual": true,
+        "contrast": 0.9643268623985707,
+        "calibrated_separation": 0.738768718801996,
+        "peak_positions": [
+          -0.29950083194675514,
+          0.4792013311148082
+        ],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": true,
+          "contrast": 0.9646829875039983,
+          "calibrated_separation": 0.7287853577371042,
+          "peak_positions": [
+            -0.2945091514143092,
+            0.48419301164725415
+          ]
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": true
+      },
+      {
+        "model": "vacuum",
+        "placement": 0.12,
+        "half_angle": 0.45,
+        "coherence": "incoherent",
+        "source_work": 0.6366197723675813,
+        "pupil_power": 0.21220659078919377,
+        "detector_power": 0.20880412598277948,
+        "collection_efficiency": 0.33333333333333337,
+        "single_source_residual": 0.662920060472949,
+        "single_fit_grid_to_refined_change": 1.2936534976581981e-07,
+        "resolved_visual": true,
+        "contrast": 0.6659007941105324,
+        "calibrated_separation": 0.738768718801996,
+        "peak_positions": [
+          -0.27953410981697147,
+          0.45923460898502455
+        ],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": true,
+          "contrast": 0.6670279376384564,
+          "calibrated_separation": 0.7287853577371042,
+          "peak_positions": [
+            -0.2845257903494174,
+            0.46422628951747047
+          ]
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": true
+      },
+      {
+        "model": "effective",
+        "placement": 0.0,
+        "half_angle": 0.13,
+        "coherence": "in phase",
+        "source_work": 0.8008540603983656,
+        "pupil_power": 0.0016494857739124452,
+        "detector_power": 0.0016392272443760427,
+        "collection_efficiency": 0.0020596583765735647,
+        "single_source_residual": 0.11086299861913027,
+        "single_fit_grid_to_refined_change": 0.0,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.35940099833610617,
+        "peak_positions": [],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": false,
+          "contrast": 0.0,
+          "calibrated_separation": 0.369384359400998,
+          "peak_positions": []
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": false
+      },
+      {
+        "model": "effective",
+        "placement": 0.0,
+        "half_angle": 0.13,
+        "coherence": "quadrature",
+        "source_work": 0.5220806751884872,
+        "pupil_power": 0.0011103202470523904,
+        "detector_power": 0.0011044110781131483,
+        "collection_efficiency": 0.0021267215965263043,
+        "single_source_residual": 0.2648308082954763,
+        "single_fit_grid_to_refined_change": 5.8053864456231175e-06,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.35940099833610617,
+        "peak_positions": [],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": false,
+          "contrast": 0.0,
+          "calibrated_separation": 0.369384359400998,
+          "peak_positions": []
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": false
+      },
+      {
+        "model": "effective",
+        "placement": 0.0,
+        "half_angle": 0.13,
+        "coherence": "opposite phase",
+        "source_work": 0.24330728997860898,
+        "pupil_power": 0.0005711547201923358,
+        "detector_power": 0.000569594911850254,
+        "collection_efficiency": 0.0023474624218721538,
+        "single_source_residual": 0.5701873911562978,
+        "single_fit_grid_to_refined_change": 9.032357117799705e-08,
+        "resolved_visual": false,
+        "contrast": 0.9995585079129864,
+        "calibrated_separation": 0.35940099833610617,
+        "peak_positions": [
+          -0.43926788685524176,
+          0.4392678868552409
+        ],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": false,
+          "contrast": 0.9995587800005971,
+          "calibrated_separation": 0.369384359400998,
+          "peak_positions": [
+            -0.4442595673876877,
+            0.4442595673876868
+          ]
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": false
+      },
+      {
+        "model": "effective",
+        "placement": 0.0,
+        "half_angle": 0.13,
+        "coherence": "incoherent",
+        "source_work": 0.5220806751884872,
+        "pupil_power": 0.0011103202470523904,
+        "detector_power": 0.0011044110781131483,
+        "collection_efficiency": 0.0021267215965263043,
+        "single_source_residual": 0.14019894137226305,
+        "single_fit_grid_to_refined_change": 8.326672684688674e-17,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.35940099833610617,
+        "peak_positions": [],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": false,
+          "contrast": 0.0,
+          "calibrated_separation": 0.369384359400998,
+          "peak_positions": []
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": false
+      },
+      {
+        "model": "effective",
+        "placement": 0.0,
+        "half_angle": 0.25,
+        "coherence": "in phase",
+        "source_work": 0.49897191603398633,
+        "pupil_power": 0.0009029139402374798,
+        "detector_power": 0.000896920081838603,
+        "collection_efficiency": 0.001809548616311263,
+        "single_source_residual": 0.2417923252054772,
+        "single_fit_grid_to_refined_change": 2.7755575615628914e-17,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.678868552412645,
+        "peak_positions": [],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": false,
+          "contrast": 0.0,
+          "calibrated_separation": 0.6688851913477531,
+          "peak_positions": []
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": false
+      },
+      {
+        "model": "effective",
+        "placement": 0.0,
+        "half_angle": 0.25,
+        "coherence": "quadrature",
+        "source_work": 0.5220806751884872,
+        "pupil_power": 0.0010866314044146912,
+        "detector_power": 0.0010801285139638444,
+        "collection_efficiency": 0.0020813476844788095,
+        "single_source_residual": 0.1448634953856552,
+        "single_fit_grid_to_refined_change": 0.0001236467549321496,
+        "resolved_visual": true,
+        "contrast": 0.3761722797790805,
+        "calibrated_separation": 0.678868552412645,
+        "peak_positions": [
+          -0.3394342762063225,
+          0.4991680532445919
+        ],
+        "visual_grid_agreement": false,
+        "fine_visual": {
+          "resolved_visual": false,
+          "contrast": 0.3768093661250508,
+          "calibrated_separation": 0.6688851913477531,
+          "peak_positions": [
+            -0.3344425956738766,
+            0.5041597337770378
+          ]
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": false
+      },
+      {
+        "model": "effective",
+        "placement": 0.0,
+        "half_angle": 0.25,
+        "coherence": "opposite phase",
+        "source_work": 0.5451894343429882,
+        "pupil_power": 0.0012703488685919025,
+        "detector_power": 0.0012633369460890859,
+        "collection_efficiency": 0.0023301054432993723,
+        "single_source_residual": 0.5528516143878042,
+        "single_fit_grid_to_refined_change": 2.611736297319922e-05,
+        "resolved_visual": true,
+        "contrast": 0.9995523052223863,
+        "calibrated_separation": 0.678868552412645,
+        "peak_positions": [
+          -0.43926788685524176,
+          0.4392678868552409
+        ],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": true,
+          "contrast": 0.9995523173153951,
+          "calibrated_separation": 0.6688851913477531,
+          "peak_positions": [
+            -0.4442595673876877,
+            0.4442595673876868
+          ]
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": true
+      },
+      {
+        "model": "effective",
+        "placement": 0.0,
+        "half_angle": 0.25,
+        "coherence": "incoherent",
+        "source_work": 0.5220806751884872,
+        "pupil_power": 0.0010866314044146912,
+        "detector_power": 0.0010801285139638447,
+        "collection_efficiency": 0.0020813476844788095,
+        "single_source_residual": 0.4095167400209745,
+        "single_fit_grid_to_refined_change": 3.030738303488878e-06,
+        "resolved_visual": true,
+        "contrast": 0.3252184654602549,
+        "calibrated_separation": 0.678868552412645,
+        "peak_positions": [
+          -0.35940099833610617,
+          0.35940099833610617
+        ],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": true,
+          "contrast": 0.325314526334022,
+          "calibrated_separation": 0.6688851913477531,
+          "peak_positions": [
+            -0.3643926788685521,
+            0.3643926788685521
+          ]
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": true
+      },
+      {
+        "model": "effective",
+        "placement": 0.0,
+        "half_angle": 0.45,
+        "coherence": "in phase",
+        "source_work": 0.37527655415314515,
+        "pupil_power": 0.0007316281884970223,
+        "detector_power": 0.0007258707405803655,
+        "collection_efficiency": 0.0019495707376338117,
+        "single_source_residual": 0.6943977557371905,
+        "single_fit_grid_to_refined_change": 7.681176112417365e-05,
+        "resolved_visual": true,
+        "contrast": 0.8093699738292763,
+        "calibrated_separation": 1.1181364392678868,
+        "peak_positions": [
+          -0.7587354409317806,
+          0.7587354409317806
+        ],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": true,
+          "contrast": 0.8097794044723682,
+          "calibrated_separation": 1.108153078202995,
+          "peak_positions": [
+            -0.7537437603993347,
+            0.7537437603993347
+          ]
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": true
+      },
+      {
+        "model": "effective",
+        "placement": 0.0,
+        "half_angle": 0.45,
+        "coherence": "quadrature",
+        "source_work": 0.5220806751884872,
+        "pupil_power": 0.0010227157924849479,
+        "detector_power": 0.0010155939772362888,
+        "collection_efficiency": 0.001958922904234515,
+        "single_source_residual": 0.5672679310519985,
+        "single_fit_grid_to_refined_change": 8.504854840385434e-06,
+        "resolved_visual": true,
+        "contrast": 0.9988665917887805,
+        "calibrated_separation": 1.1181364392678868,
+        "peak_positions": [
+          -0.3394342762063225,
+          0.5790349417637266
+        ],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": true,
+          "contrast": 0.998900446919833,
+          "calibrated_separation": 1.108153078202995,
+          "peak_positions": [
+            -0.3344425956738766,
+            0.5740432612312807
+          ]
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": true
+      },
+      {
+        "model": "effective",
+        "placement": 0.0,
+        "half_angle": 0.45,
+        "coherence": "opposite phase",
+        "source_work": 0.6688847962238295,
+        "pupil_power": 0.0013138033964728742,
+        "detector_power": 0.0013053172138922124,
+        "collection_efficiency": 0.0019641699196781192,
+        "single_source_residual": 0.5552061628292784,
+        "single_fit_grid_to_refined_change": 8.863083486465584e-06,
+        "resolved_visual": true,
+        "contrast": 0.9995584602852604,
+        "calibrated_separation": 1.1181364392678868,
+        "peak_positions": [
+          -0.43926788685524176,
+          0.4392678868552409
+        ],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": true,
+          "contrast": 0.999558628061525,
+          "calibrated_separation": 1.108153078202995,
+          "peak_positions": [
+            -0.4442595673876877,
+            0.4442595673876868
+          ]
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": true
+      },
+      {
+        "model": "effective",
+        "placement": 0.0,
+        "half_angle": 0.45,
+        "coherence": "incoherent",
+        "source_work": 0.5220806751884871,
+        "pupil_power": 0.0010227157924849479,
+        "detector_power": 0.0010155939772362888,
+        "collection_efficiency": 0.0019589229042345155,
+        "single_source_residual": 0.5719197102851723,
+        "single_fit_grid_to_refined_change": 1.3126194575718841e-09,
+        "resolved_visual": true,
+        "contrast": 0.809632082553959,
+        "calibrated_separation": 1.1181364392678868,
+        "peak_positions": [
+          -0.4991680532445928,
+          0.4991680532445919
+        ],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": true,
+          "contrast": 0.8096910871325789,
+          "calibrated_separation": 1.108153078202995,
+          "peak_positions": [
+            -0.5041597337770387,
+            0.5041597337770378
+          ]
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": true
+      },
+      {
+        "model": "effective",
+        "placement": 0.12,
+        "half_angle": 0.13,
+        "coherence": "in phase",
+        "source_work": 0.8008540603983656,
+        "pupil_power": 0.0016378014375055703,
+        "detector_power": 0.0016286093113996973,
+        "collection_efficiency": 0.002045068531825743,
+        "single_source_residual": 0.10015939619042508,
+        "single_fit_grid_to_refined_change": 6.34779958319509e-08,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.35940099833610617,
+        "peak_positions": [],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": false,
+          "contrast": 0.0,
+          "calibrated_separation": 0.34941763727121433,
+          "peak_positions": []
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": false
+      },
+      {
+        "model": "effective",
+        "placement": 0.12,
+        "half_angle": 0.13,
+        "coherence": "quadrature",
+        "source_work": 0.5220806751884872,
+        "pupil_power": 0.0010766125897892882,
+        "detector_power": 0.001068911669239436,
+        "collection_efficiency": 0.00206215751885587,
+        "single_source_residual": 0.2743333137280504,
+        "single_fit_grid_to_refined_change": 6.114604836904292e-07,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.35940099833610617,
+        "peak_positions": [],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": false,
+          "contrast": 0.0,
+          "calibrated_separation": 0.34941763727121433,
+          "peak_positions": []
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": false
+      },
+      {
+        "model": "effective",
+        "placement": 0.12,
+        "half_angle": 0.13,
+        "coherence": "opposite phase",
+        "source_work": 0.24330728997860898,
+        "pupil_power": 0.0005673888873385729,
+        "detector_power": 0.0005648840591771481,
+        "collection_efficiency": 0.002331984739908354,
+        "single_source_residual": 0.4927126768659459,
+        "single_fit_grid_to_refined_change": 5.0976612992192916e-05,
+        "resolved_visual": false,
+        "contrast": 0.9903234858993002,
+        "calibrated_separation": 0.35940099833610617,
+        "peak_positions": [
+          -0.3194675540765388,
+          0.5790349417637266
+        ],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": false,
+          "contrast": 0.9909920825042147,
+          "calibrated_separation": 0.34941763727121433,
+          "peak_positions": [
+            -0.3144758735440929,
+            0.5740432612312807
+          ]
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": false
+      },
+      {
+        "model": "effective",
+        "placement": 0.12,
+        "half_angle": 0.13,
+        "coherence": "incoherent",
+        "source_work": 0.5220806751884872,
+        "pupil_power": 0.0011025951624220717,
+        "detector_power": 0.0010967466852884228,
+        "collection_efficiency": 0.002111924870661035,
+        "single_source_residual": 0.14526210920348281,
+        "single_fit_grid_to_refined_change": 0.00019900324119903612,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.35940099833610617,
+        "peak_positions": [],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": false,
+          "contrast": 0.0,
+          "calibrated_separation": 0.34941763727121433,
+          "peak_positions": []
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": false
+      },
+      {
+        "model": "effective",
+        "placement": 0.12,
+        "half_angle": 0.25,
+        "coherence": "in phase",
+        "source_work": 0.49897191603398633,
+        "pupil_power": 0.0009005602002299641,
+        "detector_power": 0.0008960047859160971,
+        "collection_efficiency": 0.0018048314369833683,
+        "single_source_residual": 0.21105118329469508,
+        "single_fit_grid_to_refined_change": 0.0003460560142053426,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.6389351081530776,
+        "peak_positions": [],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": false,
+          "contrast": 0.0,
+          "calibrated_separation": 0.6489184692179695,
+          "peak_positions": []
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": false
+      },
+      {
+        "model": "effective",
+        "placement": 0.12,
+        "half_angle": 0.25,
+        "coherence": "quadrature",
+        "source_work": 0.5220806751884873,
+        "pupil_power": 0.0010481686835440722,
+        "detector_power": 0.0010402636714035999,
+        "collection_efficiency": 0.002007675697181572,
+        "single_source_residual": 0.1863428198062823,
+        "single_fit_grid_to_refined_change": 7.869664123366649e-05,
+        "resolved_visual": false,
+        "contrast": 0.6324682530326136,
+        "calibrated_separation": 0.6389351081530776,
+        "peak_positions": [
+          -0.21963394342762044,
+          0.6788685524126459
+        ],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": false,
+          "contrast": 0.6325917258075962,
+          "calibrated_separation": 0.6489184692179695,
+          "peak_positions": [
+            -0.22462562396006636,
+            0.6738768718802
+          ]
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": false
+      },
+      {
+        "model": "effective",
+        "placement": 0.12,
+        "half_angle": 0.25,
+        "coherence": "opposite phase",
+        "source_work": 0.5451894343429882,
+        "pupil_power": 0.0012605773197647456,
+        "detector_power": 0.0012526410282619534,
+        "collection_efficiency": 0.002312182225768694,
+        "single_source_residual": 0.4903389507027899,
+        "single_fit_grid_to_refined_change": 0.0001314219493059876,
+        "resolved_visual": true,
+        "contrast": 0.9864987629868023,
+        "calibrated_separation": 0.6389351081530776,
+        "peak_positions": [
+          -0.3194675540765388,
+          0.5590682196339429
+        ],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": true,
+          "contrast": 0.9872530131931155,
+          "calibrated_separation": 0.6489184692179695,
+          "peak_positions": [
+            -0.3144758735440929,
+            0.5640599001663889
+          ]
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": true
+      },
+      {
+        "model": "effective",
+        "placement": 0.12,
+        "half_angle": 0.25,
+        "coherence": "incoherent",
+        "source_work": 0.5220806751884872,
+        "pupil_power": 0.0010805687599973548,
+        "detector_power": 0.0010743229070890254,
+        "collection_efficiency": 0.0020697352178516014,
+        "single_source_residual": 0.4083629564752556,
+        "single_fit_grid_to_refined_change": 5.1291382050622225e-05,
+        "resolved_visual": true,
+        "contrast": 0.2335889426997586,
+        "calibrated_separation": 0.6389351081530776,
+        "peak_positions": [
+          -0.2396006655574041,
+          0.4792013311148082
+        ],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": true,
+          "contrast": 0.234377617087425,
+          "calibrated_separation": 0.6489184692179695,
+          "peak_positions": [
+            -0.2346089850249582,
+            0.48419301164725415
+          ]
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": true
+      },
+      {
+        "model": "effective",
+        "placement": 0.12,
+        "half_angle": 0.45,
+        "coherence": "in phase",
+        "source_work": 0.3752765541531452,
+        "pupil_power": 0.0007267054835445116,
+        "detector_power": 0.0007208704833667153,
+        "collection_efficiency": 0.0019364531983203862,
+        "single_source_residual": 0.651933948581979,
+        "single_fit_grid_to_refined_change": 6.06096086075425e-06,
+        "resolved_visual": true,
+        "contrast": 0.893550906786774,
+        "calibrated_separation": 1.098169717138104,
+        "peak_positions": [
+          -0.6389351081530785,
+          0.8785357737104826
+        ],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": true,
+          "contrast": 0.8938768245616938,
+          "calibrated_separation": 1.1081530782029958,
+          "peak_positions": [
+            -0.6339434276206326,
+            0.8735440931780367
+          ]
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": true
+      },
+      {
+        "model": "effective",
+        "placement": 0.12,
+        "half_angle": 0.45,
+        "coherence": "quadrature",
+        "source_work": 0.5220806751884872,
+        "pupil_power": 0.0010412086631378104,
+        "detector_power": 0.001033640088691108,
+        "collection_efficiency": 0.001994344385112324,
+        "single_source_residual": 0.5409445297291177,
+        "single_fit_grid_to_refined_change": 2.356604564901499e-05,
+        "resolved_visual": true,
+        "contrast": 0.9889326783312988,
+        "calibrated_separation": 1.098169717138104,
+        "peak_positions": [
+          -0.2595673876871878,
+          0.6589018302828622
+        ],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": true,
+          "contrast": 0.989057322928347,
+          "calibrated_separation": 1.1081530782029958,
+          "peak_positions": [
+            -0.25457570715474187,
+            0.6638935108153081
+          ]
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": true
+      },
+      {
+        "model": "effective",
+        "placement": 0.12,
+        "half_angle": 0.45,
+        "coherence": "opposite phase",
+        "source_work": 0.6688847962238292,
+        "pupil_power": 0.0013093604152073382,
+        "detector_power": 0.0012992664675111544,
+        "collection_efficiency": 0.0019575275482404393,
+        "single_source_residual": 0.5361383712102912,
+        "single_fit_grid_to_refined_change": 4.8042993250341226e-08,
+        "resolved_visual": true,
+        "contrast": 0.9834601942912623,
+        "calibrated_separation": 1.098169717138104,
+        "peak_positions": [
+          -0.3394342762063225,
+          0.5391014975041593
+        ],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": true,
+          "contrast": 0.9839820855451338,
+          "calibrated_separation": 1.1081530782029958,
+          "peak_positions": [
+            -0.3444259567387684,
+            0.5341098169717133
+          ]
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": true
+      },
+      {
+        "model": "effective",
+        "placement": 0.12,
+        "half_angle": 0.45,
+        "coherence": "incoherent",
+        "source_work": 0.5220806751884872,
+        "pupil_power": 0.001018032949375925,
+        "detector_power": 0.0010100684754389346,
+        "collection_efficiency": 0.0019499533266738587,
+        "single_source_residual": 0.5498844705913432,
+        "single_fit_grid_to_refined_change": 2.9901784258878905e-05,
+        "resolved_visual": true,
+        "contrast": 0.7875655217256682,
+        "calibrated_separation": 1.098169717138104,
+        "peak_positions": [
+          -0.3793677204658903,
+          0.618968386023294
+        ],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": true,
+          "contrast": 0.7878896628311944,
+          "calibrated_separation": 1.1081530782029958,
+          "peak_positions": [
+            -0.38435940099833665,
+            0.613976705490848
+          ]
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": true
+      },
+      {
+        "model": "layered",
+        "placement": 0.0,
+        "half_angle": 0.13,
+        "coherence": "in phase",
+        "source_work": 0.7138093635828449,
+        "pupil_power": 0.001720152645877127,
+        "detector_power": 0.0017110417494998968,
+        "collection_efficiency": 0.002409820791987251,
+        "single_source_residual": 0.1328042588702702,
+        "single_fit_grid_to_refined_change": 8.326672684688674e-17,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.35940099833610617,
+        "peak_positions": [],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": false,
+          "contrast": 0.0,
+          "calibrated_separation": 0.34941763727121433,
+          "peak_positions": []
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": false
+      },
+      {
+        "model": "layered",
+        "placement": 0.0,
+        "half_angle": 0.13,
+        "coherence": "quadrature",
+        "source_work": 0.48392318358317077,
+        "pupil_power": 0.0011902017361272554,
+        "detector_power": 0.0011846884045214857,
+        "collection_efficiency": 0.00245948484491795,
+        "single_source_residual": 0.29474749021844465,
+        "single_fit_grid_to_refined_change": 5.2777985460938925e-05,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.35940099833610617,
+        "peak_positions": [],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": false,
+          "contrast": 0.0,
+          "calibrated_separation": 0.34941763727121433,
+          "peak_positions": []
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": false
+      },
+      {
+        "model": "layered",
+        "placement": 0.0,
+        "half_angle": 0.13,
+        "coherence": "opposite phase",
+        "source_work": 0.2540370035834966,
+        "pupil_power": 0.0006602508263773838,
+        "detector_power": 0.0006583350595430746,
+        "collection_efficiency": 0.002599034066154749,
+        "single_source_residual": 0.5620111813382688,
+        "single_fit_grid_to_refined_change": 3.2056768438204486e-05,
+        "resolved_visual": false,
+        "contrast": 0.9995667493286621,
+        "calibrated_separation": 0.35940099833610617,
+        "peak_positions": [
+          -0.45923460898502544,
+          0.45923460898502455
+        ],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": false,
+          "contrast": 0.9995670627574152,
+          "calibrated_separation": 0.34941763727121433,
+          "peak_positions": [
+            -0.4542429284525795,
+            0.45424292845257863
+          ]
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": false
+      },
+      {
+        "model": "layered",
+        "placement": 0.0,
+        "half_angle": 0.13,
+        "coherence": "incoherent",
+        "source_work": 0.48392318358317077,
+        "pupil_power": 0.0011902017361272554,
+        "detector_power": 0.0011846884045214855,
+        "collection_efficiency": 0.00245948484491795,
+        "single_source_residual": 0.13992419990866428,
+        "single_fit_grid_to_refined_change": 0.0,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.35940099833610617,
+        "peak_positions": [],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": false,
+          "contrast": 0.0,
+          "calibrated_separation": 0.34941763727121433,
+          "peak_positions": []
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": false
+      },
+      {
+        "model": "layered",
+        "placement": 0.0,
+        "half_angle": 0.25,
+        "coherence": "in phase",
+        "source_work": 0.43686641428447576,
+        "pupil_power": 0.0009074884807144866,
+        "detector_power": 0.0009008893883387936,
+        "collection_efficiency": 0.0020772676750645206,
+        "single_source_residual": 0.31019465292453957,
+        "single_fit_grid_to_refined_change": 5.551115123125783e-17,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.678868552412645,
+        "peak_positions": [],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": false,
+          "contrast": 0.0,
+          "calibrated_separation": 0.6688851913477531,
+          "peak_positions": []
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": false
+      },
+      {
+        "model": "layered",
+        "placement": 0.0,
+        "half_angle": 0.25,
+        "coherence": "quadrature",
+        "source_work": 0.48392318358317066,
+        "pupil_power": 0.0011568903760915523,
+        "detector_power": 0.0011495761700864237,
+        "collection_efficiency": 0.0023906487957974024,
+        "single_source_residual": 0.16946079261704924,
+        "single_fit_grid_to_refined_change": 2.535307023182609e-06,
+        "resolved_visual": false,
+        "contrast": 0.469691260293855,
+        "calibrated_separation": 0.678868552412645,
+        "peak_positions": [
+          -0.3394342762063225,
+          0.5191347753743756
+        ],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": false,
+          "contrast": 0.47078220785147373,
+          "calibrated_separation": 0.6688851913477531,
+          "peak_positions": [
+            -0.3344425956738766,
+            0.5241264559068215
+          ]
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": false
+      },
+      {
+        "model": "layered",
+        "placement": 0.0,
+        "half_angle": 0.25,
+        "coherence": "opposite phase",
+        "source_work": 0.5309799528818657,
+        "pupil_power": 0.0014062922714686184,
+        "detector_power": 0.0013982629518340542,
+        "collection_efficiency": 0.002648484681645778,
+        "single_source_residual": 0.5390630658010622,
+        "single_fit_grid_to_refined_change": 0.00013938822299375264,
+        "resolved_visual": true,
+        "contrast": 0.9995621665532374,
+        "calibrated_separation": 0.678868552412645,
+        "peak_positions": [
+          -0.43926788685524176,
+          0.4392678868552409
+        ],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": true,
+          "contrast": 0.9995624887848094,
+          "calibrated_separation": 0.6688851913477531,
+          "peak_positions": [
+            -0.4442595673876877,
+            0.4442595673876868
+          ]
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": true
+      },
+      {
+        "model": "layered",
+        "placement": 0.0,
+        "half_angle": 0.25,
+        "coherence": "incoherent",
+        "source_work": 0.48392318358317077,
+        "pupil_power": 0.0011568903760915523,
+        "detector_power": 0.0011495761700864235,
+        "collection_efficiency": 0.002390648795797402,
+        "single_source_residual": 0.40027417522266995,
+        "single_fit_grid_to_refined_change": 8.24814705535637e-06,
+        "resolved_visual": true,
+        "contrast": 0.32525357950886324,
+        "calibrated_separation": 0.678868552412645,
+        "peak_positions": [
+          -0.35940099833610617,
+          0.35940099833610617
+        ],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": true,
+          "contrast": 0.3256095457840126,
+          "calibrated_separation": 0.6688851913477531,
+          "peak_positions": [
+            -0.3643926788685521,
+            0.3643926788685521
+          ]
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": true
+      },
+      {
+        "model": "layered",
+        "placement": 0.0,
+        "half_angle": 0.45,
+        "coherence": "in phase",
+        "source_work": 0.3688866749629047,
+        "pupil_power": 0.0007796333784320141,
+        "detector_power": 0.0007715286982606872,
+        "collection_efficiency": 0.002113476661932595,
+        "single_source_residual": 0.694177976163573,
+        "single_fit_grid_to_refined_change": 5.389122061716378e-05,
+        "resolved_visual": true,
+        "contrast": 0.851321592615735,
+        "calibrated_separation": 1.158069883527454,
+        "peak_positions": [
+          -0.7587354409317806,
+          0.7587354409317806
+        ],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": true,
+          "contrast": 0.8513829035302513,
+          "calibrated_separation": 1.1480865224625623,
+          "peak_positions": [
+            -0.7637271214642265,
+            0.7637271214642265
+          ]
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": true
+      },
+      {
+        "model": "layered",
+        "placement": 0.0,
+        "half_angle": 0.45,
+        "coherence": "quadrature",
+        "source_work": 0.4839231835831707,
+        "pupil_power": 0.0010714199617564224,
+        "detector_power": 0.00106296913039648,
+        "collection_efficiency": 0.0022140289990307525,
+        "single_source_residual": 0.5311488257598371,
+        "single_fit_grid_to_refined_change": 1.4976945239553174e-09,
+        "resolved_visual": true,
+        "contrast": 0.9988130437380112,
+        "calibrated_separation": 1.158069883527454,
+        "peak_positions": [
+          -0.3194675540765388,
+          0.5790349417637266
+        ],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": true,
+          "contrast": 0.999088698693878,
+          "calibrated_separation": 1.1480865224625623,
+          "peak_positions": [
+            -0.32445923460898474,
+            0.5840266222961725
+          ]
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": true
+      },
+      {
+        "model": "layered",
+        "placement": 0.0,
+        "half_angle": 0.45,
+        "coherence": "opposite phase",
+        "source_work": 0.5989596922034367,
+        "pupil_power": 0.0013632065450808312,
+        "detector_power": 0.0013544095625322727,
+        "collection_efficiency": 0.0022759570682726643,
+        "single_source_residual": 0.5414708143192173,
+        "single_fit_grid_to_refined_change": 0.00014962049509092967,
+        "resolved_visual": true,
+        "contrast": 0.9995678336176149,
+        "calibrated_separation": 1.158069883527454,
+        "peak_positions": [
+          -0.43926788685524176,
+          0.4392678868552409
+        ],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": true,
+          "contrast": 0.9995682602436231,
+          "calibrated_separation": 1.1480865224625623,
+          "peak_positions": [
+            -0.4442595673876877,
+            0.4442595673876868
+          ]
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": true
+      },
+      {
+        "model": "layered",
+        "placement": 0.0,
+        "half_angle": 0.45,
+        "coherence": "incoherent",
+        "source_work": 0.48392318358317066,
+        "pupil_power": 0.0010714199617564227,
+        "detector_power": 0.00106296913039648,
+        "collection_efficiency": 0.002214028999030753,
+        "single_source_residual": 0.5620807553562444,
+        "single_fit_grid_to_refined_change": 6.19516979877277e-05,
+        "resolved_visual": true,
+        "contrast": 0.802843718556115,
+        "calibrated_separation": 1.158069883527454,
+        "peak_positions": [
+          -0.5191347753743765,
+          0.5191347753743756
+        ],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": true,
+          "contrast": 0.8028837391010695,
+          "calibrated_separation": 1.1480865224625623,
+          "peak_positions": [
+            -0.5241264559068224,
+            0.5241264559068215
+          ]
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": true
+      },
+      {
+        "model": "layered",
+        "placement": 0.12,
+        "half_angle": 0.13,
+        "coherence": "in phase",
+        "source_work": 0.7138093635828449,
+        "pupil_power": 0.0017037901542601606,
+        "detector_power": 0.0016952072777927346,
+        "collection_efficiency": 0.0023868980167313517,
+        "single_source_residual": 0.12167554972440861,
+        "single_fit_grid_to_refined_change": 3.290644889591965e-05,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.35940099833610617,
+        "peak_positions": [],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": false,
+          "contrast": 0.0,
+          "calibrated_separation": 0.34941763727121433,
+          "peak_positions": []
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": false
+      },
+      {
+        "model": "layered",
+        "placement": 0.12,
+        "half_angle": 0.13,
+        "coherence": "quadrature",
+        "source_work": 0.4839231835831707,
+        "pupil_power": 0.0011572366955244625,
+        "detector_power": 0.001149293616530663,
+        "collection_efficiency": 0.0023913644453977087,
+        "single_source_residual": 0.31438286165807006,
+        "single_fit_grid_to_refined_change": 0.00011571953228467491,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.35940099833610617,
+        "peak_positions": [],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": false,
+          "contrast": 0.0,
+          "calibrated_separation": 0.34941763727121433,
+          "peak_positions": []
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": false
+      },
+      {
+        "model": "layered",
+        "placement": 0.12,
+        "half_angle": 0.13,
+        "coherence": "opposite phase",
+        "source_work": 0.2540370035834966,
+        "pupil_power": 0.0006549092246274106,
+        "detector_power": 0.0006519732100531278,
+        "collection_efficiency": 0.0025780072012704072,
+        "single_source_residual": 0.48537443106198447,
+        "single_fit_grid_to_refined_change": 3.257380766236162e-05,
+        "resolved_visual": false,
+        "contrast": 0.9918535269717268,
+        "calibrated_separation": 0.35940099833610617,
+        "peak_positions": [
+          -0.3194675540765388,
+          0.5790349417637266
+        ],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": false,
+          "contrast": 0.9920987137263912,
+          "calibrated_separation": 0.34941763727121433,
+          "peak_positions": [
+            -0.3144758735440929,
+            0.5840266222961725
+          ]
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": false
+      },
+      {
+        "model": "layered",
+        "placement": 0.12,
+        "half_angle": 0.13,
+        "coherence": "incoherent",
+        "source_work": 0.4839231835831707,
+        "pupil_power": 0.0011793496894437856,
+        "detector_power": 0.0011735902439229313,
+        "collection_efficiency": 0.0024370597017307266,
+        "single_source_residual": 0.14701374787060406,
+        "single_fit_grid_to_refined_change": 0.00015261858007631357,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.35940099833610617,
+        "peak_positions": [],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": false,
+          "contrast": 0.0,
+          "calibrated_separation": 0.34941763727121433,
+          "peak_positions": []
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": false
+      },
+      {
+        "model": "layered",
+        "placement": 0.12,
+        "half_angle": 0.25,
+        "coherence": "in phase",
+        "source_work": 0.43686641428447587,
+        "pupil_power": 0.0009011243740794093,
+        "detector_power": 0.0008960219197716086,
+        "collection_efficiency": 0.002062700048836029,
+        "single_source_residual": 0.2736758989345464,
+        "single_fit_grid_to_refined_change": 6.797083573883977e-05,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.6589018302828613,
+        "peak_positions": [],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": false,
+          "contrast": 0.0,
+          "calibrated_separation": 0.6489184692179695,
+          "peak_positions": []
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": false
+      },
+      {
+        "model": "layered",
+        "placement": 0.12,
+        "half_angle": 0.25,
+        "coherence": "quadrature",
+        "source_work": 0.48392318358317077,
+        "pupil_power": 0.0011228672119345826,
+        "detector_power": 0.0011142030154173439,
+        "collection_efficiency": 0.0023203418435554205,
+        "single_source_residual": 0.21153260465301787,
+        "single_fit_grid_to_refined_change": 1.3118604997308658e-06,
+        "resolved_visual": false,
+        "contrast": 0.717145016391434,
+        "calibrated_separation": 0.6589018302828613,
+        "peak_positions": [
+          -0.21963394342762044,
+          0.6988352745424296
+        ],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": false,
+          "contrast": 0.7178382825328071,
+          "calibrated_separation": 0.6489184692179695,
+          "peak_positions": [
+            -0.21464226289517452,
+            0.6938435940099836
+          ]
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": false
+      },
+      {
+        "model": "layered",
+        "placement": 0.12,
+        "half_angle": 0.25,
+        "coherence": "opposite phase",
+        "source_work": 0.5309799528818657,
+        "pupil_power": 0.0013967096949084937,
+        "detector_power": 0.0013882182438407899,
+        "collection_efficiency": 0.0026304377167686377,
+        "single_source_residual": 0.47681556810831693,
+        "single_fit_grid_to_refined_change": 3.43870797192003e-05,
+        "resolved_visual": true,
+        "contrast": 0.9876646938814042,
+        "calibrated_separation": 0.6589018302828613,
+        "peak_positions": [
+          -0.3194675540765388,
+          0.5790349417637266
+        ],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": true,
+          "contrast": 0.9880546044242676,
+          "calibrated_separation": 0.6489184692179695,
+          "peak_positions": [
+            -0.3144758735440929,
+            0.5740432612312807
+          ]
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": true
+      },
+      {
+        "model": "layered",
+        "placement": 0.12,
+        "half_angle": 0.25,
+        "coherence": "incoherent",
+        "source_work": 0.48392318358317077,
+        "pupil_power": 0.0011489170344939513,
+        "detector_power": 0.0011421200818061991,
+        "collection_efficiency": 0.002374172334515752,
+        "single_source_residual": 0.39965762529195364,
+        "single_fit_grid_to_refined_change": 1.4094282424492732e-06,
+        "resolved_visual": true,
+        "contrast": 0.23398295212855102,
+        "calibrated_separation": 0.6589018302828613,
+        "peak_positions": [
+          -0.21963394342762044,
+          0.4991680532445919
+        ],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": true,
+          "contrast": 0.2345784072016749,
+          "calibrated_separation": 0.6489184692179695,
+          "peak_positions": [
+            -0.22462562396006636,
+            0.494176372712146
+          ]
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": true
+      },
+      {
+        "model": "layered",
+        "placement": 0.12,
+        "half_angle": 0.45,
+        "coherence": "in phase",
+        "source_work": 0.3688866749629049,
+        "pupil_power": 0.0007755164475903496,
+        "detector_power": 0.0007678855973765065,
+        "collection_efficiency": 0.002102316240260875,
+        "single_source_residual": 0.6359379937984954,
+        "single_fit_grid_to_refined_change": 8.217151876943607e-05,
+        "resolved_visual": true,
+        "contrast": 0.9316743167635987,
+        "calibrated_separation": 1.1181364392678876,
+        "peak_positions": [
+          -0.6189683860232948,
+          0.8785357737104826
+        ],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": true,
+          "contrast": 0.9323209876107424,
+          "calibrated_separation": 1.1281198003327795,
+          "peak_positions": [
+            -0.6239600665557408,
+            0.8835274542429286
+          ]
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": true
+      },
+      {
+        "model": "layered",
+        "placement": 0.12,
+        "half_angle": 0.45,
+        "coherence": "quadrature",
+        "source_work": 0.48392318358317066,
+        "pupil_power": 0.0010931407235513807,
+        "detector_power": 0.0010837848979195466,
+        "collection_efficiency": 0.002258913729772786,
+        "single_source_residual": 0.549618394809586,
+        "single_fit_grid_to_refined_change": 6.150833934737143e-06,
+        "resolved_visual": true,
+        "contrast": 0.9853528140747042,
+        "calibrated_separation": 1.1181364392678876,
+        "peak_positions": [
+          -0.2396006655574041,
+          0.6788685524126459
+        ],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": true,
+          "contrast": 0.9859566196671745,
+          "calibrated_separation": 1.1281198003327795,
+          "peak_positions": [
+            -0.2346089850249582,
+            0.6838602329450918
+          ]
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": true
+      },
+      {
+        "model": "layered",
+        "placement": 0.12,
+        "half_angle": 0.45,
+        "coherence": "opposite phase",
+        "source_work": 0.5989596922034365,
+        "pupil_power": 0.0013629162005864696,
+        "detector_power": 0.0013526259651249488,
+        "collection_efficiency": 0.0022754723203035764,
+        "single_source_residual": 0.5237778408796425,
+        "single_fit_grid_to_refined_change": 7.552545834066393e-06,
+        "resolved_visual": true,
+        "contrast": 0.9835447863369351,
+        "calibrated_separation": 1.1181364392678876,
+        "peak_positions": [
+          -0.3394342762063225,
+          0.5391014975041593
+        ],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": true,
+          "contrast": 0.9842640048668969,
+          "calibrated_separation": 1.1281198003327795,
+          "peak_positions": [
+            -0.3444259567387684,
+            0.5440931780366052
+          ]
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": true
+      },
+      {
+        "model": "layered",
+        "placement": 0.12,
+        "half_angle": 0.45,
+        "coherence": "incoherent",
+        "source_work": 0.48392318358317077,
+        "pupil_power": 0.0010692163240884098,
+        "detector_power": 0.0010602557812507277,
+        "collection_efficiency": 0.0022094753059183534,
+        "single_source_residual": 0.5470128195197033,
+        "single_fit_grid_to_refined_change": 1.3259060360315544e-05,
+        "resolved_visual": true,
+        "contrast": 0.7831628944185455,
+        "calibrated_separation": 1.1181364392678876,
+        "peak_positions": [
+          -0.3993344425956744,
+          0.6389351081530781
+        ],
+        "visual_grid_agreement": true,
+        "fine_visual": {
+          "resolved_visual": true,
+          "contrast": 0.7833396414951447,
+          "calibrated_separation": 1.1281198003327795,
+          "peak_positions": [
+            -0.3943427620632285,
+            0.643926788685524
+          ]
+        },
+        "distinct_from_single_above_numerical_error": true,
+        "resolved_operational": true
+      }
+    ],
+    "maximum_detector_refinement_error": 2.6873611177255566e-12,
+    "maximum_cutoff_error": 1.8433514434099882e-11,
+    "maximum_template_refinement_change": 9.039921809372853e-05,
+    "conservative_distinguishability_uncertainty": 0.0003460560142053426,
+    "local_separation_refinement": [
+      {
+        "model": "vacuum",
+        "placement": 0.0,
+        "half_angle": 0.25,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.42928452579034904,
+        "peak_positions": []
+      },
+      {
+        "model": "vacuum",
+        "placement": 0.0,
+        "half_angle": 0.275,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.4692179700499164,
+        "peak_positions": []
+      },
+      {
+        "model": "vacuum",
+        "placement": 0.0,
+        "half_angle": 0.3,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.5091514143094837,
+        "peak_positions": []
+      },
+      {
+        "model": "vacuum",
+        "placement": 0.0,
+        "half_angle": 0.325,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.5490848585690511,
+        "peak_positions": []
+      },
+      {
+        "model": "vacuum",
+        "placement": 0.0,
+        "half_angle": 0.35,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.5890183028286184,
+        "peak_positions": []
+      },
+      {
+        "model": "vacuum",
+        "placement": 0.0,
+        "half_angle": 0.375,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.6289517470881858,
+        "peak_positions": []
+      },
+      {
+        "model": "vacuum",
+        "placement": 0.0,
+        "half_angle": 0.4,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.6688851913477531,
+        "peak_positions": []
+      },
+      {
+        "model": "vacuum",
+        "placement": 0.0,
+        "half_angle": 0.42500000000000004,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.7088186356073205,
+        "peak_positions": []
+      },
+      {
+        "model": "vacuum",
+        "placement": 0.0,
+        "half_angle": 0.45,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.7487520798668883,
+        "peak_positions": []
+      },
+      {
+        "model": "vacuum",
+        "placement": 0.12,
+        "half_angle": 0.25,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.4193011647254572,
+        "peak_positions": []
+      },
+      {
+        "model": "vacuum",
+        "placement": 0.12,
+        "half_angle": 0.275,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.45923460898502455,
+        "peak_positions": []
+      },
+      {
+        "model": "vacuum",
+        "placement": 0.12,
+        "half_angle": 0.3,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.4991680532445919,
+        "peak_positions": []
+      },
+      {
+        "model": "vacuum",
+        "placement": 0.12,
+        "half_angle": 0.325,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.5391014975041593,
+        "peak_positions": []
+      },
+      {
+        "model": "vacuum",
+        "placement": 0.12,
+        "half_angle": 0.35,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.5790349417637266,
+        "peak_positions": []
+      },
+      {
+        "model": "vacuum",
+        "placement": 0.12,
+        "half_angle": 0.375,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.618968386023294,
+        "peak_positions": []
+      },
+      {
+        "model": "vacuum",
+        "placement": 0.12,
+        "half_angle": 0.4,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.6589018302828613,
+        "peak_positions": []
+      },
+      {
+        "model": "vacuum",
+        "placement": 0.12,
+        "half_angle": 0.42500000000000004,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.6988352745424287,
+        "peak_positions": []
+      },
+      {
+        "model": "vacuum",
+        "placement": 0.12,
+        "half_angle": 0.45,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.7287853577371042,
+        "peak_positions": []
+      },
+      {
+        "model": "effective",
+        "placement": 0.0,
+        "half_angle": 0.25,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.6688851913477531,
+        "peak_positions": []
+      },
+      {
+        "model": "effective",
+        "placement": 0.0,
+        "half_angle": 0.275,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.7287853577371042,
+        "peak_positions": []
+      },
+      {
+        "model": "effective",
+        "placement": 0.0,
+        "half_angle": 0.3,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.7687188019966724,
+        "peak_positions": []
+      },
+      {
+        "model": "effective",
+        "placement": 0.0,
+        "half_angle": 0.325,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.8286189683860234,
+        "peak_positions": []
+      },
+      {
+        "model": "effective",
+        "placement": 0.0,
+        "half_angle": 0.35,
+        "resolved_visual": false,
+        "contrast": 0.10245947548462353,
+        "calibrated_separation": 0.8885191347753745,
+        "peak_positions": [
+          -0.7836938435940102,
+          0.7836938435940102
+        ]
+      },
+      {
+        "model": "effective",
+        "placement": 0.0,
+        "half_angle": 0.375,
+        "resolved_visual": false,
+        "contrast": 0.3286351939161901,
+        "calibrated_separation": 0.9484193011647255,
+        "peak_positions": [
+          -0.7737104825291183,
+          0.7737104825291183
+        ]
+      },
+      {
+        "model": "effective",
+        "placement": 0.0,
+        "half_angle": 0.4,
+        "resolved_visual": false,
+        "contrast": 0.5428232049458862,
+        "calibrated_separation": 1.0083194675540765,
+        "peak_positions": [
+          -0.7637271214642265,
+          0.7637271214642265
+        ]
+      },
+      {
+        "model": "effective",
+        "placement": 0.0,
+        "half_angle": 0.42500000000000004,
+        "resolved_visual": true,
+        "contrast": 0.7017350849709139,
+        "calibrated_separation": 1.0482529118136439,
+        "peak_positions": [
+          -0.7637271214642265,
+          0.7637271214642265
+        ]
+      },
+      {
+        "model": "effective",
+        "placement": 0.0,
+        "half_angle": 0.45,
+        "resolved_visual": true,
+        "contrast": 0.8097794044723682,
+        "calibrated_separation": 1.108153078202995,
+        "peak_positions": [
+          -0.7537437603993347,
+          0.7537437603993347
+        ]
+      },
+      {
+        "model": "effective",
+        "placement": 0.12,
+        "half_angle": 0.25,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.6489184692179695,
+        "peak_positions": []
+      },
+      {
+        "model": "effective",
+        "placement": 0.12,
+        "half_angle": 0.275,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.7088186356073205,
+        "peak_positions": []
+      },
+      {
+        "model": "effective",
+        "placement": 0.12,
+        "half_angle": 0.3,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.7687188019966715,
+        "peak_positions": []
+      },
+      {
+        "model": "effective",
+        "placement": 0.12,
+        "half_angle": 0.325,
+        "resolved_visual": false,
+        "contrast": 0.21310532970524743,
+        "calibrated_separation": 0.8286189683860226,
+        "peak_positions": [
+          0.11480865224625614,
+          0.9534109816971714
+        ]
+      },
+      {
+        "model": "effective",
+        "placement": 0.12,
+        "half_angle": 0.35,
+        "resolved_visual": false,
+        "contrast": 0.40362432139096727,
+        "calibrated_separation": 0.8785357737104817,
+        "peak_positions": [
+          0.09484193011647246,
+          0.9234608985024959
+        ]
+      },
+      {
+        "model": "effective",
+        "placement": 0.12,
+        "half_angle": 0.375,
+        "resolved_visual": false,
+        "contrast": 0.3003421072443604,
+        "calibrated_separation": 0.9384359400998328,
+        "peak_positions": [
+          -0.5940099833610653,
+          0.9034941763727122
+        ]
+      },
+      {
+        "model": "effective",
+        "placement": 0.12,
+        "half_angle": 0.4,
+        "resolved_visual": false,
+        "contrast": 0.5912123713487805,
+        "calibrated_separation": 0.9983361064891838,
+        "peak_positions": [
+          -0.6239600665557408,
+          0.8935108153078204
+        ]
+      },
+      {
+        "model": "effective",
+        "placement": 0.12,
+        "half_angle": 0.42500000000000004,
+        "resolved_visual": true,
+        "contrast": 0.7815444170467426,
+        "calibrated_separation": 1.0482529118136448,
+        "peak_positions": [
+          -0.6239600665557408,
+          0.8835274542429286
+        ]
+      },
+      {
+        "model": "effective",
+        "placement": 0.12,
+        "half_angle": 0.45,
+        "resolved_visual": true,
+        "contrast": 0.8938768245616938,
+        "calibrated_separation": 1.1081530782029958,
+        "peak_positions": [
+          -0.6339434276206326,
+          0.8735440931780367
+        ]
+      },
+      {
+        "model": "layered",
+        "placement": 0.0,
+        "half_angle": 0.25,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.6688851913477531,
+        "peak_positions": []
+      },
+      {
+        "model": "layered",
+        "placement": 0.0,
+        "half_angle": 0.275,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.7287853577371042,
+        "peak_positions": []
+      },
+      {
+        "model": "layered",
+        "placement": 0.0,
+        "half_angle": 0.3,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.7886855241264561,
+        "peak_positions": []
+      },
+      {
+        "model": "layered",
+        "placement": 0.0,
+        "half_angle": 0.325,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.8485856905158071,
+        "peak_positions": []
+      },
+      {
+        "model": "layered",
+        "placement": 0.0,
+        "half_angle": 0.35,
+        "resolved_visual": false,
+        "contrast": 0.22353251878035574,
+        "calibrated_separation": 0.9084858569051582,
+        "peak_positions": [
+          -0.8136439267886857,
+          0.8136439267886857
+        ]
+      },
+      {
+        "model": "layered",
+        "placement": 0.0,
+        "half_angle": 0.375,
+        "resolved_visual": false,
+        "contrast": 0.4399289805826748,
+        "calibrated_separation": 0.9683860232945092,
+        "peak_positions": [
+          -0.7836938435940102,
+          0.7836938435940102
+        ]
+      },
+      {
+        "model": "layered",
+        "placement": 0.0,
+        "half_angle": 0.4,
+        "resolved_visual": false,
+        "contrast": 0.6271588660864229,
+        "calibrated_separation": 1.0282861896838602,
+        "peak_positions": [
+          -0.7737104825291183,
+          0.7737104825291183
+        ]
+      },
+      {
+        "model": "layered",
+        "placement": 0.0,
+        "half_angle": 0.42500000000000004,
+        "resolved_visual": true,
+        "contrast": 0.7614469222620972,
+        "calibrated_separation": 1.0881863560732112,
+        "peak_positions": [
+          -0.7637271214642265,
+          0.7637271214642265
+        ]
+      },
+      {
+        "model": "layered",
+        "placement": 0.0,
+        "half_angle": 0.45,
+        "resolved_visual": true,
+        "contrast": 0.8513829035302513,
+        "calibrated_separation": 1.1480865224625623,
+        "peak_positions": [
+          -0.7637271214642265,
+          0.7637271214642265
+        ]
+      },
+      {
+        "model": "layered",
+        "placement": 0.12,
+        "half_angle": 0.25,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.6489184692179695,
+        "peak_positions": []
+      },
+      {
+        "model": "layered",
+        "placement": 0.12,
+        "half_angle": 0.275,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.7088186356073205,
+        "peak_positions": []
+      },
+      {
+        "model": "layered",
+        "placement": 0.12,
+        "half_angle": 0.3,
+        "resolved_visual": false,
+        "contrast": 0.0,
+        "calibrated_separation": 0.7787021630615634,
+        "peak_positions": []
+      },
+      {
+        "model": "layered",
+        "placement": 0.12,
+        "half_angle": 0.325,
+        "resolved_visual": false,
+        "contrast": 0.3721006368659986,
+        "calibrated_separation": 0.8386023294509144,
+        "peak_positions": [
+          0.1048252911813643,
+          0.9633943427620633
+        ]
+      },
+      {
+        "model": "layered",
+        "placement": 0.12,
+        "half_angle": 0.35,
+        "resolved_visual": false,
+        "contrast": 0.5508672856999897,
+        "calibrated_separation": 0.8985024958402654,
+        "peak_positions": [
+          0.09484193011647246,
+          0.9434276206322796
+        ]
+      },
+      {
+        "model": "layered",
+        "placement": 0.12,
+        "half_angle": 0.375,
+        "resolved_visual": false,
+        "contrast": 0.41662292052668704,
+        "calibrated_separation": 0.9584026622296165,
+        "peak_positions": [
+          -0.6139767054908489,
+          0.9234608985024959
+        ]
+      },
+      {
+        "model": "layered",
+        "placement": 0.12,
+        "half_angle": 0.4,
+        "resolved_visual": false,
+        "contrast": 0.6849780757964626,
+        "calibrated_separation": 1.0183028286189684,
+        "peak_positions": [
+          -0.6239600665557408,
+          0.9034941763727122
+        ]
+      },
+      {
+        "model": "layered",
+        "placement": 0.12,
+        "half_angle": 0.42500000000000004,
+        "resolved_visual": true,
+        "contrast": 0.8445362379023993,
+        "calibrated_separation": 1.0782029950083203,
+        "peak_positions": [
+          -0.6239600665557408,
+          0.8935108153078204
+        ]
+      },
+      {
+        "model": "layered",
+        "placement": 0.12,
+        "half_angle": 0.45,
+        "resolved_visual": true,
+        "contrast": 0.9323209876107424,
+        "calibrated_separation": 1.1281198003327795,
+        "peak_positions": [
+          -0.6239600665557408,
+          0.8835274542429286
+        ]
+      }
+    ],
+    "all_visual_grid_classifications_agree": false,
+    "material_provenance": {
+      "length_unit_um": 0.365,
+      "time_dependence": "exp(-i omega t)",
+      "silver": "Rakic et al. (1998), published Lorentz-Drude coefficients",
+      "silver_doi": "https://doi.org/10.1364/AO.37.005271",
+      "alumina": "Horiba TN08 isotropic single-pole model, Meep Al2O3",
+      "implementation_reference": "https://github.com/NanoComp/meep/blob/master/python/materials.py",
+      "new_fit_performed": false,
+      "sample_specific_accuracy_verified": false
+    },
+    "noise_model": null,
+    "resolved_primary_cases": 4,
+    "single_source_angle_grid": [
+      -0.8,
+      -0.79,
+      -0.78,
+      -0.77,
+      -0.76,
+      -0.75,
+      -0.74,
+      -0.73,
+      -0.7200000000000001,
+      -0.7100000000000001,
+      -0.7000000000000001,
+      -0.6900000000000001,
+      -0.68,
+      -0.67,
+      -0.66,
+      -0.65,
+      -0.64,
+      -0.63,
+      -0.6200000000000001,
+      -0.6100000000000001,
+      -0.6000000000000001,
+      -0.5900000000000001,
+      -0.5800000000000001,
+      -0.5700000000000001,
+      -0.56,
+      -0.55,
+      -0.54,
+      -0.53,
+      -0.52,
+      -0.51,
+      -0.5,
+      -0.49000000000000005,
+      -0.48000000000000004,
+      -0.47000000000000003,
+      -0.46,
+      -0.45,
+      -0.44000000000000006,
+      -0.43000000000000005,
+      -0.42000000000000004,
+      -0.41000000000000003,
+      -0.4,
+      -0.39,
+      -0.38000000000000006,
+      -0.37000000000000005,
+      -0.36000000000000004,
+      -0.35000000000000003,
+      -0.34,
+      -0.33,
+      -0.32000000000000006,
+      -0.31000000000000005,
+      -0.30000000000000004,
+      -0.29000000000000004,
+      -0.28,
+      -0.27,
+      -0.26,
+      -0.25,
+      -0.24,
+      -0.22999999999999998,
+      -0.22000000000000008,
+      -0.21000000000000008,
+      -0.20000000000000007,
+      -0.19000000000000006,
+      -0.18000000000000005,
+      -0.17000000000000004,
+      -0.16000000000000003,
+      -0.15000000000000002,
+      -0.14,
+      -0.13,
+      -0.12,
+      -0.10999999999999999,
+      -0.09999999999999998,
+      -0.09000000000000008,
+      -0.08000000000000007,
+      -0.07000000000000006,
+      -0.06000000000000005,
+      -0.050000000000000044,
+      -0.040000000000000036,
+      -0.030000000000000027,
+      -0.020000000000000018,
+      -0.010000000000000009,
+      0.0,
+      0.010000000000000009,
+      0.020000000000000018,
+      0.030000000000000027,
+      0.039999999999999925,
+      0.04999999999999993,
+      0.05999999999999994,
+      0.06999999999999995,
+      0.07999999999999996,
+      0.08999999999999997,
+      0.09999999999999998,
+      0.10999999999999999,
+      0.12,
+      0.13,
+      0.14,
+      0.15000000000000002,
+      0.15999999999999992,
+      0.16999999999999993,
+      0.17999999999999994,
+      0.18999999999999995,
+      0.19999999999999996,
+      0.20999999999999996,
+      0.21999999999999997,
+      0.22999999999999998,
+      0.24,
+      0.25,
+      0.26,
+      0.27,
+      0.28,
+      0.29000000000000004,
+      0.30000000000000004,
+      0.31000000000000005,
+      0.32000000000000006,
+      0.33000000000000007,
+      0.3400000000000001,
+      0.3500000000000001,
+      0.3599999999999999,
+      0.3699999999999999,
+      0.3799999999999999,
+      0.3899999999999999,
+      0.3999999999999999,
+      0.4099999999999999,
+      0.41999999999999993,
+      0.42999999999999994,
+      0.43999999999999995,
+      0.44999999999999996,
+      0.45999999999999996,
+      0.47,
+      0.48,
+      0.49,
+      0.5,
+      0.51,
+      0.52,
+      0.53,
+      0.54,
+      0.55,
+      0.56,
+      0.5700000000000001,
+      0.5800000000000001,
+      0.5900000000000001,
+      0.6000000000000001,
+      0.6099999999999999,
+      0.6199999999999999,
+      0.6299999999999999,
+      0.6399999999999999,
+      0.6499999999999999,
+      0.6599999999999999,
+      0.6699999999999999,
+      0.6799999999999999,
+      0.69,
+      0.7,
+      0.71,
+      0.72,
+      0.73,
+      0.74,
+      0.75,
+      0.76,
+      0.77,
+      0.78,
+      0.79,
+      0.8
+    ]
+  },
+  "source_sha256": {
+    "_build/nb06.py": "c31a47f57e41bed52d876a31ecc84e47ae4b52474fdf7e4bac4d3a0968cf360a",
+    "presentation.py": "9264552544c0fac60ae403e12230896afb1d144e4fffbba445c1efe1fc818fc5",
+    "EXPERIMENT_CONTRACT.md": "a0f4b2150730e7dc3cae8cdf8b08919fefcf6de399ad4a7f5d58a85bcb99267c",
+    "imaging.py": "ec9f323d1945042e761db0020e58f490cba06572a1379f35756312e887899736",
+    "materials.py": "ec23fb87872dea8c63e6f723f675a580a3e477d091b9f59a9efb35b4b26bcce9",
+    "homogenization.py": "7363787ce89249a4e6a834cedcbc77a66d2684cab67eb99859af86b120bf52c0",
+    "layers.py": "942db5e5ecf55644d53cbe238eb35072b281c82a628c7063827a397033e2c8fb",
+    "hyperlens.py": "6a1c46ad448c599ee30b446af0ff8062792699bd20a325a264fdd02a9e212d60"
+  },
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1"
+  }
+}

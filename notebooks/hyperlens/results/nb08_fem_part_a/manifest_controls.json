@@ -1,0 +1,67 @@
+{
+  "schema": "nb08-fem-controls-v1",
+  "cases": [
+    {
+      "name": "N4_delta+0.010_r32_a128",
+      "N": 4,
+      "delta": 0.01,
+      "role": "rotation_reference"
+    },
+    {
+      "name": "rotation_N4_delta+0.010_alpha0.173",
+      "N": 4,
+      "delta": 0.01,
+      "angle": 0.173,
+      "role": "joint_rotation"
+    },
+    {
+      "name": "quadrature20_N2_delta+0.020",
+      "N": 2,
+      "delta": 0.02,
+      "quadrature": 20,
+      "role": "quadrature"
+    },
+    {
+      "name": "dtn512_N2_delta+0.020",
+      "N": 2,
+      "delta": 0.02,
+      "quadrature": 20,
+      "cutoff": 512,
+      "role": "DtN_cutoff"
+    },
+    {
+      "name": "buffers_N2_delta+0.020",
+      "N": 2,
+      "delta": 0.02,
+      "inner": 0.52,
+      "outer": 1.8,
+      "role": "vacuum_circles"
+    },
+    {
+      "name": "source48_N2_delta+0.020",
+      "N": 2,
+      "delta": 0.02,
+      "source_cutoff": 48,
+      "role": "source_cutoff"
+    }
+  ],
+  "source_hashes": {
+    "fem.py": "ea368ff3390aa18e53456ee77ae794ee5b8857e395d48d027818e0533143d6f4",
+    "cpp/annular_fem.cpp": "c5cacef92b32f25d698c8b98cc5c302949d71fde50bf86d4632fd4feb7a5987f",
+    "cpp/run_controls.py": "e449d44c3c1b8d53abc7d82e746935cb9f25254a6d5d253d8c62ea404b8b3ac7",
+    "materials.py": "ec23fb87872dea8c63e6f723f675a580a3e477d091b9f59a9efb35b4b26bcce9"
+  },
+  "mesh": {
+    "radial_elements_per_layer": 32,
+    "angular_elements": 128,
+    "order": 2
+  },
+  "target": 0.001,
+  "algebraic_target": 1e-09,
+  "discrete_budget_target": 1e-08,
+  "resources": {
+    "processes": 1,
+    "library_threads": 1,
+    "timeout_per_case_seconds": 180
+  }
+}

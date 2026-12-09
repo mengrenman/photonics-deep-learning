@@ -1,5 +1,5 @@
 {
-  "schema": "hyperlens-nb03-v1",
+  "schema": "hyperlens-nb03-v2",
   "conventions": {
     "time": "exp(-i omega t)",
     "lambda0": 1.0,
@@ -1445,11 +1445,11 @@
     "near_radial": 60.607206431563924
   },
   "channel_build_seconds": {
-    "vacuum": 21.088967719115317,
-    "elliptic": 26.331166981952265,
-    "hyperbolic": 30.616213836008683,
-    "lossy": 25.569569030078128,
-    "near_radial": 1.647006985032931
+    "vacuum": 3.2085651690140367,
+    "elliptic": 4.407752862898633,
+    "hyperbolic": 4.854620984988287,
+    "lossy": 4.967152142897248,
+    "near_radial": 1.0799483680166304
   },
   "map_amplitude_color_limits": [
     0.00017601550315782475,
@@ -1458,6 +1458,8 @@
   "figures": [
     "figures/03_geometry_dispersion.png",
     "figures/03_geometry_dispersion.svg",
+    "figures/03_matched_problem.png",
+    "figures/03_matched_problem.svg",
     "figures/03_radial_channels.png",
     "figures/03_radial_channels.svg",
     "figures/03_complex_transfer.png",
@@ -1486,6 +1488,6 @@
     "hyperlens.py": "6a1c46ad448c599ee30b446af0ff8062792699bd20a325a264fdd02a9e212d60",
     "angular.py": "f1c9da35d1a0c01beaf4601757b937d0e59762b74d848518ab8d0f98cafb01da",
     "evanescent.py": "1f0cfae06db7faafa445c0c0100ed528ed22cb61ac4ca0b3c8054a59ab123188",
-    "_build/nb03.py": "3dc20577a739f765c4df275d9d9c67b0398ee9748fdb13dd6c129aa526b78966"
+    "_build/nb03.py": "1a95463122cb811492316f1dc06d9e0b22b6bf0764f87125c8fad9e49f7ef232"
   }
 }

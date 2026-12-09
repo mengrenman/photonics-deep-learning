@@ -5,13 +5,21 @@ The first notebook follows exact fields and their energy flow, then relates thei
 the propagation quantities preserved by the geometry. The second develops angular momentum
 from rotations and follows angular information through an exact vacuum propagation problem.
 The third solves a finite ideal hyperlens, including its interfaces, source coupling, and power
-budget. Later notebooks will compare this effective medium with explicit concentric layers.
+budget. The next three notebooks compare explicit concentric layers, map the limits of
+homogenization, and define an actual collection and imaging measurement. The approved
+[eight-notebook plan](PLAN.md) and [frozen experiment contract](EXPERIMENT_CONTRACT.md)
+record the scope and the choices made before the device comparisons.
 
 | # | Notebook | Question | Method | Run time |
 |---|---|---|---|---|
 | 01 | `01_evanescence_and_curvature` | When does a field near a curved boundary remain evanescent, and when does it radiate? | Exact planar and cylindrical Maxwell fields, a matched vector TE01 fiber mode, two flat-limit sequences, Wronskian power, and WKB leakage | Lightweight analytical evaluation; executed timing is saved in notebook metadata |
 | 02 | `02_angular_momentum_and_information` | Why is the cylindrical index an angular-momentum label, and how does angular information propagate outward? | SO(2), vector rotations, Maxwell stress, two-feature boundary propagation, separate sampling/cutoff controls, and independent Green-function references | Analytical evaluation with nine figures and a rotation animation; executed timing is saved in notebook metadata |
 | 03 | `03_ideal_hyperlens` | What does a finite hyperbolic shell transmit, and who supplies the power? | Anisotropic Maxwell equations, two drive conventions, both interfaces, coherent sources, positive Joule loss, high-precision Bessel references, and independent field convergence | Radial ODEs with nine figures; executed timing is saved in notebook metadata |
+| 04 | `04_explicit_concentric_layers` | How closely does a finite layered device match the tensor derived from its actual constituents? | Renormalized radial integration, both terminations, independent Bessel matching, layer absorption, and source-work checks | Executed timing is saved in notebook metadata |
+| 05 | `05_limits_of_homogenization` | Which spatial scales, terminations, and losses control local-medium accuracy? | Two interleaved layer-count families, complex channel errors, independent numerical refinement, and a controlled curvature comparison | Executed timing is saved in notebook metadata |
+| 06 | `06_from_fields_to_images` | Does transmitted radiation distinguish two sources under a declared measurement? | Energy-normalized collection optics, pixel integration, coherence controls, source backaction, continuous single-source fits, and refined resolution criteria | Executed timing is saved in notebook metadata |
+| 07 | `07_angular_symmetry_breaking` | Which angular channels couple when circular interfaces are gently corrugated? | Boundary shape derivatives, C_Nv selection rules, moving-interface power balance, and independent C++ FEM comparisons | Executed timing is saved in notebook metadata |
+| 08 | `08_full_wave_and_finite_height` | Which conclusions survive independent full-wave calculations and finite axial extent? | Part A: conforming C++ FEM with exact outgoing boundaries; finite-height work in progress | Executed timing is saved in notebook metadata |
 
 ## Reading Notebook 01
 
@@ -60,6 +68,10 @@ one fixed boundary normalization. Separate angular-sampling and harmonic-cutoff 
 demonstrate why converged total power does not certify the fine structure of the boundary
 field. Two off-center scalar Green functions independently validate the complex vector fields.
 
+The December 10 revision adds physical reflections, the axial-vector sign of the magnetic
+field, and coordinate-only, polarization-only, and complete field rotations. It distinguishes
+angular labels and spatial winding from geometric phases and topological band invariants.
+
 The [rotation animation](figures/02_rotations.gif) varies an imposed spatial angle; it is not
 time-domain propagation. The notebook embeds the animation and all nine static figures.
 The calculation requires neither reference files nor network access.
@@ -86,7 +98,7 @@ effective-medium results, not an explicit layered device or a detector resolutio
 
 ## Rebuilding and validation
 
-The canonical notebook sources are `_build/nb01.py`, `_build/nb02.py`, and `_build/nb03.py`; edit those sources
+The canonical notebook sources are `_build/nb01.py` through `_build/nb08.py`; edit those sources
 rather than the generated notebooks. Run from the root of this worktree, with the project's
 Python environment:
 
@@ -137,7 +149,8 @@ the complex field is accurate; these are not used as universal channel-accuracy 
 
 ### Notebook 01
 
-The executed notebook passed all 19 embedded checks. The stored
+The original executed notebook passed all 19 embedded checks. The December 10 revision
+adds two checks and a vector-field figure, for 21 checks and eight figures. The stored
 [validation report](results/nb01_validation.xml) records 20 independent physics tests and two
 notebook-navigation tests passing. All seven figures were inspected after rendering. The
 [numerical summary](results/nb01_summary.json) records the following values, together with the
@@ -159,7 +172,8 @@ they are not pointwise relative errors in the decaying tail.
 
 ### Notebook 02
 
-All 29 embedded checks passed. The stored [focused test report](results/nb02_validation.xml)
+All 29 original embedded checks passed. The December 10 revision has 38 checks and eleven
+static figures, retaining the original animation. The stored [focused test report](results/nb02_validation.xml)
 records 41 passing tests: 20 earlier exact-field tests, 19 new angular-field tests, and two
 navigation tests. The nine figures and representative animation frames were inspected after
 rendering. The [numerical summary](results/nb02_summary.json) and
@@ -181,7 +195,8 @@ These are total angular-momentum fluxes measured from Maxwell stress.
 
 ### Notebook 03
 
-All 38 embedded checks passed. The [focused validation report](results/nb03_validation.xml)
+All 38 embedded checks passed. The December 10 revision adds a matched-problem diagram,
+bringing the figure count to ten. The [focused validation report](results/nb03_validation.xml)
 records 78 passing tests: 39 earlier exact/angular-field tests, 37 finite-shell tests, and two
 navigation tests. All nine figures were inspected. The [numerical summary](results/nb03_summary.json)
 and [complex field arrays](results/nb03_fields.npz) preserve the parameters, measurements,
@@ -200,21 +215,65 @@ The cutoff comparison uses a finite M = 120 reference; it is not a rigorous infi
 bound. The prescribed source gap and material parameters are part of that result. Tiny
 individual high-order direct source currents are not claimed accurate. The hyperbolic and
 near-radial examples produce a central exterior peak, so this benchmark does not demonstrate
-two resolved images. Explicit layers, a realizable dispersive material model, and a stated
-detector criterion remain future work.
+two resolved images. Explicit layers and the published dispersive constituent models are
+introduced in Notebook 04; the separate detector experiment is Notebook 06.
+
+### December 10 foundation revision
+
+[The revision audit](results/nb01_03_revision_validation.json) verifies that all original
+NB01–03 numerical arrays remain bitwise unchanged and all original checks retain their
+recorded values. [The focused report](results/nb01_03_symmetry_validation.xml) records
+80 passing tests, including four new independent vector-symmetry checks.
+
+### Notebook 04
+
+[Reading copy](04_explicit_concentric_layers.html) · [Executed notebook](04_explicit_concentric_layers.ipynb)
+
+The [stored summary](results/nb04_summary.json) records 64 passing embedded checks, nine
+figures, high-precision Bessel references, independent radial integration, and positive
+layer-by-layer Joule loss. The reusable `layers.py` renormalizes its radial state at each
+interface and preserves both material traces. Both layer terminations use the same radial
+fill fraction. Published material coefficients are reused; no new sample fit is claimed.
+
+### Notebook 05
+
+[Reading copy](05_limits_of_homogenization.html) · [Executed notebook](05_limits_of_homogenization.ipynb)
+
+The [stored comparison](results/nb05_summary.json) uses period sequences 4/8/16/32 and
+6/12/24/48, both terminations, two damping levels, and a separate curvature control.
+Numerical refinement and discrepancy from the effective medium are separate quantities.
+The phase floor uses physically source-weighted channels, avoiding the enormous scale
+variation of unit Hankel coefficients. The displayed 5% contour is an operational threshold.
+
+### Notebook 06
+
+[Reading copy](06_from_fields_to_images.html) · [Executed notebook](06_from_fields_to_images.ipynb)
+
+The [stored measurement study](results/nb06_summary.json) includes 72 declared pair cases
+and 54 local separation-refinement cases. It checks the pupil, pixels, angular cutoff,
+single-source fitting, and visual classification independently. Fixed source amplitudes and
+fixed total source work are separate experiments. Every physical conclusion is limited to
+the specified noise-free optics and constituent model; a central interference null does not
+by itself establish resolution. [Independent imaging tests](results/nb06_validation.xml)
+include exact displaced-source radiation, Parseval collection, coherent source work, and
+an off-grid single-source fitting control.
 
 ## Planned continuation
 
-Notebooks 01 through 03 are implemented in this folder. The intended continuation is:
+Notebooks 01 through 07 and Part A of Notebook 08 are implemented. The remaining approved
+finite-height work is in progress; see [the execution record](EXECUTION.md).
 
-4. **Explicit concentric layers:** stable radial scattering calculations and independent
-   interface and power checks before comparison with the effective medium.
-5. **Limits of homogenization:** layer period, angular order, loss, and curvature, with complex
-   transmission errors and convergence across more than one layer-count sequence.
-6. **From source to measured image:** controlled illumination, source backaction, transfer of
-   angular information, and a stated detector and resolution criterion.
-7. **Finite devices:** independently converged full-wave calculations, exploring C++ FEM where
-   the geometry requires it.
+Notebook 07 has [71 embedded checks](results/nb07_summary.json), seven independent tests,
+ten figures, and 216 detector comparisons. It distinguishes first-order approximation
+error from the independent finite-amplitude FEM calculation. It makes no resolution-improvement
+claim. Its calculated conversion follows the rotational subgroup of C_Nv; mirror symmetry
+is retained by the cosine deformation.
+
+Notebook 08 Part A has [89 embedded checks](results/nb08_fem_part_a_summary.json), fourteen
+independent tests, five figures, and 28 saved simulation/control cases. The largest selected
+corrugated refinement differences are 9.66e-5 in exterior fields and 2.89e-5 in powers,
+below the declared 1e-3 target. Finite axial length remains a separate experiment and has
+not yet passed its accuracy gates.
 
 The reference calculations in these first three notebooks provide conventions and controls for that
 work. More expensive calculations will be useful only after their measurement and convergence

@@ -1,5 +1,5 @@
 {
-  "schema": "hyperlens-nb02-v1",
+  "schema": "hyperlens-nb02-v2",
   "conventions": {
     "time": "exp(-i omega t)",
     "lambda0": 1.0,
@@ -46,6 +46,60 @@
       "name": "full Cartesian Maxwell field has total Jz eigenvalue m",
       "error": 4.4231893748341366e-15,
       "tolerance": 8e-14,
+      "passed": true
+    },
+    {
+      "name": "joint physical rotation preserves the complete m=0 fiber mode",
+      "error": 1.7763568394002505e-15,
+      "tolerance": 8e-14,
+      "passed": true
+    },
+    {
+      "name": "coordinate and component actions compose to the joint rotation",
+      "error": 0.0,
+      "tolerance": 2e-14,
+      "passed": true
+    },
+    {
+      "name": "physical mirror includes the axial Hz sign and maps m to minus m",
+      "error": 0.0,
+      "tolerance": 5e-14,
+      "passed": true
+    },
+    {
+      "name": "physical reflection squared is identity on both Maxwell vectors",
+      "error": 0.0,
+      "tolerance": 5e-14,
+      "passed": true
+    },
+    {
+      "name": "reflection conjugates a physical rotation to its inverse",
+      "error": 0.0,
+      "tolerance": 5e-14,
+      "passed": true
+    },
+    {
+      "name": "reflected vector Poynting flux agrees with the opposite-order spectrum",
+      "error": 1.1102230246251565e-16,
+      "tolerance": 5e-14,
+      "passed": true
+    },
+    {
+      "name": "reflected vector Maxwell stress reverses total axial angular flux",
+      "error": 1.1121431645281347e-16,
+      "tolerance": 5e-14,
+      "passed": true
+    },
+    {
+      "name": "opposite angular orders have equal vacuum outward power",
+      "error": 0.0,
+      "tolerance": 1e-14,
+      "passed": true
+    },
+    {
+      "name": "opposite angular orders have opposite axial angular momentum flux",
+      "error": 0.0,
+      "tolerance": 1e-14,
       "passed": true
     },
     {
@@ -187,6 +241,24 @@
       "passed": true
     }
   ],
+  "physical_symmetry": {
+    "rotation_angle": 1.0471975511965976,
+    "mirror": "(x,y,z)->(x,-y,z); Hz'(r,phi)=-Hz(r,-phi)",
+    "opposite_orders": [
+      2,
+      -2
+    ],
+    "powers": [
+      2.994820433292526,
+      2.994820433292526
+    ],
+    "angular_fluxes": [
+      0.9532809512622347,
+      -0.9532809512622347
+    ],
+    "reflected_power_direct": 2.9948204332925257,
+    "reflected_angular_flux_direct": -0.9532809512622343
+  },
   "single_and_standing_flux": [
     {
       "name": "Positive helical order",
@@ -625,6 +697,10 @@
     "figures/02_rotation_and_standing.svg",
     "figures/02_vector_indices.png",
     "figures/02_vector_indices.svg",
+    "figures/02_three_rotations.png",
+    "figures/02_three_rotations.svg",
+    "figures/02_physical_reflection.png",
+    "figures/02_physical_reflection.svg",
     "figures/02_angular_flux.png",
     "figures/02_angular_flux.svg",
     "figures/02_boundary_and_channels.png",
@@ -647,7 +723,8 @@
   "source_sha256": {
     "angular.py": "f1c9da35d1a0c01beaf4601757b937d0e59762b74d848518ab8d0f98cafb01da",
     "evanescent.py": "1f0cfae06db7faafa445c0c0100ed528ed22cb61ac4ca0b3c8054a59ab123188",
-    "_build/nb02.py": "51c36696b7d7895b0dca5ac072266a8aad547d0849555358d2230cb5ea1d5fcd",
+    "symmetry.py": "bb810d3338c70bd4401d1fe9b81da30451b8282fa78e67ed0ae2787cb8d23bb7",
+    "_build/nb02.py": "1142dd6d11a742b949f5add7a8827356c3b911391288673b682583d6e4a01b02",
     "_build/rotation_animation.py": "aeea44d1053512a13816886dc104e5d01d4755ca76070ff28c9138255b48e18f"
   }
 }

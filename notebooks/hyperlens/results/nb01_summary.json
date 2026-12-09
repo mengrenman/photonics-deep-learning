@@ -1,5 +1,5 @@
 {
-  "schema": "hyperlens-nb01-v1",
+  "schema": "hyperlens-nb01-v2",
   "conventions": {
     "time": "exp(-i omega t)",
     "lambda0": 1.0,
@@ -38,6 +38,11 @@
     "Hz": 0.0,
     "Ephi_over_Z0": 2.895230100630969e-14,
     "Hr": 2.8916625623268134e-14
+  },
+  "vector_rotation": {
+    "angle": 1.0471975511965976,
+    "arrow_optical_phase": "pi/2",
+    "action": "E'(x)=Q E(Q^-1 x); H'(x)=det(Q) Q H(Q^-1 x)"
   },
   "flat_limit": {
     "height_interval": [
@@ -511,6 +516,18 @@
       "passed": true
     },
     {
+      "name": "TE01 full vector field is invariant under a physical rotation",
+      "error": 4.881375977276388e-16,
+      "tolerance": 3e-14,
+      "passed": true
+    },
+    {
+      "name": "Cartesian fiber Poynting vector matches the axial mode formula",
+      "error": 8.881784197001252e-16,
+      "tolerance": 3e-13,
+      "passed": true
+    },
+    {
       "name": "flat limit improves on the even integer sequence",
       "error": 0.0,
       "tolerance": 0.0,
@@ -556,6 +573,8 @@
     "figures/01_cylindrical_power.svg",
     "figures/01_fiber_mode.png",
     "figures/01_fiber_mode.svg",
+    "figures/01_fiber_vector_rotation.png",
+    "figures/01_fiber_vector_rotation.svg",
     "figures/01_three_exteriors.png",
     "figures/01_three_exteriors.svg",
     "figures/01_flat_limit.png",
@@ -571,6 +590,7 @@
   },
   "source_sha256": {
     "evanescent.py": "1f0cfae06db7faafa445c0c0100ed528ed22cb61ac4ca0b3c8054a59ab123188",
-    "_build/nb01.py": "4e6d3aa4d5e96a959e85cf1a5bcc689da355ad920542f8e5e5010364ec5ae153"
+    "symmetry.py": "bb810d3338c70bd4401d1fe9b81da30451b8282fa78e67ed0ae2787cb8d23bb7",
+    "_build/nb01.py": "b1e08de1fea95b4d03e5914c22200988e78cc72cfeb42eff210f4e84a96d0f76"
   }
 }

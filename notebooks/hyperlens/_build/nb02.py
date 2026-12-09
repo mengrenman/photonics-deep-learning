@@ -44,7 +44,8 @@ from IPython.display import display, Markdown, Image, HTML
 from angular import (angular_orders, project_uniform, reconstruct, rotate_coefficients,
                      propagate_modes, exterior_fields, radial_power_spectral,
                      angular_flux_spectral)
-from evanescent import cylindrical_current
+from evanescent import cylindrical_current, cylindrical_profile, solve_te01
+from symmetry import rotation_z, transform_maxwell, te01_cartesian, MIRROR_Y
 
 ROOT = Path.cwd()
 FIGURES, RESULTS = ROOT / "figures", ROOT / "results"
@@ -164,6 +165,9 @@ save_figure(fig, "phase_orders", "Four constant-magnitude angular waves with dif
 # A continuous unitary character has this exponential form, and $\chi_m(2\pi)=1$ forces integer $m$.
 # Over the complex numbers these characters are the irreducible representations of SO(2).
 # Over the real numbers, a nonzero order appears as the two-dimensional cosine/sine pair.
+# Here and throughout the series, $m$ is the signed angular label, $p$ a radial branch,
+# $\nu$ the radial Bessel order, and $\beta$ an axial propagation constant. Our vacuum
+# examples have $\beta=0$; the fiber used below has $\beta>0$ and $m=0$, $p=1$.
 #
 # Infinitesimally, the dimensionless rotation generator is
 #
@@ -306,6 +310,171 @@ axes[2].bar(vector_orders, abs(vminus), color=GREEN)
 axes[2].set(xlabel="Cartesian angular order", ylabel=r"$|(e_x-i e_y)_\ell|$",
             title=rf"Minus combination: $\ell=m-1={vector_m-1}$")
 save_figure(fig, "vector_indices", "Cartesian electric-field arrows and spectra show shifted component orders while the full field retains total angular index m.")
+
+# %% [markdown]
+# ### Three different operations that can look like a rotation
+#
+# At fixed laboratory coordinates, separate the argument of a Cartesian vector field from
+# its components. For a proper rotation $Q=Q_\alpha$, the three active operations are
+#
+# | Operation | Electric field after the operation |
+# |---|---|
+# | Coordinate-only: move the spatial dependence, keep Cartesian arrows fixed | $\mathbf e(Q^{-1}\mathbf x)$ |
+# | Polarization-only: rotate every arrow at its existing position | $Q\mathbf e(\mathbf x)$ |
+# | Joint physical rotation: move positions and arrows together | $Q\mathbf e(Q^{-1}\mathbf x)$ |
+#
+# “Coordinate-only” here means actively rotating the argument; it is **not** a passive
+# relabeling of axes. A passive change of coordinates must also transform components and
+# describes the same field. “Polarization-only” names the component operation in this table;
+# for a nonparaxial spatially varying field, it need not produce another exact Maxwell mode.
+# The full physical action must transform both $\mathbf e$ and $\mathbf h$, together with
+# sources and materials if those are not invariant. We do not assume separate spatial and
+# polarization rotations are symmetries of this Maxwell problem.
+#
+# The matched TE01 fiber from Notebook 01 makes the distinction visible. Its azimuthal
+# electric arrows are unchanged by the joint operation, as expected for total angular label
+# $m=0$. Each separate operation tilts them away from the azimuthal direction. All panels
+# use the same arrow scale and the same optical phase, $\operatorname{Re}(i\mathbf e)$ at $z=0$.
+
+# %%
+rotation_fiber = solve_te01(a=.75, ncore=1.5, nclad=1, k0=K0)
+rotation_phi = 2*np.pi*np.arange(24)/24
+rotation_radius = np.array([.3, .6, .9])[:, None]
+rotation_x = rotation_radius*np.cos(rotation_phi)
+rotation_y = rotation_radius*np.sin(rotation_phi)
+rotation_points = np.stack((rotation_x, rotation_y, np.zeros_like(rotation_x)), axis=-1)
+rotation_field = lambda points: te01_cartesian(rotation_fiber, points)
+rotation_alpha = np.pi/3
+rotation_q = rotation_z(rotation_alpha)
+original_e, original_h = rotation_field(rotation_points)
+coordinate_e, coordinate_h = rotation_field(rotation_points @ rotation_q)
+polarization_e, polarization_h = original_e @ rotation_q.T, original_h @ rotation_q.T
+joint_e, joint_h = transform_maxwell(rotation_field, rotation_points, rotation_q)
+check("joint physical rotation preserves the complete m=0 fiber mode",
+      max(np.max(abs(joint_e-original_e)), np.max(abs(joint_h-original_h))), 8e-14)
+check("coordinate and component actions compose to the joint rotation",
+      coordinate_e @ rotation_q.T-joint_e, 2e-14)
+fig, axes = plt.subplots(1, 4, figsize=(13.5, 3.5))
+for ax, electric, title, color in zip(axes,
+        (original_e, coordinate_e, polarization_e, joint_e),
+        ("Original TE01", "Coordinate-only", "Polarization-only", "Joint physical rotation"),
+        (INK, BLUE, ORANGE, GREEN)):
+    shown = np.real(1j*electric)
+    ax.quiver(rotation_x, rotation_y, shown[..., 0], shown[..., 1], color=color,
+              angles="xy", scale_units="xy", scale=6, width=.008, pivot="mid")
+    ax.add_patch(Circle((0, 0), rotation_fiber.a, fill=False, color=INK, ls="--", alpha=.45))
+    ax.set(aspect="equal", xlim=(-1.15, 1.15), ylim=(-1.15, 1.15),
+           xlabel=r"$x/\lambda_0$", ylabel=r"$y/\lambda_0$", title=title)
+fig.suptitle(r"One field, three actions: $\alpha=60^\circ$; only the joint action is the physical rotation", fontsize=12)
+save_figure(fig, "three_rotations", "Original azimuthal TE01 electric field and coordinate-only, polarization-only, and joint rotations with a common scale and optical phase.")
+
+# %% [markdown]
+# ### Reflections add the missing relation between opposite angular orders
+#
+# Rotations alone form SO(2). Adding a vertical mirror, here
+# $M:(x,y,z)\mapsto(x,-y,z)$ or $\phi\mapsto-\phi$, gives O(2). It obeys
+# $M^2=I$ and $M U(\alpha)M=U(-\alpha)$. SO(2) does **not** require a device to
+# respond equally to $+m$ and $-m$: they are different complex characters. The mirror symmetry
+# of the vacuum, circular isotropic fiber, and diagonal cylindrical tensors considered here
+# supplies that additional relation. A rotationally symmetric medium that breaks this mirror
+# symmetry would need a separate analysis.
+#
+# An electric field is a **polar vector**, whereas a magnetic field is an **axial vector**.
+# For any orthogonal matrix $Q$, their physical transformations are
+#
+# $$\mathbf e'(\mathbf x)=Q\mathbf e(Q^{-1}\mathbf x),\qquad
+# \mathbf h'(\mathbf x)=\det(Q)Q\mathbf h(Q^{-1}\mathbf x).$$
+#
+# Since $\det(M)=-1$, this mirror sends
+# $h_z(r,\phi)\mapsto-h_z(r,-\phi)$ and thus $e^{im\phi}\mapsto-e^{-im\phi}$.
+# Omitting the minus sign would reflect a mathematical scalar rather than the actual magnetic
+# component. A scalar-even $h_z\propto\cos(m\phi)$ therefore has **odd physical mirror parity**;
+# $\sin(m\phi)$ has even physical mirror parity. This includes mirror-odd TE01 despite its
+# rotational label $m=0$. “Odd” here means the complete electric and magnetic fields change
+# by the common factor $-1$, not that the intensity image changes sign.
+#
+# We compare a physically reflected vector field with an independently reconstructed $-m$
+# solution. Their outward powers agree, and their total axial angular-momentum fluxes have
+# opposite signs. The latter observable is derived in the next section.
+
+# %%
+def harmonic_cartesian(points, signed_m):
+    radius = np.hypot(points[..., 0], points[..., 1])
+    angle = np.arctan2(points[..., 1], points[..., 0])
+    radial, derivative = cylindrical_profile(radius, signed_m, K0, R)
+    hz = radial*np.exp(1j*signed_m*angle)
+    er = -signed_m*hz/(K0*radius)
+    ep = -1j*derivative*np.exp(1j*signed_m*angle)/K0
+    zeros = np.zeros_like(hz)
+    return (np.stack((er*np.cos(angle)-ep*np.sin(angle),
+                      er*np.sin(angle)+ep*np.cos(angle), zeros), axis=-1),
+            np.stack((zeros, zeros, hz), axis=-1))
+
+mirror_points = np.stack((vector_r*np.cos(phi), vector_r*np.sin(phi), np.zeros_like(phi)), axis=-1)
+mirror_field = lambda points: harmonic_cartesian(points, vector_m)
+mirror_e, mirror_h = transform_maxwell(mirror_field, mirror_points, MIRROR_Y)
+opposite_e, opposite_h = harmonic_cartesian(mirror_points, -vector_m)
+check("physical mirror includes the axial Hz sign and maps m to minus m",
+      max(np.max(abs(mirror_e+opposite_e)), np.max(abs(mirror_h+opposite_h))), 5e-14)
+twice_e, twice_h = transform_maxwell(
+    lambda points: transform_maxwell(mirror_field, points, MIRROR_Y), mirror_points, MIRROR_Y)
+mirror_original_e, mirror_original_h = mirror_field(mirror_points)
+check("physical reflection squared is identity on both Maxwell vectors",
+      max(np.max(abs(twice_e-mirror_original_e)), np.max(abs(twice_h-mirror_original_h))), 5e-14)
+group_e, group_h = transform_maxwell(mirror_field, mirror_points,
+                                    MIRROR_Y @ rotation_q @ MIRROR_Y)
+inverse_e, inverse_h = transform_maxwell(mirror_field, mirror_points, rotation_z(-rotation_alpha))
+check("reflection conjugates a physical rotation to its inverse",
+      max(np.max(abs(group_e-inverse_e)), np.max(abs(group_h-inverse_h))), 5e-14)
+mirror_coefficients = [np.where(vector_orders == signed, 1+0j, 0j)
+                       for signed in (vector_m, -vector_m)]
+mirror_powers = [radial_power_spectral(c, vector_orders, K0, R) for c in mirror_coefficients]
+mirror_fluxes = [angular_flux_spectral(c, vector_orders, K0, R) for c in mirror_coefficients]
+mirror_er = mirror_e[:, 0]*np.cos(phi)+mirror_e[:, 1]*np.sin(phi)
+mirror_ep = -mirror_e[:, 0]*np.sin(phi)+mirror_e[:, 1]*np.cos(phi)
+mirror_power_direct, mirror_angular_direct = flux_integrals(
+    np.array([vector_r]), mirror_h[None, :, 2], mirror_er[None, :], mirror_ep[None, :])
+check("reflected vector Poynting flux agrees with the opposite-order spectrum",
+      mirror_power_direct[0]/mirror_powers[1]-1, 5e-14)
+check("reflected vector Maxwell stress reverses total axial angular flux",
+      (mirror_angular_direct[0]-mirror_fluxes[1])/mirror_powers[1], 5e-14)
+check("opposite angular orders have equal vacuum outward power",
+      mirror_powers[0]/mirror_powers[1]-1, 1e-14)
+check("opposite angular orders have opposite axial angular momentum flux",
+      (mirror_fluxes[0]+mirror_fluxes[1])/mirror_powers[0], 1e-14)
+fig, axes = plt.subplots(1, 3, figsize=(12.8, 3.5))
+axes[0].plot(phi, mirror_h[:, 2].real, color=ORANGE, lw=2.5, label="Physical mirror of +m")
+axes[0].plot(phi, -opposite_h[:, 2].real, color=INK, ls="--", label="Independent −m, amplitude −1")
+axes[0].set(xlabel=r"Angle $\phi$", ylabel=r"$\operatorname{Re} h_z$", title="The axial-vector minus sign")
+axes[0].legend(fontsize=8)
+axes[1].quiver(mirror_points[sample, 0], mirror_points[sample, 1],
+               mirror_e[sample, 0].real, mirror_e[sample, 1].real, color=ORANGE,
+               angles="xy", scale_units="xy", scale=2.5, width=.006)
+axes[1].axhline(0, color=INK, ls="--", alpha=.4)
+axes[1].set(aspect="equal", xlim=(-1.8, 1.8), ylim=(-1.8, 1.8), xlabel=r"$x/\lambda_0$",
+            ylabel=r"$y/\lambda_0$", title="Mirrored electric vector field")
+positions = np.arange(2)
+axes[2].bar(positions-.18, np.array(mirror_powers)/mirror_powers[0], width=.36,
+            color=BLUE, label=r"$P/P_{+m}$")
+axes[2].bar(positions+.18, K0*np.array(mirror_fluxes)/np.array(mirror_powers), width=.36,
+            color=GREEN, label=r"$k_0F_J/P$")
+axes[2].set(xticks=positions, xticklabels=[f"m = +{vector_m}", f"m = −{vector_m}"],
+            title="Equal power; opposite angular flux")
+axes[2].axhline(0, color=INK, lw=.7)
+axes[2].legend(fontsize=9)
+save_figure(fig, "physical_reflection", "A physical mirror maps the complete +m Maxwell field to minus the independent -m field; powers agree and total angular momentum fluxes reverse.")
+
+# %% [markdown]
+# ### Angular winding is not a topological band invariant
+#
+# For a nonzero pure scalar harmonic, traversing a spatial circle changes the phase by
+# $2\pi m$; its winding number is $m$. For a superposition, zeros and interference can make
+# that spatial winding a different question from identifying an angular representation.
+# A Berry phase instead describes parallel transport of a family of states through a specified
+# parameter space; a Zak phase is a Berry phase along a one-dimensional Brillouin zone.
+# Topological band invariants require an appropriate family of bands and its parameter space.
+# None is determined merely by the index on a Hankel function. Our angular labels, winding
+# pictures, and evanescent fields do not establish protected transport or a topological edge state.
 
 # %% [markdown]
 # ## 4. What angular momentum is actually carried outward?
@@ -744,6 +913,10 @@ save_figure(fig, "green_function_control", "Two off-center line-source reference
 #   The angular-channel interpretation motivates the later device calculation.
 # - Y. Kosmann-Schwarzbach, *Groups and Symmetries: From Finite Groups to Lie Groups*,
 #   Springer. The SO(2) argument used here is derived above; no book file is needed to run it.
+# - W. Hergert and R. M. Geilhufe, *Group Theory in Solid State Physics and Photonics:
+#   Problem Solving with Mathematica*, Wiley-VCH (2018), Chapters 2, 8, and 10.
+#   The connection from field transformations to Maxwell symmetry motivates the vector and
+#   reflection discussion; the transformation signs are derived and independently tested here.
 # - K. Y. Bliokh, F. J. Rodríguez-Fortuño, F. Nori, and A. V. Zayats,
 #   *Spin–orbit interactions of light*, Nature Photonics **9**, 796–808 (2015),
 #   [open manuscript](https://arxiv.org/abs/1505.02864).
@@ -757,13 +930,19 @@ save_figure(fig, "green_function_control", "Two off-center line-source reference
 
 # %%
 summary = {
-    "schema": "hyperlens-nb02-v1",
+    "schema": "hyperlens-nb02-v2",
     "conventions": {"time": "exp(-i omega t)", "lambda0": 1.0, "k0": K0,
                     "R": R, "active_rotation": "U(alpha)f(phi)=f(phi-alpha)",
                     "magnetic_field_unit": "H_star", "electric_field_unit": "Z0 H_star",
                     "power_per_axial_length_unit": "Z0 H_star^2 lambda0",
                     "angular_flux_per_axial_length_unit": "mu0 H_star^2 lambda0^2"},
     "checks": checks,
+    "physical_symmetry": {"rotation_angle": rotation_alpha,
+                          "mirror": "(x,y,z)->(x,-y,z); Hz'(r,phi)=-Hz(r,-phi)",
+                          "opposite_orders": [vector_m, -vector_m],
+                          "powers": mirror_powers, "angular_fluxes": mirror_fluxes,
+                          "reflected_power_direct": float(mirror_power_direct[0]),
+                          "reflected_angular_flux_direct": float(mirror_angular_direct[0])},
     "single_and_standing_flux": flux_rows,
     "flux_radii": flux_radii.tolist(),
     "two_features": {"sigma": sigma, "theta": theta, "cutoff": cutoff,
@@ -785,7 +964,7 @@ summary = {
     "versions": {"python": platform.python_version(), "numpy": np.__version__,
                  "scipy": scipy.__version__, "matplotlib": matplotlib.__version__},
     "source_sha256": {str(path.relative_to(ROOT)): hashlib.sha256(path.read_bytes()).hexdigest()
-                      for path in (ROOT/"angular.py", ROOT/"evanescent.py",
+                      for path in (ROOT/"angular.py", ROOT/"evanescent.py", ROOT/"symmetry.py",
                                    ROOT/"_build"/"nb02.py", ROOT/"_build"/"rotation_animation.py")},
 }
 (RESULTS/"nb02_summary.json").write_text(json.dumps(summary, indent=2)+"\n")

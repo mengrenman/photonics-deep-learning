@@ -1,0 +1,103 @@
+{
+  "notebook": 5,
+  "checks": [
+    {
+      "name": "independent radial refinement N=4 A",
+      "error": 2.8061941131215006e-10,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "independent radial refinement N=4 B",
+      "error": 2.812544925009906e-10,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "independent radial refinement N=48 A",
+      "error": 4.970347367287787e-11,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "independent radial refinement N=48 B",
+      "error": 5.1665283754812886e-11,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "name": "positive work and passive output A",
+      "error": 0.0,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "positive work and passive output B",
+      "error": 0.0,
+      "tolerance": 1e-08,
+      "passed": true
+    }
+  ],
+  "figures": [
+    "figures/05_accuracy_map.png",
+    "figures/05_accuracy_map.svg",
+    "figures/05_two_families.png",
+    "figures/05_two_families.svg",
+    "figures/05_observables.png",
+    "figures/05_observables.svg",
+    "figures/05_curvature.png",
+    "figures/05_curvature.svg",
+    "figures/05_local_scales.png",
+    "figures/05_local_scales.svg"
+  ],
+  "metrics": {
+    "maximum_selected_numerical_error": 2.812544925009906e-10,
+    "effective_pair_radiated_power": 0.0026430997588629047,
+    "effective_pair_source_work": 0.8008538652179166,
+    "material_provenance": {
+      "length_unit_um": 0.365,
+      "time_dependence": "exp(-i omega t)",
+      "silver": "Rakic et al. (1998), published Lorentz-Drude coefficients",
+      "silver_doi": "https://doi.org/10.1364/AO.37.005271",
+      "alumina": "Horiba TN08 isotropic single-pole model, Meep Al2O3",
+      "implementation_reference": "https://github.com/NanoComp/meep/blob/master/python/materials.py",
+      "new_fit_performed": false,
+      "sample_specific_accuracy_verified": false
+    },
+    "period_sequences": [
+      [
+        4,
+        8,
+        16,
+        32
+      ],
+      [
+        6,
+        12,
+        24,
+        48
+      ]
+    ],
+    "operational_ema_tolerance": 0.05,
+    "fraction_channels_within_5percent_at_48_periods": {
+      "1_A": 0.12121212121212122,
+      "1_B": 0.09090909090909091,
+      "2_A": 0.06060606060606061,
+      "2_B": 0.09090909090909091
+    }
+  },
+  "source_sha256": {
+    "_build/nb05.py": "3263643b8aa35b152fe43f0ddc9b3e385b1897f371c88a0b1e2b1cbf860e568b",
+    "presentation.py": "9264552544c0fac60ae403e12230896afb1d144e4fffbba445c1efe1fc818fc5",
+    "EXPERIMENT_CONTRACT.md": "a0f4b2150730e7dc3cae8cdf8b08919fefcf6de399ad4a7f5d58a85bcb99267c",
+    "homogenization.py": "7363787ce89249a4e6a834cedcbc77a66d2684cab67eb99859af86b120bf52c0",
+    "materials.py": "ec23fb87872dea8c63e6f723f675a580a3e477d091b9f59a9efb35b4b26bcce9",
+    "layers.py": "942db5e5ecf55644d53cbe238eb35072b281c82a628c7063827a397033e2c8fb",
+    "hyperlens.py": "6a1c46ad448c599ee30b446af0ff8062792699bd20a325a264fdd02a9e212d60"
+  },
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1"
+  }
+}

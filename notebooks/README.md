@@ -50,6 +50,11 @@ Exact exterior fields, a matched vector fiber mode, and the controlled flat-surf
 - [`01_evanescence_and_curvature`](hyperlens/01_evanescence_and_curvature.ipynb): When does a field near a curved boundary remain evanescent, and when does it radiate?
 - [`02_angular_momentum_and_information`](hyperlens/02_angular_momentum_and_information.ipynb): Why is the cylindrical index an angular-momentum label, and how does angular information propagate outward?
 - [`03_ideal_hyperlens`](hyperlens/03_ideal_hyperlens.ipynb): What does a finite hyperbolic shell transmit, and who supplies the power?
+- [`04_explicit_concentric_layers`](hyperlens/04_explicit_concentric_layers.ipynb): How closely does a finite layered device match the tensor derived from its actual constituents?
+- [`05_limits_of_homogenization`](hyperlens/05_limits_of_homogenization.ipynb): Which spatial scales, terminations, and losses control local-medium accuracy?
+- [`06_from_fields_to_images`](hyperlens/06_from_fields_to_images.ipynb): Does transmitted radiation distinguish two sources under a declared measurement?
+- [`07_angular_symmetry_breaking`](hyperlens/07_angular_symmetry_breaking.ipynb): Which angular channels couple when circular interfaces are gently corrugated?
+- [`08_full_wave_and_finite_height`](hyperlens/08_full_wave_and_finite_height.ipynb): Which conclusions survive independent full-wave calculations and finite axial extent?
 
 ### Numerical methods for layered and periodic structures
 

@@ -48,6 +48,7 @@ from IPython.display import Markdown, display
 
 from evanescent import (planar_profile, cylindrical_profile, cylindrical_current,
                         cylindrical_log_current, wkb_action, solve_te01)
+from symmetry import rotation_z, transform_maxwell, te01_cartesian
 
 ROOT = Path.cwd()
 FIGURES = ROOT / "figures"
@@ -100,6 +101,19 @@ print("Lengths: vacuum wavelength lambda_0 = 1; k_0 = 2 pi. Real arrays float64;
 
 # %% [markdown]
 # ## 1. A field can decay without being bound
+#
+# Throughout this series, four labels have different jobs:
+#
+# | Symbol | Meaning | Example here |
+# |---|---|---|
+# | $m\in\mathbb Z$ | Signed angular label of the full field under rotations | $e^{im\phi}$; TE01 has $m=0$ |
+# | $p$ | Radial branch number | TE01 is the first TE radial branch, $p=1$ |
+# | $\nu$ | Order in the radial Bessel equation | $\nu=|m|$ in an isotropic cylinder |
+# | $\beta$ | Axial propagation constant | The fiber factor $e^{i\beta z}$ |
+#
+# These are not interchangeable. Later, an anisotropic shell changes $\nu$ without changing
+# the integer rotation label $m$. In TE01, the last two digits identify angular and radial
+# indices; a single index on a Bessel function is its order, not its radial branch number.
 #
 # Write the physical magnetic field as
 #
@@ -429,6 +443,54 @@ axes[2].legend(fontsize=9)
 save_figure(fig, "fiber_mode")
 
 # %% [markdown]
+# ### A vector field can rotate without changing its pattern
+#
+# The electric field of this mode points around the axis: $\mathbf e=e_\phi(r)\mathbf e_\phi$.
+# Its direction changes with position even though its cylindrical components have $m=0$.
+# A **physical active rotation** through $\alpha$ rotates the positions and the arrows together:
+# $[U(\alpha)\mathbf e](\mathbf x)=Q_\alpha\mathbf e(Q_\alpha^{-1}\mathbf x)$.
+# The resulting field is identical to the original. The azimuthal arrows do not imply $m=1$.
+# Notebook 02 will separate this operation from rotating only a pattern or only its arrows.
+#
+# The plot shows the real electric field at the common phase $\beta z-\omega t=\pi/2$,
+# namely $\operatorname{Re}(i\mathbf e)$ at $z=0$. Its color background is the time-averaged
+# axial power density, which is independent of that optical phase. Outside the dashed core
+# boundary, the field decays across the fiber while transporting energy along its axis.
+# Transverse localization and longitudinal transport are compatible; neither localization
+# nor this ordinary guided mode is evidence of a topological boundary state.
+
+# %%
+fiber_grid = np.linspace(-1.15, 1.15, 23)
+fiber_x, fiber_y = np.meshgrid(fiber_grid, fiber_grid)
+fiber_points = np.stack((fiber_x, fiber_y, np.zeros_like(fiber_x)), axis=-1)
+fiber_field = lambda points: te01_cartesian(fiber, points)
+fiber_e, fiber_h = fiber_field(fiber_points)
+fiber_rotation_angle = np.pi/3
+fiber_rotated_e, fiber_rotated_h = transform_maxwell(
+    fiber_field, fiber_points, rotation_z(fiber_rotation_angle))
+check("TE01 full vector field is invariant under a physical rotation",
+      max(np.max(abs(fiber_rotated_e-fiber_e)), np.max(abs(fiber_rotated_h-fiber_h))) /
+      max(np.max(abs(fiber_e)), np.max(abs(fiber_h))), 3e-14)
+fiber_vector_sz = .5*np.real(np.cross(fiber_e, fiber_h.conj())[..., 2])
+check("Cartesian fiber Poynting vector matches the axial mode formula",
+      fiber_vector_sz-fiber.axial_flux(np.hypot(fiber_x, fiber_y)), 3e-13)
+fiber_color_x, fiber_color_y = np.meshgrid(np.linspace(-1.2, 1.2, 241), np.linspace(-1.2, 1.2, 241))
+fiber_color_sz = fiber.axial_flux(np.hypot(fiber_color_x, fiber_color_y))
+fig, axes = plt.subplots(1, 2, figsize=(10, 4.2))
+for ax, electric, title in zip(axes, (fiber_e, fiber_rotated_e),
+        ("Matched TE01 vector field", r"Joint physical rotation: $\alpha=60^\circ$")):
+    shown = np.real(1j*electric)
+    background = ax.pcolormesh(fiber_color_x, fiber_color_y, fiber_color_sz,
+                               shading="nearest", cmap="YlGnBu", alpha=.65, rasterized=True)
+    ax.quiver(fiber_x, fiber_y, shown[..., 0], shown[..., 1], color=INK,
+              angles="xy", scale_units="xy", scale=11, width=.004)
+    ax.add_patch(Circle((0, 0), fiber.a, fill=False, color=ORANGE, ls="--", lw=1.8))
+    ax.set(aspect="equal", xlabel=r"$x/\lambda_0$", ylabel=r"$y/\lambda_0$", title=title)
+    ax.grid(False)
+fig.colorbar(background, ax=axes, label=r"Axial energy flux $s_z$")
+save_figure(fig, "fiber_vector_rotation")
+
+# %% [markdown]
 # ### Comparing the three exterior profiles
 #
 # For a visual comparison, measure normal distance in each example's characteristic decay
@@ -631,7 +693,7 @@ save_figure(fig, "leakage_asymptotics")
 
 # %%
 summary = {
-    "schema": "hyperlens-nb01-v1",
+    "schema": "hyperlens-nb01-v2",
     "conventions": {"time": "exp(-i omega t)", "lambda0": 1.0, "k0": K0,
                     "magnetic_field_unit": "H_star", "electric_field_unit": "Z0 H_star",
                     "power_density_unit": "Z0 H_star^2", "exterior_epsilon": 1.0},
@@ -643,6 +705,8 @@ summary = {
     "fiber": {key: float(getattr(fiber, key)) for key in
               ("a", "ncore", "nclad", "k0", "V", "u", "w", "beta", "q")},
     "fiber_interface_residuals": interface,
+    "vector_rotation": {"angle": fiber_rotation_angle, "arrow_optical_phase": "pi/2",
+                        "action": "E'(x)=Q E(Q^-1 x); H'(x)=det(Q) Q H(Q^-1 x)"},
     "flat_limit": {"height_interval": [0, float(2/kappa)], "rows": flat_rows},
     "leakage": leak_rows,
     "checks": checks,
@@ -650,7 +714,7 @@ summary = {
     "versions": {"python": platform.python_version(), "numpy": np.__version__,
                  "scipy": scipy.__version__, "matplotlib": matplotlib.__version__},
     "source_sha256": {str(path.relative_to(ROOT)): hashlib.sha256(path.read_bytes()).hexdigest()
-                      for path in (ROOT/"evanescent.py", ROOT/"_build"/"nb01.py")},
+                      for path in (ROOT/"evanescent.py", ROOT/"symmetry.py", ROOT/"_build"/"nb01.py")},
 }
 (RESULTS / "nb01_summary.json").write_text(json.dumps(summary, indent=2, default=json_ready)+"\n")
 # Store sampled values as well as headline checks, so every plotted profile can be audited.

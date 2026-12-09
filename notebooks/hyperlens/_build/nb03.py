@@ -39,7 +39,7 @@ from scipy.special import hankel1, jv
 import matplotlib
 import matplotlib.pyplot as plt
 from matplotlib.colors import LogNorm
-from matplotlib.patches import Circle
+from matplotlib.patches import Circle, FancyBboxPatch
 from IPython.display import display, Markdown, Image
 
 from hyperlens import solve_shell_mode
@@ -137,6 +137,14 @@ print("lambda0 = 1; exp(-i omega t); float64/complex128; one computational threa
 # symmetric, so an angular harmonic $e^{im\phi}$ stays in its own integer channel $m$.
 # As in Notebook 02, these are the characters of SO(2). The local tangential wave number is
 # $k_\phi=m/r$, even though $m$ itself does not change.
+# The same conservation holds for explicit concentric **isotropic** layers: each interface
+# respects rotations even though the permittivity jumps with radius. An off-axis source
+# generally excites many $m$ sectors; this is source selection, not mixing of sectors by the
+# device. The mirror symmetry discussed in Notebook 02 also relates opposite orders here.
+# For the magnetic component the physical mirror is $h_z(r,\phi)\mapsto-h_z(r,-\phi)$,
+# including its axial-vector sign. Diagonal passive loss does not remove this spatial symmetry.
+# Our shared notation reserves $p$ for radial branches, $\nu$ for radial Bessel order, and
+# $\beta$ for axial propagation; the present model has $\beta=0$.
 #
 # A local plane-wave substitution gives
 #
@@ -155,6 +163,12 @@ print("lambda0 = 1; exp(-i omega t); float64/complex128; one computational threa
 # $k_r$, but still has interfaces. These are single-frequency benchmark values, not
 # fitted materials. Physical negative permittivity requires frequency dispersion; we
 # make no broadband, energy-density, or group-speed claim from these constants.
+# In the next notebook, actual isotropic constituent values and their layer fractions will
+# determine a second set of effective tensors: radial permittivity is the harmonic mean,
+# tangential permittivity the arithmetic mean. Those constituent-derived benchmarks will be
+# compared with explicit stacks made from exactly the same constituents. They do not
+# retroactively turn these five deliberately chosen mathematical controls into fabricated
+# materials, nor require those controls to coincide with the later effective tensors.
 
 # %%
 fig, axes = plt.subplots(1, 3, figsize=(12.8, 4.0))
@@ -199,6 +213,39 @@ axes[2].set(xlim=(A, 4.5), ylim=(-6, 10), xlabel=r"Radius $r/\lambda_0$",
 axes[2].text(1.1, -4.8, "local evanescent region", color=BLUE, fontsize=9)
 axes[2].text(3.06, 8.2, "b", fontsize=9)
 save_figure(fig, "geometry_dispersion", "Finite annulus geometry, elliptic and hyperbolic dispersion, and local radial wave-number squared for angular order twelve.")
+
+# %% [markdown]
+# ### Four questions, one matched field
+#
+# It helps to separate the *questions* asked of a hyperlens: which channels are excited,
+# what happens through the shell, which channels escape into the exterior, and what is
+# observed. These are not four independent transmission factors. Reflections alter the
+# field acting back on the source, so the first three stages are solved as one boundary-value
+# problem with the same source and outgoing condition. The last stage samples that already
+# matched field. Here it is an observation circle; a calibrated detector model comes later.
+# In particular, a large bulk radial wave number says little by itself about source work,
+# exterior power, or the relative phases needed to preserve a two-feature pattern.
+
+# %%
+fig, ax = plt.subplots(figsize=(12.8, 3.15))
+stage_x = [0.0, 3.15, 6.3, 9.45]
+stage_titles = ["Source excitation", "Radial propagation", "Exterior extraction", "Observation"]
+stage_details = ["fixed source strength\nmany angular sectors", "phase + attenuation\ninside the finite shell",
+                 "outgoing vacuum\nbarrier + interface", "sample the matched field\ndetector model comes later"]
+for x, title, detail, color in zip(stage_x, stage_titles, stage_details, (BLUE, ORANGE, GREEN, PURPLE)):
+    ax.add_patch(FancyBboxPatch((x, .75), 2.65, 1.35, boxstyle="round,pad=.08",
+                               facecolor=color, alpha=.1, edgecolor=color, lw=1.5))
+    ax.text(x+1.325, 1.76, title, ha="center", va="center", fontsize=11, fontweight="bold", color=color)
+    ax.text(x+1.325, 1.19, detail, ha="center", va="center", fontsize=10, linespacing=1.5)
+for index in range(3):
+    ax.annotate("", (stage_x[index+1]-.12, 1.43), (stage_x[index]+2.77, 1.43),
+                arrowprops={"arrowstyle": "<->" if index < 2 else "->", "color": INK, "lw": 1.5})
+ax.plot([0, 0, 8.95, 8.95], [.53, .42, .42, .53], color=INK, lw=1.2)
+ax.text(4.48, .08, "One matched boundary-value problem: reflections couple excitation and extraction",
+        ha="center", va="center", fontsize=10)
+ax.set(xlim=(-.25, 12.35), ylim=(-.2, 2.4))
+ax.set_axis_off()
+save_figure(fig, "matched_problem", "Excitation, radial propagation, and exterior extraction belong to one matched boundary-value problem; observation samples its outgoing field.")
 
 # %% [markdown]
 # ## 2. Derive the radial problem from Maxwell's equations
@@ -914,7 +961,7 @@ save_figure(fig, "radial_validation", "Independent radial-solver comparisons thr
 
 # %%
 summary = {
-    "schema": "hyperlens-nb03-v1",
+    "schema": "hyperlens-nb03-v2",
     "conventions": {
         "time": "exp(-i omega t)", "lambda0": 1.0, "k0": K0,
         "polarization": "Hz, no axial dependence, mu_r=1",
