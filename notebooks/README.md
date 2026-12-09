@@ -43,6 +43,12 @@ Polarization loops, parallel transport, and curvature; rotated wave plates and c
 - [`05_polarization_beam_splitter`](geometric_phase/05_polarization_beam_splitter.ipynb): How does a four-fin orientation ramp route polarization into diffraction orders, and how well does a local wave-plate model predict it?
 - [`06_diffraction_convergence`](geometric_phase/06_diffraction_convergence.ipynb): Which measurement errors can be isolated before judging whether the patterned devices have converged?
 
+#### [Evanescent fields, curvature, and hyperlens imaging](hyperlens/README.md)
+
+Exact planar and cylindrical exterior fields, a matched vector fiber mode, amplitude and phase, radial power conservation, the controlled flat-surface limit, and exponentially small leakage: the foundation for a later hyperlens comparison.
+
+- [`01_evanescence_and_curvature`](hyperlens/01_evanescence_and_curvature.ipynb): When does a field near a curved boundary remain evanescent, and when does it radiate?
+
 ### Numerical methods for layered and periodic structures
 
 #### [The Ωd problem](omega_d/README.md)

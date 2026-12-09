@@ -33,13 +33,19 @@ HEADER = ["#", "Notebook", "Question", "Method", "Run time"]
 # Themes in the order they appear; topics in the order they appear within a theme.
 THEMES = [
     ("Inverse problems", ["bayesian_inverse_scattering"]),
-    ("Waves in structured media", ["cloaking", "spatial_dispersion", "homogenization", "geometric_phase"]),
+    ("Waves in structured media", ["cloaking", "spatial_dispersion", "homogenization", "geometric_phase", "hyperlens"]),
     ("Numerical methods for layered and periodic structures", ["omega_d", "fourier_modal"]),
 ]
 
 # Folder -> (title, one-paragraph summary). Topics on branches that have not landed yet are listed here too,
 # so that the table of contents picks them up as soon as their folder exists.
 TOPICS = {
+    "hyperlens": (
+        "Evanescent fields, curvature, and hyperlens imaging",
+        "Exact planar and cylindrical exterior fields, a matched vector fiber mode, amplitude "
+        "and phase, radial power conservation, the controlled flat-surface limit, and "
+        "exponentially small leakage: the foundation for a later hyperlens comparison.",
+    ),
     "geometric_phase": (
         "Geometric phase in polarization optics",
         "Polarization loops, parallel transport, and curvature; rotated wave plates and "
