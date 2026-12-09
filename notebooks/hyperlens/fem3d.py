@@ -41,7 +41,7 @@ def default_spec():
                 damping_scale=1.,memory_limit_gib=8.,mirror_symmetry=True,
                 plot_points=201,condense=True,surface_refinement_factor=2,
                 second_surface_clearance=.25,delta=0.,N=2,corrugation_knots=128,
-                mesh_only=False,save_solution=True)
+                mesh_only=False,save_solution=True,end_edge_h=None)
 
 
 def archive_paths(stem):
@@ -201,11 +201,53 @@ def make_mesh(spec):
     air.mat('air')
     absorber=outer-inner;absorber.mat('pml')
     shape=Glue([air,source,*regions,absorber])
+    if not spec['empty'] and spec.get('end_edge_h') is not None:
+        # These are physical material end edges, including their intersections
+        # with the mirror planes. Geometry and source parameters are unchanged.
+        selected=0
+        for edge in shape.edges:
+            vertices=np.array([tuple(vertex.p) for vertex in edge.vertices])
+            if (len(vertices)>0 and abs(abs(edge.center[2])-h/2)<1e-8 and
+                np.all(abs(abs(vertices[:,2])-h/2)<1e-8) and
+                np.all(np.hypot(vertices[:,0],vertices[:,1])>=a-abs(spec['delta'])-1e-8) and
+                np.all(np.hypot(vertices[:,0],vertices[:,1])<=b+abs(spec['delta'])+1e-8)):
+                edge.maxh=float(spec['end_edge_h'])
+                selected+=1
+        if not selected:
+            raise RuntimeError('No physical material end edges selected for local refinement')
     mesh=ng.Mesh(OCCGeometry(shape).GenerateMesh(maxh=spec['maxh'],curvaturesafety=1.5))
     mesh.Curve(spec['curve_order'])
     mesh.SetPML(ng.pml.Radial(origin=(0,0,0),rad=inner_radius,
                              alpha=1j*spec['pml_alpha']),'pml')
     return mesh,inner_radius
+
+
+def end_edge_segment_summary(mesh,spec):
+    """Measure actual linear mesh-edge chords on the physical material ends."""
+    if spec['empty']:
+        return dict(count=0)
+    coordinates=np.array([tuple(point.p) for point in mesh.ngmesh.Points()])
+    lengths=[];interface_lengths=[]
+    for edge in mesh.ngmesh.Elements1D():
+        vertices=coordinates[[vertex.nr-1 for vertex in edge.vertices]]
+        radius=np.hypot(vertices[:,0],vertices[:,1])
+        if (len(vertices)>=2 and np.all(abs(abs(vertices[:,2])-spec['height']/2)<1e-8) and
+            np.all(radius>=spec['a']-abs(spec['delta'])-1e-8) and
+            np.all(radius<=spec['b']+abs(spec['delta'])+1e-8)):
+            length=np.linalg.norm(vertices[1]-vertices[0])
+            lengths.append(length)
+            # Straight radial edges in a mirror plane are not physical
+            # circular/corrugated material-interface end rims.
+            cross=vertices[0,0]*vertices[1,1]-vertices[0,1]*vertices[1,0]
+            if abs(cross)>1e-10:
+                interface_lengths.append(length)
+    if not lengths:
+        raise RuntimeError('No physical material end-edge segments found in the mesh')
+    return dict(count=len(lengths),minimum=float(np.min(lengths)),
+                maximum=float(np.max(lengths)),median=float(np.median(lengths)),
+                requested_maxh=spec.get('end_edge_h'),
+                interface_rim_count=len(interface_lengths),
+                maximum_interface_rim_chord=float(np.max(interface_lengths)))
 
 
 def sample(cf,mesh,points,*,kind='H',mirror_symmetry=False):
@@ -300,6 +342,8 @@ def run_case(spec,artifact_stem=None):
         raise ValueError('invalid annulus or source extending beyond device height')
     if spec['N']<1 or int(spec['N'])!=spec['N'] or spec['corrugation_knots']<16:
         raise ValueError('positive integer corrugation order and at least16 spline knots required')
+    if spec.get('end_edge_h') is not None and not (np.isfinite(spec['end_edge_h']) and spec['end_edge_h']>0):
+        raise ValueError('material end-edge mesh size must be finite and positive')
     if abs(spec['delta'])>=min(spec['a'],(spec['b']-spec['a'])/(4*spec['periods'])):
         raise ValueError('corrugation must preserve separated positive-radius layers')
     if np.hypot(spec['rho']+spec['source_extent'],spec['source_extent'])>=spec['a']-abs(spec['delta']):
@@ -336,6 +380,7 @@ def run_case(spec,artifact_stem=None):
             elements=int(mesh.ne),ndof=int(fes.ndof),coupled_dofs=int(sum(fes.FreeDofs(coupling=True))),
             factorization_allowed_by_dof_guard=bool(fes.ndof<=spec['max_dofs']),
             materials=list(mesh.GetMaterials()),material_volumes=material_volumes,
+            end_edge_segments=end_edge_segment_summary(mesh,spec),
             corrugation_shape_errors=corrugation_shape_errors(spec),mesh_seconds=mesh_seconds,
             peak_rss_gib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss/2**20,
             source_sha256=SOURCE_HASHES),{}
@@ -439,6 +484,7 @@ def run_case(spec,artifact_stem=None):
     result=dict(schema='hyperlens-fem3d-v1',status='computed_not_yet_converged',spec=spec,
         elements=int(mesh.ne),ndof=int(fes.ndof),materials=list(mesh.GetMaterials()),
         material_volumes=material_volumes,
+        end_edge_segments=end_edge_segment_summary(mesh,spec),
         pml_start=inner_radius,mesh_seconds=mesh_seconds,assembly_seconds=assembly_seconds,
         solve_seconds=solve_seconds,total_seconds=time.perf_counter()-begin,
         peak_rss_gib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss/2**20,

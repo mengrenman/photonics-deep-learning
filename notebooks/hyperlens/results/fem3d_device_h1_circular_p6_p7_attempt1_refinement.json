@@ -1,0 +1,54 @@
+{
+  "schema": "hyperlens-fem3d-refinement-v1",
+  "coarse": "results/fem3d_device_h1_circular_p6_attempt1",
+  "fine": "results/fem3d_device_h1_circular_p7_attempt1",
+  "target": 0.001,
+  "field_differences": {
+    "circle_E": 0.0291471849502626,
+    "circle_H": 0.01419423923786578,
+    "sphere_E": 0.020443282504501926,
+    "sphere_H": 0.02034867003008587
+  },
+  "probe_norm": "unweighted sampled vector Euclidean norm",
+  "power_differences": {
+    "source_work": 0.0013533235341222907,
+    "radiation": 0.018843024223303036,
+    "volume_absorption": 9.485742361882795e-05
+  },
+  "interpretation": "observed refinement differences, not exact error bounds",
+  "radiation_surface_differences": {
+    "surface_refined": {
+      "complex_amplitude": 0.025035994606581853,
+      "radiation": 0.020069529507395156,
+      "collected_power": 0.016094768855485084,
+      "collection_efficiency": 0.014761422301560544
+    },
+    "surface_outer": {
+      "complex_amplitude": 0.02030024580178607,
+      "radiation": 0.016690882540544735,
+      "collected_power": 0.013108173610524947,
+      "collection_efficiency": 0.011770779749652828
+    }
+  },
+  "radiation_differences": {
+    "complex_amplitude": 0.024789142195707388,
+    "radiated_power": 0.02014609716442697,
+    "collected_power": 0.015239951692271885,
+    "collection_efficiency": 0.01390544672645689
+  },
+  "omitted_observables": [],
+  "refinement_passed": false,
+  "complete_device_acceptance": false,
+  "source_sha256": {
+    "results/fem3d_device_h1_circular_p6_attempt1.json": "91af91409f3b2ba87b622655ce9f4581d1f5a034a8dd6d3dbc046309b59a00ef",
+    "results/fem3d_device_h1_circular_p6_attempt1.npz": "4a1c71360738c4ade7bf1d803f864715ff30b1ff6caa1ec8bbdfc0c3965ab481",
+    "results/fem3d_device_h1_circular_p7_attempt1.json": "077847dda0bb9f685706c36c9cb78710a06fd23d7b8d8a3ef89ca0c3abfdca42",
+    "results/fem3d_device_h1_circular_p7_attempt1.npz": "deef07b727772afa56af2c3f3ca74f0d30fc691e1243607e8b364d77108c160f",
+    "_build/compare_fem3d.py": "9e24333d281186131902d210c1d8e5ec8a20b99ca1dc2bec4595f8a7dfab4270",
+    "results/fem3d_device_h1_circular_p6_attempt1_radiation.json": "9ca122586a33ddd8b32b6b3404fff3062d1235c2b2c6cc6deb74a316e13255e0",
+    "results/fem3d_device_h1_circular_p6_attempt1_radiation.npz": "8487bd7fa1cf7c142c0562be9aa41867c788a32036ce7df5c0c3606d3daddf77",
+    "results/fem3d_device_h1_circular_p7_attempt1_radiation.json": "7ea5f0c16068434c05392410af85250a7840730936aaf8131ae9463300e05516",
+    "results/fem3d_device_h1_circular_p7_attempt1_radiation.npz": "122f71811b452c6efac1a476fdac5d346a412464ed503368d6ac9ede4e6196cc",
+    "radiation.py": "187789a5a5c674b0da16cbcc87b1f283e8baba13f65d0c62bc0af92380a5a4de"
+  }
+}

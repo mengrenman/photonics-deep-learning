@@ -1,0 +1,119 @@
+{
+  "schema": "hyperlens-fem3d-mesh-v1",
+  "status": "mesh_only_no_solve",
+  "spec": {
+    "a": 0.6,
+    "b": 1.4,
+    "periods": 2,
+    "height": 1.0,
+    "rho": 0.45,
+    "frequency": 1.0,
+    "source_sigma": 0.025,
+    "source_zsigma": 0.08,
+    "source_extent": 0.1,
+    "source_zextent": 0.32,
+    "maxh": 0.65,
+    "layer_h": 0.3,
+    "source_h": 0.045,
+    "order": 6,
+    "curve_order": 5,
+    "gap": 0.5,
+    "pml": 0.6,
+    "pml_alpha": 1.0,
+    "empty": false,
+    "quadrature_order": 16,
+    "surface_order": 48,
+    "surface_angles": 192,
+    "threads": 2,
+    "max_dofs": 750000,
+    "damping_scale": 1.0,
+    "memory_limit_gib": 8,
+    "mirror_symmetry": true,
+    "plot_points": 65,
+    "condense": true,
+    "surface_refinement_factor": 2,
+    "second_surface_clearance": 0.25,
+    "delta": 0.0,
+    "N": 2,
+    "corrugation_knots": 128,
+    "mesh_only": true,
+    "save_solution": false,
+    "end_edge_h": 0.15
+  },
+  "elements": 4804,
+  "ndof": 728315,
+  "coupled_dofs": 375340,
+  "factorization_allowed_by_dof_guard": true,
+  "materials": [
+    "air",
+    "source",
+    "silver_0",
+    "alumina_1",
+    "silver_2",
+    "alumina_3",
+    "pml"
+  ],
+  "material_volumes": [
+    {
+      "material": "silver_0",
+      "full_volume": 0.8796459815430537,
+      "exact_volume": 0.8796459430051418,
+      "relative_error": 4.3810708394431686e-08
+    },
+    {
+      "material": "alumina_1",
+      "full_volume": 1.130973367343829,
+      "exact_volume": 1.1309733552923258,
+      "relative_error": 1.0655868409870095e-08
+    },
+    {
+      "material": "silver_2",
+      "full_volume": 1.3823007729393002,
+      "exact_volume": 1.3823007675795087,
+      "relative_error": 3.877442367183903e-09
+    },
+    {
+      "material": "alumina_3",
+      "full_volume": 1.633628186435709,
+      "exact_volume": 1.6336281798666918,
+      "relative_error": 4.021121213781953e-09
+    }
+  ],
+  "end_edge_segments": {
+    "count": 112,
+    "minimum": 0.1332686419075599,
+    "maximum": 0.20000000000000007,
+    "median": 0.15010031176578031,
+    "requested_maxh": 0.15,
+    "interface_rim_count": 104,
+    "maximum_interface_rim_chord": 0.17294577461072014
+  },
+  "corrugation_shape_errors": [
+    {
+      "mean_radius": 0.6,
+      "maximum_radial_error": 0.0
+    },
+    {
+      "mean_radius": 0.7999999999999999,
+      "maximum_radial_error": 0.0
+    },
+    {
+      "mean_radius": 1.0,
+      "maximum_radial_error": 0.0
+    },
+    {
+      "mean_radius": 1.2,
+      "maximum_radial_error": 0.0
+    },
+    {
+      "mean_radius": 1.4,
+      "maximum_radial_error": 0.0
+    }
+  ],
+  "mesh_seconds": 0.5517947049811482,
+  "peak_rss_gib": 0.15313339233398438,
+  "source_sha256": {
+    "fem3d.py": "c656c0106a4243dbf080f532103367c98b1d27c175eb878cdd1d2546e0f3b148",
+    "materials.py": "ec23fb87872dea8c63e6f723f675a580a3e477d091b9f59a9efb35b4b26bcce9"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "manifest": "/home/mengren/research/photonics-deep-learning/.claude/worktrees/evanescent-hyperlens/notebooks/hyperlens/campaigns/fem3d/finite_stage1_attempt1.json",
+  "manifest_sha256": "0ed02b9c01dee3f97e7bd82eead6c41d00d90fb250d80ff9e7676739d72ba6ec",
+  "source_sha256": {
+    "fem3d.py": "a8a48849b90347d9eacd0139346681ed809aa8ccb9aaebf21cca26967b80af4d",
+    "materials.py": "ec23fb87872dea8c63e6f723f675a580a3e477d091b9f59a9efb35b4b26bcce9"
+  },
+  "cpus": [
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87
+  ],
+  "resume": false,
+  "launcher_sha256": "847c534e59e65799a8847afae5ef264f5fb99ec2275d404d312e7a5779fb2713",
+  "started_utc": "20261209T175713.736942Z",
+  "running_record_sha256": "abc9bc9fed0fc01fc89daf8b06954f60903561ade9a5c72bf83d4b525174c1ff"
+}

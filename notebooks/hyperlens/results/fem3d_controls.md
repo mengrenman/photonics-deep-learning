@@ -53,6 +53,24 @@ changes it by `4.769211794928092e-3`. The finer calculation and independent
 device controls must resolve those discrepancies before physical height trends
 are interpreted. Pilot figures are explicitly labeled as unvalidated.
 
+The completed p7 calculation does not resolve the device gate. The
+[adjacent-order comparison](fem3d_device_h1_circular_p6_p7_attempt1_refinement.json)
+records a largest sampled vector difference of `2.91471849502626e-2`, complex
+far-field difference of `2.4789142195707388e-2`, and closed-surface power
+difference of `1.8843024223303036e-2`. Its stable absorption and small energy
+residual do not substitute for those failed observables. The same far-field
+discrepancy persists on independently sampled surfaces.
+
+The [fixed-coefficient composite audit](fem3d_p6_surface_audit_attempt1/summary.json)
+separately resolves the measurement-integration issue. Axial, radial, angular,
+joint, and shifted-node refinements pass the target; both cylinders receive
+their own quadrature controls. Moving between them still changes the complex
+radiation by `3.7404076653788504e-3`. Thus the remaining device discrepancy
+cannot be attributed solely to the original sparse surface sampling.
+The [spatial diagnostic](fem3d_stage1_spatial_diagnostic.json) localizes much of
+the sampled difference near the material ends, with an explicit outlier check.
+This motivates an end-region mesh control without claiming an exact error bound.
+
 The final acceptance must include near-field vector differences, individual
 source/radiation/absorption powers, complex far-field amplitude, cone power,
 collection efficiency, and their independent controls. Missing observables do

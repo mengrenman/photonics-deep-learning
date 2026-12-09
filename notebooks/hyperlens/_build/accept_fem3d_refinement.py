@@ -67,8 +67,13 @@ def evaluate(coarse,fine,tolerance=1e-3):
     radiation={label:radiation_controls(stem,tolerance)
                for label,stem in [('coarse',coarse),('fine',fine)]}
     radiation_differences=refinement['radiation_differences']
+    radiation_surface_differences=refinement['radiation_surface_differences']
+    surface_values=[value for surface in radiation_surface_differences.values()
+                    for value in surface.values()]
     radiation_pair_passed=bool(radiation_differences is not None and
-        all(np.isfinite(value) and value<tolerance for value in radiation_differences.values()))
+        set(radiation_surface_differences)=={'surface_refined','surface_outer'} and
+        all(np.isfinite(value) and value<tolerance
+            for value in [*radiation_differences.values(),*surface_values]))
     raw_passed=primary_passed and all(row['all_passed'] for row in controls.values())
     report=dict(schema='hyperlens-fem3d-refinement-acceptance-v1',tolerance=tolerance,
                 raw_pair_passed=raw_passed,

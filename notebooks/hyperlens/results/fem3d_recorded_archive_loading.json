@@ -1,0 +1,22 @@
+{
+  "schema": "hyperlens-recorded-archive-control-v1",
+  "errors": {
+    "circle_E": 9.914607526406175e-09,
+    "circle_H": 4.522582778268405e-09,
+    "sphere_E": 9.298209435304865e-09,
+    "sphere_H": 6.323402819625474e-09
+  },
+  "target": 1e-06,
+  "all_passed": true,
+  "interpretation": "Immutable-snapshot loader versus original saved physical probes; storage control, not a Maxwell accuracy test",
+  "source_sha256": {
+    "results/fem3d_device_h1_circular_p6_archive_attempt1.json": "92667f154c25961e29b6b8154f4c6a69487a0752efcda80dec3cc6006c4b68bf",
+    "results/fem3d_device_h1_circular_p6_archive_attempt1.solution.json": "121a24c9b8e6ef6bb0b7a838c41c2dabb2af4a0d4b314b0838445c205558a638",
+    "campaigns/fem3d/source_snapshots/b7962d3f75e21cacdd13c8d0016a0546d68583e883a77bf12540754baf5311ef/fem3d.py": "b7962d3f75e21cacdd13c8d0016a0546d68583e883a77bf12540754baf5311ef",
+    "campaigns/fem3d/source_snapshots/b7962d3f75e21cacdd13c8d0016a0546d68583e883a77bf12540754baf5311ef/materials.py": "ec23fb87872dea8c63e6f723f675a580a3e477d091b9f59a9efb35b4b26bcce9",
+    "results/fem3d_device_h1_circular_p6_archive_attempt1.mesh.vol.gz": "535f3d7fb45f40664a304c3955f0ddc28d6fedf928a855bd48fe89da74d9343f",
+    "results/fem3d_device_h1_circular_p6_archive_attempt1.field.sol": "a190a68a1425ccdb021520d7aea8283e2ca142f0d7b01798e878b99d42ce6d9a",
+    "results/fem3d_device_h1_circular_p6_archive_attempt1.npz": "56e8c72de0188ec31bd0b76d7cf4b6e57f0d4c014688f04f4473e20a837f571f",
+    "solution_archive.py": "d82cade6c1f1c71c884e8338298bba94ba2ca519f61be9e11989ad60740dc1f3"
+  }
+}

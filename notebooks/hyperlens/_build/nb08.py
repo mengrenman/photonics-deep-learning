@@ -8,8 +8,9 @@
 # agree with the simpler models where they should.
 #
 # **Part A is a validated, infinitely long cylinder calculation.** It includes the
-# finite corrugation amplitude, not just its first derivative. Part B will test which
-# conclusions survive a finite height using an independent three-dimensional model.
+# finite corrugation amplitude, not just its first derivative. Part B tests which
+# conclusions survive a finite height using an independent three-dimensional model;
+# its first actual-device convergence gate remains unresolved.
 # The two questions have separate acceptance gates: a good power budget is necessary,
 # but it cannot establish continuum accuracy or validate a finite-height approximation.
 #
@@ -857,3 +858,130 @@ for key in ['vacuum_complex_far_field_error','vacuum_far_power_error','surface_t
 for surface,row in radiation_rows[-1]['surface_controls'].items():
     for key in ['complex_field_difference','radiation_relative_difference','collection_relative_difference']:
         check(surface+': '+key,row[key],1e-3)
+
+# %% [markdown]
+# ## B7. The finite device introduces a new convergence problem
+#
+# Truncating the layered cylinder in $z$ adds material end faces and their edges.
+# It removes continuous axial translation symmetry: a single conserved propagation
+# constant $\beta$ no longer describes the finite scattering problem. A circular
+# finite cylinder still has continuous rotations about its axis, however, so its
+# angular sectors remain separate. The selected $\cos(2\phi)$ corrugation retains
+# the corresponding discrete rotational selection rule from Notebook 07. Curvature,
+# finite height, and angular symmetry breaking are distinct physical changes.
+#
+# The finite-source vacuum and periodic material controls are necessary prerequisites.
+# They cannot certify fields at the new material end faces. We therefore begin with
+# the **same height-1 circular device** at two adjacent element orders, keeping its
+# physical geometry, mesh, source, and absorber fixed. No fitted complex amplitude or
+# phase aligns the solutions before comparison. The plot reports observed numerical
+# differences; it is not an error bound relative to an unknown exact finite-device field.
+#
+# This first pair fails the declared target. The power balance is much smaller than
+# several field and radiation differences: absorption accounts for most of the work,
+# so normalizing an energy residual by source work can obscure a larger fractional
+# error in the weaker outgoing radiation. Accurate absorption or a small algebraic
+# residual therefore cannot replace convergence of the outgoing fields.
+
+# %%
+device_refinement=json.loads((RESULTS/'fem3d_device_h1_circular_p6_p7_attempt1_refinement.json').read_text())
+device_p7=json.loads((RESULTS/'fem3d_device_h1_circular_p7_attempt1.json').read_text())
+fig,axes=plt.subplots(1,3,figsize=(12.6,4.0))
+groups=[('Sampled complex vectors',device_refinement['field_differences']),
+        ('Individual integrated powers',device_refinement['power_differences']),
+        ('Outgoing measurement',device_refinement['radiation_differences'])]
+names={'circle_E':'circle E','circle_H':'circle H','sphere_E':'sphere E','sphere_H':'sphere H',
+       'source_work':'source work','radiation':'closed-surface output','volume_absorption':'absorption',
+       'complex_amplitude':'complex far field','radiated_power':'far-field power',
+       'collected_power':'cone power','collection_efficiency':'collection / work'}
+for ax,(title,values) in zip(axes,groups):
+    labels=[names[key] for key in values]
+    x=np.arange(len(values))
+    ax.bar(x,list(values.values()),color=[ORANGE if value>1e-3 else GREEN for value in values.values()],width=.65)
+    ax.axhline(1e-3,color=INK,ls='--',lw=1)
+    ax.set_yscale('log');ax.set_ylim(5e-5,.06)
+    ax.set_xticks(x,labels,rotation=28,ha='right')
+    ax.set(title=title,ylabel='p6–p7 difference / p7 norm')
+fig.suptitle('First finite-device refinement · accuracy gate remains unresolved',fontsize=14)
+save_figure(fig,'finite_device_first_refinement','The first height-1 circular device fails the0.1% numerical target in complex fields and several outgoing powers. Absorption is more stable, illustrating that individual observables require separate convergence.')
+display(Markdown(f"The largest sampled field difference is **{max(device_refinement['field_differences'].values()):.3%}**, "
+    f"and the solid-angle-weighted far-field difference is **{device_refinement['radiation_differences']['complex_amplitude']:.3%}**. "
+    f"The p7 energy residual, divided by source work, is only **{abs(device_p7['energy_residual']):.3%}**. "
+    "This device has **not** passed the full-wave accuracy gate."))
+
+# %% [markdown]
+# There is also an independent measurement issue. At fixed FEM coefficients,
+# changing only surface sampling changes the extracted complex radiation. A global
+# Gauss rule crosses the unstructured mesh's element boundaries, where the recovered
+# electric-field approximation need not be perfectly continuous. We preserve the
+# complete numerical field and refine composite surface panels independently in
+# axial, radial, and angular directions, including shifted angular nodes. Both
+# enclosing surfaces need their own integration control before their difference
+# can be attributed to the Maxwell discretization. Interpolating an existing surface
+# grid would not constitute that independent check.
+#
+# The actual p6–p7 near-field differences still require a better Maxwell
+# approximation; surface integration cannot repair them. The next bounded control
+# concentrates mesh resolution near the material end edges while preserving the
+# sharp-edge geometry and fixed source. The other heights remain pending until
+# the finite-device controls establish the requested accuracy. No finite-height
+# imaging or collection improvement is inferred from these pilot fields.
+
+# %% [markdown]
+# The fixed-coefficient measurement experiment is now complete. Its independently
+# refined composite panels pass the target on **both** cylinders, including
+# shifted angular nodes and the individual cap/side powers on each unchanged
+# surface. Their remaining mutual discrepancy exceeds the measured sampling changes.
+# The partition between caps and side is deliberately not required to remain
+# unchanged when the cylinder moves: that partition is geometric, whereas the
+# complete outgoing field should be independent of the enclosing vacuum surface.
+
+# %%
+surface_audit=json.loads((RESULTS/'fem3d_p6_surface_audit_attempt1/summary.json').read_text())
+surface_comparisons=surface_audit['comparisons']
+fig,ax=plt.subplots(figsize=(10.4,5.1))
+y=np.arange(len(surface_comparisons))
+for offset,key,color,label in [(-.15,'complex_amplitude',BLUE,'complex far-field norm'),
+                              (0.,'radiated_power',ORANGE,'total radiated power'),
+                              (.15,'collected_power',GREEN,'collected cone power')]:
+    ax.scatter([row['changes'][key] for row in surface_comparisons],y+offset,color=color,label=label,s=38,zorder=3)
+ax.axvline(1e-3,color=INK,ls='--',lw=1,label='declared target')
+ax.set_yticks(y,[row['control'] for row in surface_comparisons])
+ax.set(xscale='log',xlabel='Normalized measurement difference',
+       title='Fixed p6 field · refine integration, then move the surface',xlim=(3e-7,.008))
+ax.invert_yaxis();ax.legend(loc='upper center',bbox_to_anchor=(.5,-.19),ncol=2,fontsize=9)
+save_figure(fig,'finite_surface_quadrature','Composite surface quadratures converge independently on both cylinders. Moving between those converged surfaces still changes the complex radiation above target, exposing residual Maxwell discretization error.')
+display(Markdown(f"Same-surface quadrature controls: **{'passed' if surface_audit['quadrature_passed'] else 'unresolved'}**. "
+    f"Independent-surface field comparison: **{'passed' if surface_audit['surface_position_passed'] else 'unresolved'}**. "
+    "This is a measurement audit with fixed FEM coefficients, not complete device acceptance."))
+
+# %% [markdown]
+# ## Reproducibility and current status
+#
+# The passing reference checks and the failed device experiments are recorded
+# separately. The former establish the equations, material implementation, vector
+# symmetries, and measurement operations in their exercised regimes. The latter
+# prevent an unsupported finite-device conclusion. The source code, immutable
+# numerical snapshots, raw complex fields, and failed attempts remain available
+# beside this notebook. Rebuilding this reading copy uses stored outputs; it does
+# not repeat a matrix factorization or launch the remaining heights.
+
+# %%
+evidence=[RESULTS/'nb08_fem_part_a_summary.json',RESULTS/'fdtd_material_control_reproduced.json',
+          RESULTS/'fem3d_extruded/acceptance.json',RESULTS/'fem3d_vacuum_acceptance.json',
+          RESULTS/'fem3d_device_h1_circular_p6_p7_attempt1_refinement.json',
+          RESULTS/'fem3d_device_h1_circular_p7_attempt1.json',
+          RESULTS/'fem3d_p6_surface_audit_attempt1/summary.json']
+evidence.extend(RESULTS/(name+'_radiation.json') for name in radiation_names)
+progress=dict(schema='nb08-progress-v1',status='finite_device_accuracy_unresolved',
+              reference_checks=checks,all_reference_checks_passed=all(row['passed'] for row in checks),
+              finite_device_refinement_passed=device_refinement['refinement_passed'],
+              finite_device_surface_quadrature_passed=surface_audit['quadrature_passed'],
+              finite_device_surface_invariance_passed=surface_audit['surface_position_passed'],
+              complete_device_acceptance=False,figure_paths=figure_paths,
+              remaining='Actual-device accuracy, independent controls, six-device height family, and final synthesis',
+              evidence_sha256={str(path.relative_to(ROOT)):hashlib.sha256(path.read_bytes()).hexdigest() for path in evidence},
+              source_sha256={name:hashlib.sha256((ROOT/name).read_bytes()).hexdigest()
+                             for name in ['_build/nb08.py','fem.py','materials.py','radiation.py']})
+(RESULTS/'nb08_progress_summary.json').write_text(json.dumps(progress,indent=2)+'\n')
+print(f"{len(checks)} reference checks passed; the finite-device accuracy gate remains unresolved.")

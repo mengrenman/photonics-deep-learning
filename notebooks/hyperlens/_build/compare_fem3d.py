@@ -55,14 +55,30 @@ def compare(coarse,fine,tolerance=1e-3):
         with np.load(radiation_coarse.with_suffix('.npz')) as a,np.load(radiation_fine.with_suffix('.npz')) as b:
             if not np.array_equal(a['directions'],b['directions']):raise ValueError('Far-field directions differ')
             radiation=dict(complex_amplitude=relative_vector_error(a['amplitude'],b['amplitude'],b['solid_angle_weights']))
+            surface_differences={}
+            for surface in ['surface_refined','surface_outer']:
+                key=surface+'_amplitude'
+                if key in a and key in b:
+                    value=dict(complex_amplitude=relative_vector_error(a[key],b[key],b['solid_angle_weights']))
+                    for observable in ['radiation','collected_power']:
+                        first=ra['surface_controls'][surface][observable]
+                        second=rb['surface_controls'][surface][observable]
+                        value[observable]=abs(first-second)/max(abs(second),1e-300)
+                    coarse_eff=ra['surface_controls'][surface]['collected_power']/cm['source_work']
+                    fine_eff=rb['surface_controls'][surface]['collected_power']/fm['source_work']
+                    value['collection_efficiency']=abs(coarse_eff-fine_eff)/max(abs(fine_eff),1e-300)
+                    surface_differences[surface]=value
+            report['radiation_surface_differences']=surface_differences
         radiation.update({key:abs(ra[key]-rb[key])/max(abs(rb[key]),1e-300)
                           for key in ['radiated_power','collected_power','collection_efficiency']})
         report['radiation_differences']=radiation
         for prefix in [radiation_coarse,radiation_fine]:paths.extend([prefix.with_suffix('.json'),prefix.with_suffix('.npz')])
     else:
         report['radiation_differences']=None
+        report['radiation_surface_differences']={}
     report['omitted_observables']=[] if report['radiation_differences'] is not None else ['far-field complex amplitude','radiated far-field power','collected cone power','collection efficiency']
-    maxima=[*fields.values(),*powers.values(),*(report['radiation_differences'] or {}).values()]
+    maxima=[*fields.values(),*powers.values(),*(report['radiation_differences'] or {}).values(),
+            *(value for surface in report['radiation_surface_differences'].values() for value in surface.values())]
     report['refinement_passed']=bool(np.all(np.isfinite(maxima)) and max(maxima)<=tolerance)
     report['complete_device_acceptance']=False
     paths.append(ROOT/'radiation.py')

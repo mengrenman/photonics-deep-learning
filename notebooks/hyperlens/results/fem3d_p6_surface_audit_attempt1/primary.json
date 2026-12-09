@@ -1,0 +1,41 @@
+{
+  "schema": "hyperlens-fem3d-surface-measurement-v1",
+  "quadrature": {
+    "name": "primary",
+    "clearance": 0.15,
+    "axial_panels": 32,
+    "radial_panels": 32,
+    "angular_panels": 64,
+    "order": 4,
+    "angular_shift": 0.0
+  },
+  "samples": 98304,
+  "radius": 1.5499999999999998,
+  "halfheight": 0.65,
+  "closed_surface_power": 3.944801477702466e-08,
+  "face_powers": [
+    7.976552518281784e-09,
+    1.573573112937144e-08,
+    1.573573112937144e-08
+  ],
+  "radiated_power": 3.944927014247507e-08,
+  "collected_power": 9.414734936864983e-09,
+  "collection_efficiency": 0.01999439563828258,
+  "surface_far_relative_difference": 3.1822273159228324e-05,
+  "energy_residual": 0.00013181590636580372,
+  "elapsed_seconds": 9.842467827023938,
+  "peak_rss_gib": 0.4651527404785156,
+  "source_sha256": {
+    "results/fem3d_device_h1_circular_p6_archive_attempt1.json": "92667f154c25961e29b6b8154f4c6a69487a0752efcda80dec3cc6006c4b68bf",
+    "results/fem3d_device_h1_circular_p6_archive_attempt1.solution.json": "121a24c9b8e6ef6bb0b7a838c41c2dabb2af4a0d4b314b0838445c205558a638",
+    "campaigns/fem3d/p6_surface_quadrature_attempt1.json": "c843ca87a0172b57cd2c900609d7d75dcd25c41817eadc9699b544d85484afce",
+    "_build/surface_quadrature_fem3d.py": "940aa9fb739808ef0206b0ef4d593d336b7ebf402aaaab76cfc3933044716eec",
+    "fem3d.py": "c656c0106a4243dbf080f532103367c98b1d27c175eb878cdd1d2546e0f3b148",
+    "materials.py": "ec23fb87872dea8c63e6f723f675a580a3e477d091b9f59a9efb35b4b26bcce9",
+    "radiation.py": "187789a5a5c674b0da16cbcc87b1f283e8baba13f65d0c62bc0af92380a5a4de",
+    "surface_sampling.py": "bedb404254b7962e5d8504752ed3fbd4feb801bebffeb4ed317f5f4276b1af1e",
+    "results/fem3d_device_h1_circular_p6_archive_attempt1.mesh.vol.gz": "535f3d7fb45f40664a304c3955f0ddc28d6fedf928a855bd48fe89da74d9343f",
+    "results/fem3d_device_h1_circular_p6_archive_attempt1.field.sol": "a190a68a1425ccdb021520d7aea8283e2ca142f0d7b01798e878b99d42ce6d9a"
+  },
+  "arrays_sha256": "4035277fe90ace9472df2fa6329a9e027aa500d7c0cf15f05c88eb4fbc565b9f"
+}

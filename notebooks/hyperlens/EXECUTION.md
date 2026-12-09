@@ -137,13 +137,28 @@ radiation controls also pass. These are vacuum checks, not material-device
 acceptance. Details and the distinct norm definitions are indexed in
 `results/fem3d_controls.md`.
 
-The first finite material-device pair is underway under an immutable manifest.
-Its completed p6 case has a small energy residual but fails some independent
-surface/radiation checks. Expansion to other heights remains gated by the
+The first finite material-device pair completed under an immutable manifest.
+It fails the declared target: the largest sampled p6/p7 vector difference is
+2.915%, and the complex far-field difference is 2.479%. The p7 calculation used
+47.79 GiB and 941.03 seconds. Expansion to other heights remains gated by the
 device's own convergence. Subsequent driver revisions preserve the curved mesh
 and full complex solution for inexpensive denser sampling; a separate multi-material
 round-trip control checks that storage operation below 1e-6. Resampling improves
 the pictures and measurements, not the underlying Maxwell discretization.
+
+An archive-enabled p6 replay reproduced the original fields/powers within
+5.69e-15/4.70e-15. Composite surface integration with fixed coefficients then
+passed independent axial, radial, angular, joint, and shifted-node controls
+on two cylinders. Their residual complex-radiation difference is 3.740e-3,
+so the Maxwell discretization still needs refinement. The measurement helpers,
+source snapshots, and complete receipts are saved. Dense 201-point field views
+and pilot radiation plots carry explicit unvalidated labels.
+
+The smallest end-edge mesh guard is a candidate for one bounded refinement;
+the tighter high-order guards exceed practical direct-factorization memory.
+Before a large solve, a separate operator-integration diagnostic and small
+iterative/direct equivalence controls are being checked. These investigations
+do not relax the 1e-3 device target or authorize expansion through a failed gate.
 
 ## Remaining work
 

@@ -8,7 +8,8 @@ The third solves a finite ideal hyperlens, including its interfaces, source coup
 budget. Notebooks 04–06 compare explicit concentric layers, map the limits of
 homogenization, and define an actual collection and imaging measurement. Notebook 07 tests
 controlled angular conversion against an independent C++ finite-element calculation.
-Notebook 08 contains the completed 2D FEM comparison and material/FDTD controls; its
+Notebook 08 contains the completed 2D FEM comparison, material/FDTD controls, and
+independently checked periodic and vacuum vector 3D FEM references; its
 finite-height device comparison remains in progress. The approved
 [eight-notebook plan](PLAN.md) and [frozen experiment contract](EXPERIMENT_CONTRACT.md)
 record the scope and the choices made before the device comparisons.
@@ -22,7 +23,7 @@ record the scope and the choices made before the device comparisons.
 | 05 | `05_limits_of_homogenization` | Which spatial scales, terminations, and losses control local-medium accuracy? | Two interleaved layer-count families, complex channel errors, independent numerical refinement, and a controlled curvature comparison | Executed timing is saved in notebook metadata |
 | 06 | `06_from_fields_to_images` | Does transmitted radiation distinguish two sources under a declared measurement? | Energy-normalized collection optics, pixel integration, coherence controls, source backaction, continuous single-source fits, and refined resolution criteria | Executed timing is saved in notebook metadata |
 | 07 | `07_angular_symmetry_breaking` | Which angular channels couple when circular interfaces are gently corrugated? | Boundary shape derivatives, C_Nv selection rules, moving-interface power balance, and independent C++ FEM comparisons | Executed timing is saved in notebook metadata |
-| 08 | `08_full_wave_and_finite_height` | Which conclusions survive independent full-wave calculations and finite axial extent? | Part A: conforming C++ FEM with Fourier-truncated outgoing boundary operators; Part B: validated planar material and periodic FDTD controls, unresolved curved-interface FDTD accuracy, and ongoing finite-height FEM validation | Reading-copy rebuilds use saved full-wave outputs; simulation timings are in the individual result files |
+| 08 | `08_full_wave_and_finite_height` | Which conclusions survive independent full-wave calculations and finite axial extent? | Part A: conforming C++ FEM with Fourier-truncated outgoing boundary operators; Part B: material/FDTD controls, independently validated periodic and vacuum vector FEM, and ongoing finite-height device convergence | Reading-copy rebuilds use saved full-wave outputs; simulation timings are in the individual result files |
 
 ## Reading Notebook 01
 
@@ -336,12 +337,29 @@ The accompanying material and convergence plots retain this failed accuracy gate
 [radiation-transform tests](results/radiation_validation.xml) pass without rerunning a
 full-wave solver. They test reference formulas and measurement operations, not device accuracy.
 
+The [periodic vector FEM report](results/fem3d_extruded/REPORT.md) independently
+matches the explicit-layer radial solution and the C++ 2D solver. Its accepted
+controls vary mesh, periodic height, geometry order, integration, and absorbing
+boundary. The full cylindrical-surface error, including axial variation, passes
+the declared target; averaging over the axial direction is not substituted for
+that check. Earlier failing formulations and refinements remain in the record.
+
+The [localized-source vacuum controls](results/fem3d_controls.md) separately
+validate finite 3D electric and magnetic fields against a bounded-source Green
+integral, then check the complex radiation against its known Fourier transform.
+The worst accepted sampled vector-field error is 9.164e-4. These controls also
+define total finite-device power, both physical mirror parities, and the positive
+far-field collection measurement. They do not establish material-device accuracy.
+The [saved-solution archive](results/fem3d_solution_archive.md) permits new field
+slices and surface measurements without repeating a matrix factorization.
+
 ## Remaining approved work
 
 Notebooks 01–07 and Notebook 08 Part A are implemented. The finite-height comparison remains
-pending: a full-vector solver must pass independent vacuum, invariant-extrusion, interface,
-source, and outgoing-boundary checks before interpreting a circular baseline and one perturbed
-device at three heights. A fixed localized 3D source does not become an infinite line source
+pending: the independent vacuum and invariant-extrusion references now pass, while
+each material device still requires its own field, power, source, mesh, absorbing-boundary,
+and measurement convergence checks. The declared family is a circular baseline and
+one perturbed device at three heights. A fixed localized 3D source does not become an infinite line source
 when the device grows taller. Numerical uncertainty must accompany the finite-height fields,
 closed-surface power, and collection measurements. See [the execution record](EXECUTION.md)
 for current controls and unresolved gates.
