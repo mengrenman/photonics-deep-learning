@@ -2,12 +2,15 @@
 
 This series begins with a concrete question: does an evanescent field require a flat surface?
 The first notebook follows exact fields and their energy flow, then relates their behavior to
-the propagation quantities preserved by the geometry. Later notebooks will use that foundation
+the propagation quantities preserved by the geometry. The second develops angular momentum
+from rotations and follows angular information through an exact vacuum propagation problem.
+Later notebooks will use that foundation
 to study angular momentum and compare hyperlens effective media with explicit concentric layers.
 
 | # | Notebook | Question | Method | Run time |
 |---|---|---|---|---|
 | 01 | `01_evanescence_and_curvature` | When does a field near a curved boundary remain evanescent, and when does it radiate? | Exact planar and cylindrical Maxwell fields, a matched vector TE01 fiber mode, two flat-limit sequences, Wronskian power, and WKB leakage | Lightweight analytical evaluation; executed timing is saved in notebook metadata |
+| 02 | `02_angular_momentum_and_information` | Why is the cylindrical index an angular-momentum label, and how does angular information propagate outward? | SO(2), vector rotations, Maxwell stress, two-feature boundary propagation, separate sampling/cutoff controls, and independent Green-function references | Analytical evaluation with nine figures and a rotation animation; executed timing is saved in notebook metadata |
 
 ## Reading Notebook 01
 
@@ -36,25 +39,54 @@ execution summary are under `results/`. These are calculated fields, not illustr
 to resemble a simulation. This notebook does not establish a resonator quality factor,
 hyperlens accuracy, source coupling, or imaging resolution.
 
+## Reading Notebook 02
+
+[The illustrated reading copy](02_angular_momentum_and_information.html) and
+[the executed second notebook](02_angular_momentum_and_information.ipynb) start with visible phase
+winding and derives the SO(2) characters using an explicit active-rotation convention. It explains
+why the integer angular label is distinct from a radial mode number and, in anisotropic media,
+from the radial Bessel-function order.
+
+The vector-field section shows why Cartesian combinations can have orders m + 1 and m − 1
+while the complete electromagnetic field retains one total-angular-momentum label. Direct
+Maxwell-stress integrals then distinguish positive and negative helical channels from an equal
+opposite-order standing superposition. All three controls have the same outward power; the
+standing case carries zero net axial angular momentum.
+
+The propagation example prescribes two narrow coherent features on a circle. Absolute field
+amplitudes, signed angular spectra, exterior field maps, and radial energy flow are shown with
+one fixed boundary normalization. Separate angular-sampling and harmonic-cutoff refinements
+demonstrate why converged total power does not certify the fine structure of the boundary
+field. Two off-center scalar Green functions independently validate the complex vector fields.
+
+The [rotation animation](figures/02_rotations.gif) varies an imposed spatial angle; it is not
+time-domain propagation. The notebook embeds the animation and all nine static figures.
+The calculation requires neither reference files nor network access.
+
 ## Rebuilding and validation
 
-The canonical notebook source is `_build/nb01.py`; edit that source rather than the generated
-notebook. Run from the root of this worktree, with the project's Python environment:
+The canonical notebook sources are `_build/nb01.py` and `_build/nb02.py`; edit those sources
+rather than the generated notebooks. Run from the root of this worktree, with the project's
+Python environment:
 
 ```bash
 PYTHON=/home/mengren/anaconda3/envs/photonics-dl/bin/python \
   taskset -c 123 bash notebooks/hyperlens/_build/build.sh
+
+PYTHON=/home/mengren/anaconda3/envs/photonics-dl/bin/python \
+  taskset -c 123 bash notebooks/hyperlens/_build/build.sh nb02 02_angular_momentum_and_information
 ```
 
 The wrapper sets the worktree's `src` on `PYTHONPATH`, uses one BLAS thread, and executes with
 the specified interpreter. Choose an available CPU on a different machine. The build requires
-NumPy, SciPy, Matplotlib, nbformat, nbclient, and ipykernel. HTML export additionally requires
-nbconvert. High-precision validation requires mpmath, declared in the development dependencies.
+NumPy, SciPy, Matplotlib, nbformat, nbclient, and ipykernel. The second notebook also uses Pillow
+for its GIF. HTML export additionally requires nbconvert. High-precision validation requires
+mpmath, declared in the development dependencies.
 
 ```bash
 PYTHONPATH="$PWD/src" OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 \
   taskset -c 123 /home/mengren/anaconda3/envs/photonics-dl/bin/python -B -m pytest -q \
-  tests/test_hyperlens_evanescent.py tests/test_notebook_toc.py
+  tests/test_hyperlens_evanescent.py tests/test_hyperlens_angular.py tests/test_notebook_toc.py
 ```
 
 The independent tests check differential-equation residuals with two finite-difference stencils,
@@ -64,7 +96,14 @@ vector interface conditions, Maxwell curls, and 50-digit exterior profiles. Thes
 the parameter ranges exercised here; they do not certify arbitrary angular orders or a future
 device solver.
 
+Notebook 02's independent tests additionally cover adaptive Fourier quadrature, Parseval's
+identity, scalar and Cartesian-vector rotation, separate sampling/cutoff convergence at two
+angular placements, two displaced Green functions with analytic electric fields, and direct
+Poynting and Maxwell-stress integrals at several radii.
+
 ## Recorded results
+
+### Notebook 01
 
 The executed notebook passed all 19 embedded checks. The stored
 [validation report](results/nb01_validation.xml) records 20 independent physics tests and two
@@ -86,24 +125,43 @@ is a boundary-normalized exterior current, not a device transmission efficiency 
 resonator lifetime. The flat-limit errors are absolute errors with surface amplitude one;
 they are not pointwise relative errors in the decaying tail.
 
+### Notebook 02
+
+All 29 embedded checks passed. The stored [focused test report](results/nb02_validation.xml)
+records 41 passing tests: 20 earlier exact-field tests, 19 new angular-field tests, and two
+navigation tests. The nine figures and representative animation frames were inspected after
+rendering. The [numerical summary](results/nb02_summary.json) and
+[complex field arrays](results/nb02_fields.npz) preserve the calculation.
+
+| Measurement | Recorded value | Meaning |
+|---|---|---|
+| Final boundary reconstruction error, placement 0 | 2.509 × 10⁻¹⁴ | Maximum absolute error at M = 128 on an independent angular grid |
+| Final boundary reconstruction error, placement 0.317 rad | 2.831 × 10⁻¹⁴ | The same check after rotating the prescribed field |
+| Worst final Green-function field error | 2.254 × 10⁻¹⁴ | Maximum discrepancy divided by maximum reference magnitude, over both source offsets and all three field components |
+| Two-feature radial-power conservation error | 6.661 × 10⁻¹⁶ | Maximum relative difference from the Wronskian sum over six observation circles |
+| Boundary error at M = 24, placement 0 | 0.166646 | Substantial missing boundary detail despite a relative total-power error of 2.887 × 10⁻¹⁵ |
+
+The last row is an observable-specific convergence result for the prescribed boundary example.
+It does not establish a detector's resolution or a material device's accuracy. For the helical
+controls, multiplying the physical angular-flux-to-power ratio by angular frequency gives +3
+and −3. Their equal standing superposition has zero net angular flux to numerical precision.
+These are total angular-momentum fluxes measured from Maxwell stress.
+
 ## Planned continuation
 
-Only Notebook 01 is implemented in this folder. The intended continuation is:
+Notebooks 01 and 02 are implemented in this folder. The intended continuation is:
 
-1. **Angular momentum and cylindrical waves:** the rotation group SO(2), its integer labels,
-   angular Fourier projections, Bessel order versus radial mode number, and the meaning of
-   angular momentum for scalar and vector electromagnetic fields.
-2. **The ideal hyperlens:** anisotropic radial dispersion, magnification, flux normalization,
+3. **The ideal hyperlens:** anisotropic radial dispersion, magnification, flux normalization,
    and the angular channels an effective medium predicts.
-3. **Explicit concentric layers:** stable radial scattering calculations and independent
+4. **Explicit concentric layers:** stable radial scattering calculations and independent
    interface and power checks before comparison with the effective medium.
-4. **Limits of homogenization:** layer period, angular order, loss, and curvature, with complex
+5. **Limits of homogenization:** layer period, angular order, loss, and curvature, with complex
    transmission errors and convergence across more than one layer-count sequence.
-5. **From source to measured image:** controlled illumination, source backaction, transfer of
+6. **From source to measured image:** controlled illumination, source backaction, transfer of
    angular information, and a stated detector and resolution criterion.
-6. **Finite devices:** independently converged full-wave calculations, exploring C++ FEM where
+7. **Finite devices:** independently converged full-wave calculations, exploring C++ FEM where
    the geometry requires it.
 
-The reference calculations in this first notebook provide conventions and controls for that
+The reference calculations in these first two notebooks provide conventions and controls for that
 work. More expensive calculations will be useful only after their measurement and convergence
 checks are in place.

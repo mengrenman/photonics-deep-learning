@@ -45,9 +45,10 @@ Polarization loops, parallel transport, and curvature; rotated wave plates and c
 
 #### [Evanescent fields, curvature, and hyperlens imaging](hyperlens/README.md)
 
-Exact planar and cylindrical exterior fields, a matched vector fiber mode, amplitude and phase, radial power conservation, the controlled flat-surface limit, and exponentially small leakage: the foundation for a later hyperlens comparison.
+Exact exterior fields, a matched vector fiber mode, and the controlled flat-surface limit; rotations, angular momentum, Maxwell stress, angular information channels, and independently validated vacuum propagation: the foundation for a layered hyperlens comparison.
 
 - [`01_evanescence_and_curvature`](hyperlens/01_evanescence_and_curvature.ipynb): When does a field near a curved boundary remain evanescent, and when does it radiate?
+- [`02_angular_momentum_and_information`](hyperlens/02_angular_momentum_and_information.ipynb): Why is the cylindrical index an angular-momentum label, and how does angular information propagate outward?
 
 ### Numerical methods for layered and periodic structures
 

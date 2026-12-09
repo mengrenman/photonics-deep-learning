@@ -42,9 +42,9 @@ THEMES = [
 TOPICS = {
     "hyperlens": (
         "Evanescent fields, curvature, and hyperlens imaging",
-        "Exact planar and cylindrical exterior fields, a matched vector fiber mode, amplitude "
-        "and phase, radial power conservation, the controlled flat-surface limit, and "
-        "exponentially small leakage: the foundation for a later hyperlens comparison.",
+        "Exact exterior fields, a matched vector fiber mode, and the controlled flat-surface limit; "
+        "rotations, angular momentum, Maxwell stress, angular information channels, and independently "
+        "validated vacuum propagation: the foundation for a layered hyperlens comparison.",
     ),
     "geometric_phase": (
         "Geometric phase in polarization optics",

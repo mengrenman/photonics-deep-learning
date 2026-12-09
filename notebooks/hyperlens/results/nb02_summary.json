@@ -1,0 +1,653 @@
+{
+  "schema": "hyperlens-nb02-v1",
+  "conventions": {
+    "time": "exp(-i omega t)",
+    "lambda0": 1.0,
+    "k0": 6.283185307179586,
+    "R": 1.0,
+    "active_rotation": "U(alpha)f(phi)=f(phi-alpha)",
+    "magnetic_field_unit": "H_star",
+    "electric_field_unit": "Z0 H_star",
+    "power_per_axial_length_unit": "Z0 H_star^2 lambda0",
+    "angular_flux_per_axial_length_unit": "mu0 H_star^2 lambda0^2"
+  },
+  "checks": [
+    {
+      "name": "active scalar rotation agrees with shifted coordinates",
+      "error": 3.202372833989377e-15,
+      "tolerance": 8e-15,
+      "passed": true
+    },
+    {
+      "name": "standing pattern is the equal opposite-order superposition",
+      "error": 2.220446049250313e-16,
+      "tolerance": 5e-15,
+      "passed": true
+    },
+    {
+      "name": "helical and standing patterns have the same angular mean squared amplitude",
+      "error": 2.220446049250313e-16,
+      "tolerance": 3e-15,
+      "passed": true
+    },
+    {
+      "name": "Cartesian plus combination occupies m+1",
+      "error": 1.238653442581009e-16,
+      "tolerance": 5e-14,
+      "passed": true
+    },
+    {
+      "name": "Cartesian minus combination occupies m-1",
+      "error": 4.348314152188975e-17,
+      "tolerance": 5e-14,
+      "passed": true
+    },
+    {
+      "name": "full Cartesian Maxwell field has total Jz eigenvalue m",
+      "error": 4.4231893748341366e-15,
+      "tolerance": 8e-14,
+      "passed": true
+    },
+    {
+      "name": "Positive helical order: radial power matches spectral reference",
+      "error": 4.440892098500626e-16,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "Positive helical order: stress gives the signed angular index",
+      "error": 1.7763568394002505e-15,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "Negative helical order: radial power matches spectral reference",
+      "error": 4.440892098500626e-16,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "Negative helical order: stress gives the signed angular index",
+      "error": 1.7763568394002505e-15,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "Standing superposition: radial power matches spectral reference",
+      "error": 3.3306690738754696e-16,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "Standing superposition: stress gives the signed angular index",
+      "error": 1.636111505611909e-17,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "sampled two-feature coefficients match modified-Bessel reference",
+      "error": 2.7829324158224976e-16,
+      "tolerance": 2e-14,
+      "passed": true
+    },
+    {
+      "name": "two-feature boundary reconstructed on an independent angular grid",
+      "error": 2.57571744287709e-14,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "two-feature Parseval identity at the retained cutoff",
+      "error": 0.0,
+      "tolerance": 2e-13,
+      "passed": true
+    },
+    {
+      "name": "rotation covariance for the localized two-feature field",
+      "error": 2.4811397605337576e-16,
+      "tolerance": 3e-14,
+      "passed": true
+    },
+    {
+      "name": "symmetric two-feature field has zero net angular-momentum flux",
+      "error": 2.2059276315569904e-16,
+      "tolerance": 2e-13,
+      "passed": true
+    },
+    {
+      "name": "two-feature radial power is conserved across six circles",
+      "error": 6.661338147750939e-16,
+      "tolerance": 4e-12,
+      "passed": true
+    },
+    {
+      "name": "two-feature stress integral matches its zero-net-angular-momentum symmetry",
+      "error": 8.572580517729178e-15,
+      "tolerance": 4e-12,
+      "passed": true
+    },
+    {
+      "name": "sampling convergence at placement 0",
+      "error": 2.0221642910587193e-16,
+      "tolerance": 3e-14,
+      "passed": true
+    },
+    {
+      "name": "cutoff convergence at placement 0",
+      "error": 2.5091046035633773e-14,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "sampling convergence at placement 0.317",
+      "error": 1.7396604127450433e-16,
+      "tolerance": 3e-14,
+      "passed": true
+    },
+    {
+      "name": "cutoff convergence at placement 0.317",
+      "error": 2.831069100555132e-14,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "direct Green-function Hz, source radius 0.45",
+      "error": 2.1163406579311735e-15,
+      "tolerance": 3e-11,
+      "passed": true
+    },
+    {
+      "name": "direct Green-function Er, source radius 0.45",
+      "error": 1.3052557441898756e-14,
+      "tolerance": 3e-11,
+      "passed": true
+    },
+    {
+      "name": "direct Green-function Ephi, source radius 0.45",
+      "error": 4.64214524501039e-15,
+      "tolerance": 3e-11,
+      "passed": true
+    },
+    {
+      "name": "direct Green-function Hz, source radius 0.72",
+      "error": 2.8922088112747558e-15,
+      "tolerance": 3e-11,
+      "passed": true
+    },
+    {
+      "name": "direct Green-function Er, source radius 0.72",
+      "error": 2.2541398071124957e-14,
+      "tolerance": 3e-11,
+      "passed": true
+    },
+    {
+      "name": "direct Green-function Ephi, source radius 0.72",
+      "error": 1.1054519819858576e-14,
+      "tolerance": 3e-11,
+      "passed": true
+    }
+  ],
+  "single_and_standing_flux": [
+    {
+      "name": "Positive helical order",
+      "orders": [
+        -3,
+        -2,
+        -1,
+        0,
+        1,
+        2,
+        3
+      ],
+      "power_spectral": 2.790524467221717,
+      "angular_flux_spectral": 1.3323772883316418,
+      "power_direct": [
+        2.790524467221718,
+        2.7905244672217155,
+        2.790524467221717,
+        2.7905244672217164,
+        2.790524467221717
+      ],
+      "angular_flux_direct": [
+        1.332377288331642,
+        1.3323772883316412,
+        1.3323772883316425,
+        1.3323772883316412,
+        1.332377288331642
+      ],
+      "omega_angular_flux_over_power": [
+        2.999999999999999,
+        3.0,
+        3.0000000000000018,
+        2.999999999999999,
+        3.0000000000000004
+      ]
+    },
+    {
+      "name": "Negative helical order",
+      "orders": [
+        -3,
+        -2,
+        -1,
+        0,
+        1,
+        2,
+        3
+      ],
+      "power_spectral": 2.790524467221717,
+      "angular_flux_spectral": -1.3323772883316418,
+      "power_direct": [
+        2.790524467221718,
+        2.7905244672217155,
+        2.790524467221717,
+        2.7905244672217164,
+        2.790524467221717
+      ],
+      "angular_flux_direct": [
+        -1.332377288331642,
+        -1.3323772883316412,
+        -1.3323772883316425,
+        -1.3323772883316414,
+        -1.332377288331642
+      ],
+      "omega_angular_flux_over_power": [
+        -2.999999999999999,
+        -3.0,
+        -3.0000000000000018,
+        -3.0,
+        -3.0000000000000004
+      ]
+    },
+    {
+      "name": "Standing superposition",
+      "orders": [
+        -3,
+        -2,
+        -1,
+        0,
+        1,
+        2,
+        3
+      ],
+      "power_spectral": 2.7905244672217164,
+      "angular_flux_spectral": 0.0,
+      "power_direct": [
+        2.790524467221717,
+        2.7905244672217155,
+        2.790524467221717,
+        2.7905244672217155,
+        2.7905244672217164
+      ],
+      "angular_flux_direct": [
+        7.266392704184649e-18,
+        2.6159013735064737e-18,
+        -5.231802747012948e-18,
+        -1.6485628447618927e-18,
+        2.554591185064916e-18
+      ],
+      "omega_angular_flux_over_power": [
+        1.636111505611909e-17,
+        5.890001420202874e-18,
+        -1.1780002840405745e-17,
+        -3.711927978357021e-18,
+        5.751954511916868e-18
+      ]
+    }
+  ],
+  "flux_radii": [
+    1.0,
+    1.2,
+    1.6,
+    2.2,
+    3.0
+  ],
+  "two_features": {
+    "sigma": 0.06,
+    "theta": 0.13,
+    "cutoff": 128,
+    "angular_samples": 1024,
+    "chord_separation": 0.2592682852393897,
+    "power_spectral": 0.0629113467245488,
+    "angular_flux_spectral": -2.208718528794109e-18,
+    "power_radii": [
+      1.0,
+      1.04,
+      1.1,
+      1.3,
+      2.0,
+      3.0
+    ],
+    "power_direct": [
+      0.0629113467245488,
+      0.06291134672454882,
+      0.0629113467245488,
+      0.0629113467245488,
+      0.06291134672454876,
+      0.06291134672454878
+    ],
+    "angular_flux_direct": [
+      8.583426381818118e-17,
+      5.5260916515324266e-18,
+      -4.1214071119047317e-19,
+      -2.302538188138511e-18,
+      -1.3624486320346218e-18,
+      -1.5327547110389495e-18
+    ],
+    "max_power_relative_error": 6.661338147750939e-16,
+    "profile_radii": [
+      1.0,
+      1.04,
+      1.1,
+      1.2,
+      1.5,
+      3.0
+    ],
+    "profile_peak_amplitudes": [
+      1.0000838936053926,
+      0.7190397220871473,
+      0.566592654160374,
+      0.5201530655399599,
+      0.3976325559007091,
+      0.21116166076885243
+    ]
+  },
+  "sampling_refinement": [
+    {
+      "placement": 0.0,
+      "samples": 65,
+      "max_coefficient_error": 0.0027616769128432656
+    },
+    {
+      "placement": 0.0,
+      "samples": 81,
+      "max_coefficient_error": 0.000635619292613754
+    },
+    {
+      "placement": 0.0,
+      "samples": 97,
+      "max_coefficient_error": 1.3668850956632082e-05
+    },
+    {
+      "placement": 0.0,
+      "samples": 129,
+      "max_coefficient_error": 2.4220676983141565e-09
+    },
+    {
+      "placement": 0.0,
+      "samples": 193,
+      "max_coefficient_error": 3.1483590537579214e-16
+    },
+    {
+      "placement": 0.0,
+      "samples": 257,
+      "max_coefficient_error": 2.0221642910587193e-16
+    },
+    {
+      "placement": 0.317,
+      "samples": 65,
+      "max_coefficient_error": 0.002761683595905434
+    },
+    {
+      "placement": 0.317,
+      "samples": 81,
+      "max_coefficient_error": 0.0006356192944442255
+    },
+    {
+      "placement": 0.317,
+      "samples": 97,
+      "max_coefficient_error": 1.3668850953840184e-05
+    },
+    {
+      "placement": 0.317,
+      "samples": 129,
+      "max_coefficient_error": 2.422067491189072e-09
+    },
+    {
+      "placement": 0.317,
+      "samples": 193,
+      "max_coefficient_error": 2.6276909592229544e-16
+    },
+    {
+      "placement": 0.317,
+      "samples": 257,
+      "max_coefficient_error": 1.7396604127450433e-16
+    }
+  ],
+  "cutoff_refinement": [
+    {
+      "placement": 0.0,
+      "cutoff": 8,
+      "max_boundary_error": 0.4639573431102423,
+      "relative_power_error": 0.0009394545885967887
+    },
+    {
+      "placement": 0.0,
+      "cutoff": 16,
+      "max_boundary_error": 0.4315559616867555,
+      "relative_power_error": 1.5608625503205076e-12
+    },
+    {
+      "placement": 0.0,
+      "cutoff": 24,
+      "max_boundary_error": 0.16664605359298534,
+      "relative_power_error": 2.886579864025407e-15
+    },
+    {
+      "placement": 0.0,
+      "cutoff": 32,
+      "max_boundary_error": 0.026966763632890856,
+      "relative_power_error": 2.886579864025407e-15
+    },
+    {
+      "placement": 0.0,
+      "cutoff": 48,
+      "max_boundary_error": 0.005222709648394996,
+      "relative_power_error": 2.886579864025407e-15
+    },
+    {
+      "placement": 0.0,
+      "cutoff": 64,
+      "max_boundary_error": 0.00016958161639094027,
+      "relative_power_error": 2.886579864025407e-15
+    },
+    {
+      "placement": 0.0,
+      "cutoff": 80,
+      "max_boundary_error": 7.537831495218333e-07,
+      "relative_power_error": 2.886579864025407e-15
+    },
+    {
+      "placement": 0.0,
+      "cutoff": 96,
+      "max_boundary_error": 1.4534783709940768e-08,
+      "relative_power_error": 2.886579864025407e-15
+    },
+    {
+      "placement": 0.0,
+      "cutoff": 112,
+      "max_boundary_error": 2.6663726782092497e-11,
+      "relative_power_error": 2.886579864025407e-15
+    },
+    {
+      "placement": 0.0,
+      "cutoff": 128,
+      "max_boundary_error": 2.5091046035633773e-14,
+      "relative_power_error": 2.886579864025407e-15
+    },
+    {
+      "placement": 0.317,
+      "cutoff": 8,
+      "max_boundary_error": 0.46395407266873845,
+      "relative_power_error": 0.0009394545885992311
+    },
+    {
+      "placement": 0.317,
+      "cutoff": 16,
+      "max_boundary_error": 0.43155253275249456,
+      "relative_power_error": 1.563527085579608e-12
+    },
+    {
+      "placement": 0.317,
+      "cutoff": 24,
+      "max_boundary_error": 0.16664605902484508,
+      "relative_power_error": 5.10702591327572e-15
+    },
+    {
+      "placement": 0.317,
+      "cutoff": 32,
+      "max_boundary_error": 0.02696606462921336,
+      "relative_power_error": 5.10702591327572e-15
+    },
+    {
+      "placement": 0.317,
+      "cutoff": 48,
+      "max_boundary_error": 0.005222494657840637,
+      "relative_power_error": 5.10702591327572e-15
+    },
+    {
+      "placement": 0.317,
+      "cutoff": 64,
+      "max_boundary_error": 0.00016956761869713066,
+      "relative_power_error": 5.329070518200751e-15
+    },
+    {
+      "placement": 0.317,
+      "cutoff": 80,
+      "max_boundary_error": 7.538120430760492e-07,
+      "relative_power_error": 5.329070518200751e-15
+    },
+    {
+      "placement": 0.317,
+      "cutoff": 96,
+      "max_boundary_error": 1.453525583228199e-08,
+      "relative_power_error": 5.329070518200751e-15
+    },
+    {
+      "placement": 0.317,
+      "cutoff": 112,
+      "max_boundary_error": 2.6661839402921893e-11,
+      "relative_power_error": 5.329070518200751e-15
+    },
+    {
+      "placement": 0.317,
+      "cutoff": 128,
+      "max_boundary_error": 2.831069100555132e-14,
+      "relative_power_error": 5.329070518200751e-15
+    }
+  ],
+  "green_function_reference": [
+    {
+      "source_radius": 0.45,
+      "cutoff": 12,
+      "Hz": 1.201394749151954e-05,
+      "Er": 7.040220587005891e-05,
+      "Ephi": 2.2448380531437553e-05
+    },
+    {
+      "source_radius": 0.45,
+      "cutoff": 24,
+      "Hz": 3.106244489938795e-10,
+      "Er": 3.449030865024427e-09,
+      "Ephi": 1.2092420129906325e-09
+    },
+    {
+      "source_radius": 0.45,
+      "cutoff": 40,
+      "Hz": 2.1163406579311735e-15,
+      "Er": 1.049676840866432e-14,
+      "Ephi": 4.338176132707054e-15
+    },
+    {
+      "source_radius": 0.45,
+      "cutoff": 64,
+      "Hz": 2.1163406579311735e-15,
+      "Er": 7.384779258642598e-15,
+      "Ephi": 3.173413110302442e-15
+    },
+    {
+      "source_radius": 0.45,
+      "cutoff": 96,
+      "Hz": 2.1163406579311735e-15,
+      "Er": 1.3052557441898756e-14,
+      "Ephi": 4.64214524501039e-15
+    },
+    {
+      "source_radius": 0.72,
+      "cutoff": 12,
+      "Hz": 0.005371559877953281,
+      "Er": 0.023117473776928417,
+      "Ephi": 0.010743372815266643
+    },
+    {
+      "source_radius": 0.72,
+      "cutoff": 24,
+      "Hz": 4.6253754632844676e-05,
+      "Er": 0.00037422393298474455,
+      "Ephi": 0.00018284372664560908
+    },
+    {
+      "source_radius": 0.72,
+      "cutoff": 40,
+      "Hz": 1.386976259317597e-07,
+      "Er": 1.8007263236831196e-06,
+      "Ephi": 8.88520304073e-07
+    },
+    {
+      "source_radius": 0.72,
+      "cutoff": 64,
+      "Hz": 3.217024708647066e-11,
+      "Er": 6.461601714497438e-10,
+      "Ephi": 3.225952067186246e-10
+    },
+    {
+      "source_radius": 0.72,
+      "cutoff": 96,
+      "Hz": 2.8922088112747558e-15,
+      "Er": 2.2541398071124957e-14,
+      "Ephi": 1.1054519819858576e-14
+    }
+  ],
+  "animation": {
+    "m": 3,
+    "frame_count": 32,
+    "angular_span_rad": 2.0943951023931953,
+    "endpoint_excluded": true,
+    "frame_duration_ms": 100,
+    "duration_seconds": 3.2,
+    "width_px": 1040,
+    "height_px": 660,
+    "file_size_bytes": 1696377
+  },
+  "figures": [
+    "figures/02_phase_orders.png",
+    "figures/02_phase_orders.svg",
+    "figures/02_rotation_and_standing.png",
+    "figures/02_rotation_and_standing.svg",
+    "figures/02_vector_indices.png",
+    "figures/02_vector_indices.svg",
+    "figures/02_angular_flux.png",
+    "figures/02_angular_flux.svg",
+    "figures/02_boundary_and_channels.png",
+    "figures/02_boundary_and_channels.svg",
+    "figures/02_propagated_profiles.png",
+    "figures/02_propagated_profiles.svg",
+    "figures/02_exterior_maps.png",
+    "figures/02_exterior_maps.svg",
+    "figures/02_sampling_and_cutoff.png",
+    "figures/02_sampling_and_cutoff.svg",
+    "figures/02_green_function_control.png",
+    "figures/02_green_function_control.svg"
+  ],
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "source_sha256": {
+    "angular.py": "f1c9da35d1a0c01beaf4601757b937d0e59762b74d848518ab8d0f98cafb01da",
+    "evanescent.py": "1f0cfae06db7faafa445c0c0100ed528ed22cb61ac4ca0b3c8054a59ab123188",
+    "_build/nb02.py": "51c36696b7d7895b0dca5ac072266a8aad547d0849555358d2230cb5ea1d5fcd",
+    "_build/rotation_animation.py": "aeea44d1053512a13816886dc104e5d01d4755ca76070ff28c9138255b48e18f"
+  }
+}
