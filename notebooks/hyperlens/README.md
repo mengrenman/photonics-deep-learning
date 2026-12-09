@@ -13,6 +13,8 @@ independently checked periodic and vacuum vector 3D FEM references; its
 finite-height device comparison remains in progress. The approved
 [eight-notebook plan](PLAN.md) and [frozen experiment contract](EXPERIMENT_CONTRACT.md)
 record the scope and the choices made before the device comparisons.
+The [scientific synthesis and results index](SYNTHESIS.md) connects the notebooks
+and separates completed findings from the unresolved finite-device calculation.
 
 | # | Notebook | Question | Method | Run time |
 |---|---|---|---|---|
