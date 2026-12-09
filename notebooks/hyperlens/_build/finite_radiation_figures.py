@@ -9,7 +9,8 @@ Example pilot (explicitly unvalidated, separate output names)::
     notebooks/hyperlens/results/fem3d_device_h1_circular_p6_attempt1 \
     --pilot --tag device_h1_p6
 
-Final output requires --acceptance with all_passed=true and accepted_case_stems.
+Final output requires --acceptance with complete_device_acceptance=true,
+all_passed=true, accepted_case_stems, and matching numerical evidence hashes.
 That external receipt supplies acceptance; this plotting program does not certify
 Maxwell accuracy. Native angular maps are unsmoothed. Angular cuts are evaluated
 from saved enclosing-surface fields using the validated radiation transform.
@@ -36,6 +37,7 @@ from matplotlib.ticker import PercentFormatter
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from radiation import far_field, radiation_density, solid_angle_quadrature
+from finite_acceptance import verify_final_receipt
 
 PAPER, INK = "#fbfaf7", "#253444"
 BLUE, ORANGE, GREEN, GRAY = "#286b9c", "#c7653c", "#248578", "#aab9c0"
@@ -87,9 +89,7 @@ def load_cases(prefixes, *, pilot, acceptance=None):
     if not pilot:
         if acceptance is None:
             raise ValueError("Final figures require --acceptance; use --pilot for unvalidated data")
-        receipt = json.loads(Path(acceptance).read_text())
-        if receipt.get("all_passed") is not True:
-            raise ValueError("The supplied acceptance receipt does not pass")
+        receipt = verify_final_receipt(acceptance,[resolve_stem(value) for value in prefixes],radiation=True)
         accepted = {resolve_stem(value) for value in receipt.get("accepted_case_stems", [])}
         if not accepted:
             raise ValueError("Acceptance receipt must list accepted_case_stems")
@@ -453,7 +453,7 @@ def main():
         cap_flux="net flux through the saved finite enclosing cylinder; surface-dependent diagnostic, not an intrinsic angular partition",
         face_power_refinement_accepted=face_power_accepted,
         fixed_source={key: cases[0]["metadata"]["spec"][key] for key in SOURCE_KEYS}, cases=rows,
-        input_sha256=inputs, source_sha256={str(path.relative_to(ROOT)): digest(path) for path in (Path(__file__), ROOT/"radiation.py")},
+        input_sha256=inputs, source_sha256={str(path.relative_to(ROOT)): digest(path) for path in (Path(__file__), ROOT/"radiation.py",ROOT/"finite_acceptance.py")},
         output_sha256={str(path.relative_to(ROOT)): digest(path) for path in [*exported, data_path]})
     report_path = ROOT / "results" / (name + "_provenance.json")
     report_path.write_text(json.dumps(report, indent=2, allow_nan=False) + "\n")

@@ -7,6 +7,7 @@ of singular metal edges. White source rectangles contain no plotted field values
 import argparse
 import hashlib
 import json
+import sys
 from pathlib import Path
 import numpy as np
 import matplotlib
@@ -16,6 +17,8 @@ from matplotlib.colors import LogNorm
 from matplotlib.animation import FuncAnimation,PillowWriter
 
 ROOT=Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(ROOT))
+from finite_acceptance import verify_final_receipt
 PAPER,INK='#fbfaf7','#253444'
 OUTPUT_TAG=''
 PILOT=False
@@ -141,6 +144,8 @@ def phase_animation(cases):
     if not matched_height and not matched_geometry:
         raise ValueError('Animation requires a pair matched in either height or deformation')
     selected=[first,(matched_height or matched_geometry)[-1]]
+    xlimits=(min(case['data']['xz_x'].min() for case in selected),max(case['data']['xz_x'].max() for case in selected))
+    zlimits=(min(case['data']['xz_vertical'].min() for case in selected),max(case['data']['xz_vertical'].max() for case in selected))
     maximum=max(float(np.max(abs(case['data']['xz_E'][...,1][case['data']['xz_valid']]))) for case in selected)
     fig,axes=plt.subplots(1,2,figsize=(9.2,4.6),layout='constrained')
     images=[]
@@ -152,7 +157,7 @@ def phase_animation(cases):
         images.append((picture,field))
         outline(ax,spec,'xz');ax.grid(False)
         ax.set(aspect='equal',xlabel=r'$x/L_0$',ylabel=r'$z/L_0$',
-               title=f"h={spec['height']:g}, δ={spec.get('delta',0.):g}")
+               title=f"h={spec['height']:g}, δ={spec.get('delta',0.):g}",xlim=xlimits,ylim=zlimits)
     caption=('PILOT · ' if PILOT else '')+'Harmonic phase'
     label=fig.suptitle(caption+' · not a pulse transient',fontsize=13)
     fig.colorbar(images[0][0],ax=list(axes),label=r'Re$(E_y e^{-i\omega t})/(Z_0H_\star)$',shrink=.8)
@@ -182,14 +187,11 @@ def main():
     cases=load_cases(args.prefixes)
     PILOT=args.pilot
     OUTPUT_TAG='pilot_' if PILOT else ''
-    paths=[Path(__file__)]
+    paths=[Path(__file__),ROOT/'finite_acceptance.py']
     for prefix in args.prefixes:paths.extend([prefix.with_suffix('.json'),prefix.with_suffix('.npz')])
     for case in cases:paths.extend(case['extra_paths'])
     if args.acceptance:
-        acceptance=json.loads(args.acceptance.read_text())
-        expected={str(Path(case['prefix']).resolve().relative_to(ROOT)) for case in cases}
-        if acceptance.get('all_passed') is not True or set(acceptance.get('accepted_case_stems',[]))!=expected:
-            raise ValueError('Final figures require a passing receipt matching every selected device')
+        verify_final_receipt(args.acceptance,[Path(case['prefix']).resolve() for case in cases])
         paths.append(args.acceptance)
     field_panels(cases,'xz','E','finite_axial_fields')
     field_panels(cases,'xy','Hz','finite_equatorial_fields')
