@@ -1,0 +1,46 @@
+{
+  "schema": "hyperlens-fem3d-vacuum-acceptance-v1",
+  "all_passed": true,
+  "tolerance": 0.001,
+  "metrics": {
+    "vacuum_E_relative_error": 0.0007870715815747286,
+    "vacuum_H_relative_error": 0.0008964180455030379,
+    "vacuum_sphere_E_relative_error": 0.0009163760591166292,
+    "vacuum_sphere_H_relative_error": 0.0008599514601487896,
+    "vacuum_source_work_relative_error": 8.582002875046069e-05,
+    "vacuum_radiation_relative_error": 9.430124292242326e-05,
+    "source_integral_relative_error": 1.2989609388114332e-13,
+    "green_quadrature_error": 1.7188466183229797e-13,
+    "absolute_energy_residual": 8.481942092483715e-06,
+    "volume_quadrature_change": 1.1989815137624024e-13,
+    "surface_refined_relative_output_change": 3.359517544178173e-09,
+    "surface_outer_relative_output_change": 4.839356104789135e-05
+  },
+  "gates": {
+    "vacuum_E_relative_error": true,
+    "vacuum_H_relative_error": true,
+    "vacuum_sphere_E_relative_error": true,
+    "vacuum_sphere_H_relative_error": true,
+    "vacuum_source_work_relative_error": true,
+    "vacuum_radiation_relative_error": true,
+    "source_integral_relative_error": true,
+    "green_quadrature_error": true,
+    "absolute_energy_residual": true,
+    "volume_quadrature_change": true,
+    "surface_refined_relative_output_change": true,
+    "surface_outer_relative_output_change": true,
+    "finite_saved_arrays": true,
+    "linear_solve": true,
+    "positive_source_and_output": true
+  },
+  "result_stem": "/home/mengren/research/photonics-deep-learning/.claude/worktrees/evanescent-hyperlens/notebooks/hyperlens/results/fem3d_vacuum_p7_curve5",
+  "source_sha256": {
+    "fem3d.py": "3b0c67c462519d2940f2b3b5ccdce0c4a851387f40b74d9ff23c060327be13d1",
+    "materials.py": "ec23fb87872dea8c63e6f723f675a580a3e477d091b9f59a9efb35b4b26bcce9"
+  },
+  "evidence_sha256": {
+    ".json": "9cc771d2d3d86cad7f69ca05b79e622cca41918b55480c61730f87a2bd44ad05",
+    ".npz": "cca1ed07e5e9de046d50ce16b5f9a76f17a00f47791c73730f450b41969c5587"
+  },
+  "scope": "Finite bounded-source vacuum vector fields and powers at the saved settings; does not validate material-device fields or an infinite-line-source limit."
+}

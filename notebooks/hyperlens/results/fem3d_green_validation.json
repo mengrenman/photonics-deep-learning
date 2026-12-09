@@ -1,0 +1,27 @@
+{
+  "reference_power": 6.058417773824765e-07,
+  "rows": [
+    {
+      "order": 8,
+      "angles": 32,
+      "power": 6.058498817489331e-07,
+      "relative_error": 1.3377034663308862e-05,
+      "seconds": 1.3700705340597779
+    },
+    {
+      "order": 16,
+      "angles": 64,
+      "power": 6.058417776037494e-07,
+      "relative_error": 3.65232288856987e-10,
+      "seconds": 4.508190892869607
+    },
+    {
+      "order": 24,
+      "angles": 96,
+      "power": 6.058417773822435e-07,
+      "relative_error": 3.844702334276917e-13,
+      "seconds": 9.842852452071384
+    }
+  ],
+  "passed": true
+}

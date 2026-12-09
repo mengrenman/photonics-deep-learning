@@ -1,0 +1,57 @@
+{
+  "schema": "hyperlens-fem3d-finite-campaign-v1",
+  "working_directory": "/home/mengren/research/photonics-deep-learning/.claude/worktrees/evanescent-hyperlens",
+  "source_snapshot": "notebooks/hyperlens/campaigns/fem3d/source_snapshots/a8a48849b90347d9eacd0139346681ed809aa8ccb9aaebf21cca26967b80af4d/fem3d.py",
+  "source_sha256": {
+    "fem3d.py": "a8a48849b90347d9eacd0139346681ed809aa8ccb9aaebf21cca26967b80af4d",
+    "materials.py": "ec23fb87872dea8c63e6f723f675a580a3e477d091b9f59a9efb35b4b26bcce9"
+  },
+  "prerequisites": [
+    {
+      "path": "notebooks/hyperlens/results/fem3d_vacuum_acceptance.json",
+      "key_path": [
+        "all_passed"
+      ],
+      "equals": true
+    },
+    {
+      "path": "notebooks/hyperlens/results/fem3d_extruded/acceptance.json",
+      "key_path": [
+        "all_passed"
+      ],
+      "equals": true,
+      "sha256": "7ef8d8f089f5270ecabe3b2c926515485c05249db778502bf1e95ea4241033b9"
+    }
+  ],
+  "cpus": [
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87
+  ],
+  "receipts_directory": "notebooks/hyperlens/campaigns/fem3d/receipts",
+  "python": "/home/mengren/.venvs/photonics-fem3d/bin/python",
+  "memory_ceiling_gib": 80,
+  "minimum_available_gib": 120,
+  "scientific_status": "Stage1 only; both results require independent device accuracy review before any expansion.",
+  "cases": [
+    {
+      "id": "h1_circular_p6_attempt1",
+      "spec": "notebooks/hyperlens/campaigns/fem3d/device_h1_circular_p6_attempt1.json",
+      "spec_sha256": "db64169cd82dfb000b81ebacbe59000a14d464edcfc27f07d2083a7896c49048",
+      "output": "notebooks/hyperlens/results/fem3d_device_h1_circular_p6_attempt1",
+      "timeout_seconds": 10800
+    },
+    {
+      "id": "h1_circular_p7_attempt1",
+      "spec": "notebooks/hyperlens/campaigns/fem3d/device_h1_circular_p7_attempt1.json",
+      "spec_sha256": "306b95217a09b2b53a0ecb4aed186f69b36a870809a7360ae1433b16a17f9ee6",
+      "output": "notebooks/hyperlens/results/fem3d_device_h1_circular_p7_attempt1",
+      "timeout_seconds": 10800
+    }
+  ]
+}

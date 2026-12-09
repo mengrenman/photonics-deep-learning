@@ -57,9 +57,10 @@ def main():
     fig,axes=plt.subplots(1,2,figsize=(11.3,4.3))
     x=np.arange(len(controls))
     for ax,keys,title in ((axes[0],('full_surface_error','reference_power_error'),'Against independent radial Maxwell solution'),
-                          (axes[1],('primary_field_difference','primary_power_difference'),'Changes from the primary 3D calculation')):
+                          (axes[1],('primary_field_difference','primary_power_difference'),'Changes in axial averages and powers')):
         field=[max(c[keys[0]]) for c in controls];power=[max(c[keys[1]].values()) for c in controls]
-        ax.semilogy(x,np.maximum(field,1e-9),'o-',color=BLUE,label='complex field')
+        field_label='full-surface complex field' if ax is axes[0] else 'axially averaged field'
+        ax.semilogy(x,np.maximum(field,1e-9),'o-',color=BLUE,label=field_label)
         ax.semilogy(x,np.maximum(power,1e-9),'s--',color=ORANGE,label='largest power error')
         ax.axhline(1e-3,color=INK,ls='--',lw=1,label='declared target')
         ax.set_xticks(x,labels);ax.set(ylabel='Normalized error',title=title,ylim=(1e-9,3e-3))

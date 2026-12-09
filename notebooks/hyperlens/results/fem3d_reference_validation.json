@@ -1,0 +1,53 @@
+{
+  "status": "passed",
+  "differential_maxwell": [
+    {
+      "step": 0.001,
+      "faraday_residual": 4.519621245519274e-06,
+      "ampere_residual": 4.874113708528289e-06,
+      "divergence_E": 1.0142064094901545e-06,
+      "divergence_H": 1.1634248756877832e-06
+    },
+    {
+      "step": 0.0005,
+      "faraday_residual": 1.1299068068566289e-06,
+      "ampere_residual": 1.2185300074578518e-06,
+      "divergence_E": 2.5355267495134257e-07,
+      "divergence_H": 2.9085693507353013e-07
+    }
+  ],
+  "vector_mirrors": [
+    {
+      "axis": 1,
+      "E_relative_error": 6.822261596270829e-16,
+      "H_relative_error": 1.1003322423454113e-15
+    },
+    {
+      "axis": 2,
+      "E_relative_error": 3.010217221120952e-16,
+      "H_relative_error": 2.4589819115958815e-16
+    }
+  ],
+  "small_source_limit": [
+    {
+      "sigma": 0.001,
+      "E_relative_error": 1.971788020482476e-05,
+      "H_relative_error": 1.9717880207037446e-05
+    },
+    {
+      "sigma": 0.0005,
+      "E_relative_error": 4.929506496646724e-06,
+      "H_relative_error": 4.929506496590239e-06
+    },
+    {
+      "sigma": 0.00025,
+      "E_relative_error": 1.232379006089508e-06,
+      "H_relative_error": 1.2323790038431538e-06
+    }
+  ],
+  "scope": "Exact external Green reference and its vector parities; no extra finite-element solve.",
+  "source_sha256": {
+    "fem3d.py": "a8a48849b90347d9eacd0139346681ed809aa8ccb9aaebf21cca26967b80af4d",
+    "_build/fem3d_reference_controls.py": "0569defc56961a5434bd1fa6151a4cbdf1c96a47168ecf88e0a4355589194fc7"
+  }
+}

@@ -6,7 +6,7 @@ import pytest
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'notebooks/hyperlens'))
 from radiation import (far_field,solid_angle_quadrature,radiation_density,
-                       closed_surface_power)
+                       closed_surface_power,relative_vector_error)
 
 
 def magnetic_dipole(points,center,moment,k):
@@ -38,3 +38,11 @@ def test_spherical_cone_solid_angle():
     for axis in ['x','z']:
         _,weights=solid_angle_quadrature(12,24,axis=axis,half_angle=np.pi/3)
         assert weights.sum()==pytest.approx(np.pi,rel=2e-14)
+
+
+def test_vector_error_uses_physical_solid_angle_weights():
+    directions,weights=solid_angle_quadrature(12,24)
+    reference=np.cross(directions,[0,0,1.])
+    perturbed=np.cross(directions,[.07,0,1.])
+    # Orthogonal dipole moments have equal integrated radiative norms.
+    assert relative_vector_error(perturbed,reference,weights)==pytest.approx(.07,rel=2e-14)

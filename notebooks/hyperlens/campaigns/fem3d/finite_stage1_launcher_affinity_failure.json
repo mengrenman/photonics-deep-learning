@@ -1,0 +1,5 @@
+{
+  "status": "preflight_stopped_before_child",
+  "reason": "The wrapper was pinned toCPU96 while the manifest requiresCPU80-87; its affinity guard correctly refused the mismatch.",
+  "action": "Relaunch the wrapper on the sameCPU80-87 allocation as its owned children. No solver or output attempt was started."
+}

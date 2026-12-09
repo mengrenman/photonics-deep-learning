@@ -1,0 +1,40 @@
+{
+  "schema": "hyperlens-fem3d-refinement-v1",
+  "coarse": "results/fem3d_vacuum_p6_curve5",
+  "fine": "results/fem3d_vacuum_p7_curve5",
+  "target": 0.001,
+  "field_differences": {
+    "circle_E": 0.0007744955295493947,
+    "circle_H": 0.00029811647258544193,
+    "sphere_E": 0.002061258685148933,
+    "sphere_H": 0.000918956814481192
+  },
+  "probe_norm": "unweighted sampled vector Euclidean norm",
+  "power_differences": {
+    "source_work": 2.7157271442143337e-05,
+    "radiation": 0.00010749289270254343,
+    "volume_absorption": 0.0
+  },
+  "interpretation": "observed refinement differences, not exact error bounds",
+  "radiation_differences": {
+    "complex_amplitude": 0.0004544616765383882,
+    "radiated_power": 3.299513526677949e-05,
+    "collected_power": 9.124114633192568e-05,
+    "collection_efficiency": 6.408213459378031e-05
+  },
+  "omitted_observables": [],
+  "refinement_passed": false,
+  "complete_device_acceptance": false,
+  "source_sha256": {
+    "results/fem3d_vacuum_p6_curve5.json": "a51931fbab2a3d4f0703ecf15781794bf019795b20fe91dba235c14e8acfa26f",
+    "results/fem3d_vacuum_p6_curve5.npz": "231371614682c38ab6bf1f99cb105fe94e78e1fbf8b7c7da776427d112c64402",
+    "results/fem3d_vacuum_p7_curve5.json": "9cc771d2d3d86cad7f69ca05b79e622cca41918b55480c61730f87a2bd44ad05",
+    "results/fem3d_vacuum_p7_curve5.npz": "cca1ed07e5e9de046d50ce16b5f9a76f17a00f47791c73730f450b41969c5587",
+    "_build/compare_fem3d.py": "1d8bc2368fd07a8f6153b01d3964f05e59f0dd76c3fb425af5ac9e6476cc578e",
+    "results/fem3d_vacuum_p6_curve5_radiation.json": "2e9263f08de6a2eacbbdd577f35fd28ceaa8c784f426016a6e8de42bff64d05f",
+    "results/fem3d_vacuum_p6_curve5_radiation.npz": "f944a28853f86b23a8d518553f34a6fdbbb038549b0eea00fc462dd3ffb6343d",
+    "results/fem3d_vacuum_p7_curve5_radiation.json": "3f77a30fe42811664e03be9f84c5a8aa331b3068ce859aeaa77cd73a6d56395d",
+    "results/fem3d_vacuum_p7_curve5_radiation.npz": "23893a771d9f987c0e96a9026522e2bfd9f894d03b16bda7481d9dabdf799bbe",
+    "radiation.py": "187789a5a5c674b0da16cbcc87b1f283e8baba13f65d0c62bc0af92380a5a4de"
+  }
+}

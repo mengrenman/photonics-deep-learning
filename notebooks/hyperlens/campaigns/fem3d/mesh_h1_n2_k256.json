@@ -1,0 +1,16 @@
+{
+  "empty": false,
+  "height": 1.0,
+  "delta": 0.02,
+  "N": 2,
+  "corrugation_knots": 256,
+  "mesh_only": true,
+  "order": 7,
+  "curve_order": 5,
+  "threads": 2,
+  "memory_limit_gib": 8,
+  "max_dofs": 750000,
+  "maxh": 0.65,
+  "layer_h": 0.3,
+  "source_h": 0.045
+}

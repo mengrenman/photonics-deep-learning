@@ -53,6 +53,13 @@ def radiation_density(amplitude):
     return .5*np.sum(abs(np.asarray(amplitude))**2,axis=-1)
 
 
+def relative_vector_error(actual,reference,weights):
+    """Solid-angle-weighted vector L2 difference with one global denominator."""
+    numerator=np.sum(weights*np.sum(abs(actual-reference)**2,axis=-1))
+    denominator=np.sum(weights*np.sum(abs(reference)**2,axis=-1))
+    return float(np.sqrt(numerator/denominator))
+
+
 def closed_surface_power(normals,weights,electric,magnetic):
     density=.5*np.real(np.cross(electric,np.conj(magnetic)))
     return float(np.sum(np.asarray(weights)*np.sum(density*normals,axis=1)))

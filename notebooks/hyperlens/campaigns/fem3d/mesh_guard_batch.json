@@ -1,0 +1,32 @@
+{
+  "driver": "/home/mengren/research/photonics-deep-learning/.claude/worktrees/evanescent-hyperlens/notebooks/hyperlens/campaigns/fem3d/source_snapshots/a8a48849b90347d9eacd0139346681ed809aa8ccb9aaebf21cca26967b80af4d/fem3d.py",
+  "jobs": [
+    {
+      "spec": "/home/mengren/research/photonics-deep-learning/.claude/worktrees/evanescent-hyperlens/notebooks/hyperlens/campaigns/fem3d/mesh_h1_circular_k128.json",
+      "output": "/home/mengren/research/photonics-deep-learning/.claude/worktrees/evanescent-hyperlens/notebooks/hyperlens/results/fem3d_mesh_h1_circular_k128"
+    },
+    {
+      "spec": "/home/mengren/research/photonics-deep-learning/.claude/worktrees/evanescent-hyperlens/notebooks/hyperlens/campaigns/fem3d/mesh_h2_circular_k128.json",
+      "output": "/home/mengren/research/photonics-deep-learning/.claude/worktrees/evanescent-hyperlens/notebooks/hyperlens/results/fem3d_mesh_h2_circular_k128"
+    },
+    {
+      "spec": "/home/mengren/research/photonics-deep-learning/.claude/worktrees/evanescent-hyperlens/notebooks/hyperlens/campaigns/fem3d/mesh_h2_n2_k128.json",
+      "output": "/home/mengren/research/photonics-deep-learning/.claude/worktrees/evanescent-hyperlens/notebooks/hyperlens/results/fem3d_mesh_h2_n2_k128"
+    },
+    {
+      "spec": "/home/mengren/research/photonics-deep-learning/.claude/worktrees/evanescent-hyperlens/notebooks/hyperlens/campaigns/fem3d/mesh_h3_circular_k128.json",
+      "output": "/home/mengren/research/photonics-deep-learning/.claude/worktrees/evanescent-hyperlens/notebooks/hyperlens/results/fem3d_mesh_h3_circular_k128"
+    },
+    {
+      "spec": "/home/mengren/research/photonics-deep-learning/.claude/worktrees/evanescent-hyperlens/notebooks/hyperlens/campaigns/fem3d/mesh_h3_n2_k128.json",
+      "output": "/home/mengren/research/photonics-deep-learning/.claude/worktrees/evanescent-hyperlens/notebooks/hyperlens/results/fem3d_mesh_h3_n2_k128"
+    },
+    {
+      "spec": "/home/mengren/research/photonics-deep-learning/.claude/worktrees/evanescent-hyperlens/notebooks/hyperlens/campaigns/fem3d/mesh_h1_n2_k256.json",
+      "output": "/home/mengren/research/photonics-deep-learning/.claude/worktrees/evanescent-hyperlens/notebooks/hyperlens/results/fem3d_mesh_h1_n2_k256"
+    }
+  ],
+  "cpus": "96-97",
+  "threads": 2,
+  "memory_limit_gib": 8
+}

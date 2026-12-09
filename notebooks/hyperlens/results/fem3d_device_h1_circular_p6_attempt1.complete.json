@@ -1,0 +1,14 @@
+{
+  "case": "h1_circular_p6_attempt1",
+  "status": "completed_pending_accuracy_review",
+  "source_sha256": {
+    "fem3d.py": "a8a48849b90347d9eacd0139346681ed809aa8ccb9aaebf21cca26967b80af4d",
+    "materials.py": "ec23fb87872dea8c63e6f723f675a580a3e477d091b9f59a9efb35b4b26bcce9"
+  },
+  "spec_sha256": "db64169cd82dfb000b81ebacbe59000a14d464edcfc27f07d2083a7896c49048",
+  "output_sha256": {
+    ".json": "91af91409f3b2ba87b622655ce9f4581d1f5a034a8dd6d3dbc046309b59a00ef",
+    ".npz": "4a1c71360738c4ade7bf1d803f864715ff30b1ff6caa1ec8bbdfc0c3965ab481"
+  },
+  "finished_utc": "2026-12-09T18:04:32.858942+00:00"
+}

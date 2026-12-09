@@ -105,6 +105,46 @@ curl(eps^-1 curl H) - k0^2 H = i*k0*M, with E=i*curl(H)/(k0*eps). It must pass
 independent vacuum, material-interface, outgoing-boundary, and power checks before
 device conclusions. This is an existing engine, not a new general-purpose 3D solver.
 
+The periodic full-vector FEM control is complete. Its final receipt is
+`results/fem3d_extruded/acceptance.json`. All six accepted physical controls pass:
+primary, PML, refined period height, independent mesh, integration, and curved
+geometry. The primary full-surface vector-component error is at most 6.384e-4;
+the refined longer-period result is at most 1.791e-4. The direct matched C++ 2D
+comparison differs by at most 4.017e-4. Two narrowly failing fifth-order height
+cases and the unsuccessful mapped-PML implementation remain in the evidence.
+The production driver and dependencies are preserved in an immutable snapshot.
+Zero Bloch phase alone does not force a discrete tetrahedral solution to be
+independent of z, so full-surface and forbidden-component checks were required.
+
+The three-dimensional radiation helper has independent dipole and source-Fourier
+checks. Its complex error norm now uses physical solid-angle weights. Collection
+means polarization-summed power within a 60-degree cone about +x, with its own
+quadrature refinement; it is not NB06's image operator. A fourth independent
+radiation test verifies the weighted norm. Finite-radius probes retain their
+explicitly declared sampled-vector norm.
+
+A bounded p4 solver benchmark found no demonstrated speedup from four-thread
+OpenBLAS or the already installed Pardiso runtime. Pardiso used less memory, and
+all tested backends reproduced the reference fields within 6.2e-15. The earlier
+baseline was measured under a different workstation workload, so no universal
+scaling claim is made. Details: `results/fem3d_performance/README.md`.
+
+The localized-source vacuum gate now passes at p7. Its worst sampled vector-field
+error is 9.164e-4, source-work error 8.582e-5, and radiation error 9.430e-5 against
+the independent bounded-source Green/Fourier reference. The solid-angle-weighted
+complex far-field error is 1.340e-4; the doubled-sampling and displaced-surface
+radiation controls also pass. These are vacuum checks, not material-device
+acceptance. Details and the distinct norm definitions are indexed in
+`results/fem3d_controls.md`.
+
+The first finite material-device pair is underway under an immutable manifest.
+Its completed p6 case has a small energy residual but fails some independent
+surface/radiation checks. Expansion to other heights remains gated by the
+device's own convergence. Subsequent driver revisions preserve the curved mesh
+and full complex solution for inexpensive denser sampling; a separate multi-material
+round-trip control checks that storage operation below 1e-6. Resampling improves
+the pictures and measurements, not the underlying Maxwell discretization.
+
 ## Remaining work
 
 NB07 is now complete: 71 embedded checks, seven independent tests, ten figures,

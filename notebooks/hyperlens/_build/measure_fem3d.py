@@ -9,7 +9,7 @@ import numpy as np
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
 from radiation import (far_field,solid_angle_quadrature,radiation_density,
-                       gaussian_magnetic_far_field)
+                       gaussian_magnetic_far_field,relative_vector_error)
 
 
 def measure(prefix):
@@ -33,6 +33,7 @@ def measure(prefix):
     coarse_cone_amplitude=far_field(*surface,coarse_cone,k=2*np.pi*spec['frequency'])
     coarse_collected=float(np.sum(radiation_density(coarse_cone_amplitude)*coarse_cone_weights))
     result=dict(schema='hyperlens-fem3d-radiation-v1',input_status=metadata['status'],
+                complex_field_norm='solid-angle-weighted vector L2',
                 radiated_power=power,collection_cone_half_angle=float(np.pi/3),
                 collection_axis='+x',collection_definition='polarization-summed far-field cone power; not the NB06 image operator',
                 collected_power=collected,cone_quadrature_difference=abs(collected-coarse_collected)/collected,
@@ -50,14 +51,14 @@ def measure(prefix):
         extra_power=float(np.sum(radiation_density(extra_amplitude)*weights))
         extra_collection=float(np.sum(radiation_density(extra_cone)*cone_weights))
         result['surface_controls'][name]=dict(
-            complex_field_difference=float(np.linalg.norm(extra_amplitude-amplitude)/np.linalg.norm(extra_amplitude)),
+            complex_field_difference=relative_vector_error(amplitude,extra_amplitude,weights),
             radiation_relative_difference=abs(extra_power-power)/extra_power,
             collection_relative_difference=abs(extra_collection-collected)/extra_collection,
             radiation=extra_power,collected_power=extra_collection)
         arrays[name+'_amplitude']=extra_amplitude
     if spec['empty']:
         exact=gaussian_magnetic_far_field(directions,spec)
-        result['vacuum_complex_far_field_error']=float(np.linalg.norm(amplitude-exact)/np.linalg.norm(exact))
+        result['vacuum_complex_far_field_error']=relative_vector_error(amplitude,exact,weights)
         result['vacuum_far_power_error']=abs(power/metadata['vacuum_exact_power']-1)
         arrays['exact_amplitude']=exact
     output=prefix.with_name(prefix.name+'_radiation')

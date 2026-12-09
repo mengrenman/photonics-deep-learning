@@ -1,0 +1,23 @@
+{
+  "schema": "hyperlens-fem3d-radiation-v1",
+  "input_status": "computed_not_yet_converged",
+  "complex_field_norm": "solid-angle-weighted vector L2",
+  "radiated_power": 6.047210456742621e-07,
+  "collection_cone_half_angle": 1.0471975511965976,
+  "collection_axis": "+x",
+  "collection_definition": "polarization-summed far-field cone power; not the NB06 image operator",
+  "collected_power": 1.8134859306038056e-07,
+  "cone_quadrature_difference": 3.475325844444576e-13,
+  "collection_efficiency": 0.29948738001523717,
+  "angular_quadrature_difference": 6.012400965083176e-11,
+  "surface_to_far_power_difference": 0.0001977671624275482,
+  "source_sha256": {
+    "radiation.py": "187789a5a5c674b0da16cbcc87b1f283e8baba13f65d0c62bc0af92380a5a4de",
+    "_build/measure_fem3d.py": "71cc766158dff5eeddd0c71b7ec5adeb055e3bed4a5bf4b38e013dd2e843f974",
+    "results/fem3d_vacuum_p5_curve3.json": "16ac1d472e6241c1d42692ece60fc803d2dc3bc03b74edd4a5bdd6b7f0c17724",
+    "results/fem3d_vacuum_p5_curve3.npz": "5bde1fd848b6a1166f27410811a56898b421e1e036aaa0321402df4f77b8a3e9"
+  },
+  "surface_controls": {},
+  "vacuum_complex_far_field_error": 0.0034239421113037545,
+  "vacuum_far_power_error": 0.0018498752480499148
+}

@@ -1,0 +1,40 @@
+{
+  "schema": "hyperlens-fem3d-refinement-v1",
+  "coarse": "results/fem3d_vacuum_p5_curve3",
+  "fine": "results/fem3d_vacuum_p6_curve5",
+  "target": 0.001,
+  "field_differences": {
+    "circle_E": 0.005884650637646735,
+    "circle_H": 0.0013980359207979981,
+    "sphere_E": 0.009360109534493594,
+    "sphere_H": 0.004367616375279036
+  },
+  "probe_norm": "unweighted sampled vector Euclidean norm",
+  "power_differences": {
+    "source_work": 0.0004559810384078591,
+    "radiation": 0.001845865033015013,
+    "volume_absorption": 0.0
+  },
+  "interpretation": "observed refinement differences, not exact error bounds",
+  "radiation_differences": {
+    "complex_amplitude": 0.00324370780877765,
+    "radiated_power": 0.0017715511086748685,
+    "collected_power": 0.000826416890665458,
+    "collection_efficiency": 0.0003706048410379121
+  },
+  "omitted_observables": [],
+  "refinement_passed": false,
+  "complete_device_acceptance": false,
+  "source_sha256": {
+    "results/fem3d_vacuum_p5_curve3.json": "16ac1d472e6241c1d42692ece60fc803d2dc3bc03b74edd4a5bdd6b7f0c17724",
+    "results/fem3d_vacuum_p5_curve3.npz": "5bde1fd848b6a1166f27410811a56898b421e1e036aaa0321402df4f77b8a3e9",
+    "results/fem3d_vacuum_p6_curve5.json": "a51931fbab2a3d4f0703ecf15781794bf019795b20fe91dba235c14e8acfa26f",
+    "results/fem3d_vacuum_p6_curve5.npz": "231371614682c38ab6bf1f99cb105fe94e78e1fbf8b7c7da776427d112c64402",
+    "_build/compare_fem3d.py": "1d8bc2368fd07a8f6153b01d3964f05e59f0dd76c3fb425af5ac9e6476cc578e",
+    "results/fem3d_vacuum_p5_curve3_radiation.json": "e100829c6f4e74873ed66b68f549ad06a73c0a65b7041ce3b7d689b316bcaca9",
+    "results/fem3d_vacuum_p5_curve3_radiation.npz": "28921f89fbb42cc64a36ceaf551c6dd0dde6809d6a78e4f7637d04c5c4308f0d",
+    "results/fem3d_vacuum_p6_curve5_radiation.json": "2e9263f08de6a2eacbbdd577f35fd28ceaa8c784f426016a6e8de42bff64d05f",
+    "results/fem3d_vacuum_p6_curve5_radiation.npz": "f944a28853f86b23a8d518553f34a6fdbbb038549b0eea00fc462dd3ffb6343d",
+    "radiation.py": "187789a5a5c674b0da16cbcc87b1f283e8baba13f65d0c62bc0af92380a5a4de"
+  }
+}
