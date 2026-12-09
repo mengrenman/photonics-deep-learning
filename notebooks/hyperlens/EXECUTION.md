@@ -22,6 +22,10 @@ calculations, numerical failures, and implementation still in progress.
   to the declared collection model.
 - `results/nb01_06_validation.xml` records 116 passing independent tests. Main
   testbed samplers and Bayesian inference modules were not changed.
+- The subsequent `results/nb01_08_validation.xml` records 145 passing focused
+  tests, including periodic source fitting, the C++ FEM, finite-source Green
+  reconstruction, and an independently checked three-dimensional radiation
+  transform. The finite-height FEM accuracy controls are separate saved campaigns.
 
 ## Corrections made during review
 
@@ -67,6 +71,10 @@ The causal FDTD material gate is complete. `results/fdtd_material_control.json`
 records published-library agreement, two slab thicknesses, two materials, a mesh
 ladder, and separate duration/PML/Courant controls. The worst final complex slab
 discrepancy is 2.334e-4 and the largest volume-loss budget residual is 4.941e-7.
+The complete small campaign was reproduced from the final saved driver into
+`results/fdtd_material_control_reproduced.json`; all nine gates pass, source hashes
+match, and the three reported worst-error metrics are identical to the original.
+The original receipt remains available.
 
 Two FDTD pilot errors were corrected before device interpretation:
 
