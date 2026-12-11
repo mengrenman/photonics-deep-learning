@@ -1,0 +1,177 @@
+{
+  "description": "Index metadata read from the listed worktree READMEs and notebook titles on 2026-12-09. These entries preserve navigation without copying research code or outputs. Update this catalog when the corresponding worktree metadata changes; main-checkout notebooks take precedence.",
+  "topics": {
+    "bayesian_inverse_scattering": {
+      "worktree": ".claude/worktrees/four-topics",
+      "notebooks": [
+        {
+          "number": "01",
+          "stem": "01_forward_model_and_validation",
+          "title": "Forward model and validation: can the machinery be trusted?",
+          "question": "Can the machinery be trusted? Are the pixel kernel, forward model, adjoint gradient, samplers, grid and noise level checked against something independent before any posterior is read?"
+        },
+        {
+          "number": "02",
+          "stem": "02_posterior_and_the_edge_ring",
+          "title": "What a posterior looks like here, and where it disagrees with the truth",
+          "question": "What does a posterior look like on the moderate object (eps_r 2, 2 x 2 wavelength domain, 30 dB, prior on log eps_r), and where does it disagree with the truth?"
+        },
+        {
+          "number": "03",
+          "stem": "03_the_resolution_limit",
+          "title": "The resolution limit: a choice of prior, or a limit of the data?",
+          "question": "Is the posterior-mean edge error a choice of prior or a limit of the data, and how close can two equal disks be before the data show a gap?"
+        },
+        {
+          "number": "04",
+          "stem": "04_shape_priors_and_detectability",
+          "title": "Shape priors and detectability: when a shape model replaces pixels",
+          "question": "When a shape model (two equal disks) replaces pixels, is the gap estimate calibrated when the model is right, and how does a wrong model show itself?"
+        },
+        {
+          "number": "05",
+          "stem": "05_span_test_of_the_book_network",
+          "title": "Span test of the book's network: can its reported error be reached?",
+          "question": "Can the book's network-based reconstruction reach its reported error of 3.26 to 3.31% (Table 15.3)?"
+        }
+      ]
+    },
+    "homogenization": {
+      "worktree": ".claude/worktrees/homogenization-exploration-9feabb",
+      "notebooks": [
+        {
+          "number": "01",
+          "stem": "01_cell_problem_duality",
+          "title": "The cell problem as a pair of convex programs: certified brackets, Keller-Dykhne on the grid, and corner-limited convergence",
+          "question": "What do conforming discretizations of the two minimum principles certify, which duality identities hold exactly on the grid, and what limits the convergence?"
+        },
+        {
+          "number": "02",
+          "stem": "02_spectral_measure",
+          "title": "The effective permittivity as a Stieltjes function: spectral measures, corners, plasmons, and what a spectrum determines",
+          "question": "What does the spectral measure of the effective permittivity look like for smooth inclusions, corners and plasmonic constituents, and how many numbers does a spectrum determine?"
+        },
+        {
+          "number": "03",
+          "stem": "03_g_closure_and_optimal_cells",
+          "title": "Which tensors two phases can make: the G-closure, certified optimization, and whether one periodic inclusion reaches the bounds",
+          "question": "Which effective tensors can two phases make, and how close does a single periodic inclusion come to the bounds?"
+        },
+        {
+          "number": "04",
+          "stem": "04_two_scale_and_boundary_layers",
+          "title": "Two scales on a finite domain: rates, the cut of the cell, boundary-layer tails, and the div-curl lemma",
+          "question": "On a finite domain, how fast does the two-scale expansion converge, and where is it wrong?"
+        },
+        {
+          "number": "05",
+          "stem": "05_band_edges_and_symmetry",
+          "title": "Band edges: high-frequency homogenization, little groups, Dirac cones and the envelope's boundary condition",
+          "question": "At a band edge, what fixes the form of the effective (envelope) equation, and what is its boundary condition?"
+        },
+        {
+          "number": "06",
+          "stem": "06_what_scattering_sees",
+          "title": "What TM scattering sees of a microstructure: the average, an exact second-order term, the termination, and the detectability law",
+          "question": "What does a TM scattering experiment see of a sub-wavelength microstructure, and when does the microstructure bias an estimate rather than flag the model?"
+        }
+      ]
+    },
+    "spatial_dispersion": {
+      "worktree": ".claude/worktrees/spatial-dispersion-optical-magnetism-2d4637",
+      "notebooks": [
+        {
+          "number": "05",
+          "stem": "05_layered_media",
+          "title": "Layered media: spatial dispersion in closed form",
+          "question": "What are eps(omega, k) and its permeability for a periodic stack, where all of it is exact? What happens near epsilon-near-zero?"
+        },
+        {
+          "number": "06",
+          "stem": "06_metal_rods_and_the_landau_lifshitz_limit",
+          "title": "Metal rods: diamagnetism from currents, and the Landau-Lifshitz limit",
+          "question": "How large is the magnetism of metal rods, how does it scale with size, and is it a permeability in the Landau-Lifshitz sense?"
+        },
+        {
+          "number": "07",
+          "stem": "07_wire_medium",
+          "title": "The wire medium: strong spatial dispersion with no magnetism",
+          "question": "What does spatial dispersion look like when it is strong and not magnetic (k along the wires)?"
+        },
+        {
+          "number": "08",
+          "stem": "08_rings_of_plasmonic_rods",
+          "title": "Rings of plasmonic rods: a magnetic metamolecule",
+          "question": "Does a ring of plasmonic rods give an optical permeability, and how strong is it with loss and size?"
+        },
+        {
+          "number": "09",
+          "stem": "09_dimers_quadrupoles_and_bianisotropy",
+          "title": "Dimers of plasmonic rods: quadrupoles, and bianisotropy as first-order spatial dispersion",
+          "question": "Is the magnetism of a dimer separable from its quadrupole? What first-order (bianisotropic) term does an unequal dimer have?"
+        }
+      ]
+    }
+  },
+  "studies": [
+    {
+      "title": "Acquisition symmetry",
+      "summary": "D4 representations, Jacobian blocks, spectra, and selection rules.",
+      "sources": [
+        {
+          "label": "Report",
+          "path": "results/SYMMETRY_REPORT.md",
+          "worktree": ".claude/worktrees/d4-symmetry"
+        }
+      ]
+    },
+    {
+      "title": "Linear response of posterior estimates",
+      "summary": "Separating resolution bias, noise response, and the posterior mean–mode difference.",
+      "sources": [
+        {
+          "label": "Report",
+          "path": "results/LINRESP_REPORT.md",
+          "worktree": ".claude/worktrees/linear-response"
+        }
+      ]
+    },
+    {
+      "title": "Incomplete receiver apertures",
+      "summary": "Slepian concentration, observable degrees of freedom, and complementary views.",
+      "sources": [
+        {
+          "label": "Report",
+          "path": "results/RECEIVER_ARC_REPORT.md",
+          "worktree": ".claude/worktrees/receiver-arc"
+        }
+      ]
+    },
+    {
+      "title": "Experimental Fresnel data",
+      "summary": "Phase conventions, calibration, reciprocity, and measurement noise; this entry covers calibration, not a validated posterior reconstruction.",
+      "sources": [
+        {
+          "label": "Calibration record",
+          "path": "results/fresnel/calibration.json",
+          "worktree": ".claude/worktrees/fresnel-data"
+        }
+      ]
+    },
+    {
+      "title": "Solver performance",
+      "summary": "GMRES restart costs, memory traffic, CPU/GPU placement, and adjoint acceleration.",
+      "sources": [
+        {
+          "label": "GMRES study",
+          "path": "results/GMRES_RESTART_REPORT.md",
+          "local_only": true
+        },
+        {
+          "label": "Workstation study",
+          "path": "docs/WORKSTATION.md"
+        }
+      ]
+    }
+  ]
+}

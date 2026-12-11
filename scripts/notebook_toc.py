@@ -9,8 +9,10 @@ Each topic folder notebooks/<topic>/ has a README whose first table lists its no
 This script reads those tables and writes, between the marker comments below, a themed table of contents:
 a book-style one in the top-level README.md (themes as parts, topics as numbered chapters, each notebook
 on its own line under the title of its first heading) and a full one (with each notebook's question) in
-notebooks/README.md. Topics are grouped by the themes in THEMES; a topic folder that does not
-exist in this checkout is skipped, and a topic folder missing from TOPICS is an error.
+notebooks/README.md. Topics are grouped by THEMES. The tracked notebook_toc_worktrees.json catalog
+adds explicitly listed notebooks and reports that exist only in local worktrees or as uncommitted
+files. Main-checkout notebooks take precedence. Catalog metadata is checked against worktree files
+when available, but the generated index remains the same when those optional worktrees are absent.
 
     python scripts/notebook_toc.py           # rewrite both tables of contents
     python scripts/notebook_toc.py --check   # exit 1 if either is out of date or a table is inconsistent
@@ -20,6 +22,7 @@ The check also fails if a listed notebook does not exist or a notebook in a topi
 
 import argparse
 import json
+import os
 import pathlib
 import re
 import sys
@@ -37,8 +40,8 @@ THEMES = [
     ("Numerical methods for layered and periodic structures", ["omega_d", "fourier_modal"]),
 ]
 
-# Folder -> (title, one-paragraph summary). Topics on branches that have not landed yet are listed here too,
-# so that the table of contents picks them up as soon as their folder exists.
+# Folder -> (title, one-paragraph summary). Worktree-only notebooks are indexed explicitly by the
+# metadata catalog; their main-checkout copies take precedence after a merge.
 TOPICS = {
     "geometric_phase": (
         "Geometric phase in polarization optics",
@@ -61,7 +64,8 @@ TOPICS = {
     "spatial_dispersion": (
         "Spatial dispersion and optical magnetism",
         "The Landau-Lifshitz single-tensor description, the nonlocal permittivity of a lattice of high-index "
-        "rods, how much of it is a permeability, and what a slab retrieval returns instead.",
+        "rods, how much of it is a permeability, and what a slab retrieval returns instead; extensions "
+        "to layered media, metal rods, wire media, plasmonic rings, and bianisotropic dimers.",
     ),
     "homogenization": (
         "Homogenization",
@@ -89,9 +93,10 @@ class TocError(Exception):
     pass
 
 
-def read_table(folder):
+def read_table(folder, base=None):
     """The notebooks of a topic folder as (number, stem, question), from the first table of its README."""
-    readme = NOTEBOOKS / folder / "README.md"
+    directory = (NOTEBOOKS if base is None else base) / folder
+    readme = directory / "README.md"
     lines = readme.read_text(encoding="utf-8").splitlines()
     cells = lambda line: [c.strip() for c in line.strip().strip("|").split("|")]
     try:
@@ -113,20 +118,109 @@ def read_table(folder):
         raise TocError(f"{readme.relative_to(ROOT)}: the notebook table is empty")
     listed = {stem for _, stem, _ in rows}
     for _, stem, _ in rows:
-        if not (NOTEBOOKS / folder / f"{stem}.ipynb").is_file():
+        if not (directory / f"{stem}.ipynb").is_file():
             raise TocError(f"{readme.relative_to(ROOT)}: lists {stem}, but {folder}/{stem}.ipynb does not exist")
-    for nb in sorted((NOTEBOOKS / folder).glob("*.ipynb")):
+    for nb in sorted(directory.glob("*.ipynb")):
         if nb.stem not in listed:
             raise TocError(f"{readme.relative_to(ROOT)}: {folder}/{nb.name} is not listed in the notebook table")
     return rows
 
 
-def topics_present():
-    """(theme, [folder, ...]) for the themes that have at least one topic folder in this checkout."""
+def load_catalog():
+    """Read the explicit metadata inventory, independent of optional worktree availability."""
+    return json.loads((ROOT / "scripts/notebook_toc_worktrees.json").read_text(encoding="utf-8"))
+
+
+def relative_path(value):
+    path = pathlib.Path(value)
+    if path.is_absolute() or ".." in path.parts:
+        raise TocError(f"catalog path must stay within its declared root: {value}")
+    return path
+
+
+def worktree_path(value):
+    path = relative_path(value)
+    if len(path.parts) != 3 or path.parts[:2] != (".claude", "worktrees"):
+        raise TocError(f"expected .claude/worktrees/<name>, got {value}")
+    return ROOT / path
+
+
+def source_path(source):
+    base = worktree_path(source["worktree"]) if "worktree" in source else ROOT
+    return base / relative_path(source["path"])
+
+
+def allowed_missing_links():
+    """Exact optional links only; a present worktree must contain its declared files."""
+    catalog = load_catalog()
+    allowed = set()
+    for folder, source in catalog["topics"].items():
+        worktree = worktree_path(source["worktree"])
+        if not worktree.exists():
+            directory = worktree / "notebooks" / folder
+            allowed.add(directory / "README.md")
+            allowed.update(directory / f"{row['stem']}.ipynb" for row in source["notebooks"])
+    for study in catalog["studies"]:
+        for source in study["sources"]:
+            path = source_path(source)
+            if "worktree" in source:
+                if not worktree_path(source["worktree"]).exists():
+                    allowed.add(path)
+            elif source.get("local_only") and not path.exists():
+                allowed.add(path)
+    return allowed
+
+
+def collect_topics():
+    """Merge main-checkout tables with explicitly cataloged, still-unmerged notebooks."""
     folders = {p.parent.name for p in NOTEBOOKS.glob("*/README.md")}
-    unknown = folders - set(TOPICS)
+    catalog = load_catalog()
+    unknown = (folders | set(catalog["topics"])) - set(TOPICS)
     if unknown:
         raise TocError(f"topic folders not in TOPICS of scripts/notebook_toc.py: {', '.join(sorted(unknown))}")
+    topics = {}
+    for folder in sorted(folders):
+        topics[folder] = dict(readme=NOTEBOOKS / folder / "README.md", local_only=False,
+                              worktree_guides=[], rows=[])
+        for number, stem, question in read_table(folder):
+            topics[folder]["rows"].append(dict(number=number, stem=stem, question=question,
+                title=notebook_title(folder, stem), path=NOTEBOOKS / folder / f"{stem}.ipynb",
+                local_only=False))
+    for folder, source in catalog["topics"].items():
+        worktree = worktree_path(source["worktree"])
+        directory = worktree / "notebooks" / folder
+        topic = topics.setdefault(folder, dict(readme=directory / "README.md", local_only=True,
+                                               worktree_guides=[], rows=[]))
+        existing = {row["stem"] for row in topic["rows"]}
+        pending = [row for row in source["notebooks"] if row["stem"] not in existing]
+        if not pending:
+            continue
+        if worktree.exists():
+            if not (directory / "README.md").is_file():
+                raise TocError(f"present worktree is missing {directory.relative_to(ROOT)}/README.md")
+            actual = {stem: (number, question) for number, stem, question in
+                      read_table(folder, base=worktree / "notebooks")}
+            for row in pending:
+                if (actual.get(row["stem"]) != (row["number"], row["question"]) or
+                        notebook_title(folder, row["stem"], base=worktree / "notebooks") != row["title"]):
+                    raise TocError(f"catalog metadata differs from {directory.relative_to(ROOT)}/{row['stem']}; "
+                                   "update scripts/notebook_toc_worktrees.json from that worktree")
+        if not topic["local_only"]:
+            topic["worktree_guides"].append(directory / "README.md")
+        for row in pending:
+            topic["rows"].append(dict(row, path=directory / f"{row['stem']}.ipynb", local_only=True))
+    for folder, topic in topics.items():
+        numbers = [int(row["number"]) for row in topic["rows"]]
+        stems = [row["stem"] for row in topic["rows"]]
+        if len(set(numbers)) != len(numbers) or len(set(stems)) != len(stems):
+            raise TocError(f"{folder}: duplicate notebook number or stem across main and catalog")
+        topic["rows"].sort(key=lambda row: int(row["number"]))
+    return topics
+
+
+def topics_present(topics=None):
+    """(theme, [folder, ...]) for main and cataloged topics."""
+    folders = collect_topics() if topics is None else topics
     themed = [t for _, ts in THEMES for t in ts]
     missing = set(TOPICS) - set(themed)
     if missing:
@@ -134,17 +228,43 @@ def topics_present():
     return [(theme, [t for t in ts if t in folders]) for theme, ts in THEMES if any(t in folders for t in ts)]
 
 
-def toc_full():
+def link(label, path, base, local_only=False):
+    target = pathlib.Path(os.path.relpath(path, base)).as_posix()
+    return f"[{label}]({target})" + (" †" if local_only else "")
+
+
+def toc_studies(base):
+    """Report-based studies, with source availability declared separately from notebook topics."""
+    out = []
+    allowed = allowed_missing_links()
+    for study in load_catalog()["studies"]:
+        sources = []
+        for source in study["sources"]:
+            path = source_path(source)
+            if not path.is_file() and path not in allowed:
+                raise TocError(f"missing study source: {path.relative_to(ROOT)}")
+            sources.append(link(source["label"], path, base,
+                                local_only="worktree" in source or source.get("local_only", False)))
+        out.append(f"- **{study['title']}:** {study['summary']} " + " · ".join(sources))
+    return out
+
+
+def toc_full(topics=None):
     """The table of contents for notebooks/README.md: themes, topics with summaries, notebooks with questions."""
     out = []
-    for theme, folders in topics_present():
+    topics = collect_topics() if topics is None else topics
+    for theme, folders in topics_present(topics):
         out += [f"### {theme}", ""]
         for folder in folders:
             title, summary = TOPICS[folder]
-            out += [f"#### [{title}]({folder}/README.md)", "", summary, ""]
-            for num, stem, question in read_table(folder):
-                out.append(f"- [`{stem}`]({folder}/{stem}.ipynb): {question}")
+            topic = topics[folder]
+            out += [f"#### {link(title, topic['readme'], NOTEBOOKS, topic['local_only'])}", "", summary, ""]
+            for guide in topic["worktree_guides"]:
+                out += ["Additional notebooks: " + link("worktree guide", guide, NOTEBOOKS, True) + ".", ""]
+            for row in topic["rows"]:
+                out.append(f"- {link('`' + row['stem'] + '`', row['path'], NOTEBOOKS, row['local_only'])}: {row['question']}")
             out.append("")
+    out += ["### Further inverse-scattering and computational studies", "", *toc_studies(NOTEBOOKS), ""]
     return "\n".join(out).rstrip("\n")
 
 
@@ -152,9 +272,9 @@ def toc_full():
 TITLE_MATH = {r"$\Omega d$": "Ωd"}
 
 
-def notebook_title(folder, stem):
+def notebook_title(folder, stem, base=None):
     """The notebook's title: the first '# ' heading of its first markdown cell, without LaTeX."""
-    path = NOTEBOOKS / folder / f"{stem}.ipynb"
+    path = (NOTEBOOKS if base is None else base) / folder / f"{stem}.ipynb"
     cells = json.loads(path.read_text(encoding="utf-8"))["cells"]
     source = next(("".join(c["source"]) for c in cells if c["cell_type"] == "markdown"), "")
     heading = next((l[2:].strip() for l in source.splitlines() if l.startswith("# ")), None)
@@ -178,22 +298,31 @@ def roman(n):
     return out
 
 
-def toc_compact():
+def toc_compact(topics=None):
     """The table of contents for README.md, laid out like a book's: the themes as parts, the topics as
     chapters numbered through the whole list, and each notebook on its own line as a numbered section with
     its title. Lines of a chapter are joined by hard line breaks and indented with em spaces, so GitHub
     shows them without bullets."""
     out, chapter = [], 0
-    for part, (theme, folders) in enumerate(topics_present(), start=1):
+    topics = collect_topics() if topics is None else topics
+    count = sum(len(topic["rows"]) for topic in topics.values())
+    out += [f"**{count} notebooks across {len(topics)} topics**, followed by studies documented in reports.", ""]
+    themes = topics_present(topics)
+    for part, (theme, folders) in enumerate(themes, start=1):
         out += [f"### Part {roman(part)}. {theme}", ""]
         for folder in folders:
             chapter += 1
             title, _ = TOPICS[folder]
-            lines = [f"**{chapter}&ensp;[{title}](notebooks/{folder}/README.md)**"]
-            for num, stem, _ in read_table(folder):
-                lines.append(f"&emsp;{chapter}.{int(num)}&ensp;"
-                             f"[{notebook_title(folder, stem)}](notebooks/{folder}/{stem}.ipynb)")
+            topic = topics[folder]
+            lines = [f"**{chapter}&ensp;{link(title, topic['readme'], ROOT, topic['local_only'])}**"]
+            for row in topic["rows"]:
+                lines.append(f"&emsp;{chapter}.{int(row['number'])}&ensp;"
+                             + link(row["title"], row["path"], ROOT, row["local_only"]))
             out += ["\\\n".join(lines), ""]
+            for guide in topic["worktree_guides"]:
+                out += ["Additional notebooks: " + link("worktree guide", guide, ROOT, True) + ".", ""]
+    out += [f"### Part {roman(len(themes) + 1)}. Further inverse-scattering and computational studies",
+            "", *toc_studies(ROOT), ""]
     return "\n".join(out).rstrip("\n")
 
 
@@ -212,7 +341,8 @@ def main(argv=None):
     parser.add_argument("--check", action="store_true", help="exit 1 if a table of contents is out of date")
     args = parser.parse_args(argv)
     try:
-        targets = [(ROOT / "README.md", toc_compact()), (NOTEBOOKS / "README.md", toc_full())]
+        topics = collect_topics()
+        targets = [(ROOT / "README.md", toc_compact(topics)), (NOTEBOOKS / "README.md", toc_full(topics))]
         stale = []
         for path, body in targets:
             text = path.read_text(encoding="utf-8")
