@@ -47,28 +47,26 @@ Rays and invisible lenses, transformation optics, full-wave cloaks and gauge fre
 
 The Landau-Lifshitz single-tensor description, the nonlocal permittivity of a lattice of high-index rods, how much of it is a permeability, and what a slab retrieval returns instead; extensions to layered media, metal rods, wire media, plasmonic rings, and bianisotropic dimers.
 
-Additional notebooks: [worktree guide](../.claude/worktrees/spatial-dispersion-optical-magnetism-2d4637/notebooks/spatial_dispersion/README.md) †.
-
 - [`01_one_tensor_or_two`](spatial_dispersion/01_one_tensor_or_two.ipynb): What part of second-order spatial dispersion is a permeability, and what does the bulk tensor not contain?
 - [`02_rod_lattice_multipoles_and_bands`](spatial_dispersion/02_rod_lattice_multipoles_and_bands.ipynb): Where do the magnetic resonances of the rods fall in the band structure?
 - [`03_nonlocal_permittivity_of_the_lattice`](spatial_dispersion/03_nonlocal_permittivity_of_the_lattice.ipynb): What is eps(omega, k) of the lattice, and how much of its k^2 term is a permeability?
 - [`04_interfaces_and_retrieval`](spatial_dispersion/04_interfaces_and_retrieval.ipynb): Does the bulk permeability give the reflection of a slab? What does a retrieval return?
-- [`05_layered_media`](../.claude/worktrees/spatial-dispersion-optical-magnetism-2d4637/notebooks/spatial_dispersion/05_layered_media.ipynb) †: What are eps(omega, k) and its permeability for a periodic stack, where all of it is exact? What happens near epsilon-near-zero?
-- [`06_metal_rods_and_the_landau_lifshitz_limit`](../.claude/worktrees/spatial-dispersion-optical-magnetism-2d4637/notebooks/spatial_dispersion/06_metal_rods_and_the_landau_lifshitz_limit.ipynb) †: How large is the magnetism of metal rods, how does it scale with size, and is it a permeability in the Landau-Lifshitz sense?
-- [`07_wire_medium`](../.claude/worktrees/spatial-dispersion-optical-magnetism-2d4637/notebooks/spatial_dispersion/07_wire_medium.ipynb) †: What does spatial dispersion look like when it is strong and not magnetic (k along the wires)?
-- [`08_rings_of_plasmonic_rods`](../.claude/worktrees/spatial-dispersion-optical-magnetism-2d4637/notebooks/spatial_dispersion/08_rings_of_plasmonic_rods.ipynb) †: Does a ring of plasmonic rods give an optical permeability, and how strong is it with loss and size?
-- [`09_dimers_quadrupoles_and_bianisotropy`](../.claude/worktrees/spatial-dispersion-optical-magnetism-2d4637/notebooks/spatial_dispersion/09_dimers_quadrupoles_and_bianisotropy.ipynb) †: Is the magnetism of a dimer separable from its quadrupole? What first-order (bianisotropic) term does an unequal dimer have?
+- [`05_layered_media`](spatial_dispersion/05_layered_media.ipynb): What are eps(omega, k) and its permeability for a periodic stack, where all of it is exact? What happens near epsilon-near-zero?
+- [`06_metal_rods_and_the_landau_lifshitz_limit`](spatial_dispersion/06_metal_rods_and_the_landau_lifshitz_limit.ipynb): How large is the magnetism of metal rods, how does it scale with size, and is it a permeability in the Landau-Lifshitz sense?
+- [`07_wire_medium`](spatial_dispersion/07_wire_medium.ipynb): What does spatial dispersion look like when it is strong and not magnetic (k along the wires)?
+- [`08_rings_of_plasmonic_rods`](spatial_dispersion/08_rings_of_plasmonic_rods.ipynb): Does a ring of plasmonic rods give an optical permeability, and how strong is it with loss and size?
+- [`09_dimers_quadrupoles_and_bianisotropy`](spatial_dispersion/09_dimers_quadrupoles_and_bianisotropy.ipynb): Is the magnetism of a dimer separable from its quadrupole? What first-order (bianisotropic) term does an unequal dimer have?
 
-#### [Homogenization](../.claude/worktrees/homogenization-exploration-9feabb/notebooks/homogenization/README.md) †
+#### [Homogenization](homogenization/README.md)
 
 The cell problem as a pair of dual convex programs with certified brackets; the effective permittivity as a Stieltjes function; the G-closure and optimal periodic cells; two-scale errors and boundary layers; band edges and little groups; what a TM scattering experiment sees of a microstructure.
 
-- [`01_cell_problem_duality`](../.claude/worktrees/homogenization-exploration-9feabb/notebooks/homogenization/01_cell_problem_duality.ipynb) †: What do conforming discretizations of the two minimum principles certify, which duality identities hold exactly on the grid, and what limits the convergence?
-- [`02_spectral_measure`](../.claude/worktrees/homogenization-exploration-9feabb/notebooks/homogenization/02_spectral_measure.ipynb) †: What does the spectral measure of the effective permittivity look like for smooth inclusions, corners and plasmonic constituents, and how many numbers does a spectrum determine?
-- [`03_g_closure_and_optimal_cells`](../.claude/worktrees/homogenization-exploration-9feabb/notebooks/homogenization/03_g_closure_and_optimal_cells.ipynb) †: Which effective tensors can two phases make, and how close does a single periodic inclusion come to the bounds?
-- [`04_two_scale_and_boundary_layers`](../.claude/worktrees/homogenization-exploration-9feabb/notebooks/homogenization/04_two_scale_and_boundary_layers.ipynb) †: On a finite domain, how fast does the two-scale expansion converge, and where is it wrong?
-- [`05_band_edges_and_symmetry`](../.claude/worktrees/homogenization-exploration-9feabb/notebooks/homogenization/05_band_edges_and_symmetry.ipynb) †: At a band edge, what fixes the form of the effective (envelope) equation, and what is its boundary condition?
-- [`06_what_scattering_sees`](../.claude/worktrees/homogenization-exploration-9feabb/notebooks/homogenization/06_what_scattering_sees.ipynb) †: What does a TM scattering experiment see of a sub-wavelength microstructure, and when does the microstructure bias an estimate rather than flag the model?
+- [`01_cell_problem_duality`](homogenization/01_cell_problem_duality.ipynb): What do conforming discretizations of the two minimum principles certify, which duality identities hold exactly on the grid, and what limits the convergence?
+- [`02_spectral_measure`](homogenization/02_spectral_measure.ipynb): What does the spectral measure of the effective permittivity look like for smooth inclusions, corners and plasmonic constituents, and how many numbers does a spectrum determine?
+- [`03_g_closure_and_optimal_cells`](homogenization/03_g_closure_and_optimal_cells.ipynb): Which effective tensors can two phases make, and how close does a single periodic inclusion come to the bounds?
+- [`04_two_scale_and_boundary_layers`](homogenization/04_two_scale_and_boundary_layers.ipynb): On a finite domain, how fast does the two-scale expansion converge, and where is it wrong?
+- [`05_band_edges_and_symmetry`](homogenization/05_band_edges_and_symmetry.ipynb): At a band edge, what fixes the form of the effective (envelope) equation, and what is its boundary condition?
+- [`06_what_scattering_sees`](homogenization/06_what_scattering_sees.ipynb): What does a TM scattering experiment see of a sub-wavelength microstructure, and when does the microstructure bias an estimate rather than flag the model?
 
 #### [Geometric phase in polarization optics](geometric_phase/README.md)
 

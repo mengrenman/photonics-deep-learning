@@ -60,21 +60,19 @@ even when their source worktrees are unavailable.
 &emsp;3.2&ensp;[A lattice of high-index rods: multipoles, lattice sums and bands](notebooks/spatial_dispersion/02_rod_lattice_multipoles_and_bands.ipynb)\
 &emsp;3.3&ensp;[The nonlocal permittivity of the rod lattice, and how much of it is a permeability](notebooks/spatial_dispersion/03_nonlocal_permittivity_of_the_lattice.ipynb)\
 &emsp;3.4&ensp;[Interfaces: what a slab of the lattice sees](notebooks/spatial_dispersion/04_interfaces_and_retrieval.ipynb)\
-&emsp;3.5&ensp;[Layered media: spatial dispersion in closed form](.claude/worktrees/spatial-dispersion-optical-magnetism-2d4637/notebooks/spatial_dispersion/05_layered_media.ipynb) †\
-&emsp;3.6&ensp;[Metal rods: diamagnetism from currents, and the Landau-Lifshitz limit](.claude/worktrees/spatial-dispersion-optical-magnetism-2d4637/notebooks/spatial_dispersion/06_metal_rods_and_the_landau_lifshitz_limit.ipynb) †\
-&emsp;3.7&ensp;[The wire medium: strong spatial dispersion with no magnetism](.claude/worktrees/spatial-dispersion-optical-magnetism-2d4637/notebooks/spatial_dispersion/07_wire_medium.ipynb) †\
-&emsp;3.8&ensp;[Rings of plasmonic rods: a magnetic metamolecule](.claude/worktrees/spatial-dispersion-optical-magnetism-2d4637/notebooks/spatial_dispersion/08_rings_of_plasmonic_rods.ipynb) †\
-&emsp;3.9&ensp;[Dimers of plasmonic rods: quadrupoles, and bianisotropy as first-order spatial dispersion](.claude/worktrees/spatial-dispersion-optical-magnetism-2d4637/notebooks/spatial_dispersion/09_dimers_quadrupoles_and_bianisotropy.ipynb) †
+&emsp;3.5&ensp;[Layered media: spatial dispersion in closed form](notebooks/spatial_dispersion/05_layered_media.ipynb)\
+&emsp;3.6&ensp;[Metal rods: diamagnetism from currents, and the Landau-Lifshitz limit](notebooks/spatial_dispersion/06_metal_rods_and_the_landau_lifshitz_limit.ipynb)\
+&emsp;3.7&ensp;[The wire medium: strong spatial dispersion with no magnetism](notebooks/spatial_dispersion/07_wire_medium.ipynb)\
+&emsp;3.8&ensp;[Rings of plasmonic rods: a magnetic metamolecule](notebooks/spatial_dispersion/08_rings_of_plasmonic_rods.ipynb)\
+&emsp;3.9&ensp;[Dimers of plasmonic rods: quadrupoles, and bianisotropy as first-order spatial dispersion](notebooks/spatial_dispersion/09_dimers_quadrupoles_and_bianisotropy.ipynb)
 
-Additional notebooks: [worktree guide](.claude/worktrees/spatial-dispersion-optical-magnetism-2d4637/notebooks/spatial_dispersion/README.md) †.
-
-**4&ensp;[Homogenization](.claude/worktrees/homogenization-exploration-9feabb/notebooks/homogenization/README.md) †**\
-&emsp;4.1&ensp;[The cell problem as a pair of convex programs: certified brackets, Keller-Dykhne on the grid, and corner-limited convergence](.claude/worktrees/homogenization-exploration-9feabb/notebooks/homogenization/01_cell_problem_duality.ipynb) †\
-&emsp;4.2&ensp;[The effective permittivity as a Stieltjes function: spectral measures, corners, plasmons, and what a spectrum determines](.claude/worktrees/homogenization-exploration-9feabb/notebooks/homogenization/02_spectral_measure.ipynb) †\
-&emsp;4.3&ensp;[Which tensors two phases can make: the G-closure, certified optimization, and whether one periodic inclusion reaches the bounds](.claude/worktrees/homogenization-exploration-9feabb/notebooks/homogenization/03_g_closure_and_optimal_cells.ipynb) †\
-&emsp;4.4&ensp;[Two scales on a finite domain: rates, the cut of the cell, boundary-layer tails, and the div-curl lemma](.claude/worktrees/homogenization-exploration-9feabb/notebooks/homogenization/04_two_scale_and_boundary_layers.ipynb) †\
-&emsp;4.5&ensp;[Band edges: high-frequency homogenization, little groups, Dirac cones and the envelope's boundary condition](.claude/worktrees/homogenization-exploration-9feabb/notebooks/homogenization/05_band_edges_and_symmetry.ipynb) †\
-&emsp;4.6&ensp;[What TM scattering sees of a microstructure: the average, an exact second-order term, the termination, and the detectability law](.claude/worktrees/homogenization-exploration-9feabb/notebooks/homogenization/06_what_scattering_sees.ipynb) †
+**4&ensp;[Homogenization](notebooks/homogenization/README.md)**\
+&emsp;4.1&ensp;[The cell problem as a pair of convex programs: certified brackets, Keller-Dykhne on the grid, and corner-limited convergence](notebooks/homogenization/01_cell_problem_duality.ipynb)\
+&emsp;4.2&ensp;[The effective permittivity as a Stieltjes function: spectral measures, corners, plasmons, and what a spectrum determines](notebooks/homogenization/02_spectral_measure.ipynb)\
+&emsp;4.3&ensp;[Which tensors two phases can make: the G-closure, certified optimization, and whether one periodic inclusion reaches the bounds](notebooks/homogenization/03_g_closure_and_optimal_cells.ipynb)\
+&emsp;4.4&ensp;[Two scales on a finite domain: rates, the cut of the cell, boundary-layer tails, and the div-curl lemma](notebooks/homogenization/04_two_scale_and_boundary_layers.ipynb)\
+&emsp;4.5&ensp;[Band edges: high-frequency homogenization, little groups, Dirac cones and the envelope's boundary condition](notebooks/homogenization/05_band_edges_and_symmetry.ipynb)\
+&emsp;4.6&ensp;[What TM scattering sees of a microstructure: the average, an exact second-order term, the termination, and the detectability law](notebooks/homogenization/06_what_scattering_sees.ipynb)
 
 **5&ensp;[Geometric phase in polarization optics](notebooks/geometric_phase/README.md)**\
 &emsp;5.1&ensp;[A polarization loop and its measurable phase](notebooks/geometric_phase/01_polarization_loop.ipynb)\
