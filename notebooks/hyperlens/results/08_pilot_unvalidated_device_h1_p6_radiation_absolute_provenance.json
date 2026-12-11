@@ -1,0 +1,77 @@
+{
+  "schema": "hyperlens-finite-radiation-figures-v1",
+  "pilot_unvalidated": true,
+  "versions": {
+    "numpy": "2.5.4",
+    "matplotlib": "3.11.2"
+  },
+  "cpu_affinity": [
+    120,
+    121
+  ],
+  "acceptance_receipt": null,
+  "radiation_scale": "absolute",
+  "phase_convention": "E/Z0 ~ exp(ikr)F/r; exp(-i omega t); no per-case phase adjustment",
+  "map_display": "native Gauss/longitude samples; periodic seam duplicated; no interpolation or smoothing; common four-decade logarithmic scale",
+  "map_only_refinement": false,
+  "display_map_receipts": [],
+  "cuts": "361 common directions per plane, directly evaluated from saved closed-surface fields; not a new Maxwell solve or a new convergence gate",
+  "cut_polarization_bases": {
+    "xy": "e_phi=(-sin(phi),cos(phi),0)",
+    "xz": "fixed Cartesian e_y"
+  },
+  "phase_display": "wrapped phase; values below 1e-3 of the common projected-amplitude maximum and branch-cut connectors are hidden",
+  "collection": "polarization-summed far-field power within +x 60 degrees; not the NB06 image operator",
+  "cap_flux": "net flux through the saved finite enclosing cylinder; surface-dependent diagnostic, not an intrinsic angular partition",
+  "face_power_refinement_accepted": false,
+  "fixed_source": {
+    "rho": 0.45,
+    "frequency": 1.0,
+    "source_sigma": 0.025,
+    "source_zsigma": 0.08,
+    "source_extent": 0.1,
+    "source_zextent": 0.32
+  },
+  "cases": [
+    {
+      "stem": "results/fem3d_device_h1_circular_p6_attempt1",
+      "family": [
+        0,
+        0.0
+      ],
+      "height": 1.0,
+      "input_status": "computed_not_yet_converged",
+      "source_work": 4.708686927670332e-07,
+      "absorbed_power": 4.3135861000649336e-07,
+      "closed_surface_radiation": 3.946191488110267e-08,
+      "far_field_radiation": 3.945824217220361e-08,
+      "collected_power": 9.418278179631852e-09,
+      "collection_efficiency": 0.020001920544527763,
+      "end_face_net_power": 3.14853091577078e-08,
+      "energy_residual": 0.0001022957783710671,
+      "surface_radius": 1.55,
+      "surface_cap_half_height": 0.65
+    }
+  ],
+  "input_sha256": {
+    "results/fem3d_device_h1_circular_p6_attempt1.json": "91af91409f3b2ba87b622655ce9f4581d1f5a034a8dd6d3dbc046309b59a00ef",
+    "results/fem3d_device_h1_circular_p6_attempt1.npz": "4a1c71360738c4ade7bf1d803f864715ff30b1ff6caa1ec8bbdfc0c3965ab481",
+    "results/fem3d_device_h1_circular_p6_attempt1_radiation.json": "9ca122586a33ddd8b32b6b3404fff3062d1235c2b2c6cc6deb74a316e13255e0",
+    "results/fem3d_device_h1_circular_p6_attempt1_radiation.npz": "8487bd7fa1cf7c142c0562be9aa41867c788a32036ce7df5c0c3606d3daddf77"
+  },
+  "source_sha256": {
+    "_build/finite_radiation_figures.py": "aad72cf7f06c90b80404f49a30258281cd72c52365bb81b2a7a714bbafe44edf",
+    "radiation.py": "187789a5a5c674b0da16cbcc87b1f283e8baba13f65d0c62bc0af92380a5a4de"
+  },
+  "output_sha256": {
+    "figures/08_pilot_unvalidated_device_h1_p6_radiation_absolute_maps.png": "eb2f72ced97c878ba9366534f3d77bd9bd92ac4570ac74e43b1728c6b35b16ec",
+    "figures/08_pilot_unvalidated_device_h1_p6_radiation_absolute_maps.svg": "709a4b96fd808cf59861e2b65036a83de749bfa4937205f948f58cf412cb7f3e",
+    "figures/08_pilot_unvalidated_device_h1_p6_radiation_absolute_cuts.png": "534f1c39e655cbc0c9cf0c1b5cb65cf181b7d822c69f00bf7d89e35060cc897c",
+    "figures/08_pilot_unvalidated_device_h1_p6_radiation_absolute_cuts.svg": "9210b16f6c1ff7eb36074b941c24a5fac11d00cf6cc716781e870ee8773a5b33",
+    "figures/08_pilot_unvalidated_device_h1_p6_radiation_absolute_complex_cuts.png": "1763f00edde570ce9ad75175625f346cd0be60593a1f8a18e8e85064c1bebdcd",
+    "figures/08_pilot_unvalidated_device_h1_p6_radiation_absolute_complex_cuts.svg": "f6eb51c1f758d5fd8c41950f69812a0a7861c36f8f89b297d792e2c32342a70e",
+    "figures/08_pilot_unvalidated_device_h1_p6_radiation_absolute_power.png": "b27ec0a68415e8028dd4579e587130108c258320836e85db2e2374be5c39d530",
+    "figures/08_pilot_unvalidated_device_h1_p6_radiation_absolute_power.svg": "97656b3c5d0700ddabdad1d4d3bcb9380fa9bd29ef0ff164fa77f2c0f41159fa",
+    "results/08_pilot_unvalidated_device_h1_p6_radiation_absolute_data.npz": "0984925228b958b9d8f5741f5999512eae44d3404dfdfc4cfe1db8801b77a8df"
+  }
+}

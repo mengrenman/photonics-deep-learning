@@ -1,0 +1,138 @@
+{
+  "schema": "hyperlens-fem3d-v1",
+  "status": "computed_not_yet_converged",
+  "spec": {
+    "a": 0.6,
+    "b": 1.4,
+    "periods": 2,
+    "height": 1.0,
+    "rho": 0.45,
+    "frequency": 1.0,
+    "source_sigma": 0.025,
+    "source_zsigma": 0.08,
+    "source_extent": 0.1,
+    "source_zextent": 0.32,
+    "maxh": 0.65,
+    "layer_h": 0.3,
+    "source_h": 0.045,
+    "order": 7,
+    "curve_order": 5,
+    "gap": 0.5,
+    "pml": 0.6,
+    "pml_alpha": 1.0,
+    "empty": false,
+    "quadrature_order": 16,
+    "surface_order": 48,
+    "surface_angles": 192,
+    "threads": 8,
+    "max_dofs": 750000,
+    "damping_scale": 1.0,
+    "memory_limit_gib": 80,
+    "mirror_symmetry": true,
+    "plot_points": 65,
+    "condense": true,
+    "surface_refinement_factor": 2,
+    "second_surface_clearance": 0.25,
+    "delta": 0.0,
+    "N": 2,
+    "corrugation_knots": 128,
+    "mesh_only": false
+  },
+  "elements": 3025,
+  "ndof": 701936,
+  "materials": [
+    "air",
+    "source",
+    "silver_0",
+    "alumina_1",
+    "silver_2",
+    "alumina_3",
+    "pml"
+  ],
+  "material_volumes": [
+    {
+      "material": "silver_0",
+      "full_volume": 0.8796460793629733,
+      "exact_volume": 0.8796459430051418,
+      "relative_error": 1.5501444949883592e-07
+    },
+    {
+      "material": "alumina_1",
+      "full_volume": 1.1309734096993447,
+      "exact_volume": 1.1309733552923258,
+      "relative_error": 4.810636666796597e-08
+    },
+    {
+      "material": "silver_2",
+      "full_volume": 1.382300778011735,
+      "exact_volume": 1.3823007675795087,
+      "relative_error": 7.547001690255684e-09
+    },
+    {
+      "material": "alumina_3",
+      "full_volume": 1.6336281883312285,
+      "exact_volume": 1.6336281798666918,
+      "relative_error": 5.181433948564518e-09
+    }
+  ],
+  "pml_start": 1.9866068747318504,
+  "mesh_seconds": 0.37921317806467414,
+  "assembly_seconds": 24.6061607550364,
+  "solve_seconds": 873.099703758955,
+  "total_seconds": 941.0298536051996,
+  "peak_rss_gib": 47.7935905456543,
+  "source_integral": 0.0007873308638529633,
+  "source_integral_exact": 0.000787330863853064,
+  "source_integral_relative_error": 1.2789769243681803e-13,
+  "linear_residual": 9.744571109861899e-15,
+  "source_work": 4.7150679400786257e-07,
+  "radiation": 4.0219777115546766e-08,
+  "linear_residual_definition": "free coupled Schur system",
+  "volume_absorption": 4.3131769632105914e-07,
+  "end_face_power": 3.216049998976034e-08,
+  "energy_residual": -6.506677980731803e-05,
+  "surface_controls": {
+    "surface_refined": {
+      "radius": 1.5499999999999998,
+      "halfheight": 0.65,
+      "order": 96,
+      "angles": 384,
+      "power": 4.023169229443229e-08,
+      "relative_output_change": 0.0002962517383250417,
+      "change_per_source_work": 2.527042883994535e-05
+    },
+    "surface_outer": {
+      "radius": 1.65,
+      "halfheight": 0.75,
+      "order": 48,
+      "angles": 192,
+      "power": 4.018488152827537e-08,
+      "relative_output_change": 0.0008676225920185107,
+      "change_per_source_work": 7.40086626849656e-05
+    }
+  },
+  "volume_quadrature": {
+    "primary_order": 16,
+    "refined_order": 24,
+    "source_work_refined": 4.7150679400790825e-07,
+    "absorption_refined": 4.3131769632063424e-07,
+    "change_per_source_work": 9.011384513779735e-13
+  },
+  "ngsolve_version": "6.2.2608",
+  "material_provenance": {
+    "length_unit_um": 0.365,
+    "time_dependence": "exp(-i omega t)",
+    "silver": "Rakic et al. (1998), published Lorentz-Drude coefficients",
+    "silver_doi": "https://doi.org/10.1364/AO.37.005271",
+    "alumina": "Horiba TN08 isotropic single-pole model, Meep Al2O3",
+    "implementation_reference": "https://github.com/NanoComp/meep/blob/master/python/materials.py",
+    "new_fit_performed": false,
+    "sample_specific_accuracy_verified": false
+  },
+  "convention": "exp(-i omega t); phasor power includes one-half; H and E/Z0",
+  "power_unit": "Z0 H_star^2 L0^2 (total finite-device power)",
+  "source_sha256": {
+    "fem3d.py": "a8a48849b90347d9eacd0139346681ed809aa8ccb9aaebf21cca26967b80af4d",
+    "materials.py": "ec23fb87872dea8c63e6f723f675a580a3e477d091b9f59a9efb35b4b26bcce9"
+  }
+}

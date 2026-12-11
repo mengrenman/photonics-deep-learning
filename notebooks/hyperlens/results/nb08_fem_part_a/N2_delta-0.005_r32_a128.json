@@ -1,0 +1,51 @@
+{
+  "name": "N2_delta-0.005_r32_a128",
+  "nr": 32,
+  "nt": 128,
+  "N": 2,
+  "delta": -0.005,
+  "source_hashes": {
+    "fem.py": "ea368ff3390aa18e53456ee77ae794ee5b8857e395d48d027818e0533143d6f4",
+    "cpp/annular_fem.cpp": "c5cacef92b32f25d698c8b98cc5c302949d71fde50bf86d4632fd4feb7a5987f",
+    "cpp/run_validation.py": "8e960b0408fabe594c741da847063e24ee49c8160f65fc984b926c14803e30af",
+    "materials.py": "ec23fb87872dea8c63e6f723f675a580a3e477d091b9f59a9efb35b4b26bcce9",
+    "layers.py": "942db5e5ecf55644d53cbe238eb35072b281c82a628c7063827a397033e2c8fb"
+  },
+  "elapsed_seconds": 13.026654443936422,
+  "nodes": 90368,
+  "assembly_seconds": 3.897757289,
+  "solve_seconds": 7.783166761,
+  "relative_residual": [
+    1.4918713235058923e-13,
+    1.391304938223886e-13,
+    1.1183983022007119e-13,
+    1.0520316811078037e-13
+  ],
+  "relative_power_residual": [
+    5.3327747446704144e-14,
+    8.042194133581915e-15,
+    5.650427160681757e-14,
+    4.765989801297646e-14
+  ],
+  "input_power": [
+    0.11944822177521994,
+    0.46936920708780394,
+    0.20778267114223728,
+    0.19975205220893763
+  ],
+  "output_power": [
+    0.0012200156175116597,
+    0.0037645147972913146,
+    0.002497478691669835,
+    0.0016659746421555301
+  ],
+  "absorbed_power": [
+    0.11822820615771465,
+    0.4656046922905164,
+    0.2052851924505792,
+    0.1980860775667916
+  ],
+  "file": "N2_delta-0.005_r32_a128.npz",
+  "forbidden_to_max_field_ratio": 1.9601147253917938e-14,
+  "algebraic_and_discrete_budget_pass": true
+}

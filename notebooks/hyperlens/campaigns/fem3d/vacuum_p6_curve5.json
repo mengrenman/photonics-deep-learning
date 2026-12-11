@@ -1,0 +1,15 @@
+{
+  "empty": true,
+  "order": 6,
+  "maxh": 0.65,
+  "source_h": 0.045,
+  "threads": 8,
+  "memory_limit_gib": 48,
+  "max_dofs": 500000,
+  "mirror_symmetry": true,
+  "condense": true,
+  "surface_order": 48,
+  "surface_angles": 192,
+  "curve_order": 5,
+  "quadrature_order": 16
+}

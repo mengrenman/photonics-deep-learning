@@ -1,0 +1,315 @@
+{
+  "schema": "periodic-3d-fem-acceptance-v1",
+  "target": 0.001,
+  "vacuum_passed": true,
+  "source_checks": {
+    "cutoff_28_vs_41": {
+      "field": [
+        3.319564033369285e-14,
+        2.959987662710792e-13,
+        9.460148264496005e-14
+      ],
+      "power": {
+        "source_work": 7.103555112267244e-09,
+        "output_power": 0.0,
+        "absorbed_power": 7.15518782373623e-09
+      }
+    },
+    "cutoff_40_vs_41": {
+      "field": [
+        2.734927547271642e-16,
+        2.257035185843221e-16,
+        2.549947153683142e-16
+      ],
+      "power": {
+        "source_work": 2.0762066144613165e-12,
+        "output_power": 0.0,
+        "absorbed_power": 2.091297674554502e-12
+      }
+    },
+    "whole_plane_gaussian_identity": 1.929891211063103e-15
+  },
+  "source_checks_passed": true,
+  "cpp_radial_error": [
+    1.1548210047435186e-05,
+    0.0009037371942233347,
+    0.00023408873876434972
+  ],
+  "cpp_power": {
+    "source_work": 5.52474801440887e-06,
+    "output_power": 3.9867248785698916e-08,
+    "absorbed_power": 5.4848807656247234e-06
+  },
+  "reference_power_cutoff41": {
+    "source_work": 5.524748881841814e-06,
+    "output_power": 3.9867264407831846e-08,
+    "absorbed_power": 5.484881617420265e-06
+  },
+  "physical_controls": [
+    {
+      "name": "physical_p5_tensor",
+      "full_surface_error": [
+        0.00010052853411150114,
+        0.0006384336535220287,
+        0.0005798545828380792
+      ],
+      "reference_power_error": {
+        "source_work": 0.00013312196491768835,
+        "output_power": 0.00014618974632077012,
+        "absorbed_power": 2.6088455380537486e-06
+      },
+      "primary_field_difference": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "primary_power_difference": {
+        "source_work": 0.0,
+        "output_power": 0.0,
+        "absorbed_power": 0.0
+      },
+      "axial_variation": 0.00048352251029805187,
+      "passed": true
+    },
+    {
+      "name": "physical_p5_pml",
+      "full_surface_error": [
+        9.971078719091985e-05,
+        0.0006116420365117937,
+        0.0005869422154580303
+      ],
+      "reference_power_error": {
+        "source_work": 7.415912095070212e-05,
+        "output_power": 0.00014386864540829643,
+        "absorbed_power": 1.3031667459440504e-06
+      },
+      "primary_field_difference": [
+        1.3166966656524583e-05,
+        0.00012628648931637787,
+        5.854890041482555e-05
+      ],
+      "primary_power_difference": {
+        "source_work": 5.895499576210867e-05,
+        "output_power": 2.321440283239789e-06,
+        "absorbed_power": 1.3056753858042938e-06
+      },
+      "axial_variation": 0.0004558148010003842,
+      "passed": true
+    },
+    {
+      "name": "physical_p5_height_refined",
+      "full_surface_error": [
+        0.00015361762439933623,
+        0.0010387481291382749,
+        0.0009894968961708204
+      ],
+      "reference_power_error": {
+        "source_work": 2.7128887818119093e-07,
+        "output_power": 0.00025386891303758665,
+        "absorbed_power": 1.8969740322574976e-06
+      },
+      "primary_field_difference": [
+        8.383108130992512e-05,
+        0.0005208428387428065,
+        0.000383124930659646
+      ],
+      "primary_power_difference": {
+        "source_work": 0.0001328329930504664,
+        "output_power": 0.00010769491060847844,
+        "absorbed_power": 7.118696486382944e-07
+      },
+      "axial_variation": 0.0008051502485733339,
+      "passed": false
+    },
+    {
+      "name": "physical_p5_mesh",
+      "full_surface_error": [
+        6.17616787373858e-05,
+        0.000524784368312895,
+        0.0005840847145078713
+      ],
+      "reference_power_error": {
+        "source_work": 5.414814875335138e-07,
+        "output_power": 0.00012418740441265676,
+        "absorbed_power": 1.7378253070839754e-06
+      },
+      "primary_field_difference": [
+        5.156757153182351e-05,
+        0.00045020484807017,
+        0.00016454582621824626
+      ],
+      "primary_power_difference": {
+        "source_work": 0.00013364565523299454,
+        "output_power": 2.20055588951859e-05,
+        "absorbed_power": 8.710179586184584e-07
+      },
+      "axial_variation": 0.0004371227418362519,
+      "passed": true
+    },
+    {
+      "name": "physical_p5_quadrature20",
+      "full_surface_error": [
+        0.00010052277146028291,
+        0.0006384332749752819,
+        0.0005798520340712126
+      ],
+      "reference_power_error": {
+        "source_work": 2.733718593434614e-06,
+        "output_power": 0.00014615880117024507,
+        "absorbed_power": 2.6387984252736994e-06
+      },
+      "primary_field_difference": [
+        1.5867428744768012e-08,
+        1.527857097133617e-08,
+        1.5932409219696393e-08
+      ],
+      "primary_power_difference": {
+        "source_work": 0.0001303708910950631,
+        "output_power": 3.094967505019703e-08,
+        "absorbed_power": 2.995280907769837e-08
+      },
+      "axial_variation": 0.00048352250833286924,
+      "passed": true
+    },
+    {
+      "name": "physical_p5_curve5",
+      "full_surface_error": [
+        0.00010051175697060049,
+        0.0006384172288436724,
+        0.0005797484992335158
+      ],
+      "reference_power_error": {
+        "source_work": 0.0001331683054851974,
+        "output_power": 0.0001465061903448838,
+        "absorbed_power": 2.6578306740220193e-06
+      },
+      "primary_field_difference": [
+        5.872846038144482e-07,
+        1.0619192051843214e-06,
+        5.127554453879477e-07
+      ],
+      "primary_power_difference": {
+        "source_work": 4.633439938275203e-08,
+        "output_power": 3.1649029174915124e-07,
+        "absorbed_power": 4.898500817395093e-08
+      },
+      "axial_variation": 0.00048351708405828777,
+      "passed": true
+    }
+  ],
+  "preserved_failed_height_control": {
+    "schema": "hyperlens-fem3d-extruded-v1",
+    "status": "computed_not_yet_converged",
+    "spec": {
+      "a": 0.6,
+      "b": 1.4,
+      "periods": 2,
+      "period_height": 0.8,
+      "rho": 0.45,
+      "frequency": 1.0,
+      "source_sigma": 0.025,
+      "source_extent": 0.1,
+      "source_h": 0.12,
+      "maxh": 0.28,
+      "layer_h": 0.25,
+      "order": 5,
+      "curve_order": 4,
+      "pml_start": 1.9,
+      "pml_thickness": 0.8,
+      "pml_alpha": 1.5,
+      "empty": false,
+      "quadrature_order": 12,
+      "source_quadrature": 32,
+      "source_cutoff": 28,
+      "threads": 4,
+      "max_dofs": 450000,
+      "memory_limit_gib": 16.0,
+      "mirror_y": true,
+      "observation_radius": 1.6,
+      "observation_angles": 128,
+      "surface_zorder": 12,
+      "condense": true,
+      "compare_cpp": false,
+      "damping_scale": 1.0,
+      "pml_implementation": "tensor"
+    },
+    "ndof": 276720,
+    "elements": 2839,
+    "periodic_identifications": 305,
+    "material_names": [
+      "source",
+      "air",
+      "air",
+      "silver_0",
+      "alumina_1",
+      "silver_2",
+      "alumina_3",
+      "pml"
+    ],
+    "mesh_seconds": 0.4805382280610502,
+    "assembly_seconds": 7.61496562208049,
+    "solve_seconds": 110.61230317899026,
+    "total_seconds": 121.19983737589791,
+    "peak_rss_gib": 12.04873275756836,
+    "linear_residual": 3.3973144360259684e-15,
+    "source_work": 5.524753140038493e-06,
+    "output_power": 3.985956957946265e-08,
+    "absorbed_power": 5.4848926432996585e-06,
+    "reference_power": {
+      "source_work": 5.524748842596456e-06,
+      "output_power": 3.9867264407831846e-08,
+      "absorbed_power": 5.484881578174907e-06
+    },
+    "component_relative_error": [
+      0.00012588480150806648,
+      0.0004941555272241029,
+      0.000646410002261452
+    ],
+    "axial_variation": 0.0009349044796410096,
+    "full_surface_component_relative_error": [
+      0.00018471392784535882,
+      0.001183013320554099,
+      0.0009628215060914266
+    ],
+    "forbidden_vector_fraction": 0.00016079026103117496,
+    "energy_residual": 1.6781914934349723e-07,
+    "source_quadrature_change": 7.275033075786077e-15,
+    "ngsolve_version": "6.2.2608",
+    "material_provenance": {
+      "length_unit_um": 0.365,
+      "time_dependence": "exp(-i omega t)",
+      "silver": "Rakic et al. (1998), published Lorentz-Drude coefficients",
+      "silver_doi": "https://doi.org/10.1364/AO.37.005271",
+      "alumina": "Horiba TN08 isotropic single-pole model, Meep Al2O3",
+      "implementation_reference": "https://github.com/NanoComp/meep/blob/master/python/materials.py",
+      "new_fit_performed": false,
+      "sample_specific_accuracy_verified": false
+    },
+    "source_hashes": {
+      "fem3d_extruded.py": "6c678f8f16cfdc82b721a76c0994855ac1b9360dc6262f139d645cd61b90a07c",
+      "layers.py": "942db5e5ecf55644d53cbe238eb35072b281c82a628c7063827a397033e2c8fb",
+      "materials.py": "ec23fb87872dea8c63e6f723f675a580a3e477d091b9f59a9efb35b4b26bcce9"
+    },
+    "power_relative_error": {
+      "source_work": 7.778529232629774e-07,
+      "output_power": 0.00019301119561351748,
+      "absorbed_power": 2.017386263303737e-06
+    }
+  },
+  "all_passed": false,
+  "excluded": "Native Compound mapped-PML results failed independent vacuum comparison; no finite-height claim.",
+  "source_hashes": {
+    "cpp/audit_extruded.py": "121aae1959d0ffa3113fa90c9efc247f0e91d402425c0d7cd11641a8fa3e9b96",
+    "fem3d_extruded.py": "6c678f8f16cfdc82b721a76c0994855ac1b9360dc6262f139d645cd61b90a07c",
+    "fem.py": "ea368ff3390aa18e53456ee77ae794ee5b8857e395d48d027818e0533143d6f4",
+    "layers.py": "942db5e5ecf55644d53cbe238eb35072b281c82a628c7063827a397033e2c8fb"
+  }
+}
+Traceback (most recent call last):
+  File "/home/mengren/research/photonics-deep-learning/.claude/worktrees/evanescent-hyperlens/notebooks/hyperlens/cpp/audit_extruded.py", line 91, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/home/mengren/research/photonics-deep-learning/.claude/worktrees/evanescent-hyperlens/notebooks/hyperlens/cpp/audit_extruded.py", line 88, in main
+    if not report['all_passed']:raise RuntimeError('One or more declared periodic-control gates failed')
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: One or more declared periodic-control gates failed

@@ -1,0 +1,58 @@
+resolution silver d=0.2 res=40: |dt|=2.001e-03, |dr|=1.506e-02, balance=-2.969e-05, 0.44s
+resolution silver d=0.4 res=40: |dt|=4.629e-04, |dr|=1.505e-02, balance=-3.441e-05, 0.44s
+resolution alumina d=0.2 res=40: |dt|=2.994e-03, |dr|=6.638e-03, balance=-1.026e-06, 0.27s
+resolution alumina d=0.4 res=40: |dt|=8.688e-03, |dr|=9.995e-03, balance=-3.445e-07, 0.27s
+resolution silver d=0.2 res=80: |dt|=5.012e-04, |dr|=3.747e-03, balance=-7.578e-06, 0.82s
+resolution silver d=0.4 res=80: |dt|=1.159e-04, |dr|=3.742e-03, balance=-8.077e-06, 0.84s
+resolution alumina d=0.2 res=80: |dt|=7.453e-04, |dr|=1.645e-03, balance=-6.906e-08, 0.56s
+resolution alumina d=0.4 res=80: |dt|=2.161e-03, |dr|=2.473e-03, balance=-1.304e-08, 0.56s
+resolution silver d=0.2 res=160: |dt|=1.254e-04, |dr|=9.346e-04, balance=-1.900e-06, 2.05s
+resolution silver d=0.4 res=160: |dt|=2.899e-05, |dr|=9.332e-04, balance=-1.985e-06, 2.06s
+resolution alumina d=0.2 res=160: |dt|=1.861e-04, |dr|=4.099e-04, balance=-4.352e-09, 1.29s
+resolution alumina d=0.4 res=160: |dt|=5.397e-04, |dr|=6.164e-04, balance=-5.563e-10, 1.30s
+resolution silver d=0.2 res=320: |dt|=3.135e-05, |dr|=2.334e-04, balance=-4.753e-07, 6.15s
+resolution silver d=0.4 res=320: |dt|=7.250e-06, |dr|=2.330e-04, balance=-4.941e-07, 6.24s
+resolution alumina d=0.2 res=320: |dt|=4.650e-05, |dr|=1.023e-04, balance=-2.440e-10, 3.14s
+resolution alumina d=0.4 res=320: |dt|=1.349e-04, |dr|=1.540e-04, balance=-2.440e-11, 3.20s
+duration silver d=0.2 res=320: |dt|=3.135e-05, |dr|=2.334e-04, balance=-4.753e-07, 15.54s
+duration silver d=0.4 res=320: |dt|=7.250e-06, |dr|=2.330e-04, balance=-4.941e-07, 30.14s
+duration alumina d=0.2 res=320: |dt|=4.650e-05, |dr|=1.023e-04, balance=-2.440e-10, 7.34s
+duration alumina d=0.4 res=320: |dt|=1.349e-04, |dr|=1.540e-04, balance=-2.440e-11, 7.17s
+pml silver d=0.2 res=320: |dt|=3.135e-05, |dr|=2.334e-04, balance=-4.753e-07, 8.05s
+pml silver d=0.4 res=320: |dt|=7.250e-06, |dr|=2.330e-04, balance=-4.936e-07, 11.59s
+pml alumina d=0.2 res=320: |dt|=4.650e-05, |dr|=1.023e-04, balance=-7.041e-11, 5.32s
+pml alumina d=0.4 res=320: |dt|=1.349e-04, |dr|=1.540e-04, balance=-7.050e-12, 4.14s
+courant silver d=0.2 res=320: |dt|=3.359e-05, |dr|=2.488e-04, balance=-1.552e-07, 27.53s
+courant silver d=0.4 res=320: |dt|=7.936e-06, |dr|=2.482e-04, balance=-1.618e-07, 14.25s
+courant alumina d=0.2 res=320: |dt|=4.722e-05, |dr|=1.087e-04, balance=-2.471e-10, 7.00s
+courant alumina d=0.4 res=320: |dt|=1.370e-04, |dr|=1.605e-04, balance=-2.476e-11, 10.98s
+boundary_on_node silver d=0.2 res=40: |dt|=6.073e-02, |dr|=1.145e-01, balance=-3.106e-05, 1.17s
+boundary_on_node silver d=0.4 res=40: |dt|=1.104e-02, |dr|=1.207e-01, balance=-3.477e-05, 0.68s
+boundary_on_node alumina d=0.2 res=40: |dt|=8.669e-02, |dr|=6.798e-02, balance=-9.560e-07, 1.33s
+boundary_on_node alumina d=0.4 res=40: |dt|=8.612e-02, |dr|=6.680e-02, balance=-2.573e-07, 0.64s
+boundary_on_node silver d=0.2 res=320: |dt|=8.475e-03, |dr|=1.585e-02, balance=-4.761e-07, 8.16s
+boundary_on_node silver d=0.4 res=320: |dt|=1.554e-03, |dr|=1.669e-02, balance=-4.942e-07, 9.69s
+boundary_on_node alumina d=0.2 res=320: |dt|=9.716e-03, |dr|=7.153e-03, balance=-2.427e-10, 3.72s
+boundary_on_node alumina d=0.4 res=320: |dt|=1.064e-02, |dr|=8.525e-03, balance=-2.209e-11, 3.94s
+{
+  "status": "passed",
+  "gates": {
+    "finite_powers": true,
+    "passive_volume_absorption": true,
+    "constituent_formula": true,
+    "continuum_complex_fields": true,
+    "continuum_powers": true,
+    "volume_energy_balance": true,
+    "independent_complex_refinements": true,
+    "independent_power_refinements": true,
+    "amplitude_and_flux": true
+  }
+}
+{
+  "status": "passed",
+  "worst_complex_error": 0.0002334163640031519,
+  "worst_power_error": 7.28797593294861e-05,
+  "worst_energy_residual": 4.940986031432004e-07
+}
+
+Elapsed run time = 232.8885 s

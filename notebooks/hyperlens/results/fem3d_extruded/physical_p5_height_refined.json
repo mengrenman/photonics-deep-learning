@@ -1,0 +1,99 @@
+{
+  "schema": "hyperlens-fem3d-extruded-v1",
+  "status": "computed_not_yet_converged",
+  "spec": {
+    "a": 0.6,
+    "b": 1.4,
+    "periods": 2,
+    "period_height": 0.8,
+    "rho": 0.45,
+    "frequency": 1.0,
+    "source_sigma": 0.025,
+    "source_extent": 0.1,
+    "source_h": 0.12,
+    "maxh": 0.26,
+    "layer_h": 0.25,
+    "order": 5,
+    "curve_order": 4,
+    "pml_start": 1.9,
+    "pml_thickness": 0.8,
+    "pml_alpha": 1.5,
+    "empty": false,
+    "quadrature_order": 12,
+    "source_quadrature": 32,
+    "source_cutoff": 28,
+    "threads": 4,
+    "max_dofs": 450000,
+    "memory_limit_gib": 16.0,
+    "mirror_y": true,
+    "observation_radius": 1.6,
+    "observation_angles": 128,
+    "surface_zorder": 12,
+    "condense": true,
+    "compare_cpp": false,
+    "damping_scale": 1.0,
+    "pml_implementation": "tensor"
+  },
+  "ndof": 297414,
+  "elements": 3049,
+  "periodic_identifications": 323,
+  "material_names": [
+    "source",
+    "air",
+    "air",
+    "silver_0",
+    "alumina_1",
+    "silver_2",
+    "alumina_3",
+    "pml"
+  ],
+  "mesh_seconds": 2.410204495070502,
+  "assembly_seconds": 18.163743723882362,
+  "solve_seconds": 222.21235030703247,
+  "total_seconds": 246.00671628094278,
+  "peak_rss_gib": 12.062427520751953,
+  "linear_residual": 3.4710843848749446e-15,
+  "source_work": 5.52475038064474e-06,
+  "output_power": 3.985714334875085e-08,
+  "absorbed_power": 5.484892022098263e-06,
+  "reference_power": {
+    "source_work": 5.524748842596456e-06,
+    "output_power": 3.9867264407831846e-08,
+    "absorbed_power": 5.484881578174907e-06
+  },
+  "component_relative_error": [
+    0.00010315766926552392,
+    0.0005186119706987552,
+    0.0006753139110690985
+  ],
+  "axial_variation": 0.0008051502485733339,
+  "full_surface_component_relative_error": [
+    0.00015361762439997182,
+    0.001038748129145008,
+    0.0009894968961734166
+  ],
+  "forbidden_vector_fraction": 0.00016218425832683622,
+  "energy_residual": 2.1995522737115919e-07,
+  "source_quadrature_change": 7.275033075786077e-15,
+  "ngsolve_version": "6.2.2608",
+  "material_provenance": {
+    "length_unit_um": 0.365,
+    "time_dependence": "exp(-i omega t)",
+    "silver": "Rakic et al. (1998), published Lorentz-Drude coefficients",
+    "silver_doi": "https://doi.org/10.1364/AO.37.005271",
+    "alumina": "Horiba TN08 isotropic single-pole model, Meep Al2O3",
+    "implementation_reference": "https://github.com/NanoComp/meep/blob/master/python/materials.py",
+    "new_fit_performed": false,
+    "sample_specific_accuracy_verified": false
+  },
+  "source_hashes": {
+    "fem3d_extruded.py": "6c678f8f16cfdc82b721a76c0994855ac1b9360dc6262f139d645cd61b90a07c",
+    "layers.py": "942db5e5ecf55644d53cbe238eb35072b281c82a628c7063827a397033e2c8fb",
+    "materials.py": "ec23fb87872dea8c63e6f723f675a580a3e477d091b9f59a9efb35b4b26bcce9"
+  },
+  "power_relative_error": {
+    "source_work": 2.7839243527103417e-07,
+    "output_power": 0.00025386891303758665,
+    "absorbed_power": 1.9041292337056362e-06
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "hyperlens-finite-field-figures-v1",
+  "pilot": true,
+  "inputs": [
+    "notebooks/hyperlens/results/fem3d_device_h1_circular_p6_archive_attempt1"
+  ],
+  "interpretation": "Saved phasor fields; sampled exterior convergence does not certify singular edge fields pointwise",
+  "normalization": "One fixed finite source; common amplitude and physical coordinate scales",
+  "interpolation": "Nearest stored samples; no smoothing",
+  "flow_arrows": "Equal-length projected time-averaged Poynting directions, omitted below1e-5 of the shared maximum",
+  "source_sha256": {
+    "_build/finite_height_figures.py": "5f65b6038ec91be5fe689a327b3d3dd09f38deeabb53217ac3cc5afbca19d827",
+    "results/fem3d_device_h1_circular_p6_archive_attempt1.json": "92667f154c25961e29b6b8154f4c6a69487a0752efcda80dec3cc6006c4b68bf",
+    "results/fem3d_device_h1_circular_p6_archive_attempt1.npz": "56e8c72de0188ec31bd0b76d7cf4b6e57f0d4c014688f04f4473e20a837f571f",
+    "results/fem3d_device_h1_circular_p6_archive_attempt1_views.json": "70d4d26634b42970e4e30e28c9b03ac50daf2ad6fbd091745a858e67e5d6052a",
+    "results/fem3d_device_h1_circular_p6_archive_attempt1_views.npz": "b9f2621ecc3c83ecf9cdb18263b8be33f39f4f4d215768d973a7f4e04704c09e"
+  }
+}

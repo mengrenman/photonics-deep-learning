@@ -1,0 +1,14 @@
+{
+  "empty": true,
+  "order": 4,
+  "maxh": 0.65,
+  "source_h": 0.045,
+  "threads": 4,
+  "memory_limit_gib": 16,
+  "max_dofs": 350000,
+  "mirror_symmetry": true,
+  "condense": true,
+  "surface_order": 32,
+  "surface_angles": 128,
+  "curve_order": 5
+}

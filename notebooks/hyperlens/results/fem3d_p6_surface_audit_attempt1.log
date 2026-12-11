@@ -1,0 +1,198 @@
+primary {'samples': 98304, 'seconds': 9.842467827023938, 'radiation': 3.944927014247507e-08}
+axial {'samples': 131072, 'seconds': 13.388259371975437, 'radiation': 3.9449295525240594e-08}
+radial {'samples': 163840, 'seconds': 15.881292317993939, 'radiation': 3.945252088240711e-08}
+angular {'samples': 196608, 'seconds': 19.196168774040416, 'radiation': 3.944302779847236e-08}
+joint {'samples': 393216, 'seconds': 38.45375671796501, 'radiation': 3.944681464559714e-08}
+shifted {'samples': 393216, 'seconds': 38.42193326703273, 'radiation': 3.944971766210296e-08}
+outer {'samples': 393216, 'seconds': 38.9122495141346, 'radiation': 3.9514882080879095e-08}
+outer_primary {'samples': 98304, 'seconds': 9.854509050957859, 'radiation': 3.951827912599814e-08}
+outer_shifted {'samples': 393216, 'seconds': 39.09456288884394, 'radiation': 3.951482645049664e-08}
+{
+  "schema": "hyperlens-fem3d-surface-audit-v1",
+  "input": "results/fem3d_device_h1_circular_p6_archive_attempt1",
+  "target": 0.001,
+  "comparisons": [
+    {
+      "first": "primary",
+      "second": "axial",
+      "kind": "quadrature",
+      "control": "axial",
+      "changes": {
+        "complex_amplitude": 8.395228511050118e-06,
+        "closed_surface_power": 1.1829422508711567e-06,
+        "radiated_power": 6.4342759957352e-07,
+        "collected_power": 4.362537713686236e-06,
+        "collection_efficiency": 4.362537713665824e-06
+      },
+      "face_changes_per_total_radiation": [
+        1.1829422508711567e-06,
+        0.0,
+        0.0
+      ],
+      "passed": true
+    },
+    {
+      "first": "primary",
+      "second": "radial",
+      "kind": "quadrature",
+      "control": "radial",
+      "changes": {
+        "complex_amplitude": 0.00044989500052321896,
+        "closed_surface_power": 1.0061494869570279e-05,
+        "radiated_power": 8.239625401199735e-05,
+        "collected_power": 6.783475153096153e-05,
+        "collection_efficiency": 6.783475153085266e-05
+      },
+      "face_changes_per_total_radiation": [
+        0.0,
+        5.030747434785139e-06,
+        5.030747434785139e-06
+      ],
+      "passed": true
+    },
+    {
+      "first": "primary",
+      "second": "angular",
+      "kind": "quadrature",
+      "control": "angular",
+      "changes": {
+        "complex_amplitude": 0.0005279689569919372,
+        "closed_surface_power": 6.121384941099851e-05,
+        "radiated_power": 0.00015826229250461417,
+        "collected_power": 0.0002631844073047561,
+        "collection_efficiency": 0.00026318440730481365
+      },
+      "face_changes_per_total_radiation": [
+        1.0912114805691273e-06,
+        3.115253044584673e-05,
+        3.115253044584673e-05
+      ],
+      "passed": true
+    },
+    {
+      "first": "primary",
+      "second": "joint",
+      "kind": "quadrature",
+      "control": "joint",
+      "changes": {
+        "complex_amplitude": 0.00044972632326037345,
+        "closed_surface_power": 8.617451624047435e-05,
+        "radiated_power": 6.224829304952513e-05,
+        "collected_power": 0.0003242625989192693,
+        "collection_efficiency": 0.00032426259891928826
+      },
+      "face_changes_per_total_radiation": [
+        9.633637867320185e-07,
+        4.260557622687116e-05,
+        4.260557622687116e-05
+      ],
+      "passed": true
+    },
+    {
+      "first": "joint",
+      "second": "shifted",
+      "kind": "quadrature",
+      "control": "shifted angular nodes",
+      "changes": {
+        "complex_amplitude": 0.00031919503189056217,
+        "closed_surface_power": 4.686827848627749e-05,
+        "radiated_power": 7.358776381335273e-05,
+        "collected_power": 0.000244623702658716,
+        "collection_efficiency": 0.00024462370265882736
+      },
+      "face_changes_per_total_radiation": [
+        2.752742855970911e-07,
+        2.329650210025632e-05,
+        2.329650210025632e-05
+      ],
+      "passed": true
+    },
+    {
+      "first": "joint",
+      "second": "outer",
+      "kind": "surface_position",
+      "control": "independent enclosing cylinder",
+      "changes": {
+        "complex_amplitude": 0.0037404076653788504,
+        "closed_surface_power": 0.001583213447565431,
+        "radiated_power": 0.001722577208825657,
+        "collected_power": 0.0018563365945570523,
+        "collection_efficiency": 0.0018563365945571686
+      },
+      "face_changes_per_total_radiation": [
+        0.0449175417983124,
+        0.021667164175373527,
+        0.021667164175373527
+      ],
+      "passed": false
+    },
+    {
+      "first": "outer_primary",
+      "second": "outer",
+      "kind": "quadrature",
+      "control": "outer joint refinement",
+      "changes": {
+        "complex_amplitude": 0.00033685752389243516,
+        "closed_surface_power": 2.537348335354109e-05,
+        "radiated_power": 8.596875253457182e-05,
+        "collected_power": 7.20521468554839e-05,
+        "collection_efficiency": 7.205214685552552e-05
+      },
+      "face_changes_per_total_radiation": [
+        1.2039653452570089e-06,
+        1.3288724349378113e-05,
+        1.3288724349378113e-05
+      ],
+      "passed": true
+    },
+    {
+      "first": "outer",
+      "second": "outer_shifted",
+      "kind": "quadrature",
+      "control": "outer shifted nodes",
+      "changes": {
+        "complex_amplitude": 0.00012378036854522346,
+        "closed_surface_power": 2.6236773389417596e-05,
+        "radiated_power": 1.407835677171949e-06,
+        "collected_power": 8.128740573403193e-05,
+        "collection_efficiency": 8.128740573390835e-05
+      },
+      "face_changes_per_total_radiation": [
+        4.336635214392595e-08,
+        1.3096703518699646e-05,
+        1.3096703518699646e-05
+      ],
+      "passed": true
+    }
+  ],
+  "quadrature_passed": true,
+  "surface_position_passed": false,
+  "quadrature_and_surface_passed": false,
+  "complete_device_acceptance": false,
+  "scope": "Fixed archived coefficients; separate volume/mesh/order/PML/source checks still required",
+  "surface_interpretation": "Surface-position sensitivity isolates field error only after both surface quadratures pass",
+  "face_interpretation": "Separate face powers gate same-surface quadrature only; their partition can change on moving the cylinder",
+  "source_sha256": {
+    "results/fem3d_device_h1_circular_p6_archive_attempt1.json": "92667f154c25961e29b6b8154f4c6a69487a0752efcda80dec3cc6006c4b68bf",
+    "results/fem3d_device_h1_circular_p6_archive_attempt1.solution.json": "121a24c9b8e6ef6bb0b7a838c41c2dabb2af4a0d4b314b0838445c205558a638",
+    "campaigns/fem3d/p6_surface_quadrature_attempt1.json": "c843ca87a0172b57cd2c900609d7d75dcd25c41817eadc9699b544d85484afce",
+    "_build/surface_quadrature_fem3d.py": "940aa9fb739808ef0206b0ef4d593d336b7ebf402aaaab76cfc3933044716eec",
+    "fem3d.py": "c656c0106a4243dbf080f532103367c98b1d27c175eb878cdd1d2546e0f3b148",
+    "materials.py": "ec23fb87872dea8c63e6f723f675a580a3e477d091b9f59a9efb35b4b26bcce9",
+    "radiation.py": "187789a5a5c674b0da16cbcc87b1f283e8baba13f65d0c62bc0af92380a5a4de",
+    "surface_sampling.py": "bedb404254b7962e5d8504752ed3fbd4feb801bebffeb4ed317f5f4276b1af1e",
+    "results/fem3d_device_h1_circular_p6_archive_attempt1.mesh.vol.gz": "535f3d7fb45f40664a304c3955f0ddc28d6fedf928a855bd48fe89da74d9343f",
+    "results/fem3d_device_h1_circular_p6_archive_attempt1.field.sol": "a190a68a1425ccdb021520d7aea8283e2ca142f0d7b01798e878b99d42ce6d9a"
+  },
+  "case_receipts": {
+    "primary": "daa046097e3536ec572a84fa3a48d2e1289e306c5c8b40a39227167d5b7bb08d",
+    "axial": "48b6c2d7a494f25cef8c561d12938612b94d1f3d1d8ff47ac2e0817fca9509a2",
+    "radial": "3ad4063e2e4cca59ef20dbad64899ae53a5367eb02afc3a2eeb2027262d90e0b",
+    "angular": "588cecc3cc3267ce927febe3bc66875ef3fb258fba47f2efc5fa7dc7b6e70e14",
+    "joint": "36a460514d659d4c1fa449e1e1d416ddd64b8873b443c0dd427d44d13281bb55",
+    "shifted": "6fa360f2f4838799b7627292887259a8c50344541d4432996735d103a5fe84b7",
+    "outer": "a1e0b924d5e9b2aa68d7e95c86d02bc6c36ca04854d2de65441062111480b32e",
+    "outer_primary": "2d1a9a7e3c69a7c5a66395c4f30234474e37eefa800d2fce78df48b03f81f50c",
+    "outer_shifted": "3a162e500f4514188a3608c12ec6a88436c58731ae18623a063b97a73ee9bf1f"
+  }
+}

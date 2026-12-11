@@ -1,0 +1,40 @@
+{
+  "all_passed": true,
+  "target": 1e-10,
+  "field_differences": {
+    "circle_E": 5.68730576979636e-15,
+    "circle_H": 2.4428608683356943e-15,
+    "sphere_E": 5.633831068462272e-15,
+    "sphere_H": 3.8660096072220665e-15,
+    "surface_E": 4.9940109936989024e-15,
+    "surface_H": 4.4314933530315806e-15,
+    "surface_refined_E": 4.965509609645008e-15,
+    "surface_refined_H": 4.196815598084164e-15,
+    "surface_outer_E": 4.237087397579499e-15,
+    "surface_outer_H": 3.913021415914451e-15
+  },
+  "power_differences": {
+    "source_work": 6.745773505428545e-16,
+    "radiation": 4.695374204980819e-15,
+    "volume_absorption": 3.559097190329199e-15
+  },
+  "replay_seconds": 443.52763443416916,
+  "replay_peak_rss_gib": 27.069377899169922,
+  "archive": {
+    "metadata_path": "/home/mengren/research/photonics-deep-learning/.claude/worktrees/evanescent-hyperlens/notebooks/hyperlens/results/fem3d_device_h1_circular_p6_archive_attempt1.solution.json",
+    "metadata_sha256": "121a24c9b8e6ef6bb0b7a838c41c2dabb2af4a0d4b314b0838445c205558a638",
+    "files": {
+      "mesh": {
+        "name": "fem3d_device_h1_circular_p6_archive_attempt1.mesh.vol.gz",
+        "size_bytes": 159494,
+        "sha256": "535f3d7fb45f40664a304c3955f0ddc28d6fedf928a855bd48fe89da74d9343f"
+      },
+      "field": {
+        "name": "fem3d_device_h1_circular_p6_archive_attempt1.field.sol",
+        "size_bytes": 7417984,
+        "sha256": "a190a68a1425ccdb021520d7aea8283e2ca142f0d7b01798e878b99d42ce6d9a"
+      }
+    }
+  },
+  "scope": "Same discretization and saved observations; archive/dense-slice replay, not continuum convergence."
+}

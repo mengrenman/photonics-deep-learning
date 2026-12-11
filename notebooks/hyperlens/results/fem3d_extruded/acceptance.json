@@ -1,0 +1,443 @@
+{
+  "schema": "periodic-3d-fem-acceptance-v1",
+  "target": 0.001,
+  "vacuum_passed": true,
+  "source_checks": {
+    "cutoff_28_vs_41": {
+      "field": [
+        3.319564033369285e-14,
+        2.959987662710792e-13,
+        9.460148264496005e-14
+      ],
+      "power": {
+        "source_work": 7.103555112267244e-09,
+        "output_power": 0.0,
+        "absorbed_power": 7.15518782373623e-09
+      }
+    },
+    "cutoff_40_vs_41": {
+      "field": [
+        2.734927547271642e-16,
+        2.257035185843221e-16,
+        2.549947153683142e-16
+      ],
+      "power": {
+        "source_work": 2.0762066144613165e-12,
+        "output_power": 0.0,
+        "absorbed_power": 2.091297674554502e-12
+      }
+    },
+    "whole_plane_gaussian_identity": 1.929891211063103e-15,
+    "radial_source_output_joule_balance": 2.4828009093624692e-12
+  },
+  "source_checks_passed": true,
+  "cpp_radial_error": [
+    7.527283702147665e-07,
+    1.5500949034839824e-06,
+    6.089585327452646e-07
+  ],
+  "cpp_power": {
+    "source_work": 5.524748014800414e-06,
+    "output_power": 3.9867247503615395e-08,
+    "absorbed_power": 5.4848807672977465e-06
+  },
+  "reference_power_cutoff41": {
+    "source_work": 5.524748881841814e-06,
+    "output_power": 3.9867264407831846e-08,
+    "absorbed_power": 5.484881617420265e-06
+  },
+  "physical_controls": [
+    {
+      "name": "physical_p5_tensor",
+      "full_surface_error": [
+        0.00010052853411150114,
+        0.0006384336535220287,
+        0.0005798545828380792
+      ],
+      "reference_power_error": {
+        "source_work": 0.00013312196491768835,
+        "output_power": 0.00014618974632077012,
+        "absorbed_power": 2.6088455380537486e-06
+      },
+      "primary_field_difference": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "primary_power_difference": {
+        "source_work": 0.0,
+        "output_power": 0.0,
+        "absorbed_power": 0.0
+      },
+      "cpp_3d_field_difference": [
+        6.18507097611352e-05,
+        0.00040162444979588603,
+        0.000350515636359951
+      ],
+      "axial_variation": 0.00048352251029805187,
+      "forbidden_vector_fraction": 9.355844748555795e-05,
+      "passed": true
+    },
+    {
+      "name": "physical_p5_pml",
+      "full_surface_error": [
+        9.971078719091985e-05,
+        0.0006116420365117937,
+        0.0005869422154580303
+      ],
+      "reference_power_error": {
+        "source_work": 7.415912095070212e-05,
+        "output_power": 0.00014386864540829643,
+        "absorbed_power": 1.3031667459440504e-06
+      },
+      "primary_field_difference": [
+        1.3166966656524583e-05,
+        0.00012628648931637787,
+        5.854890041482555e-05
+      ],
+      "primary_power_difference": {
+        "source_work": 5.895499576210867e-05,
+        "output_power": 2.321440283239789e-06,
+        "absorbed_power": 1.3056753858042938e-06
+      },
+      "cpp_3d_field_difference": [
+        6.168522599577159e-05,
+        0.00037741607880580644,
+        0.00035360741739340974
+      ],
+      "axial_variation": 0.0004558148010003842,
+      "forbidden_vector_fraction": 9.593231599763556e-05,
+      "passed": true
+    },
+    {
+      "name": "physical_p6_height",
+      "full_surface_error": [
+        2.4633889427092025e-05,
+        0.0001790565337388106,
+        8.397583382448698e-05
+      ],
+      "reference_power_error": {
+        "source_work": 4.5607420593786843e-07,
+        "output_power": 1.659868904922736e-05,
+        "absorbed_power": 4.317634970945519e-07
+      },
+      "primary_field_difference": [
+        5.924913704568406e-05,
+        0.0004035810934474342,
+        0.0003359641540082856
+      ],
+      "primary_power_difference": {
+        "source_work": 0.0001326482323184214,
+        "output_power": 0.00012961000492528343,
+        "absorbed_power": 2.1770763613032454e-06
+      },
+      "cpp_3d_field_difference": [
+        1.502518471326701e-05,
+        6.501350058385088e-05,
+        2.693042730643625e-05
+      ],
+      "axial_variation": 0.00014278514088044268,
+      "forbidden_vector_fraction": 2.3646715294423295e-05,
+      "passed": true
+    },
+    {
+      "name": "physical_p5_mesh",
+      "full_surface_error": [
+        6.17616787373858e-05,
+        0.000524784368312895,
+        0.0005840847145078713
+      ],
+      "reference_power_error": {
+        "source_work": 5.414814875335138e-07,
+        "output_power": 0.00012418740441265676,
+        "absorbed_power": 1.7378253070839754e-06
+      },
+      "primary_field_difference": [
+        5.156757153182351e-05,
+        0.00045020484807017,
+        0.00016454582621824626
+      ],
+      "primary_power_difference": {
+        "source_work": 0.00013364565523299454,
+        "output_power": 2.20055588951859e-05,
+        "absorbed_power": 8.710179586184584e-07
+      },
+      "cpp_3d_field_difference": [
+        3.791018799655448e-05,
+        0.00030184235864108853,
+        0.0003246968029096545
+      ],
+      "axial_variation": 0.0004371227418362519,
+      "forbidden_vector_fraction": 7.554603781930663e-05,
+      "passed": true
+    },
+    {
+      "name": "physical_p5_quadrature20",
+      "full_surface_error": [
+        0.00010052277146028291,
+        0.0006384332749752819,
+        0.0005798520340712126
+      ],
+      "reference_power_error": {
+        "source_work": 2.733718593434614e-06,
+        "output_power": 0.00014615880117024507,
+        "absorbed_power": 2.6387984252736994e-06
+      },
+      "primary_field_difference": [
+        1.5867428744768012e-08,
+        1.527857097133617e-08,
+        1.5932409219696393e-08
+      ],
+      "primary_power_difference": {
+        "source_work": 0.0001303708910950631,
+        "output_power": 3.094967505019703e-08,
+        "absorbed_power": 2.995280907769837e-08
+      },
+      "cpp_3d_field_difference": [
+        6.184139709757141e-05,
+        0.0004016238635003952,
+        0.0003505114195177582
+      ],
+      "axial_variation": 0.00048352250833286924,
+      "forbidden_vector_fraction": 9.355844772829566e-05,
+      "passed": true
+    },
+    {
+      "name": "physical_p5_curve5",
+      "full_surface_error": [
+        0.00010051175697060049,
+        0.0006384172288436724,
+        0.0005797484992335158
+      ],
+      "reference_power_error": {
+        "source_work": 0.0001331683054851974,
+        "output_power": 0.0001465061903448838,
+        "absorbed_power": 2.6578306740220193e-06
+      },
+      "primary_field_difference": [
+        5.872846038144482e-07,
+        1.0619192051843214e-06,
+        5.127554453879477e-07
+      ],
+      "primary_power_difference": {
+        "source_work": 4.633439938275203e-08,
+        "output_power": 3.1649029174915124e-07,
+        "absorbed_power": 4.898500817395093e-08
+      },
+      "cpp_3d_field_difference": [
+        6.182265079993887e-05,
+        0.00040160497625922435,
+        0.00035033725976846384
+      ],
+      "axial_variation": 0.00048351708405828777,
+      "forbidden_vector_fraction": 9.355906360816038e-05,
+      "passed": true
+    }
+  ],
+  "preserved_failed_height_control": {
+    "schema": "hyperlens-fem3d-extruded-v1",
+    "status": "computed_not_yet_converged",
+    "spec": {
+      "a": 0.6,
+      "b": 1.4,
+      "periods": 2,
+      "period_height": 0.8,
+      "rho": 0.45,
+      "frequency": 1.0,
+      "source_sigma": 0.025,
+      "source_extent": 0.1,
+      "source_h": 0.12,
+      "maxh": 0.28,
+      "layer_h": 0.25,
+      "order": 5,
+      "curve_order": 4,
+      "pml_start": 1.9,
+      "pml_thickness": 0.8,
+      "pml_alpha": 1.5,
+      "empty": false,
+      "quadrature_order": 12,
+      "source_quadrature": 32,
+      "source_cutoff": 28,
+      "threads": 4,
+      "max_dofs": 450000,
+      "memory_limit_gib": 16.0,
+      "mirror_y": true,
+      "observation_radius": 1.6,
+      "observation_angles": 128,
+      "surface_zorder": 12,
+      "condense": true,
+      "compare_cpp": false,
+      "damping_scale": 1.0,
+      "pml_implementation": "tensor"
+    },
+    "ndof": 276720,
+    "elements": 2839,
+    "periodic_identifications": 305,
+    "material_names": [
+      "source",
+      "air",
+      "air",
+      "silver_0",
+      "alumina_1",
+      "silver_2",
+      "alumina_3",
+      "pml"
+    ],
+    "mesh_seconds": 0.4805382280610502,
+    "assembly_seconds": 7.61496562208049,
+    "solve_seconds": 110.61230317899026,
+    "total_seconds": 121.19983737589791,
+    "peak_rss_gib": 12.04873275756836,
+    "linear_residual": 3.3973144360259684e-15,
+    "source_work": 5.524753140038493e-06,
+    "output_power": 3.985956957946265e-08,
+    "absorbed_power": 5.4848926432996585e-06,
+    "reference_power": {
+      "source_work": 5.524748842596456e-06,
+      "output_power": 3.9867264407831846e-08,
+      "absorbed_power": 5.484881578174907e-06
+    },
+    "component_relative_error": [
+      0.00012588480150806648,
+      0.0004941555272241029,
+      0.000646410002261452
+    ],
+    "axial_variation": 0.0009349044796410096,
+    "full_surface_component_relative_error": [
+      0.00018471392784535882,
+      0.001183013320554099,
+      0.0009628215060914266
+    ],
+    "forbidden_vector_fraction": 0.00016079026103117496,
+    "energy_residual": 1.6781914934349723e-07,
+    "source_quadrature_change": 7.275033075786077e-15,
+    "ngsolve_version": "6.2.2608",
+    "material_provenance": {
+      "length_unit_um": 0.365,
+      "time_dependence": "exp(-i omega t)",
+      "silver": "Rakic et al. (1998), published Lorentz-Drude coefficients",
+      "silver_doi": "https://doi.org/10.1364/AO.37.005271",
+      "alumina": "Horiba TN08 isotropic single-pole model, Meep Al2O3",
+      "implementation_reference": "https://github.com/NanoComp/meep/blob/master/python/materials.py",
+      "new_fit_performed": false,
+      "sample_specific_accuracy_verified": false
+    },
+    "source_hashes": {
+      "fem3d_extruded.py": "6c678f8f16cfdc82b721a76c0994855ac1b9360dc6262f139d645cd61b90a07c",
+      "layers.py": "942db5e5ecf55644d53cbe238eb35072b281c82a628c7063827a397033e2c8fb",
+      "materials.py": "ec23fb87872dea8c63e6f723f675a580a3e477d091b9f59a9efb35b4b26bcce9"
+    },
+    "power_relative_error": {
+      "source_work": 7.778529232629774e-07,
+      "output_power": 0.00019301119561351748,
+      "absorbed_power": 2.017386263303737e-06
+    }
+  },
+  "preserved_failed_height_refinement": {
+    "schema": "hyperlens-fem3d-extruded-v1",
+    "status": "computed_not_yet_converged",
+    "spec": {
+      "a": 0.6,
+      "b": 1.4,
+      "periods": 2,
+      "period_height": 0.8,
+      "rho": 0.45,
+      "frequency": 1.0,
+      "source_sigma": 0.025,
+      "source_extent": 0.1,
+      "source_h": 0.12,
+      "maxh": 0.26,
+      "layer_h": 0.25,
+      "order": 5,
+      "curve_order": 4,
+      "pml_start": 1.9,
+      "pml_thickness": 0.8,
+      "pml_alpha": 1.5,
+      "empty": false,
+      "quadrature_order": 12,
+      "source_quadrature": 32,
+      "source_cutoff": 28,
+      "threads": 4,
+      "max_dofs": 450000,
+      "memory_limit_gib": 16.0,
+      "mirror_y": true,
+      "observation_radius": 1.6,
+      "observation_angles": 128,
+      "surface_zorder": 12,
+      "condense": true,
+      "compare_cpp": false,
+      "damping_scale": 1.0,
+      "pml_implementation": "tensor"
+    },
+    "ndof": 297414,
+    "elements": 3049,
+    "periodic_identifications": 323,
+    "material_names": [
+      "source",
+      "air",
+      "air",
+      "silver_0",
+      "alumina_1",
+      "silver_2",
+      "alumina_3",
+      "pml"
+    ],
+    "mesh_seconds": 2.410204495070502,
+    "assembly_seconds": 18.163743723882362,
+    "solve_seconds": 222.21235030703247,
+    "total_seconds": 246.00671628094278,
+    "peak_rss_gib": 12.062427520751953,
+    "linear_residual": 3.4710843848749446e-15,
+    "source_work": 5.52475038064474e-06,
+    "output_power": 3.985714334875085e-08,
+    "absorbed_power": 5.484892022098263e-06,
+    "reference_power": {
+      "source_work": 5.524748842596456e-06,
+      "output_power": 3.9867264407831846e-08,
+      "absorbed_power": 5.484881578174907e-06
+    },
+    "component_relative_error": [
+      0.00010315766926552392,
+      0.0005186119706987552,
+      0.0006753139110690985
+    ],
+    "axial_variation": 0.0008051502485733339,
+    "full_surface_component_relative_error": [
+      0.00015361762439997182,
+      0.001038748129145008,
+      0.0009894968961734166
+    ],
+    "forbidden_vector_fraction": 0.00016218425832683622,
+    "energy_residual": 2.1995522737115919e-07,
+    "source_quadrature_change": 7.275033075786077e-15,
+    "ngsolve_version": "6.2.2608",
+    "material_provenance": {
+      "length_unit_um": 0.365,
+      "time_dependence": "exp(-i omega t)",
+      "silver": "Rakic et al. (1998), published Lorentz-Drude coefficients",
+      "silver_doi": "https://doi.org/10.1364/AO.37.005271",
+      "alumina": "Horiba TN08 isotropic single-pole model, Meep Al2O3",
+      "implementation_reference": "https://github.com/NanoComp/meep/blob/master/python/materials.py",
+      "new_fit_performed": false,
+      "sample_specific_accuracy_verified": false
+    },
+    "source_hashes": {
+      "fem3d_extruded.py": "6c678f8f16cfdc82b721a76c0994855ac1b9360dc6262f139d645cd61b90a07c",
+      "layers.py": "942db5e5ecf55644d53cbe238eb35072b281c82a628c7063827a397033e2c8fb",
+      "materials.py": "ec23fb87872dea8c63e6f723f675a580a3e477d091b9f59a9efb35b4b26bcce9"
+    },
+    "power_relative_error": {
+      "source_work": 2.7839243527103417e-07,
+      "output_power": 0.00025386891303758665,
+      "absorbed_power": 1.9041292337056362e-06
+    }
+  },
+  "all_passed": true,
+  "excluded": "Native Compound mapped-PML results failed independent vacuum comparison; no finite-height claim.",
+  "source_hashes": {
+    "cpp/audit_extruded.py": "5c8f481fb35e2cd0d2e6f5891f27bbae9584e3371c80d755b5e247ca8d1e1e93",
+    "fem3d_extruded.py": "6c678f8f16cfdc82b721a76c0994855ac1b9360dc6262f139d645cd61b90a07c",
+    "fem.py": "ea368ff3390aa18e53456ee77ae794ee5b8857e395d48d027818e0533143d6f4",
+    "layers.py": "942db5e5ecf55644d53cbe238eb35072b281c82a628c7063827a397033e2c8fb"
+  }
+}

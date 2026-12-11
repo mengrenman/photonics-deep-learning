@@ -81,8 +81,8 @@ def test_consolidated_toc_is_portable_without_worktrees(toc, tmp_path, monkeypat
     topics = toc.collect_topics()
     expected_compact = toc.toc_compact(topics)
     expected_full = toc.toc_full(topics)
-    assert len(topics) == 7
-    assert sum(len(topic["rows"]) for topic in topics.values()) == 39
+    assert len(topics) == 8
+    assert sum(len(topic["rows"]) for topic in topics.values()) == 47
 
     portable_checkout(toc, tmp_path, monkeypatch)
     assert not (tmp_path / ".claude" / "worktrees").exists()
@@ -144,7 +144,7 @@ def test_merged_notebooks_replace_catalog_entries_without_duplicates(toc, tmp_pa
     assert all(not row["local_only"] for row in merged["rows"])
     assert merged["rows"][0]["title"] == "A revised merged title"
     assert merged["rows"][0]["question"] == "A revised merged question?"
-    assert sum(len(topic["rows"]) for topic in topics.values()) == 39
+    assert sum(len(topic["rows"]) for topic in topics.values()) == 47
 
 
 def test_conflicting_notebook_numbers_do_not_silently_merge(toc, tmp_path, monkeypatch):

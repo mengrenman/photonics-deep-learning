@@ -1,0 +1,38 @@
+{
+  "schema": "hyperlens-fem3d-mesh-guard-batch-v1",
+  "source_snapshot": "notebooks/hyperlens/campaigns/fem3d/source_snapshots/c656c0106a4243dbf080f532103367c98b1d27c175eb878cdd1d2546e0f3b148/fem3d.py",
+  "source_sha256": "c656c0106a4243dbf080f532103367c98b1d27c175eb878cdd1d2546e0f3b148",
+  "cpus": [
+    96,
+    97
+  ],
+  "threads": 2,
+  "memory_limit_gib": 8,
+  "cases": [
+    {
+      "spec": "notebooks/hyperlens/campaigns/fem3d/mesh_h1_edge015_p6.json",
+      "output": "notebooks/hyperlens/results/fem3d_mesh_h1_edge015_p6"
+    },
+    {
+      "spec": "notebooks/hyperlens/campaigns/fem3d/mesh_h1_edge015_p7.json",
+      "output": "notebooks/hyperlens/results/fem3d_mesh_h1_edge015_p7"
+    },
+    {
+      "spec": "notebooks/hyperlens/campaigns/fem3d/mesh_h1_edge010_p6.json",
+      "output": "notebooks/hyperlens/results/fem3d_mesh_h1_edge010_p6"
+    },
+    {
+      "spec": "notebooks/hyperlens/campaigns/fem3d/mesh_h1_edge010_p7.json",
+      "output": "notebooks/hyperlens/results/fem3d_mesh_h1_edge010_p7"
+    },
+    {
+      "spec": "notebooks/hyperlens/campaigns/fem3d/mesh_h1_edge007_p6.json",
+      "output": "notebooks/hyperlens/results/fem3d_mesh_h1_edge007_p6"
+    },
+    {
+      "spec": "notebooks/hyperlens/campaigns/fem3d/mesh_h1_edge007_p7.json",
+      "output": "notebooks/hyperlens/results/fem3d_mesh_h1_edge007_p7"
+    }
+  ],
+  "purpose": "Six sequential mesh-only guards; exact material geometry and finite source unchanged; no matrix assembly or factorization."
+}

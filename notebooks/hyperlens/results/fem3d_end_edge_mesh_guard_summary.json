@@ -1,0 +1,120 @@
+{
+  "source_sha256": "c656c0106a4243dbf080f532103367c98b1d27c175eb878cdd1d2546e0f3b148",
+  "rows": [
+    {
+      "elements": 4804,
+      "ndof": 728315,
+      "coupled_dofs": 375340,
+      "mesh_seconds": 0.5517947049811482,
+      "peak_rss_gib": 0.15313339233398438,
+      "end_edge_segments": {
+        "count": 112,
+        "minimum": 0.1332686419075599,
+        "maximum": 0.20000000000000007,
+        "median": 0.15010031176578031,
+        "requested_maxh": 0.15,
+        "interface_rim_count": 104,
+        "maximum_interface_rim_chord": 0.17294577461072014
+      },
+      "order": 6,
+      "end_edge_h": 0.15,
+      "result": "notebooks/hyperlens/results/fem3d_mesh_h1_edge015_p6"
+    },
+    {
+      "elements": 4804,
+      "ndof": 1104248,
+      "coupled_dofs": 505776,
+      "mesh_seconds": 0.5532061131671071,
+      "peak_rss_gib": 0.1519317626953125,
+      "end_edge_segments": {
+        "count": 112,
+        "minimum": 0.1332686419075599,
+        "maximum": 0.20000000000000007,
+        "median": 0.15010031176578031,
+        "requested_maxh": 0.15,
+        "interface_rim_count": 104,
+        "maximum_interface_rim_chord": 0.17294577461072014
+      },
+      "order": 7,
+      "end_edge_h": 0.15,
+      "result": "notebooks/hyperlens/results/fem3d_mesh_h1_edge015_p7"
+    },
+    {
+      "elements": 6709,
+      "ndof": 1012655,
+      "coupled_dofs": 525049,
+      "mesh_seconds": 0.6701863440684974,
+      "peak_rss_gib": 0.15505599975585938,
+      "end_edge_segments": {
+        "count": 169,
+        "minimum": 0.09758291036279679,
+        "maximum": 0.1243323898811394,
+        "median": 0.10048733885803858,
+        "requested_maxh": 0.1,
+        "interface_rim_count": 153,
+        "maximum_interface_rim_chord": 0.1243323898811394
+      },
+      "order": 6,
+      "end_edge_h": 0.1,
+      "result": "notebooks/hyperlens/results/fem3d_mesh_h1_edge010_p6"
+    },
+    {
+      "elements": 6709,
+      "ndof": 1536240,
+      "coupled_dofs": 707480,
+      "mesh_seconds": 0.6656783528160304,
+      "peak_rss_gib": 0.15674972534179688,
+      "end_edge_segments": {
+        "count": 169,
+        "minimum": 0.09758291036279679,
+        "maximum": 0.1243323898811394,
+        "median": 0.10048733885803858,
+        "requested_maxh": 0.1,
+        "interface_rim_count": 153,
+        "maximum_interface_rim_chord": 0.1243323898811394
+      },
+      "order": 7,
+      "end_edge_h": 0.1,
+      "result": "notebooks/hyperlens/results/fem3d_mesh_h1_edge010_p7"
+    },
+    {
+      "elements": 14156,
+      "ndof": 2120041,
+      "coupled_dofs": 1109738,
+      "mesh_seconds": 1.290269478224218,
+      "peak_rss_gib": 0.15958786010742188,
+      "end_edge_segments": {
+        "count": 248,
+        "minimum": 0.06666666666666632,
+        "maximum": 0.0781585176955697,
+        "median": 0.06969161125585471,
+        "requested_maxh": 0.07,
+        "interface_rim_count": 224,
+        "maximum_interface_rim_chord": 0.0781585176955697
+      },
+      "order": 6,
+      "end_edge_h": 0.07,
+      "result": "notebooks/hyperlens/results/fem3d_mesh_h1_edge007_p6"
+    },
+    {
+      "elements": 14156,
+      "ndof": 3219528,
+      "coupled_dofs": 1495272,
+      "mesh_seconds": 1.272594153881073,
+      "peak_rss_gib": 0.16103363037109375,
+      "end_edge_segments": {
+        "count": 248,
+        "minimum": 0.06666666666666632,
+        "maximum": 0.0781585176955697,
+        "median": 0.06969161125585471,
+        "requested_maxh": 0.07,
+        "interface_rim_count": 224,
+        "maximum_interface_rim_chord": 0.0781585176955697
+      },
+      "order": 7,
+      "end_edge_h": 0.07,
+      "result": "notebooks/hyperlens/results/fem3d_mesh_h1_edge007_p7"
+    }
+  ],
+  "status": "mesh_only_no_factorizations"
+}

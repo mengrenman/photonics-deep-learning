@@ -1,0 +1,21 @@
+{
+  "vacuum_field_error": 0.0003801440620290093,
+  "device_field_error": 0.10344590962351087,
+  "radiation_error": 0.0875974341513516,
+  "source_work_error": 0.013056723668036677,
+  "expected_radiation": 2.2166289826143785e-07,
+  "expected_source_work": 3.0717729633731117e-05,
+  "complex_drive": [
+    0.005234230195760235,
+    0.008851929357751573
+  ],
+  "resolution": 96,
+  "energy_residual": -5.403797242340657e-05,
+  "source_reference": "bounded Gaussian quadrature",
+  "source_quadrature_difference": 1.172124174073013e-15,
+  "source_sha256": {
+    "fdtd_validation.py": "df56cb9972d1a552f65defd394388ecba5dc37e5aa51f5183b7be6e4baf2d9f5",
+    "layers.py": "942db5e5ecf55644d53cbe238eb35072b281c82a628c7063827a397033e2c8fb",
+    "materials.py": "ec23fb87872dea8c63e6f723f675a580a3e477d091b9f59a9efb35b4b26bcce9"
+  }
+}

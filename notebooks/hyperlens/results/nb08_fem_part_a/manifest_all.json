@@ -1,0 +1,308 @@
+{
+  "schema": "nb08-fem-part-a-v1",
+  "stage": "all",
+  "geometry": {
+    "a": 0.6,
+    "b": 1.4,
+    "rho": 0.45,
+    "inner_DtN": 0.5,
+    "outer_DtN": 1.6,
+    "interfaces": [
+      0.6,
+      0.8,
+      1.0,
+      1.2,
+      1.4
+    ],
+    "corrugation": "all interfaces R_j + delta cos(N phi)"
+  },
+  "materials": {
+    "length_unit_um": 0.365,
+    "time_dependence": "exp(-i omega t)",
+    "silver": "Rakic et al. (1998), published Lorentz-Drude coefficients",
+    "silver_doi": "https://doi.org/10.1364/AO.37.005271",
+    "alumina": "Horiba TN08 isotropic single-pole model, Meep Al2O3",
+    "implementation_reference": "https://github.com/NanoComp/meep/blob/master/python/materials.py",
+    "new_fit_performed": false,
+    "sample_specific_accuracy_verified": false
+  },
+  "source_orders": [
+    -40,
+    -39,
+    -38,
+    -37,
+    -36,
+    -35,
+    -34,
+    -33,
+    -32,
+    -31,
+    -30,
+    -29,
+    -28,
+    -27,
+    -26,
+    -25,
+    -24,
+    -23,
+    -22,
+    -21,
+    -20,
+    -19,
+    -18,
+    -17,
+    -16,
+    -15,
+    -14,
+    -13,
+    -12,
+    -11,
+    -10,
+    -9,
+    -8,
+    -7,
+    -6,
+    -5,
+    -4,
+    -3,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+  ],
+  "source_columns": [
+    "unit incident m=3",
+    "pair half-angle .13",
+    "pair half-angle .25",
+    "pair half-angle .45"
+  ],
+  "source_hashes": {
+    "fem.py": "ea368ff3390aa18e53456ee77ae794ee5b8857e395d48d027818e0533143d6f4",
+    "cpp/annular_fem.cpp": "c5cacef92b32f25d698c8b98cc5c302949d71fde50bf86d4632fd4feb7a5987f",
+    "cpp/run_validation.py": "8e960b0408fabe594c741da847063e24ee49c8160f65fc984b926c14803e30af",
+    "materials.py": "ec23fb87872dea8c63e6f723f675a580a3e477d091b9f59a9efb35b4b26bcce9",
+    "layers.py": "942db5e5ecf55644d53cbe238eb35072b281c82a628c7063827a397033e2c8fb"
+  },
+  "build": {
+    "source_sha256": "c5cacef92b32f25d698c8b98cc5c302949d71fde50bf86d4632fd4feb7a5987f",
+    "compiler": "/home/mengren/anaconda3/envs/photonics-cpp/bin/x86_64-conda-linux-gnu-g++",
+    "compiler_version": "x86_64-conda-linux-gnu-g++ (conda-forge gcc 16.2.0-7) 16.2.0",
+    "flags": [
+      "-std=c++17",
+      "-O2",
+      "-DNDEBUG",
+      "-DEIGEN_DONT_PARALLELIZE",
+      "-I",
+      "/home/mengren/anaconda3/envs/photonics-cpp/include/eigen3",
+      "-Wl,-rpath,/home/mengren/anaconda3/envs/photonics-cpp/lib"
+    ],
+    "eigen_macros_sha256": "8d73259b4ba482e6dbd11b31d8887fd350dfb0836700d32793446bba6ab1ae7a",
+    "binary_sha256": "3bfd6cd1dd1d04d1eeaaba033f0bef36460b167a5462074e41b9785b650c3853"
+  },
+  "cases": [
+    {
+      "name": "circular_r8_a48",
+      "nr": 8,
+      "nt": 48,
+      "N": 0,
+      "delta": 0.0
+    },
+    {
+      "name": "circular_r16_a64",
+      "nr": 16,
+      "nt": 64,
+      "N": 0,
+      "delta": 0.0
+    },
+    {
+      "name": "circular_r24_a96",
+      "nr": 24,
+      "nt": 96,
+      "N": 0,
+      "delta": 0.0
+    },
+    {
+      "name": "circular_r32_a128",
+      "nr": 32,
+      "nt": 128,
+      "N": 0,
+      "delta": 0.0
+    },
+    {
+      "name": "N2_delta-0.020_r24_a96",
+      "nr": 24,
+      "nt": 96,
+      "N": 2,
+      "delta": -0.02
+    },
+    {
+      "name": "N2_delta-0.010_r24_a96",
+      "nr": 24,
+      "nt": 96,
+      "N": 2,
+      "delta": -0.01
+    },
+    {
+      "name": "N2_delta-0.005_r24_a96",
+      "nr": 24,
+      "nt": 96,
+      "N": 2,
+      "delta": -0.005
+    },
+    {
+      "name": "N2_delta+0.005_r24_a96",
+      "nr": 24,
+      "nt": 96,
+      "N": 2,
+      "delta": 0.005
+    },
+    {
+      "name": "N2_delta+0.010_r24_a96",
+      "nr": 24,
+      "nt": 96,
+      "N": 2,
+      "delta": 0.01
+    },
+    {
+      "name": "N2_delta+0.020_r24_a96",
+      "nr": 24,
+      "nt": 96,
+      "N": 2,
+      "delta": 0.02
+    },
+    {
+      "name": "N4_delta-0.020_r24_a96",
+      "nr": 24,
+      "nt": 96,
+      "N": 4,
+      "delta": -0.02
+    },
+    {
+      "name": "N4_delta-0.010_r24_a96",
+      "nr": 24,
+      "nt": 96,
+      "N": 4,
+      "delta": -0.01
+    },
+    {
+      "name": "N4_delta-0.005_r24_a96",
+      "nr": 24,
+      "nt": 96,
+      "N": 4,
+      "delta": -0.005
+    },
+    {
+      "name": "N4_delta+0.005_r24_a96",
+      "nr": 24,
+      "nt": 96,
+      "N": 4,
+      "delta": 0.005
+    },
+    {
+      "name": "N4_delta+0.010_r24_a96",
+      "nr": 24,
+      "nt": 96,
+      "N": 4,
+      "delta": 0.01
+    },
+    {
+      "name": "N4_delta+0.020_r24_a96",
+      "nr": 24,
+      "nt": 96,
+      "N": 4,
+      "delta": 0.02
+    },
+    {
+      "name": "N2_delta-0.005_r32_a128",
+      "nr": 32,
+      "nt": 128,
+      "N": 2,
+      "delta": -0.005
+    },
+    {
+      "name": "N2_delta+0.005_r32_a128",
+      "nr": 32,
+      "nt": 128,
+      "N": 2,
+      "delta": 0.005
+    },
+    {
+      "name": "N2_delta+0.020_r32_a128",
+      "nr": 32,
+      "nt": 128,
+      "N": 2,
+      "delta": 0.02
+    },
+    {
+      "name": "N4_delta-0.005_r32_a128",
+      "nr": 32,
+      "nt": 128,
+      "N": 4,
+      "delta": -0.005
+    },
+    {
+      "name": "N4_delta+0.005_r32_a128",
+      "nr": 32,
+      "nt": 128,
+      "N": 4,
+      "delta": 0.005
+    },
+    {
+      "name": "N4_delta+0.020_r32_a128",
+      "nr": 32,
+      "nt": 128,
+      "N": 4,
+      "delta": 0.02
+    }
+  ],
+  "targets": {
+    "primary_complex_and_power": 0.001,
+    "algebraic_residual": 1e-09,
+    "discrete_power_budget": 1e-08
+  },
+  "resource": {
+    "processes": 1,
+    "library_threads": 1,
+    "per_case_timeout_seconds": 180,
+    "case_count": 22
+  }
+}

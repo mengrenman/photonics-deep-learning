@@ -1,0 +1,155 @@
+{
+  "schema": "hyperlens-fem3d-v1",
+  "status": "computed_not_yet_converged",
+  "spec": {
+    "a": 0.6,
+    "b": 1.4,
+    "periods": 2,
+    "height": 1.0,
+    "rho": 0.45,
+    "frequency": 1.0,
+    "source_sigma": 0.025,
+    "source_zsigma": 0.08,
+    "source_extent": 0.1,
+    "source_zextent": 0.32,
+    "maxh": 0.65,
+    "layer_h": 0.3,
+    "source_h": 0.045,
+    "order": 6,
+    "curve_order": 5,
+    "gap": 0.5,
+    "pml": 0.6,
+    "pml_alpha": 1.0,
+    "empty": false,
+    "quadrature_order": 16,
+    "surface_order": 48,
+    "surface_angles": 192,
+    "threads": 8,
+    "max_dofs": 750000,
+    "damping_scale": 1.0,
+    "memory_limit_gib": 48,
+    "mirror_symmetry": true,
+    "plot_points": 201,
+    "condense": true,
+    "surface_refinement_factor": 2,
+    "second_surface_clearance": 0.25,
+    "delta": 0.0,
+    "N": 2,
+    "corrugation_knots": 128,
+    "mesh_only": false,
+    "save_solution": true
+  },
+  "elements": 3025,
+  "ndof": 463624,
+  "materials": [
+    "air",
+    "source",
+    "silver_0",
+    "alumina_1",
+    "silver_2",
+    "alumina_3",
+    "pml"
+  ],
+  "material_volumes": [
+    {
+      "material": "silver_0",
+      "full_volume": 0.8796460793629733,
+      "exact_volume": 0.8796459430051418,
+      "relative_error": 1.5501444949883592e-07
+    },
+    {
+      "material": "alumina_1",
+      "full_volume": 1.1309734096993447,
+      "exact_volume": 1.1309733552923258,
+      "relative_error": 4.810636666796597e-08
+    },
+    {
+      "material": "silver_2",
+      "full_volume": 1.382300778011735,
+      "exact_volume": 1.3823007675795087,
+      "relative_error": 7.547001690255684e-09
+    },
+    {
+      "material": "alumina_3",
+      "full_volume": 1.6336281883312285,
+      "exact_volume": 1.6336281798666918,
+      "relative_error": 5.181433948564518e-09
+    }
+  ],
+  "pml_start": 1.9866068747318504,
+  "mesh_seconds": 0.3731968190986663,
+  "assembly_seconds": 10.463298588059843,
+  "solve_seconds": 397.36057443288155,
+  "total_seconds": 443.52763443416916,
+  "peak_rss_gib": 27.069377899169922,
+  "source_integral": 0.0007873308638529633,
+  "source_integral_exact": 0.000787330863853064,
+  "source_integral_relative_error": 1.2789769243681803e-13,
+  "linear_residual": 9.571355695900348e-15,
+  "source_work": 4.7086869276703286e-07,
+  "radiation": 3.9461914881102484e-08,
+  "linear_residual_definition": "free coupled Schur system",
+  "volume_absorption": 4.313586100064918e-07,
+  "end_face_power": 3.1485309157707645e-08,
+  "energy_residual": 0.00010229577837399033,
+  "surface_controls": {
+    "surface_refined": {
+      "radius": 1.5499999999999998,
+      "halfheight": 0.65,
+      "order": 96,
+      "angles": 384,
+      "power": 3.943888469309229e-08,
+      "relative_output_change": 0.0005836054352553403,
+      "change_per_source_work": 4.8910000524476205e-05
+    },
+    "surface_outer": {
+      "radius": 1.65,
+      "halfheight": 0.75,
+      "order": 48,
+      "angles": 192,
+      "power": 3.950713238653335e-08,
+      "relative_output_change": 0.0011458517805611503,
+      "change_per_source_work": 9.60299678561039e-05
+    }
+  },
+  "volume_quadrature": {
+    "primary_order": 16,
+    "refined_order": 24,
+    "source_work_refined": 4.70868692767079e-07,
+    "absorption_refined": 4.3135861000645567e-07,
+    "change_per_source_work": 9.80385749455616e-14
+  },
+  "ngsolve_version": "6.2.2608",
+  "material_provenance": {
+    "length_unit_um": 0.365,
+    "time_dependence": "exp(-i omega t)",
+    "silver": "Rakic et al. (1998), published Lorentz-Drude coefficients",
+    "silver_doi": "https://doi.org/10.1364/AO.37.005271",
+    "alumina": "Horiba TN08 isotropic single-pole model, Meep Al2O3",
+    "implementation_reference": "https://github.com/NanoComp/meep/blob/master/python/materials.py",
+    "new_fit_performed": false,
+    "sample_specific_accuracy_verified": false
+  },
+  "convention": "exp(-i omega t); phasor power includes one-half; H and E/Z0",
+  "power_unit": "Z0 H_star^2 L0^2 (total finite-device power)",
+  "source_sha256": {
+    "fem3d.py": "b7962d3f75e21cacdd13c8d0016a0546d68583e883a77bf12540754baf5311ef",
+    "materials.py": "ec23fb87872dea8c63e6f723f675a580a3e477d091b9f59a9efb35b4b26bcce9"
+  },
+  "solution_archive": {
+    "metadata_path": "/home/mengren/research/photonics-deep-learning/.claude/worktrees/evanescent-hyperlens/notebooks/hyperlens/results/fem3d_device_h1_circular_p6_archive_attempt1.solution.json",
+    "metadata_sha256": "121a24c9b8e6ef6bb0b7a838c41c2dabb2af4a0d4b314b0838445c205558a638",
+    "files": {
+      "mesh": {
+        "name": "fem3d_device_h1_circular_p6_archive_attempt1.mesh.vol.gz",
+        "size_bytes": 159494,
+        "sha256": "535f3d7fb45f40664a304c3955f0ddc28d6fedf928a855bd48fe89da74d9343f"
+      },
+      "field": {
+        "name": "fem3d_device_h1_circular_p6_archive_attempt1.field.sol",
+        "size_bytes": 7417984,
+        "sha256": "a190a68a1425ccdb021520d7aea8283e2ca142f0d7b01798e878b99d42ce6d9a"
+      }
+    }
+  }
+}

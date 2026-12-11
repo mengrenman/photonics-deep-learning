@@ -1,0 +1,152 @@
+{
+  "schema": "hyperlens-fem3d-v1",
+  "status": "computed_not_yet_converged",
+  "spec": {
+    "a": 0.6,
+    "b": 1.4,
+    "periods": 2,
+    "height": 1.0,
+    "rho": 0.45,
+    "frequency": 1.0,
+    "source_sigma": 0.025,
+    "source_zsigma": 0.08,
+    "source_extent": 0.1,
+    "source_zextent": 0.32,
+    "maxh": 0.65,
+    "layer_h": 0.3,
+    "source_h": 0.045,
+    "order": 4,
+    "curve_order": 5,
+    "gap": 0.5,
+    "pml": 0.6,
+    "pml_alpha": 1.0,
+    "empty": true,
+    "quadrature_order": 12,
+    "surface_order": 32,
+    "surface_angles": 128,
+    "threads": 4,
+    "max_dofs": 350000,
+    "damping_scale": 1.0,
+    "memory_limit_gib": 16,
+    "mirror_symmetry": true,
+    "plot_points": 65,
+    "condense": true
+  },
+  "elements": 2776,
+  "ndof": 147410,
+  "materials": [
+    "air",
+    "source",
+    "pml"
+  ],
+  "pml_start": 1.9866068747318504,
+  "mesh_seconds": 0.20927973696962,
+  "assembly_seconds": 2.213176910066977,
+  "solve_seconds": 60.71790817496367,
+  "total_seconds": 64.99892539111897,
+  "peak_rss_gib": 6.081764221191406,
+  "source_integral": 0.0007873308638234396,
+  "source_integral_exact": 0.000787330863853064,
+  "source_integral_relative_error": 3.7626346482966255e-11,
+  "linear_residual": 9.242726155602435e-15,
+  "source_work": 6.083006644762823e-07,
+  "radiation": 5.99819743547664e-07,
+  "linear_residual_definition": "free coupled Schur system",
+  "volume_absorption": 0.0,
+  "end_face_power": 2.4980494757250425e-07,
+  "energy_residual": 0.013941988598549395,
+  "ngsolve_version": "6.2.2608",
+  "material_provenance": {
+    "length_unit_um": 0.365,
+    "time_dependence": "exp(-i omega t)",
+    "silver": "Rakic et al. (1998), published Lorentz-Drude coefficients",
+    "silver_doi": "https://doi.org/10.1364/AO.37.005271",
+    "alumina": "Horiba TN08 isotropic single-pole model, Meep Al2O3",
+    "implementation_reference": "https://github.com/NanoComp/meep/blob/master/python/materials.py",
+    "new_fit_performed": false,
+    "sample_specific_accuracy_verified": false
+  },
+  "convention": "exp(-i omega t); phasor power includes one-half; H and E/Z0",
+  "source_sha256": {
+    "fem3d.py": "ed4d4daed583d0369577244f5e492eae4f46fa8c86740464ea3e6ddde7fb3462",
+    "materials.py": "ec23fb87872dea8c63e6f723f675a580a3e477d091b9f59a9efb35b4b26bcce9"
+  },
+  "vacuum_E_relative_error": 0.020180488631278505,
+  "vacuum_H_relative_error": 0.009929180835441295,
+  "green_quadrature_error": 1.7188466183229797e-13,
+  "vacuum_sphere_E_relative_error": 0.04872948912576798,
+  "vacuum_sphere_H_relative_error": 0.02107564835547233,
+  "vacuum_exact_power": 6.058417773824765e-07,
+  "vacuum_source_work_relative_error": 0.004058629143122827,
+  "vacuum_radiation_relative_error": 0.009939944816665713,
+  "performance_control": {
+    "backend": "umfpack",
+    "inverse_flags": {},
+    "ngsolve_threads": 4,
+    "blas_solve_threads": 4,
+    "task_manager_during_solve": false,
+    "active_ngsolve_threads_before_inverse": [
+      1
+    ],
+    "cpu_affinity": [
+      100,
+      101,
+      102,
+      103
+    ],
+    "memory_limit_gib": 16,
+    "wall_seconds": 82.37132147699594,
+    "cpu_seconds": 244.47222499999998,
+    "average_cpu_cores": 2.967928893410729,
+    "baseline_solve_seconds": 57.35229331813753,
+    "baseline_total_seconds": 60.98985252599232,
+    "baseline_peak_rss_gib": 6.107940673828125,
+    "solve_speedup_against_saved": 0.9445696507342143,
+    "relative_complex_field_difference": {
+      "circle_E": 3.3486392760926438e-15,
+      "circle_H": 1.8760934418207236e-15,
+      "sphere_E": 3.364251130144754e-15,
+      "sphere_H": 3.1364725264446755e-15,
+      "surface_E": 2.7743928740003783e-15,
+      "surface_H": 2.4105828881797087e-15
+    },
+    "coordinate_difference": {
+      "circle_points": 0.0,
+      "sphere_points": 0.0,
+      "surface_points": 0.0
+    },
+    "relative_power_difference": {
+      "source_work": 2.4368009838871787e-15,
+      "radiation": 3.5303645652128804e-16,
+      "end_face_power": 6.357707449492582e-16
+    },
+    "same_ndof": true,
+    "same_elements": true,
+    "agreement_gate": true,
+    "openblas_configuration": "OpenBLAS 0.3.33 DYNAMIC_ARCH NO_AFFINITY Zen MAX_THREADS=128",
+    "openblas_after_solve_threads": 1,
+    "mkl_library": null,
+    "mkl_adapter_sha256": null,
+    "source_transformations": {
+      "inverse='umfpack'": "inverse=BENCHMARK_SOLVER,flags=BENCHMARK_FLAGS",
+      "    magnetic=ng.GridFunction(fes)": "    BENCHMARK_BLAS_HOOK(BENCHMARK_BLAS_THREADS)\n    magnetic=ng.GridFunction(fes)",
+      "    solve_seconds=time.perf_counter()-started": "    solve_seconds=time.perf_counter()-started\n    BENCHMARK_BLAS_HOOK(1)"
+    },
+    "original_source_sha256": {
+      "fem3d.py": "ec4b075ef8c9123da8d1d9d3e638458fada19bdacb5bed6036c5c7362321cdb1",
+      "materials.py": "ec23fb87872dea8c63e6f723f675a580a3e477d091b9f59a9efb35b4b26bcce9"
+    },
+    "benchmark_driver_sha256": "39a9806b8dd0670a97c9e615c003d5285a246ed48af7e7d6b7a5867c74a7289f",
+    "baseline_receipt_sha256": "fd17262c8f4f59caf42e64fdd0738479e3e52cff428f9e0e87e89cb0d59a9b07",
+    "baseline_fields_sha256": "451458bdfc719ecd9c4e2b8f50c1f37f995e6e6a698c5205b3ffe6a5ed505a21",
+    "case_spec_sha256": "9a92019b85b69db050319404f6da9e879937ffa080efaff888663b18245990a5",
+    "environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "MKL_DYNAMIC": null,
+      "NGS_NUM_THREADS": "4"
+    },
+    "interpretation": "One shared-workstation timing per backend; not a repeatability or high-order scaling study."
+  }
+}

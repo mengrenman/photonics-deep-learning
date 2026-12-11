@@ -1,0 +1,596 @@
+{
+  "schema": "hyperlens-nb01-v2",
+  "conventions": {
+    "time": "exp(-i omega t)",
+    "lambda0": 1.0,
+    "k0": 6.283185307179586,
+    "magnetic_field_unit": "H_star",
+    "electric_field_unit": "Z0 H_star",
+    "power_density_unit": "Z0 H_star^2",
+    "exterior_epsilon": 1.0
+  },
+  "plane": {
+    "b": 10.053096491487338,
+    "kappa": 7.847695933380548,
+    "normal_flux_max": 0.0
+  },
+  "cylinder": {
+    "m": 12,
+    "R": 1.0,
+    "turning_radius_wkb": 1.909859317102744,
+    "turning_radius_transformed_ode": 1.908200732927884,
+    "radial_current": 0.00050950145941438,
+    "normalized_radial_power": 0.00025475072970719,
+    "direct_current_relative_error": 2.6439961331448103e-12
+  },
+  "fiber": {
+    "a": 0.75,
+    "ncore": 1.5,
+    "nclad": 1.0,
+    "k0": 6.283185307179586,
+    "V": 5.268611048280545,
+    "u": 3.1852493955211205,
+    "w": 4.1967187976318066,
+    "beta": 8.413645907436822,
+    "q": 5.595625063509075
+  },
+  "fiber_interface_residuals": {
+    "Hz": 0.0,
+    "Ephi_over_Z0": 2.895230100630969e-14,
+    "Hr": 2.8916625623268134e-14
+  },
+  "vector_rotation": {
+    "angle": 1.0471975511965976,
+    "arrow_optical_phase": "pi/2",
+    "action": "E'(x)=Q E(Q^-1 x); H'(x)=det(Q) Q H(Q^-1 x)"
+  },
+  "flat_limit": {
+    "height_interval": [
+      0,
+      0.2548518720625891
+    ],
+    "rows": [
+      {
+        "family": "even",
+        "m": 8,
+        "R": 0.7957747154594768,
+        "max_complex_error": 0.13495759553035214,
+        "turning_height": 0.4774648292756861
+      },
+      {
+        "family": "even",
+        "m": 16,
+        "R": 1.5915494309189535,
+        "max_complex_error": 0.052420536760029314,
+        "turning_height": 0.9549296585513722
+      },
+      {
+        "family": "even",
+        "m": 32,
+        "R": 3.183098861837907,
+        "max_complex_error": 0.02315975596360214,
+        "turning_height": 1.9098593171027445
+      },
+      {
+        "family": "even",
+        "m": 64,
+        "R": 6.366197723675814,
+        "max_complex_error": 0.011096940941781125,
+        "turning_height": 3.819718634205489
+      },
+      {
+        "family": "even",
+        "m": 128,
+        "R": 12.732395447351628,
+        "max_complex_error": 0.005446168235813592,
+        "turning_height": 7.639437268410978
+      },
+      {
+        "family": "odd",
+        "m": 9,
+        "R": 0.8952465548919113,
+        "max_complex_error": 0.11555950796121432,
+        "turning_height": 0.5371479329351468
+      },
+      {
+        "family": "odd",
+        "m": 17,
+        "R": 1.691021270351388,
+        "max_complex_error": 0.04847665843009713,
+        "turning_height": 1.014612762210833
+      },
+      {
+        "family": "odd",
+        "m": 33,
+        "R": 3.2825707012703416,
+        "max_complex_error": 0.0223943037936981,
+        "turning_height": 1.9695424207622052
+      },
+      {
+        "family": "odd",
+        "m": 65,
+        "R": 6.465669563108248,
+        "max_complex_error": 0.010919720161651825,
+        "turning_height": 3.8794017378649492
+      },
+      {
+        "family": "odd",
+        "m": 129,
+        "R": 12.831867286784062,
+        "max_complex_error": 0.005403201661741436,
+        "turning_height": 7.699120372070438
+      }
+    ]
+  },
+  "leakage": [
+    {
+      "m": 8,
+      "R": 0.7957747154594768,
+      "action": 2.13074532162711,
+      "log_current_exact": -2.5257155338269386,
+      "log_current_wkb": -2.4297098201893967,
+      "relative_wkb_error": 0.100765353350259
+    },
+    {
+      "m": 12,
+      "R": 1.1936620731892151,
+      "action": 3.196117982440665,
+      "log_current_exact": -4.212255221204295,
+      "log_current_wkb": -4.1549900337083425,
+      "relative_wkb_error": 0.05893658990689644
+    },
+    {
+      "m": 16,
+      "R": 1.5915494309189535,
+      "action": 4.26149064325422,
+      "log_current_exact": -6.038100706119867,
+      "log_current_wkb": -5.998053282883671,
+      "relative_wkb_error": 0.04086013397795903
+    },
+    {
+      "m": 20,
+      "R": 1.9894367886486917,
+      "action": 5.326863304067775,
+      "log_current_exact": -7.936520411573547,
+      "log_current_wkb": -7.905655053196572,
+      "relative_wkb_error": 0.03134663235330645
+    },
+    {
+      "m": 24,
+      "R": 2.3873241463784303,
+      "action": 6.39223596488133,
+      "log_current_exact": -9.879249320903766,
+      "log_current_wkb": -9.854078818029727,
+      "relative_wkb_error": 0.02548995460370638
+    },
+    {
+      "m": 28,
+      "R": 2.7852115041081684,
+      "action": 7.457608625694885,
+      "log_current_exact": -11.851947295911328,
+      "log_current_wkb": -11.830673459829578,
+      "relative_wkb_error": 0.021501737375021677
+    },
+    {
+      "m": 32,
+      "R": 3.183098861837907,
+      "action": 8.52298128650844,
+      "log_current_exact": -13.846318485460937,
+      "log_current_wkb": -13.827887388832165,
+      "relative_wkb_error": 0.018601997639947368
+    },
+    {
+      "m": 36,
+      "R": 3.580986219567645,
+      "action": 9.588353947321995,
+      "log_current_exact": -15.857112143580755,
+      "log_current_wkb": -15.840849674802893,
+      "relative_wkb_error": 0.016395422463847453
+    },
+    {
+      "m": 40,
+      "R": 3.9788735772973833,
+      "action": 10.65372660813555,
+      "log_current_exact": -17.880786845067526,
+      "log_current_wkb": -17.866234480772174,
+      "relative_wkb_error": 0.01465876545159084
+    },
+    {
+      "m": 44,
+      "R": 4.3767609350271215,
+      "action": 11.71909926894911,
+      "log_current_exact": -19.914838356001965,
+      "log_current_wkb": -19.901669622594973,
+      "relative_wkb_error": 0.013255823043613018
+    },
+    {
+      "m": 48,
+      "R": 4.7746482927568605,
+      "action": 12.78447192976266,
+      "log_current_exact": -21.957429540535212,
+      "log_current_wkb": -21.94540356723244,
+      "relative_wkb_error": 0.012098576067445875
+    },
+    {
+      "m": 52,
+      "R": 5.172535650486599,
+      "action": 13.849844590576215,
+      "log_current_exact": -24.007172265053814,
+      "log_current_wkb": -23.996106181186015,
+      "relative_wkb_error": 0.01112753945557769
+    },
+    {
+      "m": 56,
+      "R": 5.570423008216337,
+      "action": 14.91521725138977,
+      "log_current_exact": -26.062991872996463,
+      "log_current_wkb": -26.052743530659402,
+      "relative_wkb_error": 0.010301036452663618
+    },
+    {
+      "m": 60,
+      "R": 5.968310365946075,
+      "action": 15.980589912203325,
+      "log_current_exact": -28.124039283328422,
+      "log_current_wkb": -28.11449598079956,
+      "relative_wkb_error": 0.0095889850454888
+    },
+    {
+      "m": 64,
+      "R": 6.366197723675814,
+      "action": 17.04596257301688,
+      "log_current_exact": -30.18963191905321,
+      "log_current_wkb": -30.1807027812891,
+      "relative_wkb_error": 0.00896912143267166
+    },
+    {
+      "m": 68,
+      "R": 6.764085081405552,
+      "action": 18.111335233830435,
+      "log_current_exact": -32.259212803747076,
+      "log_current_wkb": -32.25082348109977,
+      "relative_wkb_error": 0.008424611629066086
+    },
+    {
+      "m": 72,
+      "R": 7.16197243913529,
+      "action": 19.17670789464399,
+      "log_current_exact": -34.33232150270984,
+      "log_current_wkb": -34.32441038888694,
+      "relative_wkb_error": 0.007942489367786382
+    },
+    {
+      "m": 76,
+      "R": 7.5598597968650285,
+      "action": 20.242080555457544,
+      "log_current_exact": -36.408573014714044,
+      "log_current_wkb": -36.40108848924377,
+      "relative_wkb_error": 0.007512604540156142
+    },
+    {
+      "m": 80,
+      "R": 7.957747154594767,
+      "action": 21.3074532162711,
+      "log_current_exact": -38.48764213752476,
+      "log_current_wkb": -38.48054051648333,
+      "relative_wkb_error": 0.00712689735096701
+    },
+    {
+      "m": 84,
+      "R": 8.355634512324505,
+      "action": 22.372825877084665,
+      "log_current_exact": -40.56925168675872,
+      "log_current_wkb": -40.56249567394103,
+      "relative_wkb_error": 0.006778886154123388
+    },
+    {
+      "m": 88,
+      "R": 8.753521870054243,
+      "action": 23.43819853789822,
+      "log_current_exact": -42.653163481335696,
+      "log_current_wkb": -42.64672097993325,
+      "relative_wkb_error": 0.006463298953368488
+    },
+    {
+      "m": 92,
+      "R": 9.151409227783983,
+      "action": 24.503571198711732,
+      "log_current_exact": -44.73917135048546,
+      "log_current_wkb": -44.73301453898944,
+      "relative_wkb_error": 0.00617580361688163
+    },
+    {
+      "m": 96,
+      "R": 9.549296585513721,
+      "action": 25.56894385952532,
+      "log_current_exact": -46.82709564141094,
+      "log_current_wkb": -46.82120024619782,
+      "relative_wkb_error": 0.0059128072556233055
+    },
+    {
+      "m": 100,
+      "R": 9.94718394324346,
+      "action": 26.634316520338874,
+      "log_current_exact": -48.91677885691475,
+      "log_current_wkb": -48.91112357330467,
+      "relative_wkb_error": 0.005671304913870911
+    },
+    {
+      "m": 104,
+      "R": 10.345071300973197,
+      "action": 27.69968918115243,
+      "log_current_exact": -51.00808215494812,
+      "log_current_wkb": -51.0026481817785,
+      "relative_wkb_error": 0.005448763980647806
+    },
+    {
+      "m": 108,
+      "R": 10.742958658702936,
+      "action": 28.765061841965984,
+      "log_current_exact": -53.10088251342118,
+      "log_current_wkb": -53.09565317542276,
+      "relative_wkb_error": 0.005243034851122469
+    },
+    {
+      "m": 112,
+      "R": 11.140846016432674,
+      "action": 29.83043450277954,
+      "log_current_exact": -55.19507041406609,
+      "log_current_wkb": -55.190030852879,
+      "relative_wkb_error": 0.005052281134242926
+    },
+    {
+      "m": 116,
+      "R": 11.538733374162412,
+      "action": 30.895807163593094,
+      "log_current_exact": -57.29054793531715,
+      "log_current_wkb": -57.285684854694836,
+      "relative_wkb_error": 0.004874924590491514
+    },
+    {
+      "m": 120,
+      "R": 11.93662073189215,
+      "action": 31.96117982440665,
+      "log_current_exact": -59.387227170466694,
+      "log_current_wkb": -59.38252862464626,
+      "relative_wkb_error": 0.00470960129494802
+    },
+    {
+      "m": 124,
+      "R": 12.334508089621888,
+      "action": 33.02655248522021,
+      "log_current_exact": -61.48502890670216,
+      "log_current_wkb": -61.48048412345039,
+      "relative_wkb_error": 0.0045551264424268986
+    },
+    {
+      "m": 128,
+      "R": 12.732395447351628,
+      "action": 34.09192514603376,
+      "log_current_exact": -63.583881515031884,
+      "log_current_wkb": -63.57948074676291,
+      "relative_wkb_error": 0.004410465870064214
+    },
+    {
+      "m": 132,
+      "R": 13.130282805081366,
+      "action": 35.15729780684731,
+      "log_current_exact": -65.68372001193924,
+      "log_current_wkb": -65.67945440972326,
+      "relative_wkb_error": 0.004274712846615545
+    },
+    {
+      "m": 136,
+      "R": 13.528170162811104,
+      "action": 36.22267046766087,
+      "log_current_exact": -67.78448526183655,
+      "log_current_wkb": -67.7803467682007,
+      "relative_wkb_error": 0.004147069026288732
+    },
+    {
+      "m": 140,
+      "R": 13.926057520540843,
+      "action": 37.28804312847443,
+      "log_current_exact": -69.8861232956999,
+      "log_current_wkb": -69.88210455295456,
+      "relative_wkb_error": 0.0040268287201603165
+    },
+    {
+      "m": 144,
+      "R": 14.32394487827058,
+      "action": 38.35341578928798,
+      "log_current_exact": -71.98858472614751,
+      "log_current_wkb": -71.98467899761496,
+      "relative_wkb_error": 0.003913365830062271
+    },
+    {
+      "m": 148,
+      "R": 14.721832236000319,
+      "action": 39.41878845010153,
+      "log_current_exact": -74.09182424302806,
+      "log_current_wkb": -74.08802534505396,
+      "relative_wkb_error": 0.0038061229330654395
+    },
+    {
+      "m": 152,
+      "R": 15.119719593730057,
+      "action": 40.48416111091509,
+      "log_current_exact": -76.19580017657626,
+      "log_current_wkb": -76.19210241959891,
+      "relative_wkb_error": 0.0037046021152956207
+    },
+    {
+      "m": 156,
+      "R": 15.517606951459795,
+      "action": 41.54953377172865,
+      "log_current_exact": -78.3004741175552,
+      "log_current_wkb": -78.29687225482277,
+      "relative_wkb_error": 0.0036083572350902263
+    },
+    {
+      "m": 160,
+      "R": 15.915494309189533,
+      "action": 42.6149064325422,
+      "log_current_exact": -80.405810585692,
+      "log_current_wkb": -80.40229976846558,
+      "relative_wkb_error": 0.003516987363840286
+    }
+  ],
+  "checks": [
+    {
+      "name": "planar Helmholtz dispersion",
+      "error": 0.0,
+      "tolerance": 3e-14,
+      "passed": true
+    },
+    {
+      "name": "planar normal Poynting flux",
+      "error": 0.0,
+      "tolerance": 1e-15,
+      "passed": true
+    },
+    {
+      "name": "planar tangential Poynting flux",
+      "error": 1.1102230246251565e-16,
+      "tolerance": 2e-15,
+      "passed": true
+    },
+    {
+      "name": "cylindrical surface normalization",
+      "error": 0.0,
+      "tolerance": 3e-15,
+      "passed": true
+    },
+    {
+      "name": "cylindrical Wronskian current across the barrier",
+      "error": 2.6439961331448103e-12,
+      "tolerance": 2e-09,
+      "passed": true
+    },
+    {
+      "name": "integrated cylindrical outward power is constant",
+      "error": 2.6439961331448103e-12,
+      "tolerance": 2e-09,
+      "passed": true
+    },
+    {
+      "name": "phase gradient carries the same radial current",
+      "error": 2.6439961331448103e-12,
+      "tolerance": 2e-09,
+      "passed": true
+    },
+    {
+      "name": "fiber interface: Hz",
+      "error": 0.0,
+      "tolerance": 2e-11,
+      "passed": true
+    },
+    {
+      "name": "fiber interface: Ephi_over_Z0",
+      "error": 2.895230100630969e-14,
+      "tolerance": 2e-11,
+      "passed": true
+    },
+    {
+      "name": "fiber interface: Hr",
+      "error": 2.8916625623268134e-14,
+      "tolerance": 2e-11,
+      "passed": true
+    },
+    {
+      "name": "fiber has zero outward radial power",
+      "error": 0.0,
+      "tolerance": 1e-15,
+      "passed": true
+    },
+    {
+      "name": "fiber carries nonnegative axial power",
+      "error": 0.0,
+      "tolerance": 1e-15,
+      "passed": true
+    },
+    {
+      "name": "fiber propagation constant lies in guided interval",
+      "error": 0.0,
+      "tolerance": 0.0,
+      "passed": true
+    },
+    {
+      "name": "TE01 full vector field is invariant under a physical rotation",
+      "error": 4.881375977276388e-16,
+      "tolerance": 3e-14,
+      "passed": true
+    },
+    {
+      "name": "Cartesian fiber Poynting vector matches the axial mode formula",
+      "error": 8.881784197001252e-16,
+      "tolerance": 3e-13,
+      "passed": true
+    },
+    {
+      "name": "flat limit improves on the even integer sequence",
+      "error": 0.0,
+      "tolerance": 0.0,
+      "passed": true
+    },
+    {
+      "name": "flat limit final complex error on the even sequence",
+      "error": 0.005446168235813592,
+      "tolerance": 0.006,
+      "passed": true
+    },
+    {
+      "name": "flat limit improves on the odd integer sequence",
+      "error": 0.0,
+      "tolerance": 0.0,
+      "passed": true
+    },
+    {
+      "name": "flat limit final complex error on the odd sequence",
+      "error": 0.005403201661741436,
+      "tolerance": 0.006,
+      "passed": true
+    },
+    {
+      "name": "Wronskian logarithmic leakage values are finite",
+      "error": 0.0,
+      "tolerance": 0.0,
+      "passed": true
+    },
+    {
+      "name": "large-order WKB current improves over its first case",
+      "error": 0.0,
+      "tolerance": 0.0,
+      "passed": true
+    }
+  ],
+  "figures": [
+    "figures/01_planar_field.png",
+    "figures/01_planar_field.svg",
+    "figures/01_cylindrical_field.png",
+    "figures/01_cylindrical_field.svg",
+    "figures/01_cylindrical_power.png",
+    "figures/01_cylindrical_power.svg",
+    "figures/01_fiber_mode.png",
+    "figures/01_fiber_mode.svg",
+    "figures/01_fiber_vector_rotation.png",
+    "figures/01_fiber_vector_rotation.svg",
+    "figures/01_three_exteriors.png",
+    "figures/01_three_exteriors.svg",
+    "figures/01_flat_limit.png",
+    "figures/01_flat_limit.svg",
+    "figures/01_leakage_asymptotics.png",
+    "figures/01_leakage_asymptotics.svg"
+  ],
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "source_sha256": {
+    "evanescent.py": "1f0cfae06db7faafa445c0c0100ed528ed22cb61ac4ca0b3c8054a59ab123188",
+    "symmetry.py": "bb810d3338c70bd4401d1fe9b81da30451b8282fa78e67ed0ae2787cb8d23bb7",
+    "_build/nb01.py": "b1e08de1fea95b4d03e5914c22200988e78cc72cfeb42eff210f4e84a96d0f76"
+  }
+}

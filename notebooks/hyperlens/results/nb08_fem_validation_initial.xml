@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="2" skipped="0" tests="14" time="20.988" timestamp="2026-12-10T00:39:04.591071+08:00" hostname="bunker"><testcase classname="tests.test_hyperlens_fem" name="test_vacuum_symbols_against_direct_special_functions_and_high_order[0.47]" time="0.005" /><testcase classname="tests.test_hyperlens_fem" name="test_vacuum_symbols_against_direct_special_functions_and_high_order[1.6]" time="0.004" /><testcase classname="tests.test_hyperlens_fem" name="test_two_polynomial_orders_converge_to_the_outgoing_vacuum_wave[1-nr0-24]" time="0.276" /><testcase classname="tests.test_hyperlens_fem" name="test_two_polynomial_orders_converge_to_the_outgoing_vacuum_wave[2-nr1-32]" time="0.520" /><testcase classname="tests.test_hyperlens_fem" name="test_signed_orders_and_vector_exterior_match_exact_vacuum_fields" time="0.681" /><testcase classname="tests.test_hyperlens_fem" name="test_displaced_green_function_and_derivatives_with_two_inner_circles" time="1.926"><failure message="assert (np.float64(0.00029844404342154346) / np.float64(0.16370167081894801)) &lt; 0.0012&#10; +  where np.float64(0.00029844404342154346) = &lt;function max at 0x70ad4ad6bb70&gt;(array([[1.12499826e-04, 3.47417250e-05, 4.00522003e-06, 8.08276805e-05,\n        2.98444043e-04, 1.26911148e-04, 2.3860...35573492e-07, 1.12831109e-07, 8.60120478e-08, 6.18307234e-08,\n        5.39266769e-08, 6.13026524e-08, 6.29553155e-08]]))&#10; +    where &lt;function max at 0x70ad4ad6bb70&gt; = np.max&#10;[+4 more lines; full report in element text]">binary = PosixPath('/home/mengren/research/photonics-deep-learning/.claude/worktrees/evanescent-hyperlens/notebooks/hyperlens/_build/cpp_fem/0b47abd40366eb9362b2/annular_fem')
+
+    def test_displaced_green_function_and_derivatives_with_two_inner_circles(binary):
+        rho, angle = .29, .23
+        orders = np.arange(-18, 19)
+        source = jv(abs(orders), K0*rho)*np.exp(-1j*orders*angle)
+        r = np.array([.72, 1.12, 1.75])[:, None]
+        phi = np.linspace(.031, 2*np.pi+.031, 51, endpoint=False)[None, :]
+        x, y = r*np.cos(phi)-rho*np.cos(angle), r*np.sin(phi)-rho*np.sin(angle)
+        d = np.hypot(x, y)
+        h = hankel1(0, K0*d)
+        hx, hy = (-K0*hankel1(1, K0*d)*v/d for v in (x, y))
+        er = 1j/K0*(-np.sin(phi)*hx+np.cos(phi)*hy)
+        ep = -1j/K0*(np.cos(phi)*hx+np.sin(phi)*hy)
+        for inner in (.43, .5):
+            result = run(binary, [fem.Region(1, elements=36)], orders=orders,
+                         coefficients=source, nt=96, inner_radius=inner, buffers=(10, 12))
+            for value, reference in zip(result.fields(r, phi), (h, er, ep)):
+&gt;               assert np.max(abs(value-reference))/np.max(abs(reference)) &lt; 1.2e-3
+E               assert (np.float64(0.00029844404342154346) / np.float64(0.16370167081894801)) &lt; 0.0012
+E                +  where np.float64(0.00029844404342154346) = &lt;function max at 0x70ad4ad6bb70&gt;(array([[1.12499826e-04, 3.47417250e-05, 4.00522003e-06, 8.08276805e-05,\n        2.98444043e-04, 1.26911148e-04, 2.3860...35573492e-07, 1.12831109e-07, 8.60120478e-08, 6.18307234e-08,\n        5.39266769e-08, 6.13026524e-08, 6.29553155e-08]]))
+E                +    where &lt;function max at 0x70ad4ad6bb70&gt; = np.max
+E                +    and   array([[1.12499826e-04, 3.47417250e-05, 4.00522003e-06, 8.08276805e-05,\n        2.98444043e-04, 1.26911148e-04, 2.3860...35573492e-07, 1.12831109e-07, 8.60120478e-08, 6.18307234e-08,\n        5.39266769e-08, 6.13026524e-08, 6.29553155e-08]]) = abs((array([[-3.26636349e-02+0.05499043j, -1.18041019e-02+0.02228509j,\n         7.32886438e-03-0.01403915j,  2.75126946e-02...2+0.01507732j,\n        -2.11266975e-02+0.0163979j , -1.54252159e-02+0.01545292j,\n        -1.03287220e-02+0.01261781j]]) - array([[-3.26209041e-02+0.0550945j , -1.17886240e-02+0.02231619j,\n         7.32702358e-03-0.0140427j ,  2.75437003e-02...2+0.01507738j,\n        -2.11266777e-02+0.01639795j, -1.54251615e-02+0.01545294j,\n        -1.03286592e-02+0.01261781j]])))
+E                +  and   np.float64(0.16370167081894801) = &lt;function max at 0x70ad4ad6bb70&gt;(array([[0.06402755, 0.02523855, 0.01583928, 0.05546858, 0.09033778,\n        0.11839755, 0.13903879, 0.15273368, 0.1605...5604, 0.03995529, 0.03885224,\n        0.03699936, 0.03436482, 0.03093944, 0.02674377, 0.02183413,\n        0.01630615]]))
+E                +    where &lt;function max at 0x70ad4ad6bb70&gt; = np.max
+E                +    and   array([[0.06402755, 0.02523855, 0.01583928, 0.05546858, 0.09033778,\n        0.11839755, 0.13903879, 0.15273368, 0.1605...5604, 0.03995529, 0.03885224,\n        0.03699936, 0.03436482, 0.03093944, 0.02674377, 0.02183413,\n        0.01630615]]) = abs(array([[-3.26209041e-02+0.0550945j , -1.17886240e-02+0.02231619j,\n         7.32702358e-03-0.0140427j ,  2.75437003e-02...2+0.01507738j,\n        -2.11266777e-02+0.01639795j, -1.54251615e-02+0.01545294j,\n        -1.03286592e-02+0.01261781j]]))
+
+tests/test_hyperlens_fem.py:125: AssertionError</failure></testcase><testcase classname="tests.test_hyperlens_fem" name="test_homogeneous_shell_against_direct_interface_system[2.4]" time="1.181" /><testcase classname="tests.test_hyperlens_fem" name="test_homogeneous_shell_against_direct_interface_system[(2.4+0.15j)]" time="1.149" /><testcase classname="tests.test_hyperlens_fem" name="test_anisotropic_weak_form_against_radial_maxwell_problem" time="2.802" /><testcase classname="tests.test_hyperlens_fem" name="test_physical_multilayer_complex_transfer_refines_independently" time="2.606" /><testcase classname="tests.test_hyperlens_fem" name="test_quadrature_dtn_and_artificial_material_subdivision" time="2.008" /><testcase classname="tests.test_hyperlens_fem" name="test_corrugated_multilayer_selection_rules_and_reversed_deformation[2]" time="2.103" /><testcase classname="tests.test_hyperlens_fem" name="test_corrugated_multilayer_selection_rules_and_reversed_deformation[4]" time="2.108" /><testcase classname="tests.test_hyperlens_fem" name="test_curved_interface_tangential_electric_trace_refines" time="3.267"><failure message="assert np.float64(0.0047790640013931004) &lt; 0.002">binary = PosixPath('/home/mengren/research/photonics-deep-learning/.claude/worktrees/evanescent-hyperlens/notebooks/hyperlens/_build/cpp_fem/0b47abd40366eb9362b2/annular_fem')
+
+    def test_curved_interface_tangential_electric_trace_refines(binary):
+        delta, nfold = .015, 2
+        phi = np.array([.073, .193, .371, .619, .843, 1.071])
+        errors = []
+        for count, nt in ((8, 32), (16, 64), (32, 96)):
+            result = run(binary, [fem.Region(2.4+.15j, elements=count)], nt=nt,
+                         buffers=(max(4, count//2), count),
+                         interface_amplitudes=[delta, delta], corrugation_order=nfold)
+            r = 1.4+delta*np.cos(nfold*phi)
+            slope = -nfold*delta*np.sin(nfold*phi)/r
+            inner = result.fields(r-1e-10, phi)
+            outer = result.fields(r+1e-10, phi)
+            ei = (inner[2]+slope*inner[1])/np.sqrt(1+slope*slope)
+            eo = (outer[2]+slope*outer[1])/np.sqrt(1+slope*slope)
+            errors.append(np.max(abs(ei-eo))/np.max(abs(eo)))
+            assert np.max(abs(inner[0]-outer[0])) &lt; 2e-8
+        assert errors[2] &lt; errors[1] &lt; errors[0]
+&gt;       assert errors[-1] &lt; 2e-3
+E       assert np.float64(0.0047790640013931004) &lt; 0.002
+
+tests/test_hyperlens_fem.py:230: AssertionError</failure></testcase></testsuite></testsuites>

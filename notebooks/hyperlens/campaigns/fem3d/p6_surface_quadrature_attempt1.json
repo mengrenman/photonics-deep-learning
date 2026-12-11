@@ -1,0 +1,147 @@
+{
+  "schema": "hyperlens-composite-surface-plan-v1",
+  "target": 0.001,
+  "cases": [
+    {
+      "name": "primary",
+      "clearance": 0.15,
+      "axial_panels": 32,
+      "radial_panels": 32,
+      "angular_panels": 64,
+      "order": 4,
+      "angular_shift": 0.0
+    },
+    {
+      "clearance": 0.15,
+      "axial_panels": 64,
+      "radial_panels": 32,
+      "angular_panels": 64,
+      "order": 4,
+      "angular_shift": 0.0,
+      "name": "axial"
+    },
+    {
+      "clearance": 0.15,
+      "axial_panels": 32,
+      "radial_panels": 64,
+      "angular_panels": 64,
+      "order": 4,
+      "angular_shift": 0.0,
+      "name": "radial"
+    },
+    {
+      "clearance": 0.15,
+      "axial_panels": 32,
+      "radial_panels": 32,
+      "angular_panels": 128,
+      "order": 4,
+      "angular_shift": 0.0,
+      "name": "angular"
+    },
+    {
+      "clearance": 0.15,
+      "axial_panels": 64,
+      "radial_panels": 64,
+      "angular_panels": 128,
+      "order": 4,
+      "angular_shift": 0.0,
+      "name": "joint"
+    },
+    {
+      "clearance": 0.15,
+      "axial_panels": 64,
+      "radial_panels": 64,
+      "angular_panels": 128,
+      "order": 4,
+      "angular_shift": 0.5,
+      "name": "shifted"
+    },
+    {
+      "clearance": 0.25,
+      "axial_panels": 64,
+      "radial_panels": 64,
+      "angular_panels": 128,
+      "order": 4,
+      "angular_shift": 0.0,
+      "name": "outer"
+    },
+    {
+      "name": "outer_primary",
+      "clearance": 0.25,
+      "axial_panels": 32,
+      "radial_panels": 32,
+      "angular_panels": 64,
+      "order": 4,
+      "angular_shift": 0.0
+    },
+    {
+      "clearance": 0.25,
+      "axial_panels": 64,
+      "radial_panels": 64,
+      "angular_panels": 128,
+      "order": 4,
+      "angular_shift": 0.5,
+      "name": "outer_shifted"
+    }
+  ],
+  "comparisons": [
+    {
+      "first": "primary",
+      "second": "axial",
+      "kind": "quadrature",
+      "control": "axial"
+    },
+    {
+      "first": "primary",
+      "second": "radial",
+      "kind": "quadrature",
+      "control": "radial"
+    },
+    {
+      "first": "primary",
+      "second": "angular",
+      "kind": "quadrature",
+      "control": "angular"
+    },
+    {
+      "first": "primary",
+      "second": "joint",
+      "kind": "quadrature",
+      "control": "joint"
+    },
+    {
+      "first": "joint",
+      "second": "shifted",
+      "kind": "quadrature",
+      "control": "shifted angular nodes"
+    },
+    {
+      "first": "joint",
+      "second": "outer",
+      "kind": "surface_position",
+      "control": "independent enclosing cylinder"
+    },
+    {
+      "first": "outer_primary",
+      "second": "outer",
+      "kind": "quadrature",
+      "control": "outer joint refinement"
+    },
+    {
+      "first": "outer",
+      "second": "outer_shifted",
+      "kind": "quadrature",
+      "control": "outer shifted nodes"
+    }
+  ],
+  "scope": "Fixed p6 coefficients; diagnostic quadrature convergence and surface-position invariance, not a complete device accuracy gate",
+  "resources": {
+    "cpus": [
+      122,
+      123
+    ],
+    "threads": 2,
+    "memory_ceiling_gib": 8,
+    "timeout_seconds": 1800
+  }
+}

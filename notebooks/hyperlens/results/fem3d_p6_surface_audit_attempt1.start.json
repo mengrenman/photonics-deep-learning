@@ -1,0 +1,18 @@
+{
+  "started_utc": "2026-12-09T18:25:37.946314+00:00",
+  "threads": 2,
+  "cpus": [
+    122,
+    123
+  ],
+  "memory_limit_gib": 8,
+  "timeout_seconds": 1800,
+  "input": "results/fem3d_device_h1_circular_p6_archive_attempt1",
+  "source_sha256": {
+    "_build/surface_quadrature_fem3d.py": "940aa9fb739808ef0206b0ef4d593d336b7ebf402aaaab76cfc3933044716eec",
+    "surface_sampling.py": "bedb404254b7962e5d8504752ed3fbd4feb801bebffeb4ed317f5f4276b1af1e",
+    "radiation.py": "187789a5a5c674b0da16cbcc87b1f283e8baba13f65d0c62bc0af92380a5a4de",
+    "fem3d.py": "c656c0106a4243dbf080f532103367c98b1d27c175eb878cdd1d2546e0f3b148",
+    "campaigns/fem3d/p6_surface_quadrature_attempt1.json": "c843ca87a0172b57cd2c900609d7d75dcd25c41817eadc9699b544d85484afce"
+  }
+}

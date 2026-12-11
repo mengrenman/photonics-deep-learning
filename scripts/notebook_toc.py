@@ -36,13 +36,21 @@ HEADER = ["#", "Notebook", "Question", "Method", "Run time"]
 # Themes in the order they appear; topics in the order they appear within a theme.
 THEMES = [
     ("Inverse problems", ["bayesian_inverse_scattering"]),
-    ("Waves in structured media", ["cloaking", "spatial_dispersion", "homogenization", "geometric_phase"]),
+    ("Waves in structured media", ["cloaking", "spatial_dispersion", "homogenization", "geometric_phase", "hyperlens"]),
     ("Numerical methods for layered and periodic structures", ["omega_d", "fourier_modal"]),
 ]
 
 # Folder -> (title, one-paragraph summary). Worktree-only notebooks are indexed explicitly by the
 # metadata catalog; their main-checkout copies take precedence after a merge.
 TOPICS = {
+    "hyperlens": (
+        "Evanescent fields, curvature, and hyperlens imaging",
+        "Exact exterior fields, a matched vector fiber mode, and the controlled flat-surface limit; "
+        "rotations and angular momentum; ideal anisotropic shells against explicit concentric layers; "
+        "homogenization limits, source work, collected images, and symmetry-induced angular conversion. "
+        "Independent C++ 2D FEM and vector 3D reference controls are complete; finite-height "
+        "material-device convergence remains unresolved and paused.",
+    ),
     "geometric_phase": (
         "Geometric phase in polarization optics",
         "Polarization loops, parallel transport, and curvature; rotated wave plates and "

@@ -1,0 +1,1391 @@
+{
+  "schema": "nb08-fem-notebook-v1",
+  "scope": "Part A: two-dimensional H_z C++ FEM",
+  "checks": [
+    {
+      "name": "Independent FEM tests have no failures",
+      "error": 0.0,
+      "tolerance": 0.0,
+      "passed": true
+    },
+    {
+      "name": "Finest circular mesh: complex_outer_coefficient_error",
+      "error": 1.0743598551088508e-05,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "Finest circular mesh: input_power_error",
+      "error": 1.2855657464800021e-05,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "Finest circular mesh: output_power_error",
+      "error": 4.389038238619262e-06,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "Finest circular mesh: absorption_error",
+      "error": 1.2926955266331843e-05,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "N=2, delta=-0.005: all complex field components",
+      "error": 4.4137268080743843e-05,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "N=2, delta=-0.005: all powers",
+      "error": 2.8383119452892892e-05,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "N=2, delta=+0.005: all complex field components",
+      "error": 4.2478603013857274e-05,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "N=2, delta=+0.005: all powers",
+      "error": 2.7780590978430748e-05,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "N=2, delta=+0.020: all complex field components",
+      "error": 4.244789753199627e-05,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "N=2, delta=+0.020: all powers",
+      "error": 2.6138178770087414e-05,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "N=4, delta=-0.005: all complex field components",
+      "error": 4.892123007994783e-05,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "N=4, delta=-0.005: all powers",
+      "error": 2.8887149108294908e-05,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "N=4, delta=+0.005: all complex field components",
+      "error": 4.675726837919411e-05,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "N=4, delta=+0.005: all powers",
+      "error": 2.707374745108595e-05,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "N=4, delta=+0.020: all complex field components",
+      "error": 9.655038509068126e-05,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "N=4, delta=+0.020: all powers",
+      "error": 2.2294667215301198e-05,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "joint_rotation: all complex field components",
+      "error": 3.536280898603939e-12,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "joint_rotation: all powers",
+      "error": 1.4324200762917173e-13,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "quadrature: all complex field components",
+      "error": 2.133890012514237e-12,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "quadrature: all powers",
+      "error": 5.406380593382498e-13,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "DtN_cutoff: all complex field components",
+      "error": 1.1112344437859593e-08,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "DtN_cutoff: all powers",
+      "error": 9.341333951134672e-09,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "vacuum_circles: all complex field components",
+      "error": 4.322849421467599e-06,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "vacuum_circles: all powers",
+      "error": 1.8904643886172383e-06,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "source_cutoff: all complex field components",
+      "error": 4.264327245537737e-15,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "source_cutoff: all powers",
+      "error": 1.5960155422287524e-11,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "circular_r8_a48: algebraic residual",
+      "error": 1.9621614167611737e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "circular_r8_a48: independent discrete power budget",
+      "error": 4.534879167150945e-14,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "circular_r16_a64: algebraic residual",
+      "error": 5.365226126663383e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "circular_r16_a64: independent discrete power budget",
+      "error": 8.859453480464167e-14,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "circular_r24_a96: algebraic residual",
+      "error": 9.031644645643219e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "circular_r24_a96: independent discrete power budget",
+      "error": 3.3369278819176827e-13,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "circular_r32_a128: algebraic residual",
+      "error": 1.4955536879188157e-13,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "circular_r32_a128: independent discrete power budget",
+      "error": 8.134866780538921e-13,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "N2_delta-0.020_r24_a96: algebraic residual",
+      "error": 1.0872939844790694e-13,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N2_delta-0.020_r24_a96: independent discrete power budget",
+      "error": 4.378782252626523e-14,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "N2_delta-0.020_r24_a96: forbidden angular sector",
+      "error": 2.168372802578351e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N2_delta-0.010_r24_a96: algebraic residual",
+      "error": 9.265747447621525e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N2_delta-0.010_r24_a96: independent discrete power budget",
+      "error": 5.2400741587002755e-14,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "N2_delta-0.010_r24_a96: forbidden angular sector",
+      "error": 2.1048305649275595e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N2_delta-0.005_r24_a96: algebraic residual",
+      "error": 9.178307213706354e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N2_delta-0.005_r24_a96: independent discrete power budget",
+      "error": 5.155195691291274e-14,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "N2_delta-0.005_r24_a96: forbidden angular sector",
+      "error": 1.2069023831055608e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N2_delta+0.005_r24_a96: algebraic residual",
+      "error": 9.37619143408119e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N2_delta+0.005_r24_a96: independent discrete power budget",
+      "error": 6.041481501180824e-14,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "N2_delta+0.005_r24_a96: forbidden angular sector",
+      "error": 1.5037239085988502e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N2_delta+0.010_r24_a96: algebraic residual",
+      "error": 9.156340685590827e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N2_delta+0.010_r24_a96: independent discrete power budget",
+      "error": 5.946399796374239e-14,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "N2_delta+0.010_r24_a96: forbidden angular sector",
+      "error": 1.5528940682589347e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N2_delta+0.020_r24_a96: algebraic residual",
+      "error": 9.726096256217077e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N2_delta+0.020_r24_a96: independent discrete power budget",
+      "error": 3.417754015527173e-14,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "N2_delta+0.020_r24_a96: forbidden angular sector",
+      "error": 1.5364237653687255e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N4_delta-0.020_r24_a96: algebraic residual",
+      "error": 1.1786717548291964e-13,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N4_delta-0.020_r24_a96: independent discrete power budget",
+      "error": 5.116323130565882e-14,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "N4_delta-0.020_r24_a96: forbidden angular sector",
+      "error": 2.1243330085240866e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N4_delta-0.010_r24_a96: algebraic residual",
+      "error": 9.675749654405309e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N4_delta-0.010_r24_a96: independent discrete power budget",
+      "error": 6.13561728823803e-14,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "N4_delta-0.010_r24_a96: forbidden angular sector",
+      "error": 1.8270427111781072e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N4_delta-0.005_r24_a96: algebraic residual",
+      "error": 9.182042319246529e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N4_delta-0.005_r24_a96: independent discrete power budget",
+      "error": 8.24691054263427e-14,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "N4_delta-0.005_r24_a96: forbidden angular sector",
+      "error": 2.2235484691483676e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N4_delta+0.005_r24_a96: algebraic residual",
+      "error": 9.031727068311896e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N4_delta+0.005_r24_a96: independent discrete power budget",
+      "error": 6.049005809865525e-14,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "N4_delta+0.005_r24_a96: forbidden angular sector",
+      "error": 2.1764937901698027e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N4_delta+0.010_r24_a96: algebraic residual",
+      "error": 9.198376040053935e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N4_delta+0.010_r24_a96: independent discrete power budget",
+      "error": 6.193829975982132e-14,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "N4_delta+0.010_r24_a96: forbidden angular sector",
+      "error": 1.6062052216534862e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N4_delta+0.020_r24_a96: algebraic residual",
+      "error": 9.289182224212502e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N4_delta+0.020_r24_a96: independent discrete power budget",
+      "error": 5.709205929769272e-14,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "N4_delta+0.020_r24_a96: forbidden angular sector",
+      "error": 2.4244770879884257e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N2_delta-0.005_r32_a128: algebraic residual",
+      "error": 1.4918713235058923e-13,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N2_delta-0.005_r32_a128: independent discrete power budget",
+      "error": 5.650427160681757e-14,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "N2_delta-0.005_r32_a128: forbidden angular sector",
+      "error": 1.9601147253917938e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N2_delta+0.005_r32_a128: algebraic residual",
+      "error": 1.4989683937057592e-13,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N2_delta+0.005_r32_a128: independent discrete power budget",
+      "error": 7.318685998520927e-14,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "N2_delta+0.005_r32_a128: forbidden angular sector",
+      "error": 2.948177451919122e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N2_delta+0.020_r32_a128: algebraic residual",
+      "error": 1.5960364646552861e-13,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N2_delta+0.020_r32_a128: independent discrete power budget",
+      "error": 1.2136441476939954e-13,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "N2_delta+0.020_r32_a128: forbidden angular sector",
+      "error": 2.6114736965142308e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N4_delta-0.005_r32_a128: algebraic residual",
+      "error": 1.49285982111308e-13,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N4_delta-0.005_r32_a128: independent discrete power budget",
+      "error": 1.137256074358883e-13,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "N4_delta-0.005_r32_a128: forbidden angular sector",
+      "error": 2.7307208723751267e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N4_delta+0.005_r32_a128: algebraic residual",
+      "error": 1.5036931134975894e-13,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N4_delta+0.005_r32_a128: independent discrete power budget",
+      "error": 7.121149689727404e-14,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "N4_delta+0.005_r32_a128: forbidden angular sector",
+      "error": 3.673093601333043e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N4_delta+0.020_r32_a128: algebraic residual",
+      "error": 1.5182987530210164e-13,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N4_delta+0.020_r32_a128: independent discrete power budget",
+      "error": 6.47417324126638e-14,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "N4_delta+0.020_r32_a128: forbidden angular sector",
+      "error": 3.027648514582205e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    }
+  ],
+  "all_checks_passed": true,
+  "tests": {
+    "cases": 14,
+    "failures": 0
+  },
+  "circular_finest": {
+    "name": "circular_r32_a128",
+    "nr": 32,
+    "nt": 128,
+    "N": 0,
+    "delta": 0.0,
+    "source_hashes": {
+      "fem.py": "ea368ff3390aa18e53456ee77ae794ee5b8857e395d48d027818e0533143d6f4",
+      "cpp/annular_fem.cpp": "c5cacef92b32f25d698c8b98cc5c302949d71fde50bf86d4632fd4feb7a5987f",
+      "cpp/run_validation.py": "8e960b0408fabe594c741da847063e24ee49c8160f65fc984b926c14803e30af",
+      "materials.py": "ec23fb87872dea8c63e6f723f675a580a3e477d091b9f59a9efb35b4b26bcce9",
+      "layers.py": "942db5e5ecf55644d53cbe238eb35072b281c82a628c7063827a397033e2c8fb"
+    },
+    "elapsed_seconds": 13.598282957915217,
+    "nodes": 90368,
+    "assembly_seconds": 3.854717701,
+    "solve_seconds": 8.360013119,
+    "relative_residual": [
+      1.4955536879188157e-13,
+      1.3066627393444012e-13,
+      1.0640410357172119e-13,
+      1.0414162827753887e-13
+    ],
+    "relative_power_residual": [
+      8.134866780538921e-13,
+      8.170696396026759e-14,
+      1.2936226363085312e-13,
+      4.003992416171678e-14
+    ],
+    "input_power": [
+      0.11873507673593364,
+      0.4341322197949109,
+      0.19353038902240005,
+      0.19894768455385475
+    ],
+    "output_power": [
+      0.0012176271149290973,
+      0.0036300096743066643,
+      0.002427617982381824,
+      0.0016613725058644948
+    ],
+    "absorbed_power": [
+      0.11751744962110114,
+      0.4305022101206397,
+      0.19110277104004325,
+      0.19728631204799824
+    ],
+    "file": "circular_r32_a128.npz",
+    "complex_outer_coefficient_error": [
+      2.802656522237751e-07,
+      1.0743598551088508e-05,
+      4.354928852784575e-06,
+      9.335386534305868e-06
+    ],
+    "input_power_error": [
+      5.260560063408408e-07,
+      3.4598535581677773e-06,
+      2.1552904490883463e-06,
+      1.2855657464800021e-05
+    ],
+    "output_power_error": [
+      1.7555444082322896e-07,
+      1.965144062447625e-06,
+      2.0822947738300386e-07,
+      4.389038238619262e-06
+    ],
+    "absorption_error": [
+      5.296884622885089e-07,
+      3.47245689951221e-06,
+      2.1800241874171947e-06,
+      1.2926955266331843e-05
+    ],
+    "algebraic_and_discrete_budget_pass": true
+  },
+  "mesh_comparisons": [
+    {
+      "N": 2,
+      "delta": -0.005,
+      "field_error": [
+        [
+          1.9238927016665192e-06,
+          2.755686293157544e-06,
+          1.8495951982125115e-06
+        ],
+        [
+          9.640253174401681e-06,
+          2.506145889038479e-05,
+          8.406225588290732e-06
+        ],
+        [
+          5.167568096147947e-06,
+          2.0631261507218155e-05,
+          4.437034422877025e-06
+        ],
+        [
+          1.2012220491713788e-05,
+          4.4137268080743843e-05,
+          1.0386324649047674e-05
+        ]
+      ],
+      "power_error": {
+        "input_power": [
+          1.0307051385804883e-06,
+          7.71841106834331e-06,
+          5.020368594079621e-06,
+          2.822357475359124e-05
+        ],
+        "output_power": [
+          3.4411584584863225e-07,
+          4.415749991353886e-06,
+          5.697619568081877e-07,
+          9.253559794530445e-06
+        ],
+        "absorbed_power": [
+          1.037790058234407e-06,
+          7.745113808591069e-06,
+          5.074514228229491e-06,
+          2.8383119452892892e-05
+        ]
+      }
+    },
+    {
+      "N": 2,
+      "delta": 0.005,
+      "field_error": [
+        [
+          1.9238983270075643e-06,
+          2.755680200930297e-06,
+          1.849594656363794e-06
+        ],
+        [
+          8.806904556226732e-06,
+          2.3100575901035623e-05,
+          7.714188723351284e-06
+        ],
+        [
+          4.953857707952484e-06,
+          2.078403437225209e-05,
+          4.259784158998061e-06
+        ],
+        [
+          1.2158029728120374e-05,
+          4.2478603013857274e-05,
+          1.0652315790446998e-05
+        ]
+      ],
+      "power_error": {
+        "input_power": [
+          1.0307051625140876e-06,
+          7.344641586828466e-06,
+          4.316909344064694e-06,
+          2.762890575213104e-05
+        ],
+        "output_power": [
+          3.441158449599477e-07,
+          4.0258297172324536e-06,
+          3.1515576532532303e-07,
+          9.667555519489405e-06
+        ],
+        "absorbed_power": [
+          1.0377900691508846e-06,
+          7.373914686874261e-06,
+          4.370063378876254e-06,
+          2.7780590978430748e-05
+        ]
+      }
+    },
+    {
+      "N": 2,
+      "delta": 0.02,
+      "field_error": [
+        [
+          5.1438321889994625e-06,
+          8.343665593453337e-06,
+          4.884302601981484e-06
+        ],
+        [
+          7.782314244273982e-06,
+          2.0850608000083103e-05,
+          6.82603251355177e-06
+        ],
+        [
+          4.69848825932156e-06,
+          2.1342134645124375e-05,
+          4.061406216028821e-06
+        ],
+        [
+          1.2893259431556805e-05,
+          4.244789753199627e-05,
+          1.136607880350802e-05
+        ]
+      ],
+      "power_error": {
+        "input_power": [
+          4.834374245622804e-07,
+          6.621542317750488e-06,
+          3.6709050612499483e-06,
+          2.6000742865834898e-05
+        ],
+        "output_power": [
+          3.6826306137197603e-07,
+          3.3543958103252863e-06,
+          2.3378245490559963e-08,
+          1.0019533408573713e-05
+        ],
+        "absorbed_power": [
+          4.845601543665701e-07,
+          6.655084234493513e-06,
+          3.7265006223128327e-06,
+          2.6138178770087414e-05
+        ]
+      }
+    },
+    {
+      "N": 4,
+      "delta": -0.005,
+      "field_error": [
+        [
+          8.909745229939089e-07,
+          1.1161337961771624e-06,
+          8.378884961836676e-07
+        ],
+        [
+          9.76281165739574e-06,
+          2.6211375829234365e-05,
+          8.283605868176894e-06
+        ],
+        [
+          5.146509257962708e-06,
+          2.093086379359562e-05,
+          4.423681513160246e-06
+        ],
+        [
+          1.2994972892945365e-05,
+          4.892123007994783e-05,
+          1.076037893834841e-05
+        ]
+      ],
+      "power_error": {
+        "input_power": [
+          9.917790913260472e-07,
+          8.027276032673443e-06,
+          4.622583984345695e-06,
+          2.870718866542606e-05
+        ],
+        "output_power": [
+          3.332932039899609e-07,
+          4.466842717325847e-06,
+          5.635130274826983e-07,
+          8.840753357479615e-06
+        ],
+        "absorbed_power": [
+          9.986114761689896e-07,
+          8.055804864819027e-06,
+          4.670843718861339e-06,
+          2.8887149108294908e-05
+        ]
+      }
+    },
+    {
+      "N": 4,
+      "delta": 0.005,
+      "field_error": [
+        [
+          8.909690109913955e-07,
+          1.1161284556441988e-06,
+          8.378836325743048e-07
+        ],
+        [
+          1.010737306828386e-05,
+          2.5724524697799633e-05,
+          8.633830147603445e-06
+        ],
+        [
+          4.9574229694769e-06,
+          2.054964003084852e-05,
+          4.25975846334438e-06
+        ],
+        [
+          1.419697291578416e-05,
+          4.675726837919411e-05,
+          1.2170646926638231e-05
+        ]
+      ],
+      "power_error": {
+        "input_power": [
+          9.91779121219282e-07,
+          6.77793748188278e-06,
+          4.830461609174893e-06,
+          2.6940055828116083e-05
+        ],
+        "output_power": [
+          3.332932965556935e-07,
+          3.96239003062044e-06,
+          3.446036335785658e-07,
+          9.987090948756228e-06
+        ],
+        "absorbed_power": [
+          9.986115020070559e-07,
+          6.803160840923041e-06,
+          4.891394237443878e-06,
+          2.707374745108595e-05
+        ]
+      }
+    },
+    {
+      "N": 4,
+      "delta": 0.02,
+      "field_error": [
+        [
+          3.5021654613584953e-06,
+          6.798611933714186e-06,
+          2.8661656895114602e-06
+        ],
+        [
+          1.2788436063065182e-05,
+          4.18755619777977e-05,
+          1.0113928976241596e-05
+        ],
+        [
+          5.028230997065282e-06,
+          2.2795171563131304e-05,
+          3.861670333664071e-06
+        ],
+        [
+          2.598998162548675e-05,
+          9.655038509068126e-05,
+          2.0461674984535817e-05
+        ]
+      ],
+      "power_error": {
+        "input_power": [
+          1.271770130133085e-06,
+          3.1253470014721032e-06,
+          7.50552853310369e-06,
+          2.22173372917396e-05
+        ],
+        "output_power": [
+          5.785341977490201e-07,
+          2.8878271068904277e-06,
+          2.0702169006363084e-07,
+          1.0885283358605456e-05
+        ],
+        "absorbed_power": [
+          1.2791006772023456e-06,
+          3.128021669252872e-06,
+          7.621733401597518e-06,
+          2.2294667215301198e-05
+        ]
+      }
+    }
+  ],
+  "controls": [
+    {
+      "name": "rotation_N4_delta+0.010_alpha0.173",
+      "N": 4,
+      "delta": 0.01,
+      "angle": 0.173,
+      "role": "joint_rotation",
+      "source_hashes": {
+        "fem.py": "ea368ff3390aa18e53456ee77ae794ee5b8857e395d48d027818e0533143d6f4",
+        "cpp/annular_fem.cpp": "c5cacef92b32f25d698c8b98cc5c302949d71fde50bf86d4632fd4feb7a5987f",
+        "cpp/run_controls.py": "e449d44c3c1b8d53abc7d82e746935cb9f25254a6d5d253d8c62ea404b8b3ac7",
+        "materials.py": "ec23fb87872dea8c63e6f723f675a580a3e477d091b9f59a9efb35b4b26bcce9"
+      },
+      "seconds": 13.059020086890087,
+      "relative_residual": [
+        1.5072110397549583e-13,
+        1.1722231049285904e-13,
+        9.614139485845836e-14,
+        1.1304864547136681e-13
+      ],
+      "relative_power_residual": [
+        6.962241162866214e-14,
+        1.0910035348211691e-13,
+        4.9819050262318765e-14,
+        4.674516126332352e-14
+      ],
+      "input_power": [
+        0.11919893199529084,
+        0.3398838577416562,
+        0.15766715458973884,
+        0.25650587872416697
+      ],
+      "output_power": [
+        0.0012290836356101953,
+        0.003232771408580226,
+        0.0022493063619151775,
+        0.001896026750114927
+      ],
+      "absorbed_power": [
+        0.11796984835968895,
+        0.336651086333113,
+        0.15541784822783153,
+        0.25460985197406405
+      ],
+      "nodes": 90368,
+      "component_normalized_field_difference": [
+        [
+          4.708087028480225e-13,
+          1.8231802913354585e-12,
+          6.160523713033753e-13
+        ],
+        [
+          2.9815342458026153e-13,
+          2.4589396942560565e-12,
+          5.340363781391759e-13
+        ],
+        [
+          2.7055201846876854e-13,
+          1.4123309586435562e-12,
+          3.493013674734611e-13
+        ],
+        [
+          3.495267082523331e-13,
+          3.536280898603939e-12,
+          6.178261237055056e-13
+        ]
+      ],
+      "relative_power_difference": {
+        "input_power": [
+          6.182190731574801e-14,
+          6.630949627805749e-14,
+          4.717846455937123e-14,
+          1.30929734094014e-13
+        ],
+        "output_power": [
+          9.597491411383744e-14,
+          9.793053524461954e-15,
+          2.4679230971449948e-14,
+          1.2957634288139217e-13
+        ],
+        "absorbed_power": [
+          1.4010737073010072e-13,
+          1.31089329636644e-13,
+          8.036405837200658e-15,
+          1.4324200762917173e-13
+        ]
+      },
+      "passed": true
+    },
+    {
+      "name": "quadrature20_N2_delta+0.020",
+      "N": 2,
+      "delta": 0.02,
+      "quadrature": 20,
+      "role": "quadrature",
+      "source_hashes": {
+        "fem.py": "ea368ff3390aa18e53456ee77ae794ee5b8857e395d48d027818e0533143d6f4",
+        "cpp/annular_fem.cpp": "c5cacef92b32f25d698c8b98cc5c302949d71fde50bf86d4632fd4feb7a5987f",
+        "cpp/run_controls.py": "e449d44c3c1b8d53abc7d82e746935cb9f25254a6d5d253d8c62ea404b8b3ac7",
+        "materials.py": "ec23fb87872dea8c63e6f723f675a580a3e477d091b9f59a9efb35b4b26bcce9"
+      },
+      "seconds": 20.208718768088147,
+      "relative_residual": [
+        1.5971755957832177e-13,
+        1.0965950145475959e-13,
+        8.95778654590816e-14,
+        1.0301609085475559e-13
+      ],
+      "relative_power_residual": [
+        2.3466769130723233e-14,
+        1.956591933734328e-13,
+        1.1450871500382952e-13,
+        1.9690251900966195e-14
+      ],
+      "input_power": [
+        0.13010369261791452,
+        0.31861024139930405,
+        0.1497959847849574,
+        0.1973453973941986
+      ],
+      "output_power": [
+        0.0012559650566851348,
+        0.003237743509596955,
+        0.0022489045332718845,
+        0.0016826682123387848
+      ],
+      "absorbed_power": [
+        0.12884772756123244,
+        0.3153724978896448,
+        0.14754708025170266,
+        0.19566272918185593
+      ],
+      "nodes": 90368,
+      "component_normalized_field_difference": [
+        [
+          6.694948161470768e-13,
+          1.4945865879526956e-12,
+          6.074485207880552e-13
+        ],
+        [
+          7.177585728442735e-13,
+          1.9754478350890993e-12,
+          6.343755982149396e-13
+        ],
+        [
+          4.890296061204531e-13,
+          2.133890012514237e-12,
+          4.291164630302581e-13
+        ],
+        [
+          5.149293290176284e-13,
+          1.4980885123502487e-12,
+          4.5006478501398277e-13
+        ]
+      ],
+      "relative_power_difference": {
+        "input_power": [
+          1.5338733640902356e-13,
+          2.808571858574222e-13,
+          2.58848988447101e-13,
+          5.406380593382498e-13
+        ],
+        "output_power": [
+          3.0403394036880476e-13,
+          1.8564833274908694e-13,
+          1.139689968087043e-13,
+          3.6508026147155115e-13
+        ],
+        "absorbed_power": [
+          1.204163011859487e-13,
+          5.192523039514617e-13,
+          2.680615243947139e-13,
+          4.3180411786797045e-13
+        ]
+      },
+      "passed": true
+    },
+    {
+      "name": "dtn512_N2_delta+0.020",
+      "N": 2,
+      "delta": 0.02,
+      "quadrature": 20,
+      "cutoff": 512,
+      "role": "DtN_cutoff",
+      "source_hashes": {
+        "fem.py": "ea368ff3390aa18e53456ee77ae794ee5b8857e395d48d027818e0533143d6f4",
+        "cpp/annular_fem.cpp": "c5cacef92b32f25d698c8b98cc5c302949d71fde50bf86d4632fd4feb7a5987f",
+        "cpp/run_controls.py": "e449d44c3c1b8d53abc7d82e746935cb9f25254a6d5d253d8c62ea404b8b3ac7",
+        "materials.py": "ec23fb87872dea8c63e6f723f675a580a3e477d091b9f59a9efb35b4b26bcce9"
+      },
+      "seconds": 20.158466617111117,
+      "relative_residual": [
+        1.601456174308491e-13,
+        1.109321232501939e-13,
+        9.017164284966892e-14,
+        1.022465560335757e-13
+      ],
+      "relative_power_residual": [
+        2.7733454421022675e-14,
+        1.0453741441568502e-15,
+        9.079169981134512e-15,
+        9.676352452456218e-14
+      ],
+      "input_power": [
+        0.13010369264697985,
+        0.3186102404093638,
+        0.14979598443379638,
+        0.19734539556489036
+      ],
+      "output_power": [
+        0.0012559650573378336,
+        0.0032377435089466183,
+        0.0022489045334182613,
+        0.0016826682107662352
+      ],
+      "absorbed_power": [
+        0.12884772758964563,
+        0.31537249690041685,
+        0.14754707990037677,
+        0.19566272735410503
+      ],
+      "nodes": 90368,
+      "component_normalized_field_difference": [
+        [
+          1.5353982908713516e-09,
+          2.5254840507413138e-09,
+          1.4456153241979787e-09
+        ],
+        [
+          2.1276935984798307e-09,
+          5.8095901639351954e-09,
+          1.851099081526989e-09
+        ],
+        [
+          1.2511767996771285e-09,
+          5.9253434917277575e-09,
+          1.0134726498741768e-09
+        ],
+        [
+          3.3245296379797656e-09,
+          1.1112344437859593e-08,
+          2.9107665890489666e-09
+        ]
+      ],
+      "relative_power_difference": {
+        "input_power": [
+          2.234012954475721e-10,
+          3.107057188570657e-09,
+          2.3442618801543457e-09,
+          9.269576371301444e-09
+        ],
+        "output_power": [
+          5.196791197815557e-10,
+          2.008610482928795e-10,
+          6.508806047524853e-11,
+          9.345571442351488e-10
+        ],
+        "absorbed_power": [
+          2.2051757533082746e-10,
+          3.136696853463397e-09,
+          2.381110384911589e-09,
+          9.341333951134672e-09
+        ]
+      },
+      "passed": true
+    },
+    {
+      "name": "buffers_N2_delta+0.020",
+      "N": 2,
+      "delta": 0.02,
+      "inner": 0.52,
+      "outer": 1.8,
+      "role": "vacuum_circles",
+      "source_hashes": {
+        "fem.py": "ea368ff3390aa18e53456ee77ae794ee5b8857e395d48d027818e0533143d6f4",
+        "cpp/annular_fem.cpp": "c5cacef92b32f25d698c8b98cc5c302949d71fde50bf86d4632fd4feb7a5987f",
+        "cpp/run_controls.py": "e449d44c3c1b8d53abc7d82e746935cb9f25254a6d5d253d8c62ea404b8b3ac7",
+        "materials.py": "ec23fb87872dea8c63e6f723f675a580a3e477d091b9f59a9efb35b4b26bcce9"
+      },
+      "seconds": 13.820104087004438,
+      "relative_residual": [
+        2.1487588779494736e-13,
+        1.2405952245976472e-13,
+        9.693859490352373e-14,
+        1.2299739737929264e-13
+      ],
+      "relative_power_residual": [
+        7.232031589833877e-14,
+        3.98984242214901e-14,
+        1.3451990143163107e-13,
+        1.1350002450587117e-13
+      ],
+      "input_power": [
+        0.13010369239709493,
+        0.3186104183310346,
+        0.14979603525198826,
+        0.1973457681557935
+      ],
+      "output_power": [
+        0.0012559649855859406,
+        0.0032377439834416206,
+        0.0022489045351637353,
+        0.0016826690806227662
+      ],
+      "absorbed_power": [
+        0.1288477274115184,
+        0.3153726743476057,
+        0.14754713071684467,
+        0.19566309907519314
+      ],
+      "nodes": 106752,
+      "component_normalized_field_difference": [
+        [
+          3.426989937311237e-07,
+          1.6926811089787525e-06,
+          5.66805034012292e-07
+        ],
+        [
+          4.2034391523692055e-07,
+          2.5328201914089752e-06,
+          5.018195326811476e-07
+        ],
+        [
+          2.918331441142206e-07,
+          2.2965064790937833e-06,
+          3.00974059404793e-07
+        ],
+        [
+          7.31389422193664e-07,
+          4.322849421467599e-06,
+          8.88443742194356e-07
+        ]
+      ],
+      "relative_power_difference": {
+        "input_power": [
+          1.6971050101495992e-09,
+          5.553231443011943e-07,
+          3.3690483865615887e-07,
+          1.8787451163597667e-06
+        ],
+        "output_power": [
+          5.66089096237182e-08,
+          1.463500932904328e-07,
+          8.411181941801383e-10,
+          5.160165202694702e-07
+        ],
+        "absorbed_power": [
+          1.1618251573555717e-09,
+          5.595218300029868e-07,
+          3.4202711684896383e-07,
+          1.8904643886172383e-06
+        ]
+      },
+      "passed": true
+    },
+    {
+      "name": "source48_N2_delta+0.020",
+      "N": 2,
+      "delta": 0.02,
+      "source_cutoff": 48,
+      "role": "source_cutoff",
+      "source_hashes": {
+        "fem.py": "ea368ff3390aa18e53456ee77ae794ee5b8857e395d48d027818e0533143d6f4",
+        "cpp/annular_fem.cpp": "c5cacef92b32f25d698c8b98cc5c302949d71fde50bf86d4632fd4feb7a5987f",
+        "cpp/run_controls.py": "e449d44c3c1b8d53abc7d82e746935cb9f25254a6d5d253d8c62ea404b8b3ac7",
+        "materials.py": "ec23fb87872dea8c63e6f723f675a580a3e477d091b9f59a9efb35b4b26bcce9"
+      },
+      "seconds": 12.520269499858841,
+      "relative_residual": [
+        1.5960364646552861e-13,
+        1.1004079966997209e-13,
+        8.946874572729467e-14,
+        1.0338236552123532e-13
+      ],
+      "relative_power_residual": [
+        5.482690605997087e-14,
+        1.2091494229878022e-13,
+        5.4660308942664326e-14,
+        7.566682516352158e-14
+      ],
+      "input_power": [
+        0.13010369261789456,
+        0.318610241398441,
+        0.14979598478302023,
+        0.19734539739097187
+      ],
+      "output_power": [
+        0.001255965056684753,
+        0.003237743509597556,
+        0.0022489045332721373,
+        0.0016826682123381696
+      ],
+      "absorbed_power": [
+        0.12884772756121693,
+        0.315372497888882,
+        0.14754708024975627,
+        0.19566272917864863
+      ],
+      "nodes": 90368,
+      "component_normalized_field_difference": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.7814312204836416e-15,
+          3.610453995666268e-15,
+          1.6653994066430443e-15
+        ],
+        [
+          1.8002039047849715e-15,
+          3.7280166086650596e-15,
+          1.6284521069998776e-15
+        ],
+        [
+          1.1568975332622816e-15,
+          4.264327245537737e-15,
+          1.077994865260993e-15
+        ]
+      ],
+      "relative_power_difference": {
+        "input_power": [
+          0.0,
+          2.9895958139748805e-12,
+          1.3190922216562325e-11,
+          1.5810006474576483e-11
+        ],
+        "output_power": [
+          0.0,
+          0.0,
+          1.5427275371736622e-15,
+          5.154680712623383e-16
+        ],
+        "absorbed_power": [
+          0.0,
+          2.9379119339843554e-12,
+          1.3459698338221875e-11,
+          1.5960155422287524e-11
+        ]
+      },
+      "passed": true
+    }
+  ],
+  "fixed_source_pair_budgets": [
+    {
+      "device": "circular",
+      "source": 0.4341322197949109,
+      "outgoing": 0.0036300096743066643,
+      "absorbed": 0.4305022101206397,
+      "radiated_fraction": 0.008361530217733028
+    },
+    {
+      "device": "N=2",
+      "source": 0.31861024139939353,
+      "outgoing": 0.003237743509597556,
+      "absorbed": 0.31537249788980853,
+      "radiated_fraction": 0.01016208234668416
+    },
+    {
+      "device": "N=4",
+      "source": 0.26835825878644326,
+      "outgoing": 0.002988368764285657,
+      "absorbed": 0.26536989002215217,
+      "radiated_fraction": 0.01113574360557977
+    }
+  ],
+  "figures": [
+    "figures/08_fem_geometry.png",
+    "figures/08_fem_geometry.svg",
+    "figures/08_fem_radial_convergence.png",
+    "figures/08_fem_radial_convergence.svg",
+    "figures/08_fem_independent_controls.png",
+    "figures/08_fem_independent_controls.svg",
+    "figures/08_fem_complex_fields.png",
+    "figures/08_fem_complex_fields.svg",
+    "figures/08_fem_conversion_and_power.png",
+    "figures/08_fem_conversion_and_power.svg"
+  ],
+  "material_provenance": {
+    "length_unit_um": 0.365,
+    "time_dependence": "exp(-i omega t)",
+    "silver": "Rakic et al. (1998), published Lorentz-Drude coefficients",
+    "silver_doi": "https://doi.org/10.1364/AO.37.005271",
+    "alumina": "Horiba TN08 isotropic single-pole model, Meep Al2O3",
+    "implementation_reference": "https://github.com/NanoComp/meep/blob/master/python/materials.py",
+    "new_fit_performed": false,
+    "sample_specific_accuracy_verified": false
+  },
+  "sources": {
+    "fem.py": "ea368ff3390aa18e53456ee77ae794ee5b8857e395d48d027818e0533143d6f4",
+    "cpp/annular_fem.cpp": "c5cacef92b32f25d698c8b98cc5c302949d71fde50bf86d4632fd4feb7a5987f",
+    "_build/nb08.py": "6d846a062500850766aa9fbcb69c25e45f07a85c27990d226ccfa6f65e8eae75"
+  }
+}

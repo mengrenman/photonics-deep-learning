@@ -1,0 +1,219 @@
+{
+  "schema": "hyperlens-fem3d-stage1-spatial-diagnostic-v1",
+  "scope": "Observed differences between stored p6 and p7 numerical solutions; not an exact error bound or a causal attribution.",
+  "coarse": "results/fem3d_device_h1_circular_p6_attempt1",
+  "fine": "results/fem3d_device_h1_circular_p7_attempt1",
+  "units": "Coordinates in L0=0.365 micrometers; complex H/H_star and E/(Z0 H_star).",
+  "source_sha256": {
+    "results/fem3d_device_h1_circular_p6_attempt1.json": "91af91409f3b2ba87b622655ce9f4581d1f5a034a8dd6d3dbc046309b59a00ef",
+    "results/fem3d_device_h1_circular_p6_attempt1.npz": "4a1c71360738c4ade7bf1d803f864715ff30b1ff6caa1ec8bbdfc0c3965ab481",
+    "results/fem3d_device_h1_circular_p6_attempt1_radiation.json": "9ca122586a33ddd8b32b6b3404fff3062d1235c2b2c6cc6deb74a316e13255e0",
+    "results/fem3d_device_h1_circular_p6_attempt1_radiation.npz": "8487bd7fa1cf7c142c0562be9aa41867c788a32036ce7df5c0c3606d3daddf77",
+    "results/fem3d_device_h1_circular_p7_attempt1.json": "077847dda0bb9f685706c36c9cb78710a06fd23d7b8d8a3ef89ca0c3abfdca42",
+    "results/fem3d_device_h1_circular_p7_attempt1.npz": "deef07b727772afa56af2c3f3ca74f0d30fc691e1243607e8b364d77108c160f",
+    "results/fem3d_device_h1_circular_p7_attempt1_radiation.json": "7ea5f0c16068434c05392410af85250a7840730936aaf8131ae9463300e05516",
+    "results/fem3d_device_h1_circular_p7_attempt1_radiation.npz": "122f71811b452c6efac1a476fdac5d346a412464ed503368d6ac9ede4e6196cc",
+    "campaigns/fem3d/source_snapshots/a8a48849b90347d9eacd0139346681ed809aa8ccb9aaebf21cca26967b80af4d/fem3d.py": "a8a48849b90347d9eacd0139346681ed809aa8ccb9aaebf21cca26967b80af4d",
+    "radiation.py": "187789a5a5c674b0da16cbcc87b1f283e8baba13f65d0c62bc0af92380a5a4de"
+  },
+  "analysis_definition": "For each saved field array, difference = p6 - p7; no fitted amplitude or phase is removed.\nProbe norm = sqrt(sum_positions,Cartesian_components abs(difference)^2 / sum abs(p7)^2).\nSphere latitude bins group the existing probe points by equal abs(z).\nSlice masks use the saved common validity mask; xz radial coordinate is abs(x).\nEnd band: abs(z)>0.4 and 0.45<abs(x)<1.55 in units L0; all valid sampled points are used.\nSlice difference-energy share = sum_region abs(difference)^2 / sum_valid abs(difference)^2.\nOutlier exclusions remove the largest 2, 10, or 50 individual sampled vector differences from the common validity mask, then recompute the end-band share. Mirrored samples are retained as separate positions in the original statistics.\nSurface norm = sqrt(sum_points area_weight*sum_components abs(difference)^2 / sum_points area_weight*sum_components abs(p7)^2), evaluated separately for each saved side/lower/upper face.\nFar-field norm = sqrt(sum_directions solid_angle_weight*sum_components abs(F6-F7)^2 / sum_directions solid_angle_weight*sum_components abs(F7)^2), at each corresponding saved extraction surface.\nAll arithmetic was performed with NumPy float64/complex128 on CPU122 with one BLAS thread. This receipt preserves the calculated metrics from that completed read-only analysis. No Maxwell solve, interpolation, new field sampling, or curve fitting was performed.",
+  "analysis_definition_sha256": "8369349f8f5eab48753b13863f91dd17eab36437001eda1c04dc70d564fb98d4",
+  "sample_coverage": {
+    "circle": {
+      "radius": 1.6,
+      "positions": 96,
+      "z": 0.0
+    },
+    "sphere": {
+      "radius": 1.6366068747318503,
+      "positions": 96,
+      "polar_gauss_nodes": 8,
+      "azimuth_samples": 12,
+      "norm": "unweighted sampled vector norm"
+    },
+    "xz": {
+      "x_points": 65,
+      "z_points": 65,
+      "x_range": [
+        -1.55,
+        1.55
+      ],
+      "z_range": [
+        -0.65,
+        0.65
+      ],
+      "mask": "Saved validity masks from both solutions; excludes bounded source support and PML-adjacent points.",
+      "norm": "unweighted sampled vector norm; not a volume or area-integrated norm"
+    },
+    "surfaces": {
+      "primary": {
+        "radius": 1.55,
+        "halfheight": 0.65,
+        "order": 48,
+        "angles": 192
+      },
+      "refined": {
+        "radius": 1.55,
+        "halfheight": 0.65,
+        "order": 96,
+        "angles": 384
+      },
+      "outer": {
+        "radius": 1.65,
+        "halfheight": 0.75,
+        "order": 48,
+        "angles": 192
+      }
+    }
+  },
+  "probe_relative_differences": {
+    "circle_E": 0.0291471849502626,
+    "circle_H": 0.014194239237865778,
+    "sphere_E": 0.020443282504501926,
+    "sphere_H": 0.020348670030085874
+  },
+  "sphere_latitude_bins": [
+    {
+      "abs_z": 0.300210397,
+      "E_relative": 0.020548415180181592,
+      "E_difference_energy_share": 0.10665321186129896,
+      "H_relative": 0.02178782344793209,
+      "H_difference_energy_share": 0.16089946058457735
+    },
+    {
+      "abs_z": 0.860089955,
+      "E_relative": 0.02441629224418783,
+      "E_difference_energy_share": 0.2681147805592492,
+      "H_relative": 0.023712248606578147,
+      "H_difference_energy_share": 0.31476753989388434
+    },
+    {
+      "abs_z": 1.3038298338,
+      "E_relative": 0.018638448296447997,
+      "E_difference_energy_share": 0.3419815907708993,
+      "H_relative": 0.01820834487324555,
+      "H_difference_energy_share": 0.265016349640622
+    },
+    {
+      "abs_z": 1.5716169809,
+      "E_relative": 0.020030077003111036,
+      "E_difference_energy_share": 0.28325041680855256,
+      "H_relative": 0.019018104559997456,
+      "H_difference_energy_share": 0.2593166498809163
+    }
+  ],
+  "xz_regions": [
+    {
+      "name": "core_away_ends",
+      "definition": "abs(x)<0.6 and abs(z)<0.4 and valid",
+      "samples": 851,
+      "E_relative": 0.019620973027929447,
+      "E_difference_energy_share": 0.11734601985790936,
+      "H_relative": 0.0032095810402384636,
+      "H_difference_energy_share": 0.3455107150868673
+    },
+    {
+      "name": "material_away_ends",
+      "definition": "0.6<abs(x)<1.4 and abs(z)<0.4 and valid",
+      "samples": 1248,
+      "E_relative": 0.005871629961638495,
+      "E_difference_energy_share": 0.0035745725410750236,
+      "H_relative": 0.003320861939046909,
+      "H_difference_energy_share": 0.19313081674992436
+    },
+    {
+      "name": "side_vacuum",
+      "definition": "abs(x)>1.4 and abs(z)<0.4 and valid",
+      "samples": 312,
+      "E_relative": 0.011514433260570837,
+      "E_difference_energy_share": 3.1799206386074956e-05,
+      "H_relative": 0.009981339639903346,
+      "H_difference_energy_share": 0.00355259759883455
+    },
+    {
+      "name": "end_band",
+      "definition": "abs(z)>0.4 and 0.45<abs(x)<1.55 and valid",
+      "samples": 1196,
+      "E_relative": 0.2188320482890247,
+      "E_difference_energy_share": 0.8724967329689517,
+      "H_relative": 0.01209664790516685,
+      "H_difference_energy_share": 0.33138771356723956
+    },
+    {
+      "name": "axis_above_caps",
+      "definition": "abs(z)>0.5 and abs(x)<0.45 and valid",
+      "samples": 304,
+      "E_relative": 0.01572543752154935,
+      "E_difference_energy_share": 0.001624405978938773,
+      "H_relative": 0.011855100956795817,
+      "H_difference_energy_share": 0.059415708490573954
+    }
+  ],
+  "outlier_sensitivity": {
+    "E": {
+      "top_2_difference_energy_share": 0.6997768861877661,
+      "top_10_difference_energy_share": 0.9247846784245235,
+      "top_50_difference_energy_share": 0.9757197835090208,
+      "end_share_after_excluding_top_2": 0.5753049609938037,
+      "end_share_after_excluding_top_10": 0.7177436221709377,
+      "end_share_after_excluding_top_50": 0.5066853916240687
+    },
+    "H": {
+      "top_2_difference_energy_share": 0.09452344279290088,
+      "top_10_difference_energy_share": 0.11633960860422919,
+      "top_50_difference_energy_share": 0.19111679012666613,
+      "end_share_after_excluding_top_2": 0.2615907268819147
+    },
+    "largest_E_difference_positions": [
+      [
+        0.775,
+        0,
+        0.5484375
+      ],
+      [
+        0.775,
+        0,
+        -0.5484375
+      ]
+    ],
+    "largest_E_difference_magnitude": 0.0007547936647479118,
+    "interpretation": "The end-band electric statistic is dominated by a small number of mirrored samples. It motivates a local check but is not an integrated energy error or proof of an edge singularity."
+  },
+  "surface_vector_relative_differences": {
+    "primary": {
+      "side_E": 0.020958458759352493,
+      "lower_E": 0.0933884417398612,
+      "upper_E": 0.0933884417398612,
+      "side_H": 0.020070321407699477,
+      "lower_H": 0.021411631782057308,
+      "upper_H": 0.021411631782057308
+    },
+    "refined": {
+      "side_E": 0.02095198452595766,
+      "lower_E": 0.12405075856075168,
+      "upper_E": 0.12405075856075168,
+      "side_H": 0.02007339909110417,
+      "lower_H": 0.02147798002380756,
+      "upper_H": 0.02147798002380756
+    },
+    "outer": {
+      "side_E": 0.02082485913556287,
+      "lower_E": 0.05010953183373508,
+      "upper_E": 0.05010953183373508,
+      "side_H": 0.020306485278037554,
+      "lower_H": 0.020424594838842777,
+      "upper_H": 0.020424594838842777
+    }
+  },
+  "far_field_relative_differences": {
+    "primary": 0.024789142195707388,
+    "refined": 0.025035994606581853,
+    "outer": 0.02030024580178607
+  },
+  "conclusions": [
+    "The p6-to-p7 difference remains above target on all three stored far-field extraction surfaces, so primary surface quadrature alone cannot account for the full discrepancy.",
+    "Electric-field differences have strong sampled end-region localization, with substantial outlier sensitivity; magnetic and exterior radiative differences are more spatially distributed.",
+    "The current evidence does not uniquely separate mesh/order error, curved/PML operator quadrature, and PML discretization. Existing source and volume measurement quadratures do not refine the bilinear-form quadrature.",
+    "No validated finite-device physical conclusion follows from this diagnostic."
+  ]
+}

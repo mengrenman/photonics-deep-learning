@@ -1,0 +1,36 @@
+{
+  "schema": "hyperlens-fem3d-radiation-v1",
+  "input_status": "computed_not_yet_converged",
+  "complex_field_norm": "solid-angle-weighted vector L2",
+  "radiated_power": 3.945824217220361e-08,
+  "collection_cone_half_angle": 1.0471975511965976,
+  "collection_axis": "+x",
+  "collection_definition": "polarization-summed far-field cone power; not the NB06 image operator",
+  "collected_power": 9.418278179631852e-09,
+  "cone_quadrature_difference": 6.009134199632485e-13,
+  "collection_efficiency": 0.020001920544527763,
+  "angular_quadrature_difference": 5.829413618274215e-11,
+  "surface_to_far_power_difference": 9.307837087698611e-05,
+  "source_sha256": {
+    "radiation.py": "187789a5a5c674b0da16cbcc87b1f283e8baba13f65d0c62bc0af92380a5a4de",
+    "_build/measure_fem3d.py": "71cc766158dff5eeddd0c71b7ec5adeb055e3bed4a5bf4b38e013dd2e843f974",
+    "results/fem3d_device_h1_circular_p6_attempt1.json": "91af91409f3b2ba87b622655ce9f4581d1f5a034a8dd6d3dbc046309b59a00ef",
+    "results/fem3d_device_h1_circular_p6_attempt1.npz": "4a1c71360738c4ade7bf1d803f864715ff30b1ff6caa1ec8bbdfc0c3965ab481"
+  },
+  "surface_controls": {
+    "surface_refined": {
+      "complex_field_difference": 0.0017704353003160905,
+      "radiation_relative_difference": 0.0002874674184772511,
+      "collection_relative_difference": 0.0006447062535762233,
+      "radiation": 3.944690247298278e-08,
+      "collected_power": 9.412210068940433e-09
+    },
+    "surface_outer": {
+      "complex_field_difference": 0.004769211794928092,
+      "radiation_relative_difference": 0.0014458699775970446,
+      "collection_relative_difference": 0.0013263716851696394,
+      "radiation": 3.9515376268403546e-08,
+      "collected_power": 9.430786908355964e-09
+    }
+  }
+}

@@ -1,0 +1,1003 @@
+{
+  "schema": "nb08-progress-v1",
+  "status": "finite_device_accuracy_unresolved",
+  "reference_checks": [
+    {
+      "name": "Independent FEM tests have no failures",
+      "error": 0.0,
+      "tolerance": 0.0,
+      "passed": true
+    },
+    {
+      "name": "Finest circular mesh: complex_outer_coefficient_error",
+      "error": 1.0743598551088508e-05,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "Finest circular mesh: input_power_error",
+      "error": 1.2855657464800021e-05,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "Finest circular mesh: output_power_error",
+      "error": 4.389038238619262e-06,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "Finest circular mesh: absorption_error",
+      "error": 1.2926955266331843e-05,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "N=2, delta=-0.005: all complex field components",
+      "error": 4.4137268080743843e-05,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "N=2, delta=-0.005: all powers",
+      "error": 2.8383119452892892e-05,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "N=2, delta=+0.005: all complex field components",
+      "error": 4.2478603013857274e-05,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "N=2, delta=+0.005: all powers",
+      "error": 2.7780590978430748e-05,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "N=2, delta=+0.020: all complex field components",
+      "error": 4.244789753199627e-05,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "N=2, delta=+0.020: all powers",
+      "error": 2.6138178770087414e-05,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "N=4, delta=-0.005: all complex field components",
+      "error": 4.892123007994783e-05,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "N=4, delta=-0.005: all powers",
+      "error": 2.8887149108294908e-05,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "N=4, delta=+0.005: all complex field components",
+      "error": 4.675726837919411e-05,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "N=4, delta=+0.005: all powers",
+      "error": 2.707374745108595e-05,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "N=4, delta=+0.020: all complex field components",
+      "error": 9.655038509068126e-05,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "N=4, delta=+0.020: all powers",
+      "error": 2.2294667215301198e-05,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "joint_rotation: all complex field components",
+      "error": 3.536280898603939e-12,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "joint_rotation: all powers",
+      "error": 1.4324200762917173e-13,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "quadrature: all complex field components",
+      "error": 2.133890012514237e-12,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "quadrature: all powers",
+      "error": 5.406380593382498e-13,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "DtN_cutoff: all complex field components",
+      "error": 1.1112344437859593e-08,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "DtN_cutoff: all powers",
+      "error": 9.341333951134672e-09,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "vacuum_circles: all complex field components",
+      "error": 4.322849421467599e-06,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "vacuum_circles: all powers",
+      "error": 1.8904643886172383e-06,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "source_cutoff: all complex field components",
+      "error": 4.264327245537737e-15,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "source_cutoff: all powers",
+      "error": 1.5960155422287524e-11,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "circular_r8_a48: algebraic residual",
+      "error": 1.9621614167611737e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "circular_r8_a48: independent discrete power budget",
+      "error": 4.534879167150945e-14,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "circular_r16_a64: algebraic residual",
+      "error": 5.365226126663383e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "circular_r16_a64: independent discrete power budget",
+      "error": 8.859453480464167e-14,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "circular_r24_a96: algebraic residual",
+      "error": 9.031644645643219e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "circular_r24_a96: independent discrete power budget",
+      "error": 3.3369278819176827e-13,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "circular_r32_a128: algebraic residual",
+      "error": 1.4955536879188157e-13,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "circular_r32_a128: independent discrete power budget",
+      "error": 8.134866780538921e-13,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "N2_delta-0.020_r24_a96: algebraic residual",
+      "error": 1.0872939844790694e-13,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N2_delta-0.020_r24_a96: independent discrete power budget",
+      "error": 4.378782252626523e-14,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "N2_delta-0.020_r24_a96: forbidden angular sector",
+      "error": 2.168372802578351e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N2_delta-0.010_r24_a96: algebraic residual",
+      "error": 9.265747447621525e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N2_delta-0.010_r24_a96: independent discrete power budget",
+      "error": 5.2400741587002755e-14,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "N2_delta-0.010_r24_a96: forbidden angular sector",
+      "error": 2.1048305649275595e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N2_delta-0.005_r24_a96: algebraic residual",
+      "error": 9.178307213706354e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N2_delta-0.005_r24_a96: independent discrete power budget",
+      "error": 5.155195691291274e-14,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "N2_delta-0.005_r24_a96: forbidden angular sector",
+      "error": 1.2069023831055608e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N2_delta+0.005_r24_a96: algebraic residual",
+      "error": 9.37619143408119e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N2_delta+0.005_r24_a96: independent discrete power budget",
+      "error": 6.041481501180824e-14,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "N2_delta+0.005_r24_a96: forbidden angular sector",
+      "error": 1.5037239085988502e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N2_delta+0.010_r24_a96: algebraic residual",
+      "error": 9.156340685590827e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N2_delta+0.010_r24_a96: independent discrete power budget",
+      "error": 5.946399796374239e-14,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "N2_delta+0.010_r24_a96: forbidden angular sector",
+      "error": 1.5528940682589347e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N2_delta+0.020_r24_a96: algebraic residual",
+      "error": 9.726096256217077e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N2_delta+0.020_r24_a96: independent discrete power budget",
+      "error": 3.417754015527173e-14,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "N2_delta+0.020_r24_a96: forbidden angular sector",
+      "error": 1.5364237653687255e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N4_delta-0.020_r24_a96: algebraic residual",
+      "error": 1.1786717548291964e-13,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N4_delta-0.020_r24_a96: independent discrete power budget",
+      "error": 5.116323130565882e-14,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "N4_delta-0.020_r24_a96: forbidden angular sector",
+      "error": 2.1243330085240866e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N4_delta-0.010_r24_a96: algebraic residual",
+      "error": 9.675749654405309e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N4_delta-0.010_r24_a96: independent discrete power budget",
+      "error": 6.13561728823803e-14,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "N4_delta-0.010_r24_a96: forbidden angular sector",
+      "error": 1.8270427111781072e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N4_delta-0.005_r24_a96: algebraic residual",
+      "error": 9.182042319246529e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N4_delta-0.005_r24_a96: independent discrete power budget",
+      "error": 8.24691054263427e-14,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "N4_delta-0.005_r24_a96: forbidden angular sector",
+      "error": 2.2235484691483676e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N4_delta+0.005_r24_a96: algebraic residual",
+      "error": 9.031727068311896e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N4_delta+0.005_r24_a96: independent discrete power budget",
+      "error": 6.049005809865525e-14,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "N4_delta+0.005_r24_a96: forbidden angular sector",
+      "error": 2.1764937901698027e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N4_delta+0.010_r24_a96: algebraic residual",
+      "error": 9.198376040053935e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N4_delta+0.010_r24_a96: independent discrete power budget",
+      "error": 6.193829975982132e-14,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "N4_delta+0.010_r24_a96: forbidden angular sector",
+      "error": 1.6062052216534862e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N4_delta+0.020_r24_a96: algebraic residual",
+      "error": 9.289182224212502e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N4_delta+0.020_r24_a96: independent discrete power budget",
+      "error": 5.709205929769272e-14,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "N4_delta+0.020_r24_a96: forbidden angular sector",
+      "error": 2.4244770879884257e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N2_delta-0.005_r32_a128: algebraic residual",
+      "error": 1.4918713235058923e-13,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N2_delta-0.005_r32_a128: independent discrete power budget",
+      "error": 5.650427160681757e-14,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "N2_delta-0.005_r32_a128: forbidden angular sector",
+      "error": 1.9601147253917938e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N2_delta+0.005_r32_a128: algebraic residual",
+      "error": 1.4989683937057592e-13,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N2_delta+0.005_r32_a128: independent discrete power budget",
+      "error": 7.318685998520927e-14,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "N2_delta+0.005_r32_a128: forbidden angular sector",
+      "error": 2.948177451919122e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N2_delta+0.020_r32_a128: algebraic residual",
+      "error": 1.5960364646552861e-13,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N2_delta+0.020_r32_a128: independent discrete power budget",
+      "error": 1.2136441476939954e-13,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "N2_delta+0.020_r32_a128: forbidden angular sector",
+      "error": 2.6114736965142308e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N4_delta-0.005_r32_a128: algebraic residual",
+      "error": 1.49285982111308e-13,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N4_delta-0.005_r32_a128: independent discrete power budget",
+      "error": 1.137256074358883e-13,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "N4_delta-0.005_r32_a128: forbidden angular sector",
+      "error": 2.7307208723751267e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N4_delta+0.005_r32_a128: algebraic residual",
+      "error": 1.5036931134975894e-13,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N4_delta+0.005_r32_a128: independent discrete power budget",
+      "error": 7.121149689727404e-14,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "N4_delta+0.005_r32_a128: forbidden angular sector",
+      "error": 3.673093601333043e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N4_delta+0.020_r32_a128: algebraic residual",
+      "error": 1.5182987530210164e-13,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "N4_delta+0.020_r32_a128: independent discrete power budget",
+      "error": 6.47417324126638e-14,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "N4_delta+0.020_r32_a128: forbidden angular sector",
+      "error": 3.027648514582205e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "FDTD slab: finite_powers",
+      "error": 0.0,
+      "tolerance": 0.0,
+      "passed": true
+    },
+    {
+      "name": "FDTD slab: passive_volume_absorption",
+      "error": 0.0,
+      "tolerance": 0.0,
+      "passed": true
+    },
+    {
+      "name": "FDTD slab: constituent_formula",
+      "error": 0.0,
+      "tolerance": 0.0,
+      "passed": true
+    },
+    {
+      "name": "FDTD slab: continuum_complex_fields",
+      "error": 0.0,
+      "tolerance": 0.0,
+      "passed": true
+    },
+    {
+      "name": "FDTD slab: continuum_powers",
+      "error": 0.0,
+      "tolerance": 0.0,
+      "passed": true
+    },
+    {
+      "name": "FDTD slab: volume_energy_balance",
+      "error": 0.0,
+      "tolerance": 0.0,
+      "passed": true
+    },
+    {
+      "name": "FDTD slab: independent_complex_refinements",
+      "error": 0.0,
+      "tolerance": 0.0,
+      "passed": true
+    },
+    {
+      "name": "FDTD slab: independent_power_refinements",
+      "error": 0.0,
+      "tolerance": 0.0,
+      "passed": true
+    },
+    {
+      "name": "FDTD slab: amplitude_and_flux",
+      "error": 0.0,
+      "tolerance": 0.0,
+      "passed": true
+    },
+    {
+      "name": "FDTD source spectrum at resolution 64: independent quadrature",
+      "error": 1.172124174073013e-15,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "FDTD source spectrum at resolution 96: independent quadrature",
+      "error": 1.172124174073013e-15,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "FDTD source spectrum at resolution 128: independent quadrature",
+      "error": 1.172124174073013e-15,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "FDTD periodic extrusion: complex field",
+      "error": 1.1583184686056694e-15,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "FDTD periodic extrusion: radiation_per_length_ratio",
+      "error": 1.1102230246251565e-15,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "FDTD periodic extrusion: source_work_per_length_ratio",
+      "error": 6.661338147750939e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "FDTD periodic extrusion: absorption_per_length_ratio",
+      "error": 1.9984014443252818e-15,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "Finite-source vacuum: vacuum_E_relative_error",
+      "error": 0.0,
+      "tolerance": 0.0,
+      "passed": true
+    },
+    {
+      "name": "Finite-source vacuum: vacuum_H_relative_error",
+      "error": 0.0,
+      "tolerance": 0.0,
+      "passed": true
+    },
+    {
+      "name": "Finite-source vacuum: vacuum_sphere_E_relative_error",
+      "error": 0.0,
+      "tolerance": 0.0,
+      "passed": true
+    },
+    {
+      "name": "Finite-source vacuum: vacuum_sphere_H_relative_error",
+      "error": 0.0,
+      "tolerance": 0.0,
+      "passed": true
+    },
+    {
+      "name": "Finite-source vacuum: vacuum_source_work_relative_error",
+      "error": 0.0,
+      "tolerance": 0.0,
+      "passed": true
+    },
+    {
+      "name": "Finite-source vacuum: vacuum_radiation_relative_error",
+      "error": 0.0,
+      "tolerance": 0.0,
+      "passed": true
+    },
+    {
+      "name": "Finite-source vacuum: source_integral_relative_error",
+      "error": 0.0,
+      "tolerance": 0.0,
+      "passed": true
+    },
+    {
+      "name": "Finite-source vacuum: green_quadrature_error",
+      "error": 0.0,
+      "tolerance": 0.0,
+      "passed": true
+    },
+    {
+      "name": "Finite-source vacuum: absolute_energy_residual",
+      "error": 0.0,
+      "tolerance": 0.0,
+      "passed": true
+    },
+    {
+      "name": "Finite-source vacuum: volume_quadrature_change",
+      "error": 0.0,
+      "tolerance": 0.0,
+      "passed": true
+    },
+    {
+      "name": "Finite-source vacuum: surface_refined_relative_output_change",
+      "error": 0.0,
+      "tolerance": 0.0,
+      "passed": true
+    },
+    {
+      "name": "Finite-source vacuum: surface_outer_relative_output_change",
+      "error": 0.0,
+      "tolerance": 0.0,
+      "passed": true
+    },
+    {
+      "name": "Finite-source vacuum: finite_saved_arrays",
+      "error": 0.0,
+      "tolerance": 0.0,
+      "passed": true
+    },
+    {
+      "name": "Finite-source vacuum: linear_solve",
+      "error": 0.0,
+      "tolerance": 0.0,
+      "passed": true
+    },
+    {
+      "name": "Finite-source vacuum: positive_source_and_output",
+      "error": 0.0,
+      "tolerance": 0.0,
+      "passed": true
+    },
+    {
+      "name": "Periodic vector FEM: complete declared acceptance",
+      "error": 0.0,
+      "tolerance": 0.0,
+      "passed": true
+    },
+    {
+      "name": "Periodic vector FEM: independent C++ / radial reference",
+      "error": 1.5500949034839824e-06,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "physical_p5_tensor: full cylindrical surface",
+      "error": 0.0006384336535220287,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "physical_p5_tensor: all reference powers",
+      "error": 0.00014618974632077012,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "physical_p5_tensor: spurious axial variation",
+      "error": 0.00048352251029805187,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "physical_p5_tensor: forbidden vector components",
+      "error": 9.355844748555795e-05,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "physical_p5_pml: full cylindrical surface",
+      "error": 0.0006116420365117937,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "physical_p5_pml: all reference powers",
+      "error": 0.00014386864540829643,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "physical_p5_pml: spurious axial variation",
+      "error": 0.0004558148010003842,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "physical_p5_pml: forbidden vector components",
+      "error": 9.593231599763556e-05,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "physical_p6_height: full cylindrical surface",
+      "error": 0.0001790565337388106,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "physical_p6_height: all reference powers",
+      "error": 1.659868904922736e-05,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "physical_p6_height: spurious axial variation",
+      "error": 0.00014278514088044268,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "physical_p6_height: forbidden vector components",
+      "error": 2.3646715294423295e-05,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "physical_p5_mesh: full cylindrical surface",
+      "error": 0.0005840847145078713,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "physical_p5_mesh: all reference powers",
+      "error": 0.00012418740441265676,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "physical_p5_mesh: spurious axial variation",
+      "error": 0.0004371227418362519,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "physical_p5_mesh: forbidden vector components",
+      "error": 7.554603781930663e-05,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "physical_p5_quadrature20: full cylindrical surface",
+      "error": 0.0006384332749752819,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "physical_p5_quadrature20: all reference powers",
+      "error": 0.00014615880117024507,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "physical_p5_quadrature20: spurious axial variation",
+      "error": 0.00048352250833286924,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "physical_p5_quadrature20: forbidden vector components",
+      "error": 9.355844772829566e-05,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "physical_p5_curve5: full cylindrical surface",
+      "error": 0.0006384172288436724,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "physical_p5_curve5: all reference powers",
+      "error": 0.0001465061903448838,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "physical_p5_curve5: spurious axial variation",
+      "error": 0.00048351708405828777,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "physical_p5_curve5: forbidden vector components",
+      "error": 9.355906360816038e-05,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "Vacuum radiation: vacuum_complex_far_field_error",
+      "error": 0.00013396771354807558,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "Vacuum radiation: vacuum_far_power_error",
+      "error": 4.546950584494169e-05,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "Vacuum radiation: surface_to_far_power_difference",
+      "error": 4.883395753346591e-05,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "Vacuum radiation: angular_quadrature_difference",
+      "error": 1.5379900235972268e-14,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "Vacuum radiation: cone_quadrature_difference",
+      "error": 1.4585344843046241e-16,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "surface_refined: complex_field_difference",
+      "error": 7.378264395663409e-06,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "surface_refined: radiation_relative_difference",
+      "error": 5.483466708770914e-07,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "surface_refined: collection_relative_difference",
+      "error": 1.1887674962988476e-06,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "surface_outer: complex_field_difference",
+      "error": 0.00024575160698938773,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "surface_outer: radiation_relative_difference",
+      "error": 0.0001021443927610738,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "surface_outer: collection_relative_difference",
+      "error": 3.455017096447834e-05,
+      "tolerance": 0.001,
+      "passed": true
+    }
+  ],
+  "all_reference_checks_passed": true,
+  "finite_device_refinement_passed": false,
+  "finite_device_surface_quadrature_passed": true,
+  "finite_device_surface_invariance_passed": false,
+  "complete_device_acceptance": false,
+  "figure_paths": [
+    "figures/08_fem_geometry.png",
+    "figures/08_fem_geometry.svg",
+    "figures/08_fem_radial_convergence.png",
+    "figures/08_fem_radial_convergence.svg",
+    "figures/08_fem_independent_controls.png",
+    "figures/08_fem_independent_controls.svg",
+    "figures/08_fem_complex_fields.png",
+    "figures/08_fem_complex_fields.svg",
+    "figures/08_fem_conversion_and_power.png",
+    "figures/08_fem_conversion_and_power.svg",
+    "figures/08_causal_material_validation.png",
+    "figures/08_causal_material_validation.svg",
+    "figures/08_fdtd_interface_convergence.png",
+    "figures/08_fdtd_interface_convergence.svg",
+    "figures/08_finite_device_geometry.png",
+    "figures/08_finite_device_geometry.svg",
+    "figures/08_fem3d_vacuum_convergence.png",
+    "figures/08_fem3d_vacuum_convergence.svg",
+    "figures/08_periodic_3d_convergence.png",
+    "figures/08_periodic_3d_convergence.svg",
+    "figures/08_periodic_3d_controls.png",
+    "figures/08_periodic_3d_controls.svg",
+    "figures/08_fem3d_radiation_controls.png",
+    "figures/08_fem3d_radiation_controls.svg",
+    "figures/08_finite_device_first_refinement.png",
+    "figures/08_finite_device_first_refinement.svg",
+    "figures/08_finite_surface_quadrature.png",
+    "figures/08_finite_surface_quadrature.svg"
+  ],
+  "remaining": "Actual-device accuracy, independent controls, six-device height family, and final synthesis",
+  "evidence_sha256": {
+    "results/nb08_fem_part_a_summary.json": "689dbbf1f10f911ab9128ceebfc6f126785a81394285a7611c838cb72be20f14",
+    "results/fdtd_material_control_reproduced.json": "6c4af6abc417c6c3afada42e69f28b93545568aa091ebbd76c7e0d5bbd8795f2",
+    "results/fem3d_extruded/acceptance.json": "7ef8d8f089f5270ecabe3b2c926515485c05249db778502bf1e95ea4241033b9",
+    "results/fem3d_vacuum_acceptance.json": "07c285f93e36ec4bfd2a45ed00091712ae4db573945f6dcfe7f057da8b3e03f8",
+    "results/fem3d_device_h1_circular_p6_p7_attempt1_refinement.json": "752be4ea6fd17cc145239e9b945d512a641b666291fbffc60d15c97e0685147d",
+    "results/fem3d_device_h1_circular_p7_attempt1.json": "077847dda0bb9f685706c36c9cb78710a06fd23d7b8d8a3ef89ca0c3abfdca42",
+    "results/fem3d_p6_surface_audit_attempt1/summary.json": "6aaa812670edb061b9d906040a3ba7838ff490a52861143b0f97e30888427928",
+    "results/fem3d_vacuum_p4_curve5_radiation.json": "97f9af09bfe9539b497acd7036780a774ac8e8efb9fcd0f0ba05e44472389401",
+    "results/fem3d_vacuum_p5_curve3_radiation.json": "e100829c6f4e74873ed66b68f549ad06a73c0a65b7041ce3b7d689b316bcaca9",
+    "results/fem3d_vacuum_p6_curve5_radiation.json": "2e9263f08de6a2eacbbdd577f35fd28ceaa8c784f426016a6e8de42bff64d05f",
+    "results/fem3d_vacuum_p7_curve5_radiation.json": "3f77a30fe42811664e03be9f84c5a8aa331b3068ce859aeaa77cd73a6d56395d"
+  },
+  "source_sha256": {
+    "_build/nb08.py": "6d846a062500850766aa9fbcb69c25e45f07a85c27990d226ccfa6f65e8eae75",
+    "fem.py": "ea368ff3390aa18e53456ee77ae794ee5b8857e395d48d027818e0533143d6f4",
+    "materials.py": "ec23fb87872dea8c63e6f723f675a580a3e477d091b9f59a9efb35b4b26bcce9",
+    "radiation.py": "187789a5a5c674b0da16cbcc87b1f283e8baba13f65d0c62bc0af92380a5a4de"
+  }
+}
