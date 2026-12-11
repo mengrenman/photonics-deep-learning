@@ -10,7 +10,10 @@ homogenization, and define an actual collection and imaging measurement. Noteboo
 controlled angular conversion against an independent C++ finite-element calculation.
 Notebook 08 contains the completed 2D FEM comparison, material/FDTD controls, and
 independently checked periodic and vacuum vector 3D FEM references; its
-finite-height device comparison remains in progress. The approved
+finite-height material-device accuracy remains unresolved, and simulation work is paused.
+Notebooks 01–07 and Notebook 08 Part A are complete within their declared scope.
+The [saved Notebook 08 status](results/nb08_progress_summary.json) distinguishes passing
+reference controls from failed device-refinement and surface-position checks. The approved
 [eight-notebook plan](PLAN.md) and [frozen experiment contract](EXPERIMENT_CONTRACT.md)
 record the scope and the choices made before the device comparisons.
 The [scientific synthesis and results index](SYNTHESIS.md) connects the notebooks
@@ -25,7 +28,7 @@ and separates completed findings from the unresolved finite-device calculation.
 | 05 | `05_limits_of_homogenization` | Which spatial scales, terminations, and losses control local-medium accuracy? | Two interleaved layer-count families, complex channel errors, independent numerical refinement, and a controlled curvature comparison | Executed timing is saved in notebook metadata |
 | 06 | `06_from_fields_to_images` | Does transmitted radiation distinguish two sources under a declared measurement? | Energy-normalized collection optics, pixel integration, coherence controls, source backaction, continuous single-source fits, and refined resolution criteria | Executed timing is saved in notebook metadata |
 | 07 | `07_angular_symmetry_breaking` | Which angular channels couple when circular interfaces are gently corrugated? | Boundary shape derivatives, C_Nv selection rules, moving-interface power balance, and independent C++ FEM comparisons | Executed timing is saved in notebook metadata |
-| 08 | `08_full_wave_and_finite_height` | Which conclusions survive independent full-wave calculations and finite axial extent? | Part A: conforming C++ FEM with Fourier-truncated outgoing boundary operators; Part B: material/FDTD controls, independently validated periodic and vacuum vector FEM, and ongoing finite-height device convergence | Reading-copy rebuilds use saved full-wave outputs; simulation timings are in the individual result files |
+| 08 | `08_full_wave_and_finite_height` | Which conclusions survive independent full-wave calculations and finite axial extent? | Part A: conforming C++ FEM with Fourier-truncated outgoing boundary operators; Part B: material/FDTD controls, independently validated periodic and vacuum vector FEM, and paused finite-height device convergence | Reading-copy rebuilds use saved full-wave outputs; simulation timings are in the individual result files |
 
 ## Reading Notebook 01
 

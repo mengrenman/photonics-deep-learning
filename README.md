@@ -16,6 +16,23 @@ tests that chapter's network-based reconstruction. No network is trained in the 
 learned priors and a neural surrogate for the forward model are among the later milestones in
 [docs/DESIGN.md](docs/DESIGN.md), section 10.
 
+## Latest work
+
+The [evanescent fields, curvature, and hyperlens series](notebooks/hyperlens/README.md) now follows
+the original geometry question through angular momentum, explicit concentric layers, a declared
+imaging measurement, and independent full-wave checks. **Notebooks 01–07 and Notebook 08 Part A
+are complete within their stated scope.** The [scientific synthesis](notebooks/hyperlens/SYNTHESIS.md)
+connects the findings and their limits; selected calculated figures and an animation appear
+[below](#evanescent-fields-curvature-and-hyperlens-imaging).
+
+**Notebook 08 Part B remains paused.** Its material, periodic-cylinder, and localized-source
+vacuum reference controls pass, but finite material-device accuracy remains unresolved. Surface
+quadrature convergence alone has not closed the field and surface-position checks, and the
+planned comparison across device heights is incomplete. The
+[saved progress receipt](notebooks/hyperlens/results/nb08_progress_summary.json) distinguishes
+the passing reference controls from the open device gates. No finite-height imaging improvement
+is established by the current pilots.
+
 ## Table of contents
 
 This consolidated index covers the main checkout and explicitly cataloged worktree explorations,
@@ -117,19 +134,122 @@ even when their source worktrees are unavailable.
 
 ## Gallery
 
-A selection of results, each with the notebook or report it comes from. The first eight items are
-outputs of the notebooks in [`notebooks/cloaking/`](notebooks/cloaking/README.md), rendered at a
-higher resolution and otherwise unchanged. Those notebooks follow Leonhardt and Philbin,
-*Geometry and Light: The Science of Invisibility* (Dover, 2010). The last two items come from the
-Bayesian testbed itself.
+A selection of calculated results and geometric illustrations, linked to their notebooks and
+validation records. The latest hyperlens work comes first, followed by polarization devices,
+the earlier cloaking exploration, and the Bayesian testbed.
 
-Lengths are in free-space wavelengths, so the wavenumber is k0 = 2 pi, except in the two
-ray-optics items, which use the lens radius and the circle radius a. Every wave result is
-two-dimensional, at one frequency and for one polarization, with the electric field E_z along the
-invariant (z) axis. The one exception, a scalar-wave result for a sphere, is marked where it
-appears.
+### Evanescent fields, curvature, and hyperlens imaging
+
+#### Angular momentum made visible
+
+<p align="center">
+  <img src="notebooks/hyperlens/figures/02_rotations.gif" width="800" alt="An imposed spatial rotation changes the phase of a helical angular field and rotates the lobes of a standing angular field">
+</p>
+
+*One spatial rotation, two angular patterns. A helical field retains constant intensity while its
+phase changes; a standing superposition rotates its lobes. The animation varies an imposed
+rotation angle, not time, and is not a propagation or FDTD simulation.*
+
+[Notebook 02](notebooks/hyperlens/02_angular_momentum_and_information.ipynb) derives the angular
+label from rotations and distinguishes it from the radial Bessel order. Its vector-field and
+Maxwell-stress calculations connect that label to physical angular-momentum transport.
+
+#### Explicit layers and the limits of an effective medium
+
+<p align="center">
+  <img src="notebooks/hyperlens/figures/05_accuracy_map.png" width="900" alt="Maps of explicit-layer versus effective-medium complex-transfer discrepancy across radial period count, angular order, material termination, and damping">
+</p>
+
+*The explicit stack and its effective medium can disagree even when the numerical solutions
+are converged. Each panel varies radial period count and angular order; the columns reverse
+the material termination and the rows change damping. The contour marks the declared
+effective-medium accuracy criterion, not a numerical-error bound.*
+
+[Notebook 05](notebooks/hyperlens/05_limits_of_homogenization.ipynb) separates model discrepancy
+from solver uncertainty using two layer-count families and independent numerical refinements.
+The [stored summary](notebooks/hyperlens/results/nb05_summary.json) records the comparisons.
+
+#### Symmetry breaking checked by an independent full-wave solver
+
+<p align="center">
+  <img src="notebooks/hyperlens/figures/08_fem_complex_fields.png" width="960" alt="Common-scale magnetic-field amplitude and source-referenced phase for circular, two-fold corrugated, and four-fold corrugated layered devices">
+</p>
+
+*Independent C++ finite-element fields for the same coherent source pair in circular and
+corrugated layered devices. The upper row shares one amplitude scale; the lower row shows
+phase relative to the sources. The white central region excludes the source disk.*
+
+<p align="center">
+  <img src="notebooks/hyperlens/figures/07_allowed_channels.png" width="900" alt="Independent FEM shows first and higher symmetry-allowed angular sidebands growing with corrugation while forbidden sectors remain near numerical roundoff">
+</p>
+
+*Corrugation couples angular channels according to the remaining rotational symmetry. The
+independent FEM resolves both the first sideband and higher allowed sidebands; the lower panels
+track symmetry-forbidden amplitudes separately.*
+
+[Notebook 07](notebooks/hyperlens/07_angular_symmetry_breaking.ipynb) compares the perturbation
+prediction with finite-amplitude calculations.
+[Notebook 08 Part A](notebooks/hyperlens/08_full_wave_and_finite_height.ipynb) validates selected
+circular and corrugated cases through separate field, power, mesh, boundary, integration, and
+rotation controls. These completed 2D comparisons establish angular conversion, not an imaging
+improvement. See the [Part A evidence](notebooks/hyperlens/results/nb08_fem_part_a_summary.json).
+
+#### Finite height: the geometry and the completed reference controls
+
+<p align="center">
+  <img src="notebooks/hyperlens/figures/08_finite_device_geometry.png" width="960" alt="Quarter-cutaway illustrations reveal concentric silver and alumina layers in circular and two-fold corrugated finite-height devices with a localized source">
+</p>
+
+*Geometry of the planned finite-height comparison: concentric silver and alumina layers around
+a fixed localized source. The quarter cutaway reveals the interior for illustration; it is not
+a physical opening in the simulated device. This drawing is not a completed height comparison.*
+
+<p align="center">
+  <img src="notebooks/hyperlens/figures/08_periodic_3d_controls.png" width="960" alt="Periodic three-dimensional FEM reference checks compare full cylindrical-surface fields and powers with an independent radial Maxwell solution, retaining earlier failed controls">
+</p>
+
+*The periodic 3D reference is checked against an independent radial Maxwell solution.
+Full-surface fields and powers pass the accepted controls; earlier failed period-height
+controls remain marked. Axial averages are shown separately and do not replace the
+full-surface field check.*
+
+These are completed reference tests for Notebook 08 Part B, with evidence in the
+[periodic FEM report](notebooks/hyperlens/results/fem3d_extruded/REPORT.md). The finite device
+uses a localized source, so its convergence is a separate problem. Its
+[current receipt](notebooks/hyperlens/results/nb08_progress_summary.json) retains the unresolved
+device gates; the simulation campaign is paused.
+
+### Polarization devices in three dimensions
+
+<p align="center">
+  <img src="notebooks/geometric_phase/figures/04_field_phase_cycle.gif" width="800" alt="One harmonic cycle of the normalized x-directed electric field through a rotated dielectric fin and two twisted patterned layers under circular illumination">
+</p>
+
+*One optical cycle reconstructed from saved 3D FDTD fields: a rotated dielectric fin on the
+left and two twisted patterned layers on the right, under circular illumination. Colors show
+the normalized x component of the electric field on y = 0 slices, using a shared scale.
+This is a harmonic reconstruction from complex fields, not a pulse-transient movie.*
+
+[Geometric-phase Notebook 04](notebooks/geometric_phase/04_patterned_devices_fdtd.ipynb)
+uses Meep's C++ FDTD engine to compare patterned devices with the ideal wave-plate model.
+These finite-grid illustrations do not establish pointwise convergence near interfaces;
+device-accuracy gates remain unresolved. The
+[saved checks and provenance](notebooks/geometric_phase/results/patterned_devices_checks.json)
+record those limits separately from the analysis checks.
 
 ### Invisibility and cloaking
+
+The eight items in this section come from [`notebooks/cloaking/`](notebooks/cloaking/README.md),
+rendered at a higher resolution and otherwise unchanged. Those notebooks follow Leonhardt and
+Philbin, *Geometry and Light: The Science of Invisibility* (Dover, 2010). The two Bayesian-testbed
+items follow in the next section.
+
+For these historical cloaking and Bayesian-testbed figures, lengths are in free-space
+wavelengths, so the wavenumber is k0 = 2 pi, except in the two ray-optics items, which use the
+lens radius and the circle radius a. Their wave results are two-dimensional, at one frequency
+and for one polarization, with the electric field E_z along the invariant (z) axis. The
+scalar-wave result for a sphere is the marked exception. These conventions do not apply to
+the hyperlens and polarization-device galleries above.
 
 #### Rays through four classic lenses
 
